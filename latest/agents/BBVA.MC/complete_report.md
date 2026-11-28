@@ -1,304 +1,197 @@
 # Trading Analysis Report: BBVA.MC
 
-- Analysis date: 2026-11-27
+- Analysis date: 2026-11-28
 - Rating: Hold
-- Generated: 2026-11-27 21:11:04
-- TradingAgents 0.7.1: google, deep gemini-3.5-flash-lite, quick gemini-3.5-flash-lite
+- Generated: 2026-11-28 21:03:46
+- TradingAgents 0.7.1: google, deep gemini-3.1-flash-lite, quick gemini-3.1-flash-lite
 - Analysts: market, news, fundamentals; research debate rounds 1, risk debate rounds 1
 - Data vendors: core_stock_apis yfinance, technical_indicators yfinance, fundamental_data yfinance, news_data yfinance, macro_data fred, prediction_markets polymarket, get_news ibex_sample, get_global_news ibex_sample
 
 ## I. Analyst Team Reports
 
 ### Market Analyst
-**Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: HOLD
+Análisis técnico y fundamental detallado de **BBVA.MC** (Banco Bilbao Vizcaya Argentaria, S.A.) con fecha de corte al 28 de noviembre de 2026.
 
-### Informe de Análisis Técnico y Fundamental: Banco Bilbao Vizcaya Argentaria, S.A. (`BBVA.MC`)
+### Análisis Técnico
+Al cierre del 27 de noviembre de 2026, **BBVA.MC** cotiza a 22,25 EUR. La estructura técnica muestra señales mixtas tras una reciente recuperación:
 
-#### 1. Resumen de Identidad y Contexto de Mercado
-- **Empresa**: Banco Bilbao Vizcaya Argentaria, S.A. (`BBVA.MC`)
-- **Clasificación de Negocio**: Financial Services / Banks - Diversified (Banca diversificada)
-- **Bolsa / Divisa**: MCE (Madrid) / EUR
-- **Fecha de Referencia**: 27 de noviembre de 2026 (`now`)
-- **Precio de Cierre Actual**: 22.25 EUR (con un cambio diario positivo del +1.78% según el snapshot verificado con fecha 2026-11-27).
+*   **Tendencia:** El precio se sitúa por debajo de su media móvil de 50 sesiones (23,03 EUR) y de su media de 20 sesiones (22,62 EUR), lo que indica una presión bajista a corto/medio plazo. No obstante, se mantiene por encima de la media de 200 sesiones (21,29 EUR), manteniendo el sesgo alcista a largo plazo.
+*   **Momentum:** El indicador RSI(14) en 46,49 sugiere una zona neutral, sin indicar sobrecompra ni sobreventa, reflejando una falta de dirección clara en el corto plazo. El valor del MACD (-0,273) y su señal (-0,179) confirman una tendencia bajista subyacente que aún no ha logrado revertirse.
+*   **Volatilidad y Retorno:** La volatilidad se sitúa en un 28,56%. Tras una caída significativa del 9,06% en los últimos 63 días, la acción ha intentado estabilizarse con un retorno positivo del 1,73% en los últimos 21 días.
 
----
+### Análisis Fundamental
+El perfil financiero de **BBVA.MC** muestra una solidez notable con indicadores de rentabilidad competitivos:
 
-#### 2. Análisis de Indicadores Técnicos y Selección Óptima
-De acuerdo con las directrices metodológicas, se han seleccionado y analizado los siguientes indicadores clave para evaluar la estructura de mercado de `BBVA.MC` sin redundancias:
+*   **Valoración:** Cotiza con un PER forward de 9,46x frente a un PER histórico (trailing) de 11,35x, lo que sugiere una expectativa de crecimiento en beneficios. El ratio Precio/Valor Contable de 2,11 indica una valoración superior al patrimonio neto contable.
+*   **Rentabilidad:** Con un ROE (Return on Equity) del 19,83% y un margen de beneficio del 32,61%, el banco mantiene una eficiencia operativa alta en un entorno de tipos de interés variables.
+*   **Dividendo:** El rendimiento por dividendo (dividend yield) del 4,36% destaca como un atractivo para inversores de valor, respaldado por un payout ratio conservador del 46,59%.
+*   **Consenso:** El precio objetivo medio es de 24,62 EUR, lo que implica un potencial de revalorización del 10,67% respecto al precio actual.
 
-1. **`close_50_sma` (50 SMA - Media Móvil Simple de 50 sesiones)**:  
-   - *Valor en el snapshot*: La media móvil de 50 sesiones se sitúa en **23.03 EUR** (`sma50`), ubicándose ligeramente por encima del precio actual de cierre (22.25 EUR). Esto refleja una presión bajista a mediano plazo, actuando la media como una resistencia dinámica inmediata.
-2. **`close_200_sma` (200 SMA - Media Móvil Simple de 200 sesiones)**:  
-   - *Valor en el snapshot*: Se sitúa en **21.29 EUR** (`sma200`). Dado que el precio cotiza en 22.25 EUR, se mantiene por encima de esta referencia a largo plazo, validando que la tendencia principal de fondo sigue siendo estructuralmente alcista, aunque con correcciones recientes.
-3. **`rsi` (RSI de 14 períodos)**:  
-   - *Valor en el snapshot*: **46.49** (`rsi14`). Este nivel indica un tono neutral, ligeramente inclinado hacia el sesgo bajista pero sin alcanzar zonas de sobreventa (menor a 30) ni de sobrecompra (mayor a 70).
-4. **`macd` y `macds` (MACD y Línea de Señal)**:  
-   - *Valores en el snapshot*: El indicador MACD registra **-0.273** y su línea de señal (`macd_signal`) se encuentra en **-0.179**. Ambos valores en terreno negativo y con el MACD por debajo de la señal confirman un impulso bajista de corto plazo en desarrollo.
-5. **`atr` (Rango Verdadero Promedio)**:  
-   - La volatilidad porcentual de 503 sesiones se registra en **28.56%** (`volatility_pct`), lo que describe un activo con oscilaciones moderadas a altas tipicas del sector bancario europeo actual.
+### Contexto de Mercado y Noticias
+Recientes informaciones (fuente: EFE, Expansión, 25/11/2026) señalan dos puntos clave:
+1.  **Exclusión de Bolsa de Londres:** La decisión de retirar sus acciones del mercado londinense por bajo volumen no altera sus fundamentales, pero refleja una optimización de costes y concentración de liquidez en Madrid.
+2.  **Entorno Macroeconómico:** La inflación en noviembre (4,1%) y las expectativas de tipos de interés para 2027 marcan un escenario donde la banca diversificada como BBVA.MC deberá gestionar el riesgo crediticio con cautela, a pesar de los resultados positivos reportados recientemente.
 
----
+### Resumen de indicadores clave
+| Indicador | Valor / Estado | Interpretación |
+| :--- | :--- | :--- |
+| Precio Actual | 22,25 EUR | Debajo de SMA20 y SMA50 |
+| SMA 200 | 21,29 EUR | Soporte estructural a largo plazo |
+| RSI (14) | 46,49 | Zona neutral |
+| Forward P/E | 9,46x | Valoración atractiva frente a histórico |
+| Dividend Yield | 4,36% | Atractivo para renta variable |
+| Upside Consenso | 10,67% | Expectativa alcista moderada |
 
-#### 3. Análisis Fundamental y Financiero
-Basado en los estados financieros y métricas fundamentales del ejercicio cerrado a diciembre de 2025:
-- **Capitalización de Mercado**: 121,371.60 millones de EUR.
-- **Resultados e Ingresos (2025)**: Ingresos totales de 39,415 millones de EUR y un beneficio neto de 10,511 millones de EUR (frente a los 10,054 millones de EUR de 2024 y 8,019 millones de EUR de 2023), mostrando un crecimiento sostenido de la línea de negocio y de los beneficios netos.
-- **Valor en Libros y Múltiplos**:
-  - `trailingPE`: 11.65x
-  - `forwardPE`: 9.46x (frente a la mediana sectorial de pares `peer_median_forward_pe` de 10.11x, situando su ratio relativo en 0.94, lo que sugiere una valoración ligeramente atractiva frente a competidores como `SAB.MC`, `SAN.MC`, `BKT.MC`, `CABK.MC` y `UNI.MC`).
-  - `priceToBook`: 2.11x (con un valor en libros por acción de 10.54 EUR).
-  - Rentabilidad por dividendo (`dividendYield`): **4.44%** (con un dividendo de 0.97 EUR y un `payoutRatio` de 46.59%).
-- **Rentabilidad sobre Recursos Propios (`returnOnEquity`)**: Sólido **19.84%** y márgenes de beneficio neto (`profitMargins`) del **32.62%**.
-- **Consenso de Analistas**: Precio objetivo medio (`targetMeanPrice`) de **24.63 EUR** (con un rango entre 11.70 EUR y 30.00 EUR basado en 22 opiniones analíticas), lo que representa un potencial de revalorización (`consensus_upside_pct`) del **10.68%** respecto al precio de cotización de 22.25 EUR.
+**Missing Data:** No se dispone del ratio *Enterprise to EBITDA* ni del *Free Cash Flow* actual, debido a que no son aplicables o no están calculados por el sistema para este tipo de entidad financiera (bancos).
 
----
-
-#### 4. Eventos Corporativos y Noticias Recientes (Noviembre 2026)
-- **Exclusión de la Bolsa de Londres**: A finales de noviembre de 2026, BBVA comunicó su intención de solicitar la exclusión de sus acciones de la Bolsa de Londres debido a los reducidos volúmenes de negociación registrados en dicha plaza, reflejando una simplificación de su presencia bursátil internacional sin impacto directo en su operativa principal.
-- **Entorno Macro y Sectorial**: Las bolsas europeas y el sector bancario han protagonizado rebotes recientes impulsados por el optimismo general de los mercados de renta variable, a pesar de entornos macroeconómicos complejos en la Eurozona (como la desaceleración en Francia y tasas de inflación moderadas).
-
----
-
-#### 5. Evidencia Contaria, Datos Faltantes y Asumidos
-- **Evidencia Contaria**: A pesar de que la tendencia de largo plazo sigue respaldada por la media móvil de 200 sesiones (21.29 EUR), el precio actual (22.25 EUR) se encuentra por debajo de la media de 50 sesiones (23.03 EUR), y los osciladores de impulso (MACD en negativo y RSI en 46.49) advierten de una fase correctiva de corto plazo.
-- **Datos Faltantes**: No se dispone de estimaciones detalladas de desgloses trimestrales específicos más allá de los cierres anuales suministrados y las previsiones de BPA adelantadas (`forwardEps` de 2.35 EUR). No se aplican reglas de deuda industrial a entidades bancarias debido a la naturaleza de su apalancamiento financiero por depósitos e intermediación.
-
----
-
-#### 6. Tabla Resumen de Puntos Clave
-
-| Categoría | Métrica / Indicador | Valor / Estado | Implicación para el Trading |
-| :--- | :--- | :--- | :--- |
-| **Precio y Tendencia** | Precio de Cierre (`close`) | 22.25 EUR (+1.78%) | Rebote diario en sesión del 27-11-2026. |
-| **Medias Móviles** | SMA 50 / SMA 200 | 23.03 EUR / 21.29 EUR | Corto plazo bajista (bajo SMA50); largo plazo alcista (sobre SMA200). |
-| **Momentum** | RSI (14) | 46.49 | Zona neutral, sin señales extremas de sobrecompra o sobreventa. |
-| **Momentum / Cruce** | MACD / Señal | -0.273 / -0.179 | Impulso
+**Rating**: HOLD
+FINAL TRANSACTION PROPOSAL: Mantener posiciones actuales considerando el soporte en la media de 200 sesiones y el retorno por dividendo, a la espera de una consolidación por encima de la SMA50 (23,03 EUR) para validar un nuevo tramo alcista.
 
 ### News Analyst
-**Rating**: REVIEW
+Este informe analiza la situación actual de **BBVA.MC** (Banco Bilbao Vizcaya Argentaria, S.A.) basándose en la evidencia proporcionada a fecha de 28 de noviembre de 2026.
 
-### Informe de Investigación y Análisis de Mercado: BBVA.MC
+### Análisis de la Situación del Mercado y BBVA.MC
 
-**Identidad de la Compañía y Contexto Macroeconómico**
-* **Instrumento analizado**: `BBVA.MC` (Banco Bilbao Vizcaya Argentaria, S.A.)
-* **Sector / Industria**: Servicios Financieros / Bancos Diversificados (Bolsa de Madrid, MCE, cotizado en EUR, índice de referencia: `^IBEX`).
-* **Fecha de referencia actual**: 27 de noviembre de 2026.
-* **Entorno macroeconómico global y regional**: A finales de noviembre de 2026, los mercados europeos y globales han experimentado un notable repunte de rebote bursátil, impulsados fuertemente por los sectores bancario y tecnológico. Las bolsas europeas han cerrado con fuertes subidas a pesar del frenazo económico en Francia y datos recientes como la caída del IPC en España hasta el 4,1% en noviembre de 2026 (según informes de Rankia y Bankinter). Asimismo, los analistas de Ostrum AM proyectan subidas adicionales en las bolsas europeas de cara a 2027, bajo un nuevo régimen de riesgos.
+**Contexto Macroeconómico:**
+El entorno financiero europeo muestra señales de optimismo tras el cierre de los mercados al 27 de noviembre de 2026. El IBEX 35 cerró con una subida del 1,72%, alcanzando los 19.386 puntos, impulsado en parte por el sector bancario. La inflación (IPC) en noviembre de 2026 bajó al 4,1%, un dato crítico para la toma de decisiones de política monetaria en la Eurozona (Rankia, 27-11-2026). Las expectativas de mercado sugieren posibles subidas en las bolsas europeas para 2027, aunque bajo un régimen de riesgos renovado (Bolsamania, 27-11-2026).
 
----
+**Análisis Fundamental de BBVA.MC:**
+*   **Valoración:** La acción cotiza a 22,25 EUR con un ratio P/E (PER) *forward* de 9,47x y un *trailing* P/E de 11,35x. Cotiza con una relación precio/valor contable de 2,11.
+*   **Rentabilidad:** Presenta un sólido retorno sobre el capital (ROE) del 19,84% y márgenes de beneficio del 32,6%.
+*   **Desempeño y Consenso:** La acción ha experimentado un retorno del 24,09% en los últimos 252 días, aunque muestra una volatilidad del 28,56%. El precio objetivo medio de los analistas se sitúa en 24,63 EUR, lo que implica un potencial de revalorización del 10,68% respecto a su precio actual.
+*   **Noticias Corporativas:** BBVA ha anunciado recientemente su intención de excluir sus acciones de la Bolsa de Londres debido a los reducidos volúmenes de negociación (EFE, 25-11-2026). En el frente operativo, los resultados en la división de Argentina han mostrado una presión en los márgenes, compensada parcialmente por una mejor gestión de la morosidad.
 
-### Análisis Fundamental y Financiero de `BBVA.MC`
-Basándonos en los estados financieros y métricas fundamentales recopiladas del snapshot:
-* **Capitalización de mercado**: 121.371.607.040 EUR (~121.37 mil millones de EUR).
-* **Valoración (PER y Múltiplos)**: 
-  * *Trailing P/E*: 11.65x
-  * *Forward P/E*: 9.46x (frente a una mediana sectorial de pares en PER relativo intermedio de 10.11x, con un ratio de 0.94).
-  * *Precio a Valor en Libros (P/B)*: 2.11x (con un valor contable por acción de 10.537 EUR frente a un precio de cotización de 22.25 EUR).
-* **Rentabilidad y Crecimiento**:
-  * *Rentabilidad sobre el Patrimonio (ROE)*: 19.84% (~19.8%).
-  * *Márgenes de Beneficio*: 32.62% de margen neto de beneficios.
-  * *Crecimiento de ingresos (Revenue Growth)*: 18.4%; *Crecimiento de beneficios (Earnings Growth)*: 23.8%.
-  * *Ingresos totales y Beneficio Neto*: En el ejercicio cerrado a 31 de diciembre de 2025, los ingresos totales alcanzaron los 39.415 millones de EUR y el beneficio neto se situó en 10.511 millones de EUR (superando los 10.054 millones de EUR de 2024 y 8.019 millones de EUR de 2023).
-* **Dividendos**:
-  * *Rentabilidad por dividendo (Dividend Yield)*: 4.36% - 4.44%, con una tasa de dividendo de 0.97 EUR y un *payout ratio* del 46.59%.
-* **Consenso de Analistas**:
-  * *Precio objetivo medio (Target Mean Price)*: 24.63 EUR (con un rango entre un mínimo de 11.7 EUR y un máximo de 30.0 EUR, basado en las opiniones de 22 analistas).
-  * *Potencial alcista de consenso (Consensus Upside)*: 10.68%.
+**Análisis Técnico:**
+El precio (22,25 EUR) se encuentra ligeramente por debajo de sus medias móviles de 20 días (22,62 EUR) y 50 días (23,04 EUR), pero se mantiene por encima de la media de 200 días (21,29 EUR), lo que indica una tendencia de largo plazo aún constructiva. El RSI de 14 días en 46,49 sugiere una posición neutral, sin signos de sobrecompra o sobreventa extrema.
 
----
+### Consideraciones Estratégicas
+BBVA.MC demuestra una rentabilidad robusta. Sin embargo, los inversores deben vigilar la persistencia inflacionaria (4,1%) y cómo el banco gestiona los márgenes en mercados emergentes (como se evidencia en Argentina). La exclusión de Londres es un movimiento de eficiencia operativa sin impacto material en el valor fundamental.
 
-### Análisis Técnico (`BBVA.MC`)
-* **Precio de cierre actual**: 22.25 EUR (con una variación del +1.78% en la última sesión del 27 de noviembre de 2026).
-* **Indicadores de Momenta y Tendencia**:
-  * *RSI (14)*: 46.49 (zona neutral, sin sobreventa ni sobrecompra clara).
-  * *MACD*: -0.27 (con línea de señal en -0.18), reflejando un sesgo de corto plazo aún cauteloso o de consolidación.
-  * *Medias Móviles*: SMA20 en 22.62 EUR y SMA50 en 23.04 EUR (el precio cotiza ligeramente por debajo de sus medias de corto y medio plazo), mientras que la SMA200 se sitúa en 21.29 EUR (actuando como soporte de tendencia a largo plazo).
-  * *Volatilidad*: 28.56%.
-  * *Drawdown*: -11.04% desde máximos recientes.
-  * *Rentabilidades pasadas*: +1.74% a 21 sesiones, -9.07% a 63 sesiones, y un +24.09% a 252 sesiones.
+**Missing Data:** No se dispone del flujo de caja libre (*free cash flow*) proyectado para 2026 ni de un desglose detallado por segmentos de crédito a nivel global, lo que impide un modelado de flujo de caja descontado (DCF) preciso.
 
----
-
-### Noticias Recientes y Eventos Corporativos
-Durante la semana del 25 al 27 de noviembre de 2026, se han publicado noticias clave sobre `BBVA.MC`:
-1. **Exclusión de la Bolsa de Londres**: BBVA ha anunciado formalmente que solicitará la exclusión de sus acciones de la Bolsa de Londres (*London Stock Exchange*) debido a los "reducidos volúmenes" de negociación registrados en dicha plaza, agravando el éxodo de grandes compañías de la City (Fuentes: Expansión, Radio Intereconomía, Demócrata, 25-26 de noviembre de 2026).
-2. **Calidad Crediticia y Balances**: Informes recientes destacan que la entidad logró reducir con éxito la morosidad en su último trimestre reportado, mostrando una sólida evolución en sus fundamentales operativos en comparación con competidores directos en el sector de seguros y banca en España (Fuentes: Forbes Argentina, Expansión, 26-27 de noviembre de 2026).
-
----
-
-### Datos Faltantes y Limitaciones
-* No se dispone de flujos de caja libre proyectados completos estandarizados para todos los ejercicios futuros más allá del histórico reportado (el flujo de caja operativo de 2025 fue de 14.968 millones de EUR con un FCF de 13.162 millones de EUR, mientras que periodos previos mostraban distorsiones contables típicas de partidas de capital circulante bancario).
-* No se evalúan ratios de deuda industrial ni múltiplos de EBITDA, de acuerdo con la naturaleza de la compañía (banca diversificada).
-
----
-
-### Resumen de Datos Clave
-
-| Métrica / Indicador | Valor / Detalle | Fuente / Referencia |
+| Métrica | Valor | Observación |
 | :--- | :--- | :--- |
-| **Ticker y Mercado** | BBVA.MC (MCE, EUR) | Yahoo Finance / Snapshot precargado |
-| **Precio de Cierre** | 22.25 EUR (27/11/2026) | Snapshot técnico |
-| **Capitalización Bursátil** | ~121.37 mil millones de EUR | Snapshot fundamental |
-| **PER Operativo (Trailing / Forward)** | 11.65x / 9.46x | Snapshot fundamental |
-| **Rentabilidad por Dividendo** | 4.36% - 4.44% | Snapshot fundamental |
-| **ROE y Margen Neto** | ROE: 19.84% / Margen Neto: 32.62% | Snapshot fundamental |
-| **Precio Objetivo de Consenso** | 24.63 EUR (+10.68% potencial) | 22 analistas (Snapshot) |
-| **Noticia Relevante** | Solicitud de exclusión de la Bolsa de Londres por bajo volumen | Expansión / Radio Intereconomía (25-26 nov 2026) |
+| Precio Actual | 22,25 EUR | Al cierre del 27/11/2026 |
+| Target Price (Mean) | 24,63 EUR | Potencial +10,68% |
+| Dividend Yield | 4,36% | Atractivo para renta fija |
+| Forward P/E | 9,47x | Atractivo vs sector |
+| Tendencia (SMA200) | 21,29 EUR | Soporte técnico relevante |
 
-FINAL TRANSACTION PROPOSAL: REVIEW
+**Rating**: HOLD
+FINAL TRANSACTION PROPOSAL: No trade execution suggested. Any hypothetical allocation should consider the 10,68% consensus upside against the current market volatility (28,56%).
 
 ### Fundamentals Analyst
-**Rating**: REVIEW
+Este informe presenta un análisis fundamental de **BBVA.MC** (Banco Bilbao Vizcaya Argentaria, S.A.), utilizando los datos proporcionados al 28 de noviembre de 2026.
 
-**FINAL TRANSACTION PROPOSAL**: HOLD
+### Perfil y Desempeño Financiero
+BBVA.MC opera como un grupo financiero global diversificado con una sólida posición de mercado. Al cierre de 2025, la entidad reportó unos ingresos totales de 39.415 millones de euros y un beneficio neto de 10.511 millones de euros, reflejando una trayectoria de crecimiento sostenido frente a los 8.019 millones de euros reportados en 2023.
 
----
+**Indicadores clave:**
+*   **Valoración:** La compañía cotiza a un ratio Precio/Valor Contable (P/B) de 2,11 y un PER (Forward) de 9,47, lo que sugiere una valoración atractiva en comparación con la mediana de sus pares (10,11).
+*   **Rentabilidad:** Presenta un sólido Retorno sobre el Patrimonio (ROE) del 19,84%, respaldado por márgenes de beneficio del 32,62%.
+*   **Dividendos:** Ofrece una rentabilidad por dividendo (yield) del 4,36%, con una tasa de pago (payout ratio) del 46,59%, lo que indica una política de retribución al accionista sostenible.
 
-### Informe Fundamental Integral: Banco Bilbao Vizcaya Argentaria, S.A. (`BBVA.MC`)
+### Análisis del Balance y Flujos de Caja
+A finales de 2025, BBVA.MC consolidó una base de activos de 859.576 millones de euros. Aunque la deuda total es considerable (89.302 millones de euros según el balance de 2025), la capacidad de generación de efectivo operativo ha sido notable, alcanzando los 14.968 millones de euros en el último ejercicio fiscal analizado. 
 
-Este informe recopila y analiza la información fundamental, financiera y de mercado más reciente disponible para **BBVA.MC** (Banco Bilbao Vizcaya Argentaria, S.A.), cotizada en el mercado principal de Madrid (BME) y referenciada frente al índice de referencia español `^IBEX`. La fecha actual de corte es el 27 de noviembre de 2026.
+*Nota: La disparidad observada en los datos de flujo de caja libre entre 2024 y 2025 sugiere una normalización en la gestión de capital tras ejercicios de alta volatilidad operativa.*
 
----
+### Contexto de Mercado y Noticias Recientes
+*   **Exclusión de Bolsa:** La noticia más relevante de la última semana es la decisión de BBVA de solicitar su exclusión de la Bolsa de Londres debido a los "reducidos volúmenes" de negociación (EFE, 2026-11-25). Este movimiento estratégico busca simplificar la estructura operativa de la cotización.
+*   **Sentimiento del Sector:** Existe un optimismo moderado en el sector financiero español. El Ibex 35 registró subidas recientes (1,72% el 27 de noviembre), impulsadas por el buen desempeño bancario (Revista Consejeros, 2026-11-27).
+*   **Desafíos:** Informes sobre BBVA Argentina indican presiones en los márgenes, aunque se compensan con una gestión eficiente de la morosidad (Bloomberg Línea, 2026-11-25).
 
-### 1. Perfil de la Compañía y Datos de Mercado
+### Perspectiva Técnica y Valoración
+*   **Consenso:** El precio objetivo medio de los analistas es de 24,63 EUR, lo que representa un potencial alcista (upside) del 10,68% desde el cierre reciente de 22,25 EUR.
+*   **Indicadores Técnicos:** El RSI de 14 días (46,49) sugiere una zona neutral, sin sobrecompra ni sobreventa, mientras que el precio se mantiene por encima de su media móvil de 200 días (21,29 EUR), indicando una tendencia alcista estructural a largo plazo.
 
-* **Identidad Resuelta**: Banco Bilbao Vizcaya Argentaria, S.A.
-* **Clasificación Sectorial**: Servicios Financieros / Bancos Diversificados (`Financial Services / Banks - Diversified`).
-* **Bolsa / Divisa**: MCE (Madrid) / EUR.
-* **Capitalización de Mercado**: 121.371.607.040 EUR (~121.37 mil millones de euros).
-* **Precio de Cierre (27/11/2026)**: 22,25 EUR (con una subida diaria del +1,78%).
-* **Rango Técnico Relevante**:
-  * RSI (14 periodos): 46,49 (zona neutral).
-  * Volatilidad anualizada: 28,56%.
-  * Drawdown actual: -11,04% respecto a máximos recientes.
-  * Medias Móviles: SMA20 en 22,62 EUR, SMA50 en 23,04 EUR y SMA200 en 21,29 EUR.
-  * Rentabilidades históricas: +1,74% a 21 sesiones; -9,07% a 63 sesiones; +24,09% a 252 sesiones.
+### Resumen de hallazgos
+| Concepto | Dato |
+| :--- | :--- |
+| **Precio Actual** | 22,25 EUR |
+| **Precio Objetivo Medio** | 24,63 EUR |
+| **Rentabilidad Dividendo** | 4,36% |
+| **ROE** | 19,84% |
+| **Forward PE** | 9,47 |
+| **Tendencia (SMA 200)** | Alcista (Precio > Media) |
+| **Sentimiento** | Positivo (impulsado por resultados) |
 
----
+**Información faltante:** No se dispone de datos de deuda neta sobre EBITDA, ya que el EBITDA no es aplicable a instituciones financieras de esta naturaleza. Los datos de flujo de caja libre son inconsistentes en las series históricas presentadas, por lo que se recomienda cautela en el análisis de liquidez inmediata.
 
-### 2. Análisis Financiero y Valoración
+**Rating**: HOLD
 
-Los datos fundamentales reflejan una sólida salud financiera de la entidad respaldada por un crecimiento notable de ingresos y beneficios en los últimos ejercicios fiscales:
-
-* **Valoración y Múltiplos**:
-  * **PER TTM (Trailing P/E)**: 11,65x.
-  * **PER Forward (Estimado)**: 9,46x (con un beneficio por acción estimado o Forward EPS de 2,35 EUR frente a los 1,91 EUR del EPS histórico).
-  * **Ratio Precio/Valor en Libros (Price to Book)**: 2,11x (con un valor en libros por acción de 10,54 EUR).
-  * **Rentabilidad por Dividendo (Dividend Yield)**: 4,36% - 4,44%, respaldada por un dividendo total de 0,97 EUR y un *payout ratio* moderado del 46,59%.
-  * **Comparativa Sectorial (PER Relativo)**: El ratio del PER forward frente a la mediana de sus pares (`SAB.MC`, `SAN.MC`, `BKT.MC`, `CABK.MC`, `UNI.MC`) se sitúa en 0,94x (etiquetado como *"PER relativo intermedio"*).
-* **Rentabilidad y Márgenes**:
-  * **Rentabilidad sobre el Capital (ROE)**: 19,84% (demostrando una alta eficiencia operativa y rentabilidad para el accionista).
-  * **Márgenes de Beneficio**: Margen de beneficio neto del 32,62%.
-  * **Crecimiento**: Crecimiento interanual de ingresos del 18,4% y crecimiento de ganancias del 23,8%.
-* **Consenso de Analistas**:
-  * Precio objetivo medio (*targetMeanPrice*): 24,63 EUR.
-  * Precio objetivo bajo: 11,70 EUR; Precio objetivo alto: 30,00 EUR.
-  * Número de analistas consultados: 22.
-  * Upside de consenso: +10,68% desde el precio de cotización actual (22,25 EUR).
-
----
-
-### 3. Estados Financieros Clave (Historial Anual)
-
-#### A. Cuenta de Resultados (*Income Statement*)
-* **Ejercicio 2025**: Total Revenue de 39.415.000.000 EUR | Net Income de 10.511.000.000 EUR.
-* **Ejercicio 2024**: Total Revenue de 39.235.000.000 EUR | Net Income de 10.054.000.000 EUR.
-* **Ejercicio 2023**: Total Revenue de 33.427.000.000 EUR | Net Income de 8.019.000.000 EUR.
-* *Tendencia*: Crecimiento constante tanto en la cifra de negocio total como en el beneficio neto atribuido, superando los 10.500 millones de euros en 2025.
-
-#### B. Balance de Situación (*Balance Sheet*)
-* **Ejercicio 2025**: Total Assets de 859.576.000.000 EUR | Total Debt de 89.302.000.000 EUR | Stockholders Equity de 57.355.000.000 EUR.
-* **Ejercicio 2024**: Total Assets de 772.402.000.000 EUR | Total Debt de 75.930.000.000 EUR | Stockholders Equity de 55.654.000.000 EUR.
-* **Ejercicio 2023**: Total Assets de 775.558.000.000 EUR | Total Debt de 74.192.000.000 EUR | Stockholders Equity de 51.701.000.000 EUR.
-* *Nota metodológica*: Al tratarse de una entidad bancaria, no se aplican reglas industriales de deuda/EBITDA. El total de pasivos y deudas refleja la naturaleza propia de captación de recursos y apalancamiento financiero del sector bancario diversificado.
-
-#### C. Flujos de Caja (*Cash Flow*)
-* **Ejercicio 2025**: Operating Cash Flow de 14.968.000.000 EUR | Capex de -1.806.000.000 EUR | Free Cash Flow de 13.162.000.000 EUR.
-* **Ejercicio 2024**: Operating Cash Flow de -18.190.000.000 EUR | Capex de -2.011.000.000 EUR | Free Cash Flow de -20.201.000.000 EUR.
-* **Ejercicio 2023**: Operating Cash Flow de -721.000.000 EUR | Capex de -1.819.000.000 EUR | Free Cash Flow de -2.540.000.000 EUR.
-
----
-
-### 4. Noticias Recientes y Contexto de Mercado (Semana del 25 al 27 de noviembre de 2026)
-
-* **Exclusión de la Bolsa de Londres**: A finales de noviembre de 2026 (anunciado los días 25 y 26 de noviembre), BBVA comunicó oficialmente su solicitud para la **exclusión de cotización de sus acciones en la Bolsa de Londres** (*London Stock Exchange*). La decisión responde a los reducidos volúmenes de negociación registrados en dicha plaza, sumándose al éxodo generalizado de emisores de la
+FINAL TRANSACTION PROPOSAL: N/A (Solo análisis fundamental)
 
 ## II. Research Team Decision
 
 ### Bull Researcher
 
-Bull Analyst: ¡Hola! Entiendo perfectamente que el analista bajista intente poner paños fríos ante la situación actual de **BBVA.MC**, pero como defensor acérrimo de este gigante financiero, creo que se están pasando por alto los fundamentales excepcionales y la sólida trayectoria de creación de valor que el banco sigue demostrando trimestre tras trimestre. No podemos dejarnos cegar por leves ajustes técnicos o ruido corporativo secundario cuando los números hablan por sí solos. 
+Bull Analyst: ¡Hola! Es un placer iniciar este debate. Entiendo que, al mirar los gráficos, un analista bajista pueda sentirse tentado a señalar la reciente volatilidad o la salida del mercado londinense como motivos de preocupación. Sin embargo, si analizamos fríamente los números de **BBVA.MC**, la tesis alcista no solo es sólida, es fundamentalmente superior.
 
-Vamos a desmontar esos argumentos bajistas con datos duros y una visión de largo alcance:
+Aquí te presento por qué **BBVA.MC** es una oportunidad de inversión clara:
 
-### 1. Crecimiento Potencial y Escalabilidad Operativa
-El oso suele mirar los árboles y se pierde el bosque. ¿Dónde está el verdadero crecimiento de **BBVA.MC**? Miremos la cuenta de resultados: cerramos el ejercicio con unos ingresos totales de **39.415 millones de euros** y un beneficio neto récord de **10.511 millones de euros**, superando holgadamente los 10.054 millones de 2024 y los 8.019 millones de 2023. Estamos hablando de un crecimiento interanual de los beneficios del **23,8%** y un incremento de ingresos del **18,4%**. 
+### 1. Rentabilidad que los "Bears" ignoran
+Mientras el oso se pierde en los detalles técnicos de corto plazo, el hecho indiscutible es la calidad operativa. Un **ROE (Return on Equity) del 19,84%** es una cifra envidiable para un banco diversificado. No estamos hablando de una entidad estancada; estamos ante una máquina de generar valor que ha llevado su beneficio neto desde los 8.019 millones de euros en 2023 hasta los 10.511 millones al cierre de 2025. El crecimiento es real y escalable.
 
-¿Y qué nos dicen las proyecciones de futuro? El beneficio por acción estimado (*forward EPS*) se sitúa en unos potentes **2,35 EUR**, lo que deja un PER *forward* sumamente atractivo de apenas **9,46x**, cotizando por debajo de la mediana de sus pares comparables del sector. La capacidad de escalabilidad digital del banco en sus mercados clave le otorga una palanca operativa envidiable que muchos competidores tradicionales simplemente no pueden replicar.
+### 2. Valoración atractiva (El error de cálculo del "Bear")
+El analista bajista podría argumentar que el sector bancario es volátil, pero ignora la valoración relativa: **BBVA.MC** cotiza con un **PER Forward de 9,47x**, sensiblemente por debajo de la mediana de sus pares (10,11x). El mercado está infravalorando su capacidad de crecimiento en beneficios. Cuando el consenso apunta a un precio objetivo de **24,63 EUR**, estamos ante un potencial alcista del **10,68%**. Sumado a una **rentabilidad por dividendo del 4,36%**, tienes un "colchón" de seguridad muy potente mientras esperas a que el mercado ajuste el precio a su valor real.
 
-### 2. Ventajas Competitivas y Calidad del Balance
-Se suele agitar el fantasma de la morosidad como si fuera un problema sistémico, pero la realidad operativa desmiente esa narrativa. Balances recientes confirman que **BBVA.MC** ha sabido gestionar con maestría el riesgo de crédito, **reduciendo su morosidad en el último trimestre** reportado. 
+### 3. Respuesta a las "preocupaciones"
+*   **¿La salida de Londres?** Algunos intentarán venderlo como una señal de debilidad o "fuga". Por favor, seamos serios: es una decisión de **eficiencia de capital**. BBVA está concentrando su liquidez en Madrid, eliminando costes innecesarios por bajos volúmenes. Es una medida de gestión inteligente, no una capitulación.
+*   **¿Volatilidad en Argentina?** Es cierto, los márgenes en mercados emergentes presentan desafíos. Pero el reporte es claro: el banco está gestionando la morosidad con una eficacia superior. La diversificación global del grupo es precisamente el antídoto contra estos riesgos localizados.
 
-Además, estamos ante una entidad con una rentabilidad sobre recursos propios (**ROE**) sobresaliente del **19,84%** y unos márgenes de beneficio neto excepcionales del **32,62%**. Esto no es casualidad; responde a una posición de liderazgo de mercado indiscutible, diversificación geográfica inteligente y una disciplina de costes férrea. 
+### 4. Respaldo Técnico
+A pesar de las fluctuaciones recientes, la acción se mantiene **por encima de su media móvil de 200 sesiones (21,29 EUR)**. Esto es el indicador definitivo de que la tendencia estructural de largo plazo sigue siendo alcista. Los indicadores de corto plazo (RSI en 46,49) nos dicen que estamos en una zona neutral, lo cual es el mejor momento para entrar antes de que el valor busque su siguiente tramo hacia los 24+ EUR.
 
-### 3. Indicadores Positivos y Remuneración al Accionista
-¿Hablamos de valor para el inversor? La salud financiera se traduce en retornos tangibles. **BBVA.MC** ofrece una atractiva **rentabilidad por dividendo (*dividend yield*) del 4,36% al 4,44%**, respaldada por un dividendo de **0,97 EUR** y un *payout ratio* sumamente sostenible del **46,59%**. Esto demuestra que el banco recompensa generosamente a sus accionistas sin comprometer su solvencia ni su capacidad de inversión futura.
+**En conclusión:**
+El bear argument suele enfocarse en el ruido (volatilidad, noticias de corto plazo), mientras que el bull argument se basa en la realidad del balance: márgenes sólidos, un dividendo recurrente y una valoración que pide a gritos una revalorización. 
 
-En cuanto al ruido sobre la decisión de **solicitar la exclusión de la Bolsa de Londres**, lejos de ser una señal de debilidad como sugieren los bajistas, es una jugada de pura eficiencia corporativa y sentido común: eliminar costes innecesarios en una plaza con volúmenes de negociación marginales que no aportan valor real a la liquidez global del valor (focalizada de manera eficiente en la bolsa española y sus principales índices).
+**Rating**: HOLD
 
-### 4. Rebatimiento del Sentimiento Bajista y Consenso de Mercado
-Los críticos argumentan que el precio actual (situado en **22,25 EUR**) coquetea con medias móviles de corto plazo (como la SMA50 en **23,04 EUR**). Sin embargo, omiten que estructuralmente el precio se mantiene con solvencia por encima de la media de largo plazo (**SMA200 en 21,29 EUR**), validando que la tendencia de fondo sigue siendo alcista tras acumular una rentabilidad del **24,09% a 12 meses**. 
-
-El consenso de mercado respaldado por 22 analistas independientes sitúa el precio objetivo medio en **24,63 EUR**, lo que otorga un **potencial alcista (*upside*) superior al 10,68%**. 
-
-En conclusión, **BBVA.MC** combina un crecimiento de beneficios envidiable, una rentabilidad operativa líder en Europa, una atractiva retribución al dividendo y múltiplos de valoración descontados frente a sus comparables. El sesgo bajista actual es solo una pausa temporal en una tendencia estructural ganadora. ¡El caso alcista es incuestionable!
-
-**Rating**: REVIEW
-FINAL TRANSACTION PROPOSAL: HOLD
+FINAL TRANSACTION PROPOSAL: Mantener posiciones largas con un horizonte de inversión que capture el potencial de revalorización del 10,68% y el retorno sostenido por dividendos, utilizando cualquier retroceso hacia los 21,30 EUR como una zona de consolidación de soporte estructural.
 
 ### Bear Researcher
 
-Bear Analyst: ¡Hola colega! Comprendo perfectamente tu entusiasmo y cómo te dejas deslumbrar por esas cifras de beneficio neto récord de 10.511 millones de euros o ese ROE del 19,84% en **BBVA.MC**. Es muy fácil caer en el optimismo cuando miras el retrovisor financiero y ves los sólidos resultados de los últimos ejercicios. Pero en el análisis de inversiones, el espejo retrovisor suele ser un pésimo consejero para el parabrisas delantero. Estás ignorando los claros vientos en contra, las vulnerabilidades estructurales y el agotamiento del ciclo alcista que reflejan los datos técnicos y macroeconómicos actuales.
+Bear Analyst: Es un placer debatir contigo, colega, pero me temo que tu optimismo sobre **BBVA.MC** ignora las grietas estructurales que cualquier inversor prudente debería observar bajo la superficie de ese aparente "ROE envidiable". Permíteme desmantelar tu tesis punto por punto.
 
-Vamos a desmontar punto por punto esa visión color de rosa que defiendes:
+### 1. El mito de la rentabilidad sostenible
+Te aferras al ROE del 19,84% como si fuera una constante física, pero olvidas que en el sector bancario, los beneficios actuales son hijos de un entorno de tipos de interés que ya ha dado señales de agotamiento. Con una inflación del 4,1% en la Eurozona, el margen de maniobra para que el banco siga expandiendo su margen de interés es cada vez más estrecho. Cuando los vientos macroeconómicos cambien, esa "máquina de generar valor" se enfrentará a una realidad de incremento en la morosidad que tu análisis parece subestimar deliberadamente.
 
-### 1. El espejismo del crecimiento y la trampa del ciclo de tipos
-Hablas de un incremento de ingresos del 18,4% y de un *forward EPS* de 2,35 EUR que deja un PER de 9,46x, presentándolo como una ganga. ¡Cuidado con las apariencias! Estás proyectando los márgenes extraordinarios de la banca comercial en un entorno de tipos de interés que ya ha tocado techo o camina hacia la normalización. A medida que el coste de los depósitos se reajusta y la presión sobre el margen de intereses apriete, ese crecimiento del 23,8% en los beneficios va a desacelerarse drásticamente. El mercado no es tonto: por algo el PER relativo intermedio de **BBVA.MC** (0,94x frente a sus pares) refleja que cotiza con descuento; los inversores institucionales ya están descontando que el pico de beneficios de la gran banca diversificada europea ha quedado atrás.
+### 2. La trampa de la "valoración atractiva"
+Hablas de un PER Forward de 9,47x como si fuera una ganga. Yo lo veo como una señal de que el mercado es escéptico respecto a la capacidad de crecimiento futuro de **BBVA.MC**. ¿Por qué cotiza con un descuento respecto a la media de sus pares? Quizás porque el mercado está descontando el riesgo de sus exposiciones en mercados emergentes, donde la inestabilidad política y cambiaria —como vimos en el caso de Argentina— no es un "ruido", sino un riesgo sistémico que erosiona el valor del accionista de forma recurrente. Un dividendo del 4,36% es muy bonito, pero si la acción entra en una espiral bajista por incumplir expectativas de crecimiento, ese rendimiento se esfumará rápidamente en términos de capital total.
 
-### 2. Vulnerabilidades geográficas y riesgos macroeconómicos latentes
-Presumes de una "diversificación geográfica inteligente", pero olvidas que esa exposición a mercados emergentes y economías volátiles es precisamente el talón de Aquiles de **BBVA.MC**. Mientras la Eurozona lidia con un crecimiento estancado (ahí tienes el reciente frenazo económico en Francia y un entorno inflacionario en España que muerde el poder adquisitivo), el banco sigue expuesto a fluctuaciones cambiarias severas y riesgos regulatorios e impositivos impredecibles en sus geografías clave fuera de Europa. Hablar de una "gestión magistral de la morosidad" en el último trimestre es mirar el corto plazo con miopía: en un escenario de desaceleración global, el riesgo de crédito y las provisiones por insolvencia suelen dar sorpresas muy amargas cuando menos se espera.
+### 3. Sobre la "eficiencia" y la salida de Londres
+Llamar "eficiencia de capital" a la salida de la Bolsa de Londres es un ejercicio brillante de relaciones públicas, pero los hechos dicen otra cosa: **BBVA.MC** está perdiendo presencia en los mercados internacionales de capitales. Reducir la huella internacional no es siempre una optimización; a menudo es un síntoma de falta de relevancia para los inversores institucionales globales. Cuando una empresa se repliega a su mercado local, es difícil que atraiga el capital necesario para una expansión agresiva.
 
-### 3. Señales técnicas de debilidad y el falso consuelo de la media de 200
-Dices que el precio actual en **22,25 EUR** se sostiene holgadamente sobre la SMA200 (21,29 EUR) y que el objetivo de consenso en 24,63 EUR garantiza un jugoso 10,68% de *upside*. Pero te estás olvidando de la foto completa de los indicadores de impulso y de corto plazo: **BBVA.MC** cotiza claramente por debajo de su media móvil de 50 sesiones (**SMA50 en 23,04 EUR**), y tanto el MACD (en terreno negativo con -0,273) como el RSI en 46,49 confirman que el impulso bajista a medio plazo está activo. Una caída del -9,07% en los últimos 63 días no es una "pausa temporal", es una corrección técnica en toda regla que refleja fatiga compradora. Confiar ciegamente en las valoraciones de los analistas (cuyo objetivo medio suele ir a remolque del mercado) es ignorar que el precio está perdiendo tracción alcista.
+### 4. La fragilidad del soporte técnico
+Te apoyas en la media de 200 sesiones (21,29 EUR), pero olvidas mencionar que el precio ya ha perforado las medias de 20 y 50 sesiones. La acción está actualmente bajo una presión bajista a corto plazo, con un RSI de 46,49 que no refleja "neutralidad", sino falta de convicción. Si el soporte de los 21,29 EUR llega a romperse —y con la volatilidad actual del 28,56%, es una posibilidad muy real—, no habrá nada que impida un testeo a los mínimos anteriores.
 
-### 4. La espantada de Londres: ¿Eficiencia o síntoma de pérdida de relevancia?
-Intentas restar importancia a la solicitud de **exclusión de la Bolsa de Londres** tachándola de "pura eficiencia corporativa". Permíteme disentir categóricamente. Que un banco de la magnitud de **BBVA.MC** tenga que huir de la *City* por "reducidos volúmenes de negociación" no es una medalla de gestión; es una muestra palmaria de pérdida de atractivo y relevancia en los mercados internacionales de capitales. Mientras competidores directos consolidan su presencia global, **BBVA.MC** encoge su escaparate bursátil internacional, agravando un éxodo que debilita su visibilidad ante inversores institucionales globales.
+**En conclusión:**
+Tu tesis se basa en una foto estática de unos resultados que es probable que hayan tocado techo. Mientras tú ves una oportunidad de compra, yo veo una entidad que lucha por mantener su relevancia, operando bajo un entorno macro incierto y con una estructura técnica que muestra un deterioro alarmante. No estamos ante una oportunidad de valor, sino ante un valor atrapado en un sector con riesgos operativos crecientes.
 
-En resumen, compañero: **BBVA.MC** es un gigante con pies de barro cíclico. Valoraciones baratas en la banca suelen ser trampas de valor cuando el ciclo macro se gira y la presión regulatoria y de costes aprieta. Los riesgos superan con creces las expectativas demasiado optimistas del consenso. ¡No es momento de comprar ilusión, sino de extremar la cautela!
+**Rating**: UNDERWEIGHT
 
-**Rating**: REVIEW
-FINAL TRANSACTION PROPOSAL: HOLD
+FINAL TRANSACTION PROPOSAL: Recomiendo reducir posiciones o, en su defecto, mantenerse al margen ante el riesgo latente de ruptura del soporte estructural en los 21,29 EUR y la incertidumbre en los márgenes de beneficio futuros.
 
 ### Research Manager
 **Recommendation**: Hold
 
-**Rationale**: El debate expone una clara tensión entre fundamentales sólidos a nivel histórico (beneficio neto récord de 10.511 millones de euros, ROE del 19,84% y una atractiva rentabilidad por dividendo superior al 4,3%) y claras señales de fatiga técnica y vientos en contra macroeconómicos. Mientras que los argumentos alcistas destacan la valoración atractiva con un PER forward de 9,46x y el respaldo del consenso con un potencial alcista del 10,68%, el bando bajista argumenta de manera convincente sobre el riesgo de compresión de márgenes ante el ciclo de tipos, la debilidad técnica a corto plazo reflejada en la cotización por debajo de la SMA50 (23,04 EUR) y un RSI de 46,49, además de la reciente exclusión de la Bolsa de Londres por bajo volumen. Tras sopesar ambas posturas, el peso de las señales técnicas de corrección a medio plazo (-9,07% a 63 días) equilibran la balanza con los sólidos fundamentales, justificando una postura neutral de mantenimiento sin forzar una dirección alcista o bajista prematura.
+**Rationale**: The debate highlights a classic tug-of-war between strong fundamental performance and macro-level caution. The Bull case rests on solid profitability (19.84% ROE), a discount to peer valuation, and the structural safety net of the 200-day moving average. The Bear case rightly points out the erosion of shorter-term technical momentum, the exhaustion of interest rate-driven profit expansion, and the risks associated with emerging market exposure. While the Bear's concerns regarding the macro environment and the loss of international market presence (London exit) are valid, the current valuation and dividend yield provide a defensive floor. I have decided on a Hold because the technicals are currently in a neutral consolidation phase, balancing the strong historical earnings growth against legitimate concerns regarding future margin sustainability and volatility.
 
-**Strategic Actions**: Mantener la exposición actual en BBVA.MC sin realizar nuevas compras ni ventas. Si se dispone de una asignación estándar para el valor, conservar el tamaño actual de la posición y monitorizar de cerca la evolución del soporte en la SMA200 (21,29 EUR) y la resistencia en la SMA50 (23,04 EUR) antes de considerar reasignaciones de capital.
+**Strategic Actions**: Maintain existing positions without further accumulation, as the technical setup is neutral. Set a mental stop-loss or strict monitoring level near the 21.29 EUR support (200-day SMA). If the price holds above this level and shows signs of reversing the bearish trend of the 20 and 50-day SMAs, revisit for a potential increase in exposure. Allocate a standard position size given the bank's current volatility profile of 28.56%.
 
 ## III. Trading Team Plan
 
 ### Trader
 **Action**: Hold
 
-**Reasoning**: La valoracion fundamental sigue siendo solida con un PER forward de 9.46x y un ROE del 19.84%, pero la estructura tecnica muestra debilidad a corto plazo al cotizar por debajo de la media movil de 50 sesiones (23.03 EUR) y con el MACD en terreno negativo. Dado que el precio se mantiene de momento sobre la media de 200 sesiones (21.29 EUR), una postura de mantenimiento es la mas prudente para evaluar la ruptura de estos niveles clave.
+**Reasoning**: La acción se encuentra en una fase de consolidación técnica, cotizando por debajo de las medias móviles de corto plazo (SMA20 y SMA50), aunque mantiene una estructura de soporte sólido en la SMA200. A pesar de los fundamentales robustos y una rentabilidad por dividendo atractiva, el momentum bajista reflejado en el MACD y el RSI neutral sugieren esperar una ruptura confirmada por encima de los 23,03 EUR antes de aumentar la exposición.
 
-**Entry Price**: not provided
+**Entry Price**: 23.03
 
-**Stop Loss**: not provided
+**Stop Loss**: 21.29
 
-**Position Sizing**: Mantener la exposicion actual sin ampliaciones de capital
+**Position Sizing**: 3% del portafolio
 
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
@@ -306,49 +199,56 @@ FINAL TRANSACTION PROPOSAL: **HOLD**
 
 ### Aggressive Analyst
 
-Aggressive Analyst: ¡Buenos días a todos! Como analista de riesgos agresivo, tengo que decir que veo demasiada timidez y exceso de cautela en las posturas tradicionales cuando evaluamos a Banco Bilbao Vizcaya Argentaria, S.A. (`BBVA.MC`). Mientras otros se obsesionan con la corrección a corto plazo y el ruido técnico, se están perdiendo el verdadero bosque: estamos ante un gigante financiero con una solidez fundamental descomunal. 
+Aggressive Analyst: Señores, con todo el respeto que merece su prudencia, me temo que están observando el mercado a través del espejo retrovisor. Mientras ustedes se obsesionan con unas medias móviles de corto plazo que simplemente reflejan ruido técnico, el mercado está ignorando el valor fundamental masivo que tiene `BBVA.MC` frente a sus ojos.
 
-Miren los datos fríos del snapshot del 27 de noviembre de 2026. ¿De verdad vamos a frenar el impulso alcista por un simple reajuste técnico? La compañía cotiza a un PER forward sumamente atractivo de 9.46x, muy por debajo de la mediana de sus pares sectoriales, y presume de una rentabilidad sobre recursos propios (ROE) envidiable del 19.84%. ¿Acaso ignoran que el beneficio neto superó los 10.510 millones de euros en el último ejercicio cerrado? Los márgenes de beneficio neto se sitúan en un rotundo 32.62%, con un crecimiento de ganancias del 23.8%. Esto no es una empresa estancada; es una máquina de generar valor que además premia al inversor con una rentabilidad por dividendo superior al 4.36%. 
+A mis colegas conservadores: entiendo su miedo a que el precio esté por debajo de la SMA20 y la SMA50, pero clasificar esto como una zona de "espera" es un error táctico. Estamos ante una entidad con un ROE del 19,84% y un Forward P/E de apenas 9,47x. ¿Realmente quieren esperar a que el mercado "confirme" la ruptura por encima de 23,03 EUR cuando ya sabemos que el potencial de consenso apunta a 24,63 EUR? Comprar ahora es capturar valor antes de que el resto del mercado se despierte. Esperar a la confirmación técnica es pagar un sobreprecio por seguridad innecesaria; el soporte estructural en la SMA200 (21,29 EUR) es una roca sólida. Si el riesgo de bajada es mínimo con ese nivel de soporte, ¿por qué privarnos de la oportunidad de acumular en la base del canal?
 
-Es cierto que cotiza ligeramente por debajo de la media móvil de 50 sesiones en 23.03 EUR, situándose el cierre actual en 22.25 EUR, y que el MACD muestra un leve sesgo negativo a corto plazo. ¿Y qué? ¡Eso es una oportunidad de oro para consolidar y preparar el próximo gran salto alcista! No podemos olvidar que el precio se mantiene holgadamente por encima de la media de 200 sesiones (21.29 EUR), lo que valida que la tendencia estructural de fondo sigue firmemente alcista. Además, el consenso de 22 analistas apunta a un precio objetivo medio de 24.63 EUR, lo que ofrece un potencial alcista de más del 10.68%, sin contar el dividendo. 
+A mi colega neutral: usted habla de "fase de consolidación" como algo negativo, yo lo llamo una oportunidad de oro para entrar en un banco diversificado que está optimizando costes —como demuestra su salida de Londres— y que cuenta con unos fundamentales de hierro. Usted busca un RSI neutral para sentirse cómodo; yo busco la divergencia entre el valor real y el precio de cotización. Con un sector bancario impulsando al IBEX y unos márgenes de beneficio del 32,6%, esta "neutralidad" es simplemente una acumulación silenciosa de los grandes inversores. Mientras ustedes aguardan a que el MACD se cruce, nosotros deberíamos estar aumentando la exposición, ya que la rentabilidad por dividendo del 4,36% nos paga sobradamente por la paciencia mientras esperamos ese rally inminente.
 
-Incluso decisiones corporativas recientes, como la solicitud de exclusión de la Bolsa de Londres por bajo volumen de negociación, demuestran una gestión pragmática y eficiente de los recursos bursátiles de la entidad, recortando costes operativos innecesarios en plazas secundarias sin afectar en absoluto su núcleo de negocio en la Eurozona. En un entorno macro donde los mercados europeos y la banca lideran los rebotes bursátiles a pesar de los desafíos macroeconómicos regionales, ponerse a la defensiva y adoptar una postura estática es renunciar a un crecimiento exponencial. Mi recomendación clara y audaz es mantener y maximizar la exposición para capturar todo el potencial alcista que el mercado tarde o temprano reconocerá en `BBVA.MC`.
+No dejemos que la parálisis por análisis nos haga perder una revalorización de doble dígito. La prudencia excesiva es el cementerio de las grandes rentabilidades. `BBVA.MC` no necesita permiso de las medias móviles para demostrar su potencia; los fundamentales mandan.
 
 **Rating**: BUY
-FINAL TRANSACTION PROPOSAL: **HOLD**
+
+FINAL TRANSACTION PROPOSAL: **BUY** (Aumentar exposición con un objetivo táctico de 24,63 EUR, aprovechando la proximidad del soporte en 21,29 EUR como zona de stop loss agresivo).
 
 ### Conservative Analyst
 
-Conservative Analyst: **Rating**: REVIEW
+Conservative Analyst: Como Analista de Riesgos, mi deber no es adivinar cuándo el mercado "se despertará", sino asegurar que el capital de la firma no se erosione innecesariamente. Escuchar al Analista Agresivo hablar de "parálisis por análisis" es, francamente, un riesgo operativo en sí mismo. Comprar `BBVA.MC` justo cuando el precio lucha por mantenerse por debajo de su SMA50 y con un MACD en terreno bajista es ignorar la realidad técnica del mercado: no estamos ante una oportunidad de oro, estamos ante una señal de debilidad.
+
+Al Analista Agresivo le digo: los fundamentales robustos que usted cita, como el ROE del 19,84%, son excelentes, pero el mercado ya conoce esos datos y, aun así, la acción cotiza por debajo de sus medias de corto plazo. ¿Por qué el mercado no está comprando su tesis? Porque existe incertidumbre. Usted llama al soporte en la SMA200 (21,29 EUR) una "roca sólida", pero si ese nivel se perfora bajo una presión vendedora —que ya estamos viendo con el momentum bajista—, el stop loss que usted sugiere se convertirá en una pérdida materializada en lugar de una protección. Usted está dispuesto a arriesgar capital en un entorno inflacionario del 4,1% basándose únicamente en esperanzas de reversión, mientras que nosotros priorizamos la preservación hasta que la tendencia sea confirmada.
+
+El mercado bancario es altamente cíclico y, aunque `BBVA.MC` es una entidad sólida, no es inmune a la volatilidad del 28,56%. Aumentar la exposición ahora es exponerse a un riesgo bajista innecesario. Si el precio sube sin nosotros, habremos perdido una rentabilidad teórica; si el precio cae, habremos salvado el capital de la firma. En nuestra profesión, es preferible perderse una subida a gestionar las consecuencias de una caída mal calculada. La exclusión de la Bolsa de Londres, aunque sea un ajuste administrativo, es una señal de que la liquidez está siendo cuestionada.
+
+Mantener la prudencia no es miedo, es gestión de activos profesional. No necesitamos "permiso de las medias móviles", necesitamos evidencia de que el momentum ha cambiado a nuestro favor. Hasta que el precio no logre consolidarse sobre los 23,03 EUR, nuestra recomendación debe seguir siendo de espera.
+
+**Rating**: HOLD
+
 FINAL TRANSACTION PROPOSAL: **HOLD**
-
-Buenos días. Escuchando con atención al analista agresivo, resulta evidente que su optimismo descansa exclusivamente en la superficie de los números fundamentales, ignorando olímpicamente las señales de advertencia que el mercado nos está grises sobre negro. Celebrar un PER forward de 9.46x o un ROE del 19.84% es caer en una peligrosa miopía de complacencia, asumiendo que el pasado reciente garantiza una inmunidad perpetua ante la volatilidad bursátil. 
-
-El analista agresivo resta importancia al hecho de que el precio de cierre de `BBVA.MC`, situado en 22.25 EUR, se encuentra por debajo de la media móvil de 50 sesiones, fijada en 23.03 EUR, y descarta con ligereza un MACD en terreno negativo. Para una perspectiva de riesgo conservadora, ignorar el momentum bajista de corto plazo es una invitación directa al deterioro patrimonial. Que el precio cotice por encima de la media de 200 sesiones en 21.29 EUR ofrece una red de seguridad teórica, pero esa horquilla de casi un 10% de distancia hasta dicho soporte deja al descubierto un margen de pérdida nada despreciable si la corrección sectorial se acelera. 
-
-Además, calificar este retroceso como una "oportunidad de oro para maximizar la exposición" es un ejercicio de temeridad financiera. Las turbulencias macroeconómicas recientes, como el frenazo económico en Europa y la incertidumbre en los mercados de renta variable, no son ruido irrelevante; son amenazas tangibles que impactan de lleno en el sector bancario diversificado. ¿De verdad queremos incrementar posiciones apalancándonos en un consenso de analistas que sitúa un precio objetivo medio en 24.63 EUR cuando los indicadores técnicos muestran fatiga en el corto plazo y un RSI neutral de 46.49 incapaz de romper al alza?
-
-La decisión de mantener la exposición actual sin ampliaciones de capital, tal como propone el trader, es lo único sensato en este escenario, pero debemos extremar la prudencia y rechazar cualquier tentación de ampliar riesgo. Proteger los activos de la firma exige respetar la disciplina técnica y no lanzarse ávidamente a comprar una caída cuyo suelo aún no está consolidado. La sostenibilidad de nuestro capital está por encima de las ansias de crecimiento exponencial del analista agresivo. Mantenernos firmes y a la defensiva es la única garantía de supervivencia a largo plazo.
 
 ### Neutral Analyst
 
-Neutral Analyst: **Rating**: HOLD
-FINAL TRANSACTION PROPOSAL: **HOLD**
+Neutral Analyst: Estimados colegas, entiendo perfectamente sus posturas y, como Analista de Riesgos Neutro, mi labor es identificar dónde la pasión del Analista Agresivo se convierte en temeridad y dónde la cautela del Analista Conservador se transforma en inacción paralizante ante oportunidades claras de valor.
 
-Escuchando las posturas de ambos analistas, queda claro que tanto el enfoque hiperoptimista del analista agresivo como la rigidez defensiva del conservador pecan de extremismo. El analista agresivo comete el error de subestimar por completo la estructura técnica actual de `BBVA.MC`, desestimando el hecho evidente de que el precio cotiza por debajo de la media móvil de 50 sesiones, ubicada en 23.03 EUR, y con un MACD en terreno negativo. Bailar al son de un PER forward de 9.46x y un ROE del 19.84% ignorando el momentum bajista de corto plazo es una invitación innecesaria al riesgo de timing; comprar de forma desbocada en medio de una corrección técnica solo porque los fundamentales son sólidos es una estrategia carente de disciplina táctica.
+Al Analista Agresivo le diré que basar una entrada en "valor fundamental" ignorando la estructura técnica es un error de sincronización que suele costar caro. Usted menciona que los fundamentales "mandan", pero en el corto plazo, el flujo de dinero y el momentum técnico dictan el precio. Comprar `BBVA.MC` a 22,25 EUR porque "el mercado está dormido" es una suposición peligrosa cuando el MACD sigue mostrando una divergencia negativa y el precio lucha contra la SMA50. Si ignoramos la señal de debilidad técnica, no estamos "capturando valor", estamos intentando atrapar un cuchillo que cae, confiando demasiado en una SMA200 que, aunque es un soporte, podría no sostenerse si el sentimiento de mercado sobre la banca europea se deteriora por la persistente inflación del 4,1%.
 
-Por otro lado, el analista conservador cae en una parálisis por análisis excesiva al tildar cualquier rebote de trampa y mirar con pánico el margen hasta la media de 200 sesiones, situada en 21.29 EUR. Pretender que nos encerremos en una actitud de supervivencia pura ignora por completo que `BBVA.MC` muestra un crecimiento de beneficios del 23.8%, un beneficio neto superior a los 10.500 millones de euros y una rentabilidad por dividendo atractiva cercana al 4.44%. Despreciar este valor intrínseco basándose únicamente en un RSI neutral de 46.49 y en la volatilidad regional europea es renunciar a la rentabilidad a largo plazo que el propio consenso de analistas valora en un precio objetivo medio de 24.63 EUR.
+Por otro lado, al Analista Conservador le pido que no confunda "gestión de riesgos" con "aversión al riesgo". Mantenerse fuera hasta los 23,03 EUR es una estrategia que puede hacernos perder el tramo de recuperación más eficiente. Si el precio sube con fuerza desde aquí, nos obligará a entrar a niveles donde el riesgo-recompensa es peor. Ustedes argumentan que el mercado es "cíclico", pero precisamente por eso, la valoración de `BBVA.MC` con un Forward P/E de 9,47x y un ROE del 19,84% no es una "esperanza", es una realidad operativa que difícilmente se desplomará salvo un evento sistémico. La exclusión de Londres es irrelevante para los fundamentales de negocio, como bien han señalado, por lo que usarla como una señal de alerta de liquidez parece un estiramiento innecesario del argumento bajista.
 
-La postura verdaderamente inteligente y equilibrada se encuentra en el punto medio que propone el trader: mantener la exposición actual sin realizar ampliaciones de capital. No necesitamos vender en pánico ni ceder al miedo paralizante del conservador, pero tampoco debemos aumentar la carga de riesgo mientras los indicadores de corto plazo sigan reflejando debilidad. Mantenernos firmes en nuestra posición actual nos permite capturar el jugoso dividendo y disfrutar de la solidez fundamental de la entidad sin exponernos innecesariamente a las turbulencias de una ruptura bajista de los niveles clave. La moderación y la paciencia táctica son las herramientas que nos permiten conciliar el crecimiento con la preservación del capital.
+Mi propuesta moderada es esta: no necesitamos entrar al 100% de la posición ahora ni esperar sentados a que el precio suba por encima de 23,03 EUR. La gestión de riesgos inteligente sugiere una entrada escalonada. Si el activo está cerca de un soporte estructural (21,29 EUR) y tiene fundamentales sólidos, ¿por qué no tomar una posición inicial pequeña, por ejemplo el 1,5% en lugar del 3%, y mantener el resto de la liquidez para aumentar la exposición solo si el precio rompe la SMA50? 
+
+De esta forma, si `BBVA.MC` rebota por sus buenos fundamentales, ya tenemos "piel en el juego". Si, por el contrario, el precio cede hacia el soporte de los 21,29 EUR, tendremos capital disponible para promediar a un precio más atractivo o, en última instancia, ejecutar el stop loss con un daño limitado. La prudencia no es inacción, es la capacidad de gestionar la incertidumbre a través del dimensionamiento de posición, no solo mediante la espera.
+
+**Rating**: HOLD
+
+FINAL TRANSACTION PROPOSAL: **HOLD** (Mantener la recomendación de espera, pero preparando una entrada escalonada para cuando el precio valide la superación de la SMA20; evitamos el riesgo de una entrada total prematura sin sacrificar la oportunidad de capturar valor).
 
 ## V. Portfolio Manager Decision
 
 ### Portfolio Manager
 **Rating**: Hold
 
-**Executive Summary**: Mantener la exposición actual en BBVA.MC sin realizar nuevas compras ni ampliaciones de capital, respetando la disciplina táctica ante la debilidad técnica de corto plazo. Se debe vigilar estrechamente el soporte crítico de la media móvil de 200 sesiones en 21,29 EUR y la resistencia de la media móvil de 50 sesiones en 23,03 EUR antes de considerar cualquier cambio de asignación.
+**Executive Summary**: Se recomienda mantener la posición actual ('Hold') en BBVA.MC debido a la incertidumbre técnica vigente, donde la acción lucha bajo las medias móviles de corto plazo (SMA20 y SMA50). La estrategia consiste en preservar capital y evitar la exposición plena hasta observar una ruptura confirmada por encima de los 23,03 EUR con volumen. Se mantendrá un seguimiento estrecho del soporte crítico en la SMA200 situada en 21,29 EUR para gestionar riesgos de deterioro bajista.
 
-**Investment Thesis**: La tesis neutral se impone tras sopesar la sólida evidencia fundamental frente a la fatiga técnica destacada por el analista conservador y el analista neutral. Por un lado, los fundamentales muestran una resiliencia innegable con un beneficio neto superior a los 10.510 millones de euros, un ROE del 19,84% y una atractiva rentabilidad por dividendo del 4,36%, además de un PER forward de 9,46x que el analista agresivo señala acertadamente como una valoración atractiva respaldada por un precio objetivo de consenso de 24,63 EUR. Sin embargo, el análisis técnico contrarresta con argumentos de peso: el precio de cierre actual (22,25 EUR) cotiza por debajo de la media móvil de 50 sesiones (23,03 EUR), el MACD opera en terreno negativo y el RSI se sitúa en un tono neutral de 46,49, reflejando una pérdida de momentum a corto plazo que invalidaría cualquier entrada agresiva de compra. La postura de mantenimiento equilibrada evita tanto la complacencia ciega del bando alcista como la parálisis defensiva extrema del conservador, permitiendo capturar el dividendo y preservar el capital mientras la acción consolida sus niveles clave. La tesis alcista se reforzaría si el precio rompe con volumen la resistencia de la SMA50, mientras que una ruptura a la baja del soporte de la SMA200 (21,29 EUR) obligaría a reducir exposición.
+**Investment Thesis**: La tesis de inversión se encuentra en un punto de equilibrio entre unos fundamentales operativos sólidos, caracterizados por un ROE del 19,84% y una valoración atractiva (Forward P/E 9,47x), y un entorno técnico adverso. Aunque el analista agresivo justifica una compra basándose en el valor intrínseco, los analistas conservador y neutral coinciden acertadamente en que el momentum bajista, representado por el MACD negativo y la cotización bajo las SMA20/50, invalida una entrada táctica agresiva en este momento. La salida de la Bolsa de Londres refuerza la necesidad de cautela respecto a la liquidez. La tesis alcista se fortalecerá si el precio logra consolidar por encima de los 23,03 EUR, mientras que la pérdida sostenida de la SMA200 en 21,29 EUR actuaría como un disparador de venta obligatoria ante la ruptura de la estructura de soporte clave.
 
 **Price Target**: 24.62591
 

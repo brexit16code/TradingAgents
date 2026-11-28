@@ -1,44 +1,47 @@
-**Rating**: HOLD
+**Rating**: REVIEW
 
-**Análisis Fundamental, Técnico y Macroeconómico de GRF.MC (Grifols, S.A.)**
+**Informe de Investigación y Análisis de Entorno para `GRF.MC`**
 
-### 1. Contexto y Situación Actual
-Grifols, S.A. (`GRF.MC`), compañía farmacéutica y del sector salud especializada en la fabricación de hemoderivados cotizada en el Mercado Continuo Español (MCE) y ligada al índice de referencia ^IBEX, cotiza actualmente a un precio de **11,55 EUR** (según el cierre del 27 de noviembre de 2026). La compañía presenta una capitalización de mercado aproximada de 7.861 millones de euros.
+### 1. Resumen de Mercado y Evolución Técnica
+A fecha del último cierre registrado el 27 de noviembre de 2026, la cotización de Grifols, S.A. (`GRF.MC`) se sitúa en los **11,55 EUR**, experimentando una subida diaria del 1,32%. 
 
-### 2. Análisis Financiero y Fundamental
-Los estados financieros y métricas fundamentales muestran una recuperación operativa progresiva, aunque con desafíos significativos en su estructura de capital:
-* **Ingresos y Rentabilidad:** Los ingresos totales en el ejercicio 2025 alcanzaron los 7.524 millones de euros (frente a los 7.212 millones en 2024 y 6.592 millones en 2023). El beneficio neto de 2025 se situó en 402 millones de euros, mejorando notablemente respecto a los 157 millones de 2024 y los 42 millones de 2023. El EBITDA de 2025 ascendió a 1.641 millones de euros (1.484 millones en 2024).
-* **Flujo de Caja:** El flujo de caja operativo en 2025 fue de 1.047 millones de euros, con un flujo de caja libre (FCF) de 624 millones de euros tras unas inversiones de capital (CapEx) de 423 millones de euros.
-* **Deuda:** La deuda total de la compañía se sitúa en 9.240 millones de euros (9.566 millones a cierre de 2025), con una ratio de endeudamiento neto sobre EBITDA (*net_debt_ebitda*) de aproximadamente **5,04x**, lo que refleja una carga de deuda todavéa elevada aunque en proceso de estabilización.
-* **Valoración:** El *trailing P/E* se sitúa en 16,04x, mientras que el *forward P/E* estimado baja a 10,57x, apoyado por un beneficio por acción (*forward EPS*) estimado en 1,09 EUR. La relación precio/valor contable (*price to book*) es de 1,36x y el EV/EBITDA se sitúa en 10,93x.
-* **Consenso de Analistas:** El precio objetivo medio (*targetMeanPrice*) de los analistas es de **15,25 EUR**, con un rango que va desde un mínimo de 9,00 EUR hasta un máximo de 23,70 EUR (basado en 11 opiniones), lo que implica un potencial alcista (*consensus_upside_pct*) del **32,07%**.
+- **Indicadores Técnicos**: El RSI de 14 periodos se encuentra en **65,67**, reflejando un tono alcista pero sin entrar formalmente en zona de sobrecompra extrema. El MACD se sitúa en 0,198 frente a una línea de señal de 0,247. Las medias móviles sugieren una tendencia de recuperación a medio y largo plazo, situándose la cotización por encima de la SMA20 (11,30 EUR), la SMA50 (10,50 EUR) y la SMA200 (9,70 EUR). La volatilidad a 14 periodos se registra en el 24,43%.
+- **Contexto Macro y Bursátil**: El selectivo español (^IBEX) ha registrado un comportamiento positivo en las últimas sesiones, con el Ibex 35 alcanzando los 19.386 puntos el 27 de noviembre de 2026, impulsado por el optimismo en los mercados europeos a pesar de ciertas tensiones macroeconómicas y datos de inflación en la eurozona (como el IPC de noviembre de 2026 situándose en el 4,1% según fuentes de Rankia).
 
-### 3. Dividendos y Eventos Recientes
-Según las noticias corporativas recientes de finales de noviembre de 2026 (publicadas por medios como *Cinco Días*, *El Nacional.cat* y *Estrategias de Inversión*), Grifols ha anunciado el reparto de un dividendo de **0,15 euros por acción** con cargo a las cuentas del ejercicio 2026, lo que supone un desembolso total de unos 102 millones de euros. El pago se hará efectivo el **4 de diciembre de 2026**, siendo el 1 de diciembre de 2026 la fecha límite para adquirir acciones con derecho a cobro (*ex-dividend*). La rentabilidad por dividendo anualizada (*dividend yield*) se sitúa en torno al 0,70%.
+### 2. Análisis Fundamental y Valoración
+Basándonos en los datos financieros facilitados para `GRF.MC`:
+- **Capitalización de Mercado**: ~7.861,5 millones de EUR.
+- **Múltiplos de Valoración**: 
+  - *Trailing P/E*: 16,27x
+  - *Forward P/E*: 10,56x (estimando un BPA adelantado de 1.093 EUR).
+  - *Price to Book*: 1,36x
+  - *EV/EBITDA*: 10,98x
+- **Solvencia y Deuda**: La compañía mantiene un volumen de deuda total de aproximadamente 9.240 millones de EUR (frente a 9.566 millones de EUR al cierre del ejercicio 2025 y una caja de 486 millones de EUR), lo que arroja una ratio de **Deuda Neta / EBITDA de aproximadamente 5,04x**. Esta elevada carga financiera sigue siendo el factor de riesgo estructural más relevante para la tesis de inversión.
+- **Consenso de Analistas**: El precio objetivo medio de consenso se sitúa en **15,25 EUR** (con un rango entre un mínimo de 9,00 EUR y un máximo de 23,70 EUR y un total de 11 opiniones analíticas analizadas), lo que implica un potencial alcista (*consensus upside*) del **32,07%** desde los niveles actuales.
 
-### 4. Análisis Técnico
-* **Precio de Cierre:** 11,55 EUR (Variación diaria del +1,32%).
-* **Medias Móviles:** Las medias móviles de corto, medio y largo plazo muestran una tendencia alcista consolidada. La cotización se encuentra por encima de la SMA20 (11,30 EUR), la SMA50 (10,50 EUR) y la SMA200 (9,70 EUR).
-* **Indicadores de Momento:** El RSI de 14 sesiones se sitúa en **65,67**, indicando fuerza compradora pero sin entrar todavía en territorio de sobrecompra (>70). El MACD (0,197) se encuentra ligeramente por debajo de su línea de señal (0,246), sugiriendo una fase de consolidación a corto plazo tras las recientes subidas.
-* **Rentabilidades Históricas:** La rentabilidad a 21 sesiones es del +8,20% y a 63 sesiones del +16,36%, superando al índice de referencia (*relative63_pp* de +18,56 pp).
+### 3. Noticias Corporativas Recientes y Acontecimientos Clave
+Durante la semana del 26 de noviembre de 2026, los titulares bursátiles en torno a `GRF.MC` han estado dominados por la retribución al accionista:
+- **Anuncio de Dividendo**: Grifols confirmó que destinará 102 millones de euros al pago de un **dividendo de 0,15 euros por acción** con cargo a las cuentas de 2026.
+- **Calendario Clave**: El pago se efectuará el próximo **4 de diciembre de 2026**. Se ha recordado a los inversores que el último día para adquirir acciones con derecho al cobro de dicho dividendo se establece en el **1 de diciembre de 2026** (según medios como *Cinco Días*, *Estrategias de Inversión* y *Finect*).
 
-### 5. Contexto Macroeconómico
-El entorno macroeconómico europeo a finales de noviembre de 2026 se caracteriza por un tono de rebote en los mercados de renta variable (impulsado por banca y tecnología, con sesiones de fuertes subidas en Europa y Wall Street), a pesar de los desafíos macroeconómicos y la desaceleración en algunas economías de la eurozona (como Francia). La inflación en la eurozona muestra signos de moderación, mientras los inversores evalúan la senda de tipos de interés de los bancos centrales de cara a 2027.
+### 4. Datos Faltantes y Limitaciones
+- No se dispone de un desglose detallado pormenorizado del flujo de caja trimestral más allá de los cierres anuales suministrados (`2025-12-31`, `2024-12-31`, `2023-12-31`).
+- Las previsiones sectoriales comparativas directas no se encuentran completas en la sección de valoración sectorial (`Comparación sectorial no disponible`).
 
-### 6. Datos Faltantes y Limitaciones
-* No se dispone de estimaciones detalladas y desglosadas de crecimiento de beneficios a largo plazo (*earningsGrowth*) más allá de las cifras consolidadas aportadas por las fuentes.
-* No se han incorporado modelos de valoración intrínseca adicionales más allá del consenso de analistas y las métricas de múltiplos relativas proporcionadas en la evidencia.
+---
 
-| Componente Clave | Detalle / Métrica |
-| :--- | :--- |
-| **Ticker y Bolsa** | `GRF.MC` (Madrid, EUR) |
-| **Precio Actual** | 11,55 EUR (al 27/11/2026) |
-| **Capitalización Bursátil** | ~7.861 millones de EUR |
-| **Ingresos 2025** | 7.524 millones de EUR |
-| **Beneficio Neto 2025** | 402 millones de EUR |
-| **Deuda Neta / EBITDA** | ~5,04x |
-| **Próximo Dividendo** | 0,15 EUR por acción (Pago: 04/12/2026) |
-| **Precio Objetivo Consenso** | 15,25 EUR (+32,07% de potencial) |
-| **RSI (14)** | 65,67 (Tendencia alcista moderada) |
+### Resumen Estructurado (Tabla de Datos Clave)
 
-FINAL TRANSACTION PROPOSAL: HOLD
+| Parámetro / Métrica | Valor / Dato | Fuente / Referencia |
+| :--- | :--- | :--- |
+| **Ticker e Instrumento** | `GRF.MC` (Grifols, S.A.) | Yahoo Finance / Datos verificados |
+| **Precio de Cierre (2026-11-27)** | 11,55 EUR | Histórico de cotización |
+| **Capitalización Bursátil** | 7.861.517.824 EUR | Datos fundamentales |
+| **PER Operativo (Trailing / Forward)** | 16,27x / 10,56x | Datos fundamentales |
+| **Deuda Neta / EBITDA** | ~5,04x | Balance y cuenta de resultados |
+| **Precio Objetivo de Consenso** | 15,25 EUR (+32,07% potencial) | Consenso de analistas (11 opiniones) |
+| **Dividendo Anunciado** | 0,15 EUR por acción | Cinco Días / Estrategias de Inversión (26-11-2026) |
+| **Fecha de Pago del Dividendo** | 4 de diciembre de 2026 | Radio Intereconomía / El Nacional.cat |
+| **Último día compra con derecho** | 1 de diciembre de 2026 | Finect |
+
+FINAL TRANSACTION PROPOSAL: REVIEW

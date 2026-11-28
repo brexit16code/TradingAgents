@@ -1,9 +1,9 @@
-**Rating**: Overweight
+**Rating**: Hold
 
-**Executive Summary**: Se recomienda adoptar una postura de Overweight para MRL.MC mediante compras escalonadas y controladas. El plan contempla construir una posición inicial reducida para capturar el descuento patrimonial del 15% sobre su valor contable, utilizando un stop loss por debajo de los soportes técnicos clave y la SMA de 20 y 50 sesiones, con un horizonte temporal de mediano plazo.
+**Executive Summary**: Mantener la posición actual (Hold) sin realizar compras ni ventas. Se recomienda aguardar a una estabilización técnica definitiva por encima de la media móvil de 200 días (13,57 EUR) o una mejora tangible en los márgenes operativos del negocio de centros de datos, manteniendo un nivel de protección en los 11,50 EUR.
 
-**Investment Thesis**: La tesis alcista se fundamenta en el atractivo descuento del Price-to-Book de 0,85x frente a un valor contable de 13,94 EUR y un sólido flujo de caja libre superior a los 400 millones de euros, respaldado por la compra de acciones por parte del CEO y la disipación de la incertidumbre regulatoria en centros de datos. Aunque el analista conservador advierte sobre la presión de la media móvil de 200 sesiones (13,57 EUR) y un PER forward elevado de 20,88x, la balanza se inclina a favor de una estrategia constructiva pero moderada debido a que el descuento de valor y el impulso técnico a corto plazo (RSI de 58,28) superan los temores estructurales, permitiendo mitigar el riesgo bajista mediante un fraccionamiento de la asignación y un stop loss estricto.
+**Investment Thesis**: La decisión de mantener la posición refleja la falta de consenso ante un activo que presenta una dicotomía técnica y fundamental. Por un lado, el valor contable (P/B 0,85) y la señal positiva del CEO refuerzan la tesis de infravaloración. Sin embargo, la persistencia de un apalancamiento elevado (deuda de 5.386 millones EUR frente a 1.476 millones EUR en efectivo) y la tendencia estructural bajista (precio cotizando bajo la SMA200) invalidan una recomendación de compra incondicional. Aunque el mercado muestra un rebote técnico a corto plazo, los riesgos regulatorios y la incertidumbre en el flujo de caja operativo debido a la transición hacia centros de datos justifican una cautela prudente. Un cambio hacia 'Buy' requeriría una ruptura confirmada con volumen de la resistencia de 13,57 EUR, mientras que una ruptura a la baja del soporte de 11,50 EUR obligaría a reconsiderar la tesis debido al riesgo de trampa de valor.
 
-**Price Target**: 16.85619
+**Price Target**: 16.86
 
 **Time Horizon**: 6-12 meses

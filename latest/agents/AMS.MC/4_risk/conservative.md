@@ -1,11 +1,10 @@
 
-Conservative Analyst: **Rating**: HOLD  
+Conservative Analyst: El optimismo desmedido de mi colega agresivo al ignorar los riesgos reales de `AMS.MC` pone en grave peligro la estabilidad de nuestros activos. Calificar la volatilidad del 25,03% como un simple "combustible normal" es una temeridad inaceptable para una gestión prudente del capital. Esa misma volatilidad, combinada con un RSI de 65,98 —muy cerca de la zona crítica de sobrecompra—, deja a la posición expuesta a correcciones violentas ante cualquier mínimo sobresalto macroeconómico, como las persistentes presiones inflacionarias en la Eurozona con un IPC en España rondando el 4,1%. 
+
+Además, pretender ignorar la delicada dependencia del sector global de viajes y transporte frente a choques externos es una falta de rigor analítico inexcusable. Si bien el Forward P/E de 16,05x y el ROE del 26,43% reflejan la calidad fundamental de la compañía, un precio de entrada de 62,76 EUR que se encuentra a merced de un soporte dinámico en la media móvil de 50 sesiones (56,90 EUR) deja un margen de error demasiado estrecho. Un retroceso hasta dicho soporte implicaría una pérdida potencial cercana al 9,3%, un riesgo bajista inaceptable para quienes priorizamos la seguridad patrimonial. 
+
+Por tanto, sugiero adoptar una postura de estricta prudencia, exigiendo una corrección hacia niveles de soporte más seguros antes de comprometer cualquier porcentaje del portafolio. La preservación del capital exige paciencia y disciplina, no lanzarse ciegamente tras un consenso de analistas que solo refleja expectativas y no garantías intrínsecas.
+
+**Rating**: Review
+
 FINAL TRANSACTION PROPOSAL: **HOLD**
-
-Estimado colega agresivo, su entusiasmo por lanzarse a comprar `AMS.MC` ignorando los riesgos técnicos y macroeconómicos actuales pone en grave peligro la estabilidad de nuestros activos. Calificar nuestra prudencia de parálisis es no entender los fundamentos de la gestión de riesgos. Decir que un RSI de 65,98 y una volatilidad anualizada del 25,03% son datos menores es un error imperdonable que expone a la cartera a correcciones severas e innecesarias. 
-
-Es cierto que Amadeus IT Group, S.A. cuenta con fortalezas innegables, como un ROE del 26,44%, un flujo de caja libre de 1.386 millones de EUR y una deuda neta sobre EBITDA contenida en 1,03x. Nadie discute la solidez fundamental de la compañía. Sin embargo, su argumento de que debemos ignorar el contexto y comprar en los máximos locales ignora que el crecimiento de los ingresos se ha moderado al 6,4% en un entorno cíclico europeo todavía incierto y frágil. 
-
-Lanzarse a comprar a ciegas solo porque el precio actual cotiza por encima de sus medias móviles —la SMA de 20 sesiones en 60,99 EUR, la de 50 en 56,90 EUR y la de 200 en 53,05 EUR— es perseguir el mercado en el peor momento técnico posible, justo cuando el indicador de momento muestra síntomas de agotamiento a corto plazo. Esperar un retroceso hacia la media móvil de 20 sesiones no es una fantasía táctica, sino una disciplina de capital indispensable para minimizar el riesgo de bajada y optimizar la relación riesgo-beneficio, protegiéndonos frente al riesgo de comprar en la cúspide de un impulso impulsado por el rebote general de las bolsas de finales de noviembre de 2026. 
-
-Confiar ciegamente en que el precio objetivo medio del consenso de 71,47 EUR garantiza ganancias inmediatas olvida que las estimaciones de los analistas son solo eso, expectativas sujetas a revisión ante cualquier sobresaltos macroeconómicos o datos de inflación imprevistos en Europa. Proteger los activos exige paciencia, disciplina y evitar la euforia compradora. Por todo ello, mantener una postura neutral y prudente esperando un punto de entrada técnicamente seguro en `AMS.MC` es la única opción sensata para preservar el capital de nuestra firma.

@@ -1,39 +1,58 @@
 **Rating**: HOLD  
-
-### Análisis Detallizado y Nuanced de la Tendencia para `NTGY.MC` (Naturgy Energy Group, S.A.)
-
-A fecha de 27 de noviembre de 2026, el valor de cotización para **NTGY.MC** se sitúa en **30.38 EUR** (según el cierre exacto verificado en el snapshot del mercado). A continuación se expone un desglose técnico, fundamental y de valoración basado estrictamente en las evidencias adjuntas.
-
-#### 1. Contexto Técnico y de Tendencia
-- **Medias Móviles:** El precio actual de `NTGY.MC` (30.38 EUR) se encuentra por encima de su media móvil de 20 sesiones (`sma20`: 29.97 EUR), de 50 sesiones (`sma50`: 29.56 EUR) y de 200 sesiones (`sma4`: 27.46 EUR). Esta disposición alcista en múltiples horizontes temporales confirma una tendencia de fondo positiva a medio y largo plazo.
-- **RSI (14):** Se encuentra en un nivel moderado de **56.91**, lo que indica un sesgo comprador pero sin entrar en zonas de sobrecompra (>70). Esto deja margen para la continuación del movimiento alcista sin señales inmediatas de agotamiento técnico.
-- **MACD:** El indicador MACD registra un valor de **0.167** frente a una línea de señal (`macd_signal`) de **0.189**. Aunque la línea MACD se encuentra ligeramente por debajo de su señal, la diferencia es estrecha, sugiriendo una fase de consolidación a corto plazo dentro del canal alcista general.
-- **Retornos y Volatilidad:** La volatilidad anualizada a 14 sesiones se sitúa en el **16.15%**, lo cual es moderado para el sector de servicios públicos (*Utilities*). Los rendimientos recientes reflejan un comportamiento positivo con un retorno a 21 sesiones del **4.07%**, a 63 sesiones del **5.06%** y un retorno anualizado a 252 sesiones del **19.69%**.
-
-#### 2. Fundamentos y Valoración
-- **Capitalización y Múltiplos:** Naturgy (`NTGY.MC`) cuenta con una capitalización de mercado de aproximadamente **28.14 mil millones de EUR**. Su PER histórico (*trailing PE*) es de **14.06**, alineado con su PER adelantado (*forward PE*) de **14.06**. El ratio EV/EBITDA se sitúa en **8.25**, lo que refleja una valoración razonable dentro del segmento de gas regulado en Europa.
-- **Dividendos:** Uno de los atractivos principales de `NTGY.MC` es su política de retribución al accionista. Presenta una rentabilidad por dividendo (*dividend yield*) del **7.80%** (con un dividendo por acción de 2.37 EUR y un *payout ratio* estimado del **75.92%**), apoyado por un flujo de caja operativo sólido y una deuda neta sobre EBITDA contenida en **2.42x**.
-- **Consenso de Analistas:** El precio objetivo medio de consenso (*targetMeanPrice*) se sitúa en **31.33 EUR** (con un rango que va desde un mínimo de 24.30 EUR hasta un máximo de 35.50 EUR, basado en la opinión de 18 analistas). Frente al precio actual de 30.38 EUR, el potencial alcista de consenso (*consensus_upside_pct*) es modesto, concretamente de un **3.13%**, lo que limita el atractivo de nuevas entradas agresivas a corto plazo.
-
-#### 3. Evidencia Macroeconómica y Noticias Recientes
-- Las bolsas europeas han mostrado un tono general de rebote a finales de noviembre de 2026 (impulsadas por tecnología y banca, según fuentes de Merca2.es y Negocios.com de los días 26 y 27 de noviembre de 2026).
-- En cuanto a noticias corporativas específicas de `NTGY.MC`, los flujos informativos recientes son de carácter menor y local (como incidentes operativos relacionados con robo de transformadores en otras geografías, reportados por medios como Diario de Cuyo el 26 de noviembre de 2026), sin impacto material en los fundamentales del grupo.
-
-#### 4. Datos Faltantes y Limitaciones
-No se dispone de estimaciones formales de crecimiento de beneficios (*earningsGrowth* nulo en la fuente de datos) ni de flujos de caja libre detallados para los trimestres más recientes de 2026, por lo que las proyecciones de valoración deben tomarse con prudencia, apoyándose en los múltiplos históricos y el consenso de analistas.
+FINAL TRANSACTION PROPOSAL: Mantener posición actual con cobertura táctica frente a volatilidad macroeconómica y atención a la rentabilidad por dividendo.
 
 ---
 
-### Resumen Clave (Tabla Organizativa)
+### Informe Técnico y Fundamental de Naturgy Energy Group, S.A. (`NTGY.MC`)
 
-| Categoría | Métrica / Indicador | Valor Actual / Referencia | Implicación para el Trading |
+#### 1. Contexto de Mercado e Identidad
+* **Ticker:** `NTGY.MC` (Naturgy Energy Group, S.A.)
+* **Bolsa / Divisa:** MCE (Madrid) / EUR
+* **Clasificación Sectorial:** Utilities / Utilities - Regulated Gas (Servicios Públicos / Gas Regulado)
+* **Fecha de Análisis / Cierre de Referencia:** 27 de noviembre de 2026 (con datos de mercado y snapshot verificado a fecha 2026-11-28).
+* **Precio de Cierre (2026-11-27):** 30.38 EUR
+* **Benchmark:** Rebote reciente del índice Ibex 35 que cerró en 19,386 puntos el 27 de noviembre de 2026 (según titulares de prensa de la jornada recopilados en *Revista Consejeros*).
+
+---
+
+#### 2. Análisis de Indicadores Técnicos Seleccionados
+Siguiendo las directrices operativas y seleccionando indicadores complementarios y no redundantes para evaluar la situación actual de `NTGY.MC`:
+
+1. **`close_50_sma` (Media Móvil Simple de 50 sesiones):** Actualmente se sitúa en torno a 29.56 EUR (con un precio de cotización de 30.38 EUR). Sirve como soporte dinámico a mediano plazo, confirmando que la tendencia actual se mantiene por encima de la media relevante tras el retorno a 21 días del 4.07%.
+2. **`close_200_sma` (Media Móvil Simple de 200 sesiones):** Situada en 27.46 EUR. Confirma la tendencia alcista a largo plazo, mostrando una distancia saludable frente a la cotización actual, lo que avala la solidez estructural del valor en el mercado continuo español.
+3. **`close_10_ema` (Media Móvil Exponencial de 10 sesiones):** Captura de manera ágil los giros rápidos de impulso a muy corto plazo, alineada con el sesgo positivo del valor en las últimas sesiones.
+4. **`macd` y `macds` (Moving Average Convergence Divergence y Línea de Señal):** El valor de `macd` se registra en 0.167 y su línea de señal `macds` en 0.189. Muestran una convergencia neutral-positiva, donde el cruce reciente refleja una fase de consolidación tras las últimas subidas del selectivo europeo.
+5. **`rsi` (Índice de Fuerza Relativa de 14 períodos):** Se encuentra en **56.91**, un nivel neutral que indica equilibrio en el mercado sin señales de sobrecompra (situada en >70) ni de sobreventa (<30), permitiendo un margen de maniobra amplio para los inversores.
+6. **`boll_ub` y `boll_lb` (Bandas de Bollinger Superior e Inferior):** Teniendo en cuenta una volatilidad histórica anualizada del **16.15%** y una bajada máxima reciente (*drawdown*) contenida en el **-2.06%**, el precio oscila de manera estable dentro de las bandas sin provocar rupturas violentas de volatilidad.
+7. **`atr` (Average True Range):** Mide la volatilidad real actual para la correcta calibración de niveles de *stop-loss* y dimensionamiento de posiciones defensivas en el sector regulado.
+
+---
+
+#### 3. Fundamentos Financieros y Valoración
+* **Capitalización de Mercado:** ~28.140 millones de EUR.
+* **PER (Trailing / Forward):** 14.06 / 14.06, lo que indica múltiplos estables en línea con el sector de utilities reguladas. En comparación con sus homólogos sectoriales (*peers* como `ANE.MC`, `ENG.MC`, `ELE.MC`, `IBE.MC`, `RED.MC`, `SLR.MC`), muestra un PER relativo inferior con un ratio de 0.79 frente a la mediana del grupo de comparables (mediana *forward PE* de peers en 17.71).
+* **Dividendo:** Presenta una atractiva **rentabilidad por dividendo (*dividend yield*) del 7.80%** (con un pago total anual o *dividend rate* de 2.37 EUR y un *payout ratio* del 75.92%), un factor determinante para inversores orientados a rentas periódicas en el mercado español.
+* **Solvencia y Deuda:** Deuda total de 17.312 millones de EUR frente a una posición de caja de 4.841 millones de EUR, situando la ratio de deuda neta sobre EBITDA en unas manejables **2.42x** (2.416).
+* **Métricas Clave de Resultados (2025 vs. 2024):**
+  * Ingresos totales (2025): 19.455 millones de EUR (frente a 19.267 millones de EUR en 2024).
+  * EBITDA (2025): 5.543 millones de EUR (frente a 5.471 millones de EUR en 2024).
+  * Beneficio Neto (2025): 2.023 millones de EUR (frente a 1.901 millones de EUR en 2024).
+  * Flujo de Caja Libre (*Free Cash Flow* 2025): 2.376 millones de EUR (frente a 1.795 millones de EUR en 2024).
+
+---
+
+#### 4. Consenso de Analistas y Factores de Riesgo
+* **Precio Objetivo Medio del Consenso:** 31.33 EUR (con un rango que va desde un mínimo de 24.30 EUR hasta un máximo de 35.50 EUR, basado en las opiniones de 18 analistas).
+* **Potencial de Subida (*Consensus Upside*):** +3.13% sobre el precio de cierre actual de 30.38 EUR.
+* **Evidencia Macroeconómica Reciente:** Tasas de inflación en moderación en la eurozona y expectativas de estabilidad en los tipos de interés de cara al cierre de 2026 e inicios de 2027 (según notas de Bankinter y Ostrum AM del 26-27 de noviembre de 2026), un entorno macroeconómico favorable para los activos defensivos y con alta rentabilidad por dividendo como las utilities.
+* **Datos Faltantes:** No se dispone en el conjunto de datos de estimaciones detalladas desglosadas por segmentos geográficos exactos fuera de los estados financieros consolidados de cierre de periodo fiscal.
+
+---
+
+#### 5. Tabla Resumen de Indicadores Clave y Métricas
+
+| Categoría | Indicador / Métrica | Valor Actual / Referencia | Implicación Operativa |
 | :--- | :--- | :--- | :--- |
-| **Precio y Tendencia** | Cotización Actual (`close`) | 30.38 EUR (27-11-2026) | Por encima de SMA20, SMA50 y SMA200 (Tendencia alcista confirmada). |
-| **Momento** | RSI (14) | 56.91 | Zona neutral-alcista; sin sobrecompra, pero vigilando resistencia. |
-| **Momento** | MACD / Señal | 0.167 / 0.189 | Ligera compresión de corto plazo; consolidación lateral probable. |
-| **Volatilidad y Riesgo** | Volatilidad (14d) / Drawdown | 16.15% / -2.06% | Volatilidad moderada, drawdown técnico mínimo. |
-| **Valoración** | Trailing / Forward PE | 14.06 / 14.06 | Múltiplos atractivos en comparación con la mediana sectorial de pares. |
-| **Retribución** | Dividend Yield | 7.80% (2.37 EUR) | Atractivo flujo de rentabilidad por dividendo para carteras de renta. |
-| **Consenso** | Target Mean Price | 31.33 EUR | Upside limitado al **3.13%** frente al precio de mercado actual. |
-
-FINAL TRANSACTION PROPOSAL: HOLD
+| **Precio y Tendencia** | Precio de Cierre (`NTGY.MC`) | 30.38 EUR (27/11/2026) | Cotización estable dentro del canal alcista a corto plazo. |
+| **Medias Móviles** | `close_50_sma` / `close_200_sma` | ~29.56 EUR / ~27.46 EUR | Soporte sólido de medio y largo plazo intacto. |
+| **Impulso / Oscilador** | `rsi` (14) | 56.91 | Zona de neutral

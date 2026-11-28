@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: La cotizacion de PUIG.MC se encuentra en 21,02 EUR, muy cerca del precio objetivo medio de consenso de 21,89 EUR, lo que deja un margen de revalorizacion muy estrecho (aproximadamente un 4,13%). Adicionalmente, el RSI de 14 se situa en 70,92, reflejando condiciones de sobrecompra tecnica tras el fuerte impulso alcista impulsado por revisiones de analistas como la de JP Morgan. Aunque los fundamentales son solidos con una generacion de flujo de caja libre creciente y un balance saneado, el perfil de riesgo-recompensa actual desaconseja nuevas compras netas hasta presenciar una consolidacion o un retroceso hacia la media movil de 20 sesiones en 20,12 EUR.
+**Reasoning**: Aunque Puig muestra un momentum alcista claro y una estrategia de expansión sólida con la reciente adquisición de Artessence, el activo se encuentra en zona de sobrecompra técnica (RSI 70.92) y cotiza muy cerca del precio objetivo medio de los analistas, lo que limita el potencial alcista a corto plazo. La divergencia entre el fuerte soporte técnico en las medias móviles y la debilidad en el crecimiento de beneficios sugiere mantener la posición actual sin realizar nuevas compras hasta que se consolide el precio o se ajusten las previsiones tras la integración de la nueva adquisición.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 19.13
+**Stop Loss**: 20.12
 
-**Position Sizing**: 5% de la cartera hipotetica
+**Position Sizing**: Mantener posición existente; evitar nuevas entradas hasta ver corrección técnica hacia la SMA20.
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

@@ -1,60 +1,72 @@
-Análisis detallado y matizado de la evolución y situación técnica de **RED.MC** (Redeia Corporación, S.A.), con fecha de referencia a 27 de noviembre de 2026.
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: Mantener posición actual (HOLD) con enfoque de cobertura ante resistencia de corto plazo y valoraciones cercanas al consenso analítico.
 
 ---
 
-### 1. Contexto de Mercado y Datos Fundamentales
-Redeia (**RED.MC**) cotiza en la Bolsa de Madrid dentro del sector de Utilities (Regulated Electric). A fecha de 27 de noviembre de 2026, el precio de cierre se sitúa en **17.05 EUR**, registrando una variación diaria positiva del **0.77%**. La capitalización bursátil de la compañía asciende aproximadamente a 9.200 millones de euros.
+### Informe de Análisis Financiero y Técnico para Redeia (`RED.MC`)
 
-*   **Valoración y Dividendos:** Presenta un PER *trailing* de 18.14 y un PER *forward* de 17.69. Ofrece una atractiva rentabilidad por dividendo (*dividend yield*) cercana al **4.73%** (con un dividendo por acción de 0.80 EUR), respaldada por un ratio de pago (*payout ratio*) de aproximadamente el 85.3%.
-*   **Deuda y Estructura Financiera:** La deuda total se sitúa en 5.980 millones de euros, con una ratio de Deuda Neta/EBITDA de unas **4.96x** (EBITDA de 1.128 millones de euros).
-*   **Consenso de Analistas:** El precio objetivo medio de consenso se encuentra en **16.43 EUR** (con un rango entre 13.50 EUR y 19.40 EUR y 22 opiniones de analistas), lo que implica una ligera sobrevaloración a corto plazo frente al precio actual de 17.05 EUR (-3.60% de *upside* de consenso).
-*   **Noticias Recientes:** Destaca la consulta pública abierta por la CNMC sobre la retribución de Redeia como operador del sistema eléctrico para 2027 (publicado el 25 de noviembre de 2026 en Merca2.es) y su protagonismo en la resistencia del Ibex 35 frente a la corrección general de noviembre (Traders Union, 27 de noviembre de 2026).
-
----
-
-### 2. Análisis Técnico
-El comportamiento técnico de **RED.MC** muestra una clara fortaleza alcista a corto y medio plazo, respaldada por las siguientes métricas oficiales:
-
-*   **Medias Móviles:** El precio de 17.05 EUR se encuentra holgadamente por encima de su media móvil de 20 sesiones (SMA20: **16.06 EUR**), de 50 sesiones (SMA50: **15.37 EUR**) y de 200 sesiones (SMA200: **14.90 EUR**). Esto confirma una estructura alcista bien consolidada en todos los horizontes temporales.
-*   **RSI (14):** Se sitúa en **79.82**, lo que denota una condición de **sobrecompra clara**. Si bien refleja un fuerte impulso alcista reciente (con una rentabilidad a 21 sesiones del **11.29%** y a 63 sesiones del **13.36%**), sugiere precaución ante posibles correcciones técnicas o pausas en el corto plazo.
-*   **MACD:** El indicador MACD registra un valor de **0.44**, encontrándose por encima de su línea de señal (*macd_signal*) situada en **0.35**, lo que valida la continuidad del impulso positivo.
-*   **Volatilidad y Drawdown:** La volatilidad anualizada se mantiene moderada en el **14.16%**, y el indicador de *drawdown* actual se sitúa en el **0.0%**, indicando que la acción cotiza en máximos relativos recientes sin retrocesos significativos acumulados.
+#### 1. Resumen de Identidad y Contexto Macroeconómico
+- **Empresa y Ticker**: Redeia Corporación, S.A. (`RED.MC`).
+- **Negocio**: Utilidades / Servicios públicos regulados de electricidad (Operador de red de transporte eléctrico y sistema en España).
+- **Mercado y Divisa**: Mercado Continuo Español (MCE), cotizado en EUR.
+- **Fecha de Referencia**: 28 de noviembre de 2026 (con datos de cierre de sesión al 27 de noviembre de 2026).
+- **Contexto Macroeconómico y Sectorial**: El selectivo español (Ibex 35) muestra recuperación reciente (subida del 1,72% hasta los 19.386 puntos a finales de noviembre de 2026, según *Revista Consejeros*), con `RED.MC` y Puig liderando la resistencia defensiva tras las correcciones estacionales de noviembre (*Traders Union*, 27 de noviembre de 2026). Paralelamente, la CNMC ha abierto a consulta la retribución de Redeia como operador del sistema eléctrico para 2027 (*Merca2.es*, 25 de noviembre de 2026), un factor regulatorio clave a vigilar.
 
 ---
 
-### 3. Selección de Indicadores Clave (Marco de Trabajo)
-Para un seguimiento óptimo de **RED.MC** sin redundancias, se seleccionan los siguientes 8 indicadores complementarios:
-1. `close_50_sma`: Para identificar la dirección de la tendencia a medio plazo y actuar como soporte dinámico.
-2. `close_200_sma`: Para confirmar el sesgo estructural a largo plazo.
-3. `close_10_ema`: Para capturar giros rápidos de precio y entradas tácticas.
-4. `macd`: Para medir cambios de momento mediante la divergencia de medias móviles.
-5. `macds`: Como línea de señal para filtrar cruces y activación de operaciones.
-6. `rsi`: Para vigilar niveles de sobrecompra (como el actual >75) y posibles divergencias de giro.
-7. `atr`: Para medir la volatilidad real del valor y calibrar niveles de *stop-loss*.
-8. `vwma`: Para validar los movimientos de precio integrando el volumen de contratación en MCE.
+#### 2. Análisis Técnico y Momentum (`RED.MC`)
+A partir de la instantánea de mercado verificada a fecha 27 de noviembre de 2026:
+- **Precio de Cierre**: 17,05 EUR (`close`).
+- **Tendencia de Corto y Largo Plazo**: Las medias móviles reflejan una clara estructura alcista. La media de 20 sesiones (`sma20` = 16,06 EUR), de 50 sesiones (`sma50` = 15,37 EUR) y de 200 sesiones (`sma200` = 14,90 EUR) se encuentran ordenadas de forma alcista, situándose el precio actual netamente por encima de todas ellas.
+- **Rendimientos Históricos**: Rentabilidad a 21 sesiones de +11,29%, a 63 sesiones de +13,36% y a 252 sesiones de +17,57%.
+- **Indicadores de Momentum**: 
+  - **RSI (14)**: Se sitúa en **79,82**, lo que denota una condición de **sobrecompra intensa** en el corto plazo.
+  - **MACD**: 0,44 frente a una línea de señal (`macd_signal`) de 0,35, mostrando presión compradora activa pero con riesgo de agotamiento debido a los niveles extremos del RSI.
+- **Volatilidad y Drawdown**: Volatilidad anualizada del 14,16% y un *drawdown* actual del 0,0% (máximos recientes).
 
 ---
 
-### 4. Datos Faltantes y Limitaciones
-*   No se dispone de un desglose pormenorizado diario de flujos de caja operativos intradiarios para las sesiones de finales de noviembre de 2026 más allá de los estados financieros anuales cerrados y proyecciones de balance.
-*   Las valoraciones de analistas son estimaciones de consenso y no deben interpretarse como un valor intrínseco absoluto.
+#### 3. Análisis Fundamental y Valoración
+- **Capitalización Bursátil**: 9.200,11 millones de EUR.
+- **Múltiplos de Valoración**: 
+  - **Trailing P/E**: 18,14x.
+  - **Forward P/E**: 17,71x.
+  - **Precio/Valor en Libros (P/B)**: 1,55x.
+  - **EV/EBITDA**: 13,14x.
+- **Rentabilidad por Dividendo**: Muy atractiva para perfiles de renta, situándose en el **4,69%** (dividendo de 0,80 EUR por acción), con un ratio de pago (*payout ratio*) del 85,30%.
+- **Estructura Financiera y Flujos**:
+  - Deuda total de 5.982,50 millones de EUR (con una deuda neta sobre EBITDA de 4,96x).
+  - Flujo de caja operativo sólido (1.007,34 millones de EUR), aunque el flujo de caja libre (*Free Cash Flow*) es negativo en -585,48 millones de EUR debido a intensos desembolsos en inversiones de capital (*CapEx* de 1.407 millones de EUR en el ejercicio 2025).
+- **Consenso de Analistas**: El precio objetivo medio de consenso se sitúa en **16,44 EUR** (con un rango entre 13,50 EUR y 19,40 EUR a partir de 22 opiniones analíticas). Dado que la cotización actual es de 17,05 EUR, el valor presenta un **potencial de -3,60% frente al precio objetivo medio**, lo que sugiere que el mercado ya ha descontado gran parte del optimismo reciente y cotiza ligeramente por encima de la valoración analítica media.
 
 ---
 
-### 5. Resumen en Tabla
+#### 4. Indicadores Seleccionados para el Seguimiento Estratégico
+De acuerdo con la metodología de selección de indicadores sin redundancias:
+1. `close_50_sma`: Para identificar la dirección del soporte dinámico a medio plazo.
+2. `close_200_sma`: Como referencia de confirmación del ciclo alcista secular de largo plazo.
+3. `close_10_ema`: Para capturar giros rápidos de precio en un entorno de alta sobrecompra.
+4. `macd`: Para vigilar divergencias bajistas en el impulso.
+5. `macds`: Como línea de activación en cruces de media del MACD.
+6. `rsi`: Herramienta fundamental dada la lectura actual de sobrecompra (>79).
+7. `boll_ub`: Para evaluar la expansión de la banda superior de Bollinger en la zona de máximos.
+8. `atr`: Para dimensionar el riesgo y establecer niveles dinámicos de *stop-loss*.
 
-| Métrica / Indicador | Valor Actual / Referencia | Implicación Técnica / Fundamental |
+---
+
+#### 5. Conclusión y Recomendación Operativa
+`RED.MC` muestra un comportamiento defensivo excelente en el Ibex 35 impulsado por su atractivo dividendo (4,69%) y flujos estables regulados. No obstante, técnicamente presenta un RSI muy elevado (~79,8), y cotiza por encima del precio objetivo medio del consenso de analistas (16,44 EUR). Por consiguiente, se aconseja **mantener** posiciones existentes para capturar la rentabilidad por dividendo, evitando nuevas compras al contado hasta observar una consolidación de precios o un alivio en los indicadores de sobrecompra.
+
+---
+
+### Resumen de Datos Clave (`RED.MC`)
+
+| Métrica / Indicador | Valor | Comentario / Implicación |
 | :--- | :--- | :--- |
-| **Precio de Cierre (`RED.MC`)** | 17.05 EUR (27/11/2026) | Cotización en máximos recientes, con un +0.77% diario. |
-| **RSI (14)** | 79.82 | Zona de fuerte sobrecompra; vigilar agotamiento comprador. |
-| **MACD vs Señal** | 0.44 / 0.35 | Cruce alcista vigente, presión compradora activa. |
-| **SMA 50 / SMA 200** | 15.37 EUR / 14.90 EUR | Tendencia alcista estructural confirmada a medio y largo plazo. |
-| **Rentabilidad por Dividendo** | ~4.73% | Atractivo flujo de rentabilidad para el inversor por dividendo. |
-| **Deuda Neta / EBITDA** | 4.96x | Nivel de apalancamiento típico de utilities reguladas. |
-| **Precio Objetivo Consenso** | 16.43 EUR | Ligeramente por debajo de la cotización actual (-3.60% de upside). |
-
----
-
-**Rating**: HOLD
-
-FINAL TRANSACTION PROPOSAL: Mantener posiciones existentes aprovechando la solidez de la tendencia alcista de medio plazo y la rentabilidad por dividendo (~4.73%), pero evitando nuevas compras masivas al contado debido a la sobrecompra técnica mostrada por el RSI (79.82) y cotizar ligeramente por encima del precio objetivo medio de consenso (16.43 EUR).
+| **Precio de Cierre** | 17,05 EUR | Cierre al 27/11/2026. Cotiza en zona de máximos anuales. |
+| **RSI (14)** | 79,82 | Zona de sobrecompra técnica extrema. Precaución a corto plazo. |
+| **Media Móvil (200 sesiones)**| 14,90 EUR | Confirma tendencia alcista estructural a largo plazo. |
+| **PER Adelantado (Forward P/E)**| 17,71x | Valoración alineada con la media histórica sectorial de utilities reguladas. |
+| **Rentabilidad por Dividendo**| 4,69% | Sólido atractivo de retorno por dividendo (0,80 EUR por acción). |
+| **Precio Objetivo Consenso** | 16,44 EUR | Implica un potencial bajista del -3,60% frente al precio actual. |
+| **Deuda Neta / EBITDA** | 4,96x | Nivel de apalancamiento típico de redes de transporte de energía intensivas en capital. |

@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: La recomendación de mantenimiento se fundamenta en la contraposición entre un valor contable atractivo (P/B de 1.04x y precio de cierre en 19.79 EUR frente al valor en libros de 19.10 EUR) y un potencial de consenso alcista del 17.87%, frente a riesgos operativos considerables como un flujo de caja libre negativo de -408.7 millones de euros, una ratio de Deuda Neta/EBITDA elevada de 5.06x y una cotización que permanece por debajo de sus principales medias móviles (SMA20, SMA50 y SMA200). Se aconseja no incrementar exposición hasta observar una mejora tangible en la generación de caja y una reducción del apalancamiento.
+**Reasoning**: A pesar del rebote técnico reciente de la sesión y el potencial de revalorización del consenso del 17,87% hacia 23,33 EUR, la cotización de ANE.MC permanece por debajo de sus medias móviles de 50 y 200 sesiones, con un MACD negativo y un apalancamiento elevado (deuda neta sobre EBITDA de 5,06x). La persistencia de flujos de caja libres negativos y un PER adelantado exigente de 29,45x aconsejan mantener posiciones neutrales y evitar nuevas compras hasta que se consolide una ruptura por encima de 21,25 EUR y se reduzcan los riesgos financieros.
 
 **Entry Price**: not provided
 
 **Stop Loss**: 17.0
 
-**Position Sizing**: Mantener ponderación estándar actual en cartera
+**Position Sizing**: Mantener exposición neutral existente
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

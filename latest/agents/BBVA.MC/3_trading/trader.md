@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: La valoracion fundamental sigue siendo solida con un PER forward de 9.46x y un ROE del 19.84%, pero la estructura tecnica muestra debilidad a corto plazo al cotizar por debajo de la media movil de 50 sesiones (23.03 EUR) y con el MACD en terreno negativo. Dado que el precio se mantiene de momento sobre la media de 200 sesiones (21.29 EUR), una postura de mantenimiento es la mas prudente para evaluar la ruptura de estos niveles clave.
+**Reasoning**: La acción se encuentra en una fase de consolidación técnica, cotizando por debajo de las medias móviles de corto plazo (SMA20 y SMA50), aunque mantiene una estructura de soporte sólido en la SMA200. A pesar de los fundamentales robustos y una rentabilidad por dividendo atractiva, el momentum bajista reflejado en el MACD y el RSI neutral sugieren esperar una ruptura confirmada por encima de los 23,03 EUR antes de aumentar la exposición.
 
-**Entry Price**: not provided
+**Entry Price**: 23.03
 
-**Stop Loss**: not provided
+**Stop Loss**: 21.29
 
-**Position Sizing**: Mantener la exposicion actual sin ampliaciones de capital
+**Position Sizing**: 3% del portafolio
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

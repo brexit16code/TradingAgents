@@ -1,36 +1,36 @@
-Este informe presenta un análisis fundamental de **Acerinox, S.A. (ACX.MC)** con base en los datos financieros y de mercado actualizados al 27 de noviembre de 2026.
+Este informe presenta un análisis fundamental de **Acerinox, S.A. (ACX.MC)**, basado en la información financiera y de mercado disponible al 28 de noviembre de 2026.
 
-### Perfil y Situación Fundamental
-Acerinox es una compañía del sector de materiales básicos (acero). A fecha de hoy, la empresa cotiza a **14,88 EUR**. Su valoración actual presenta una dicotomía importante: un PER histórico elevado (28,07x), pero un PER forward de 9,57x, lo que sugiere que el mercado anticipa una mejora significativa en la rentabilidad futura (EPS forward de 1,55 EUR frente al actual de 0,53 EUR).
+### Perfil y Situación Actual
+Acerinox es una empresa líder en la industria de materiales básicos (acero). A fecha de 28 de noviembre de 2026, la acción cotiza a **14,88 EUR**. Tras un periodo de volatilidad, la empresa enfrenta un momento de atención por parte de los inversores debido a cambios en su estructura accionarial: Arconas ha elevado su participación al 5%, convirtiéndose en su tercer mayor accionista (Bolsamania, 27-11-2026).
 
 ### Análisis Financiero
-*   **Balance y Solvencia:** El ratio de deuda neta sobre EBITDA se sitúa en 3,15x, un nivel que exige seguimiento. La empresa mantiene una posición de efectivo de 903 millones EUR frente a una deuda total de 2,44 mil millones EUR. El valor contable por acción es de 8,94 EUR, lo que arroja un ratio Precio/Valor Contable de 1,66x.
-*   **Rentabilidad:** Los resultados de 2025 mostraron una presión significativa con un ingreso neto de -40,07 millones EUR, contrastando con el desempeño positivo de 2023 y 2024. El flujo de caja operativo ha mostrado volatilidad (455M en 2025 vs 293M en 2024), y el flujo de caja libre fue negativo en 2025 (-155M EUR) debido a gastos de capital (CAPEX) de 309M EUR.
-*   **Dividendos:** La empresa mantiene una política de retorno al accionista con una rentabilidad por dividendo del 4,17% y un dividendo anual de 0,62 EUR, aunque el ratio de pago (payout) de 1,44 es elevado, lo que refleja que el dividendo se está pagando por encima de las ganancias actuales.
+*   **Resultados y Rentabilidad:** El cierre de 2025 mostró un beneficio neto negativo de -40,07 millones de EUR, frente a los 224,95 millones de 2024. Esto refleja una presión considerable en los márgenes (margen de beneficio neto actual del 1,96%).
+*   **Valoración:** La compañía presenta un **PER forward de 9,57x**, significativamente menor que su **PER trailing de 28,08x**, lo que sugiere que los analistas anticipan una recuperación en los beneficios (EPS forward proyectado de 1,55 EUR). La relación Precio/Valor Contable es de 1,66x.
+*   **Balance y Deuda:** La deuda total asciende a 2.438 millones de EUR, con un ratio de **Deuda Neta/EBITDA de 3,15x**, un nivel que requiere vigilancia dado el entorno de tipos de interés en la Eurozona.
+*   **Flujo de Caja:** La empresa registró un flujo de caja libre negativo de -155,27 millones de EUR en el ejercicio 2025, lo cual es un punto de preocupación para la sostenibilidad del dividendo, considerando un ratio de *payout* superior al 144%.
 
-### Eventos Recientes y Sentimiento del Mercado
-*   **Noticias clave:** Destaca la reciente entrada de **Arconas**, que ha alcanzado un 5% del capital, convirtiéndose en el tercer mayor accionista (Bolsamania, 27/11/2026).
-*   **Análisis técnico/Sentimiento:** La acción ha perdido soportes técnicos en la última semana, y el sentimiento reciente se ha visto afectado por dudas en el sector. Sin embargo, analistas (como Renta 4, según Bolsamania 24/11/2026) han mostrado preferencia por ACX.MC frente a otros competidores como ArcelorMittal.
+### Perspectiva Técnica y de Mercado
+El valor ha mostrado un rendimiento negativo en los últimos meses (-12,47% en 21 días, -16,17% en 63 días), cotizando por debajo de sus medias móviles de 50 (16,30 EUR) y 200 días (15,44 EUR), lo que indica una tendencia bajista a mediano plazo. Los analistas mantienen un precio objetivo medio de 20,08 EUR, lo que implica un potencial de revalorización del 34,9%.
 
-### Riesgos y Consideraciones
-*   **Contrario:** El ratio de endeudamiento y la reciente pérdida de soportes técnicos sugieren una alta volatilidad. El flujo de caja libre negativo reciente es un punto de atención crítica para la sostenibilidad del dividendo.
-*   **Apoyo:** El consenso de analistas sitúa un precio objetivo medio en 20,08 EUR, lo que implica un potencial alcista del 34,9% respecto al precio actual.
+### Riesgos y Oportunidades
+*   **Riesgos:** La debilidad económica, especialmente en sectores industriales europeos, junto con un ratio de apalancamiento superior a 3x EBITDA y un flujo de caja libre negativo, ponen presión sobre la cotización.
+*   **Oportunidades:** El interés de accionistas relevantes como Arconas puede otorgar estabilidad al capital. La valorización forward sugiere que el mercado espera una mejora en la rentabilidad futura.
 
-### Conclusión para el Trader
-El título se encuentra en una zona técnica delicada (RSI de 41,68, indicando debilidad sin llegar a sobreventa extrema). La entrada de un accionista relevante como Arconas podría actuar como soporte institucional. El mercado parece estar descontando una recuperación en los márgenes de beneficio (bajada del PER forward). La falta de información detallada sobre la estructura de deuda a largo plazo y la capacidad de revertir el FCF negativo en 2026 sigue siendo un vacío importante en el análisis de flujo de caja.
+### Conclusión para Inversores
+La situación de Acerinox es de "espera técnica" hasta que los fundamentales operativos (flujo de caja y márgenes) muestren una estabilización clara que respalde el dividendo actual del 4,17%. La divergencia entre la caída reciente del precio y el potencial alcista según el consenso de analistas (34,9%) sugiere una desconexión que podría ser una oportunidad de valor, siempre que se cumplan las previsiones de beneficio.
 
-**Rating**: REVIEW
-
-### Tabla Resumen
 | Indicador | Valor |
 | :--- | :--- |
-| Precio Actual | 14,88 EUR |
-| Capitalización de Mercado | 3.707 M EUR |
-| PER Forward | 9,57x |
-| Dividend Yield | 4,17% |
-| Precio Objetivo (Consenso) | 20,08 EUR |
-| Upside Consenso | 34,93% |
-| Deuda Neta / EBITDA | 3,15x |
-| RSI (14 días) | 41,68 |
+| **Precio Actual** | 14,88 EUR |
+| **Capitalización de Mercado** | 3.707,48 M EUR |
+| **PER Forward (2027)** | 9,57x |
+| **Dividendo Yield** | 4,17% |
+| **Deuda Neta/EBITDA** | 3,15x |
+| **Precio Objetivo (Consenso)** | 20,08 EUR |
+| **Upside Potencial** | 34,93% |
 
-FINAL TRANSACTION PROPOSAL: No trade initiated. Holding for stabilization after recent technical support break.
+**Rating**: HOLD
+
+FINAL TRANSACTION PROPOSAL: None (This is an analysis, not a recommendation to execute trades).
+
+*Nota: La información está sujeta a los reportes financieros históricos y noticias citadas en el snapshot. No se dispone de datos de valoración sectorial comparativa ni de proyecciones de flujo de caja detalladas más allá de los estados consolidados.*

@@ -1,37 +1,37 @@
-Análisis financiero y técnico de **AENA.MC** (Aena S.M.E., S.A.) a fecha de 27 de noviembre de 2026.
+### Análisis Financiero y Técnico de Aena (AENA.MC)
 
-### Panorama Financiero y Fundamental
-Aena mantiene una posición financiera sólida con una capitalización de mercado de 42.750 millones de EUR. El beneficio neto ha mostrado un crecimiento sostenido, pasando de 1.630 millones en 2023 a 2.136 millones en 2025. La empresa presenta un margen de beneficio operativo saludable (34,26%) y un ratio de deuda neta/EBITDA de 1,38x, lo cual es muy conservador para el sector de infraestructuras aeroportuarias.
+**Resumen Ejecutivo**
+Aena (AENA.MC) muestra una estructura técnica constructiva, cotizando por encima de sus medias móviles de 50 y 200 sesiones. Con una capitalización bursátil de 42.750 millones de EUR, el valor exhibe una tendencia alcista consolidada a largo plazo, respaldada por un crecimiento sólido en ingresos y márgenes de beneficio.
 
-A pesar de su fortaleza, la valoración actual de mercado respecto a las estimaciones de los analistas muestra una ligera sobrevaloración: el precio de cotización actual (28,5 EUR) se sitúa por encima del precio objetivo medio (27,48 EUR), lo que implica una "upside" negativa del -3,55% según el consenso actual de 22 opiniones.
+#### Análisis Técnico
+A fecha de 27 de noviembre de 2026, el precio de cierre es de 28,5 EUR. Los indicadores técnicos sugieren una tendencia saludable:
+*   **Tendencia:** El precio se sitúa por encima de la SMA20 (28,29 EUR), SMA50 (26,84 EUR) y SMA200 (25,79 EUR), lo cual es una señal alcista robusta.
+*   **Momento:** El RSI(14) en 60,01 indica una presión compradora moderada, sin llegar a niveles de sobrecompra extrema, lo que sugiere espacio para una continuación del impulso.
+*   **MACD:** El MACD (0,37) está por debajo de su línea de señal (0,47), lo que podría indicar una ralentización temporal en el momentum alcista o un periodo de consolidación a corto plazo.
+*   **Volatilidad:** La volatilidad se sitúa en un 20,27%, lo que sugiere movimientos estables en el rango actual.
 
-### Análisis Técnico
-Aena muestra una tendencia positiva clara a medio y largo plazo:
-*   **Tendencia:** El precio actual (28,5 EUR) se encuentra por encima de la media móvil de 20 días (28,28), 50 días (26,83) y 200 días (25,78), lo que confirma una estructura alcista confirmada en todos los marcos temporales principales.
-*   **Momentum:** El RSI de 14 días se sitúa en 60,01, indicando una fuerza compradora saludable sin haber entrado todavía en territorio de sobrecompra extrema (>70). El MACD (0,365) se encuentra por debajo de su señal (0,467), lo que sugiere una ligera pausa o consolidación tras el reciente movimiento alcista.
-*   **Volatilidad:** Con una volatilidad del 20,26% y un *drawdown* contenido del -2,33%, el activo se comporta de manera estable.
+#### Fundamentos y Valoración
+Aena presenta métricas fundamentales sólidas que justifican su valoración:
+*   **Rentabilidad:** Retorno sobre el Capital (ROE) del 25,79% y márgenes de beneficio del 34,26%, lo que demuestra una alta eficiencia operativa.
+*   **Valoración:** Con un Forward PE de 17,45 y una relación precio/valor contable (P/B) de 4,60, el mercado cotiza el valor con una prima, probablemente justificada por su fuerte flujo de caja libre (1.526 millones de EUR en 2025).
+*   **Deuda:** El ratio de deuda neta sobre EBITDA de 1,38x es conservador, situando a la empresa en una posición financiera cómoda para afrontar inversiones (CapEx de 1.059 millones de EUR en 2025).
+*   **Dividendo:** Ofrece una rentabilidad por dividendo del 3,82%, lo que añade un atractivo componente de retorno para el accionista.
 
-### Riesgos y Catalizadores
-El contexto macroeconómico reciente (inflación bajando al 4,1% en España) es favorable, aunque la empresa se enfrenta a incertidumbres operativas. Según *Demócrata* (21-11-2026), existe un conflicto legal con Air Europa respecto al plan de inversiones en Barajas, lo cual podría generar volatilidad a corto plazo. No obstante, el sector europeo muestra un optimismo generalizado impulsado por los sectores de tecnología y banca (fuente: *el boletin*, 26-11-2026).
+#### Consideraciones de Mercado
+El sentimiento del sector es positivo, con las bolsas europeas experimentando repuntes recientes (Revista Consejeros, 27/11/2026). Sin embargo, es vital vigilar el entorno macroeconómico de la Eurozona y la evolución de los tipos de interés (Bankinter, 26/11/2026). El precio objetivo medio de los analistas se sitúa en 27,49 EUR, lo que implica que el precio actual (28,5 EUR) está ligeramente por encima de la media del consenso, sugiriendo una posible pausa en la revalorización a corto plazo.
 
-### Resumen de Indicadores Seleccionados
-Para un seguimiento óptimo de este activo, se recomiendan los siguientes indicadores:
-1.  **close_200_sma**: Fundamental para validar el cambio de estructura a largo plazo.
-2.  **close_50_sma**: Soporte dinámico clave para medir la fortaleza de la tendencia actual.
-3.  **rsi**: Identificación de agotamiento alcista dado el entorno de precios cercano a máximos.
-4.  **macd**: Filtro de momentum para confirmar el fin de la consolidación actual.
-5.  **atr**: Crucial para definir niveles de *stop-loss* dada la volatilidad del 20%.
-
-**Datos faltantes:** No se dispone de detalles sobre la ejecución específica del plan de inversiones en Barajas post-2026 ni el impacto financiero concreto del litigio mencionado.
-
-### Tabla Resumen
+#### Tabla Resumen de Indicadores
 | Indicador | Valor | Interpretación |
 | :--- | :--- | :--- |
-| Precio Actual | 28,5 EUR | Por encima de medias (20, 50, 200) |
-| RSI (14) | 60,01 | Alcista moderado, no sobrecomprado |
-| Target Price (Mean) | 27,48 EUR | Ligera sobrevaloración (Consenso) |
-| Deuda Neta/EBITDA | 1,38x | Solidez financiera alta |
-| Dividend Yield | 3,84% | Atractivo para perfil conservador |
+| Precio Cierre | 28,50 EUR | Por encima de SMA20, 50 y 200 |
+| RSI (14) | 60,01 | Tendencia alcista, no sobrecomprado |
+| SMA 200 | 25,79 EUR | Soporte estructural a largo plazo |
+| Forward PE | 17,45 | Valoración exigente pero justificada |
+| Rentabilidad por div. | 3,82% | Atractivo para perfiles de renta |
+| Net Debt/EBITDA | 1,38x | Salud financiera estable |
+
+**Información faltante:** No se dispone de datos detallados sobre la estructura específica de vencimientos de la deuda para 2027 ni previsiones detalladas de tráfico aéreo post-2026.
 
 **Rating**: Neutral
-FINAL TRANSACTION PROPOSAL: No se recomienda entrada a precios actuales debido a que cotiza por encima del precio objetivo medio del consenso (-3,55% de retorno proyectado). Se sugiere esperar a una consolidación cerca de la SMA de 50 días (26,83 EUR) para mejorar el ratio riesgo/beneficio.
+
+FINAL TRANSACTION PROPOSAL: Mantener posiciones actuales. El valor ha mostrado un rendimiento superior al mercado en los últimos 12 meses (+27,1%), por lo que se recomienda cautela ante la proximidad del techo de las estimaciones de los analistas (32,5 EUR) y el cruce actual del MACD.

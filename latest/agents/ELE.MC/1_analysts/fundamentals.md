@@ -1,58 +1,30 @@
-**Rating**: REVIEW
+Este informe presenta un análisis fundamental de **Endesa, S.A. (ELE.MC)**, una compañía eléctrica regulada cotizada en el mercado español (MCE), basado en los datos financieros y noticias disponibles a fecha de 28 de noviembre de 2026.
 
-**ANÁLISIS FUNDAMENTAL Y TÉCNICO DE ENDESA, S.A. (`ELE.MC`)**
+### Perfil y Análisis Fundamental
+Endesa opera como una empresa de servicios públicos centrada en la generación, distribución y comercialización de electricidad en España. Con una capitalización bursátil de aproximadamente 44.380 millones de euros, la empresa mantiene una posición sólida en el sector.
 
-Fecha de referencia: 27 de noviembre de 2026.  
-Mercado: MCE (Bolsa de Madrid, EUR).  
-Sector: Utilities / Utilities - Regulated Electric.  
+*   **Rendimiento y Valoración:** La acción cerró el 27 de noviembre de 2026 a 43,74 EUR. Presenta un PER (Price to Earnings) a plazo (forward PE) de 18,07, ligeramente superior al PER mediano de sus pares (17,71), lo que sugiere una valoración justa o ligeramente premium en el contexto actual.
+*   **Salud Financiera:** La empresa ha mostrado resiliencia, con una deuda neta sobre EBITDA de 2,10x, lo cual es un apalancamiento manejable para una utility regulada. Los ingresos reportados en 2025 alcanzaron los 21.020 millones de euros, con un beneficio neto de 2.198 millones de euros, mejorando los resultados de 2024.
+*   **Dividendos:** Un punto clave para los inversores es su política de retribución. Según las noticias de finales de noviembre de 2026 (ej. *Rankia*, *Finect*, *Bolsamania*), Endesa abonará un dividendo a cuenta de 0,50 EUR por acción el 12 de enero de 2027. La rentabilidad por dividendo (dividend yield) se sitúa en torno al 3,61%.
 
----
+### Consideraciones para Traders
+*   **Tendencia Técnica:** Con un precio de 43,74 EUR, la acción cotiza por encima de sus medias móviles de 50 (43,13) y 200 días (38,95), lo que denota una tendencia alcista estructural a largo plazo. Sin embargo, se encuentra cerca de su media de 20 días (43,98), lo que sugiere una fase de consolidación.
+*   **Consenso de Mercado:** Existe una discrepancia significativa entre el precio actual y el precio objetivo medio de los analistas (36,89 EUR). El consenso sugiere una "upside" negativa (-15,67%), lo que podría indicar que los analistas consideran que la acción está sobrevalorada tras el reciente repunte del mercado.
+*   **Factores de Riesgo:** Aunque el flujo de caja operativo ha sido positivo (4.051 millones de euros en 2025), el sector está sujeto a riesgos regulatorios y macroeconómicos, como la reciente bajada del IPC al 4,1% en noviembre de 2026, que afecta el poder adquisitivo y las presiones sobre tarifas.
 
-### 1. Perfil de la Compañía y Contexto de Negocio
-Endesa, S.A. (`ELE.MC`) es uno de los operadores eléctricos líderes en España y Portugal, enfocado en la generación, distribución y comercialización de electricidad, así como en actividades de gas natural. Como componente del sector de *utilities* reguladas, su perfil se caracteriza históricamente por la estabilidad de flujos de caja y una atractiva política de retribución al accionista. 
+### Resumen de Datos Clave
 
-### 2. Información Financiera Histórica y Reciente
-A partir de los estados financieros suministrados, se observa la evolución de Endesa, S.A. en los últimos ejercicios fiscales anuales:
+| Indicador | Valor |
+| :--- | :--- |
+| **Precio (2026-11-27)** | 43,74 EUR |
+| **Capitalización Bursátil** | 44.380 M EUR |
+| **PER (Forward)** | 18,07 |
+| **Rentabilidad por Dividendo** | 3,61% |
+| **Deuda Neta / EBITDA** | 2,10x |
+| **Precio Objetivo Medio** | 36,89 EUR |
+| **Consenso Upside** | -15,67% |
 
-*   **Cuenta de Resultados (Income Statement):**
-    *   **2023:** Ingresos Totales de 25.064 millones de EUR; EBITDA de 3.324 millones de EUR; Beneficio Neto (*Net Income*) de 742 millones de EUR.
-    *   **2024:** Ingresos Totales de 20.927 millones de EUR; EBITDA de 4.949 millones de EUR; Beneficio Neto de 1.888 millones de EUR.
-    *   **2025:** Ingresos Totales de 21.020 millones de EUR; EBITDA de 5.314 millones de EUR; Beneficio Neto de 2.198 millones de EUR.
-    *   *Comentario:* Se evidencia una fuerte recuperación y crecimiento de la rentabilidad neta y del EBITDA entre 2023 y 2025, a pesar de una ligera contracción inicial de los ingresos totales en 2024 estabilizados en 2025.
+**Información faltante:** No se dispone de detalles sobre la ejecución de los planes de inversión en energías renovables para 2027-2030, lo cual es vital para proyectar el crecimiento orgánico de la empresa a largo plazo. Tampoco existen datos públicos de transacciones internas (insider) en el periodo reciente.
 
-*   **Balance de Situación (Balance Sheet):**
-    *   **2023:** Activos Totales de 41.283 millones de EUR; Deuda Total de 13.727 millones de EUR; Patrimonio Neto (*Stockholders Equity*) de 7.017 millones de EUR.
-    *   **2024:** Activos Totales de 37.345 millones de EUR; Deuda Total de 10.963 millones de EUR; Patrimonio Neto de 8.110 millones de EUR.
-    *   **2025:** Activos Totales de 37.482 millones de EUR; Deuda Total de 10.895 millones de EUR; Patrimonio Neto de 8.522 millones de EUR.
-    *   *Comentario:* Proceso de desapalancamiento disciplinado, reduciendo la deuda total de forma sostenida desde más de 13.700 millones en 2023 hasta por debajo de los 10.900 millones en 2025, fortaleciendo el patrimonio neto de la compañía.
-
-*   **Flujo de Caja (Cash Flow):**
-    *   **2023:** Flujo Operativo de 4.697 millones de EUR; CAPEX de -2.284 millones de EUR; Flujo de Caja Libre (FCF) de 2.413 millones de EUR.
-    *   **2024:** Flujo Operativo de 3.567 millones de EUR; CAPEX de -1.846 millones de EUR; FCF de 1.721 millones de EUR.
-    *   **2025:** Flujo Operativo de 4.051 millones de EUR; CAPEX de -1.844 millones de EUR; FCF de 2.207 millones de EUR.
-
-### 3. Métricas Financieras y de Valoración Actuales
-*   **Capitalización Bursátil:** ~44.381 millones de EUR.
-*   **Precio de Cierre (27/11/2026):** 43,74 EUR.
-*   **PER (Trailing):** 18,38x | **PER (Forward):** 18,07x.
-*   **Ratio Precio/Valor en Libros (P/B):** 5,70x.
-*   **EV/EBITDA:** 10,09x.
-*   **Deuda Neta / EBITDA:** ~2,10x (Deuda total de 11.905 millones de EUR frente a un EBITDA de 5.636 millones de EUR).
-*   **Rentabilidad por Dividendo (*Dividend Yield*):** ~3,61% - 3,66% (con un dividendo por acción previsto/tasa de 1,58 EUR y un *payout ratio* aproximado del 66,5%).
-*   **Consenso de Analistas:** Precio objetivo medio (*target mean price*) de 36,89 EUR (con un rango entre 26,20 EUR y 44,30 EUR a partir de 23 opiniones de analistas). Esto arroja una **sobrevaloración teórica frente al consenso** de un -15,67% (consenso de precio objetivo por debajo de la cotización actual de 43,74 EUR).
-*   **Valoración relativa:** PER relativo intermedio frente al sector, con una ratio de 1,02 frente a la mediana de los *peers* (17,69x).
-
-### 4. Información Reciente y Eventos Corporativos (Noviembre de 2026)
-*   A finales de noviembre de 2026, Endesa ha anunciado el pago de un dividendo a cuenta de **0,50 euros por acción**, fijando como fecha de abono el próximo **12 de enero de 2027** (según publicaciones de Bolsamania, Estrategias de Inversión y Rankia del 24-25 de noviembre de 2026).
-*   El contexto macroeconómico reciente muestra un tono positivo en las bolsas europeas ("Bolsas y tecnología prolongan el rebote", 27/11/2026) junto con una moderación de la inflación en noviembre de 2026 al 4,1%.
-
-### 5. Análisis Técnico (`ELE.MC`)
-*   **Precio Actual:** 43,74 EUR (variación diaria de +0,97%).
-*   **Medias Móviles:** SMA20 en 43,98 EUR; SMA50 en 43,13 EUR; SMA200 en 38,95 EUR. La cotización se encuentra firmemente por encima de su media de 200 sesiones, confirmando tendencia alcista a medio-largo plazo.
-*   **Osciladores:** RSI(14) en 51,71 (zona neutral). MACD en -0,03 con línea de señal en 0,14 (ligero sesgo plano/consolidación a corto plazo).
-*   **Rentabilidades recientes:** +0,64% a 21 sesiones; +4,09% a 63 sesiones; +47,39% a 252 sesiones (fuerte revalorización anual).
-*   **Drawdown:** -4,89% desde máximos recientes, con una volatilidad del 19,79%.
-
-### 6. Datos Faltantes y Limitaciones
-*   No se dispone de desglose detallado de operaciones de iniciados (*insider transactions*) en el conjunto de datos estáticos precargados.
-*   Los objetivos de analistas reflejan un consenso estático que se sitúa por debajo de la cotización actual de mercado (43,74 EUR vs. objetivo medio de 36,
+**Rating**: HOLD
+FINAL TRANSACTION PROPOSAL: Given the current price is significantly above the analyst consensus target (36.89 EUR), potential investors should exercise caution. While the upcoming dividend (0.50 EUR) provides short-term incentive, the stock appears fully valued at current levels compared to analyst expectations.

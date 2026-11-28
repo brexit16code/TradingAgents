@@ -1,69 +1,37 @@
-**Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Do not execute or claim execution of any trade. This is a read-only research report. Any allocation discussion is strictly hypothetical.
+**Rating**: HOLD
+
+**FINAL TRANSACTION PROPOSAL:** No trade executed. Maintain a neutral stance and monitor upcoming macroeconomic trends and domestic inflation developments.
+
+### Informe de Investigación y Análisis Macroeconómico - Telefónica, S.A. (`TEF.MC`)
+
+Fecha de referencia: 28 de noviembre de 2026.
+
+#### 1. Contexto Macroeconómico Global y Local
+Las bolsas europeas han experimentado un fuerte impulso alcista durante las últimas sesiones, cerrando con subidas notables impulsadas por los sectores de banca y tecnología (según los titulares de *Negocios.com* y *el boletín* del 26 y 27 de noviembre de 2026). El índice bursátil de referencia español, el Ibex 35 (^IBEX), registró un repunte del 1,72% en la sesión del 27 de noviembre de 2026, cerrando en los 19.386 puntos (*Revista Consejeros*). 
+
+En el ámbito de precios e inflación, destaca el dato del IPC de noviembre de 2026 en España, el cual ha descendido hasta el 4,1% (*Rankia*, 27 de noviembre de 2026). Asimismo, las previsiones de tipos de interés en la Eurozona para los años 2026 y 2027 siguen siendo objeto de análisis cercano por parte de entidades como Bankinter, en un entorno donde firmas como Ostrum AM vislumbran subidas adicionales en las bolsas europeas de cara al próximo año 2027 a pesar de un nuevo régimen de riesgos (*Bolsamania*, 27 de noviembre de 2026).
+
+#### 2. Análisis Fundamental y Técnico de Telefónica (`TEF.MC`)
+* **Precio de Cotización:** Cierre a 3,444 EUR a fecha de 27 de noviembre de 2026 (`TEF.MC`).
+* **Valoración y Múltiplos:** La capitalización bursátil de la compañía se sitúa en aproximadamente 19.383,7 millones de euros. Cuenta con un ratio EV/EBITDA de 8,28 y un PER forward estimado en 8,48 (con un BPA esperado de 0,406 EUR), mientras que el beneficio por acción (EPS) histórico más reciente es negativo (-0,44 EUR).
+* **Deuda y Solvencia:** Presenta una deuda total de unos 42.481 millones de euros (frente a 39.653 millones al cierre del ejercicio 2025 en sus estados financieros) y un ratio de deuda neta sobre EBITDA de aproximadamente 5,11x. El total de caja asciende a 5.377 millones de euros.
+* **Dividendos:** Ofrece una rentabilidad por dividendo (*dividend yield*) del 4,36%, con un dividendo por acción de 0,15 EUR.
+* **Indicadores Técnicos:** RSI de 14 periodos en 53,59 (zona neutral), cotizando ligeramente por encima de su media móvil de 20 sesiones (3,41 EUR) y de 50 sesiones (3,38 EUR), pero por debajo de la media de 200 sesiones (3,58 EUR). La volatilidad anualizada a corto plazo se sitúa en el 29,88% con un *drawdown* del -12,73%.
+* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en 3,786 EUR (con un rango entre un mínimo de 3,1 EUR y un máximo de 4,8 EUR), lo que representa un potencial de revalorización (*consensus upside*) cercano al 9,94% a partir de 22 opiniones de analistas.
+
+#### 3. Evidencia y Datos Faltantes
+* **Evidencia de apoyo:** Cierres de mercado positivos en el Ibex 35, descenso del IPC interanual en España al 4,1%, estabilidad en los múltiplos PER forward de la compañía (~8,48x) y rentabilidad por dividendo atractiva (>4,3%).
+* **Evidencia contraria:** Niveles elevados de deuda neta (ratio Deuda Neta/EBITDA superior a 5x), contracción en los ingresos recientes (crecimiento de ingresos del -5,9%) y presiones en márgenes netos.
+* **Datos faltantes:** No se dispone de desglose detallado de los segmentos operativos específicos de la compañía para el trimestre en curso más allá de los estados financieros anuales cerrados a diciembre de 2025 y las métricas resumidas en la plataforma de datos actual. Tampoco se cuenta con un panel de estimaciones de flujo de caja libre actualizado de forma independiente al de los snapshots provistos.
 
 ---
 
-### Informe de Investigación y Análisis Macroeconómico y Sectorial: Telefónica, S.A. (`TEF.MC`)
-
-#### 1. Resumen Ejecutivo y Datos de Mercado
-* **Instrumento analizado:** `TEF.MC` (Telefónica, S.A., cotizada en Bolsas y Mercados Españoles - MCE, sector *Communication Services*, industria *Telecom Services*).
-* **Precio de cierre actual:** `3.444 EUR` (al 27 de noviembre de 2026).
-* **Cambio porcentual reciente:** +1.83% en la última sesión, con una rentabilidad a 21 sesiones de +3.55% y una variación anual de +2.86%.
-* **Valor de mercado (Market Cap):** ~19.383 millones de EUR.
-* **Valoraciones y Consenso:** El precio objetivo medio de los analistas (*targetMeanPrice*) se sitúa en `3.786 EUR` (con un mínimo de `3.10 EUR` y un máximo de `4.80 EUR`), lo que implica un potencial alcista de consenso (*consensus_upside_pct*) del **9.94%**.
-* **Dividendos:** Rentabilidad por dividendo estimada de **4.36%** (dividendo anual de `0.15 EUR` por acción).
-
----
-
-#### 2. Análisis Fundamental y Financiero
-Basado en los estados financieros y datos fundamentales reportados:
-* **Ingresos y Rentabilidad:** En el ejercicio cerrado a 31 de diciembre de 2025, Telefónica registró unos ingresos totales de `35.120 millones de EUR` (frente a `35.671 millones de EUR` en 2024 y `40.652 millones de EUR` en 2023), evidenciando una ligera contracción interanual de los ingresos (*revenue growth* de -5.9%).
-* **Beneficio Neto y EBITDA:** El resultado neto para 2025 arrojó pérdidas de `-4.318 millones de EUR` (en comparación con los -49 millones de 2024), afectado por minusvalías o ajustes extraordinarios, mientras que el EBITDA se situó en `8.408 millones de EUR` en 2025 (por debajo de los `12.594 millones de EUR` de 2024).
-* **Endeudamiento:** La deuda total asciende a `42.481 millones de EUR` (o `39.653 millones de EUR` según el balance consolidado a cierre de 2025), frente a un efectivo de `5.377 millones de EUR`. El ratio de deuda neta sobre EBITDA (*net_debt_ebitda*) se ubica en **5.11x**, un nivel elevado que requiere especial seguimiento en un entorno de tipos de interés altos o restrictivos.
-* **Flujo de Caja:** El flujo de caja libre (*Free Cash Flow*) para 2025 se reportó en `4.667 millones de EUR` (y `1.404 millones de EUR` en métricas de flujo de caja libre ajustado / operativo recientes). Los gastos de capital (*Capex*) en 2025 fueron de `5.055 millones de EUR`.
-
----
-
-#### 3. Contexto Macroeconómico y Noticias Recientes (Noviembre 2026)
-* **Entorno Bursátil:** Las bolsas europeas y globales han experimentado un fuerte rebote a finales de noviembre de 2026, impulsadas por los sectores de tecnología y banca, a pesar de los datos mixtos de crecimiento en la eurozona (frenazo económico en Francia). 
-* **Inflación y Tipos:** El IPC de noviembre de 2026 en la región bajó al **4.1%**, lo que mantiene la atención de los inversores sobre las decisiones futuras de los bancos centrales.
-* **Noticias Corporativas y Catalizadores (`TEF.MC`):**
-  * *Rankia (26-11-2026):* Análisis sobre si constituye un buen momento para comprar `TEF.MC`, sopesando su atractivo por dividendo frente a la evolución del negocio.
-  * *Bankinter (24-11-2026):* Publicación de análisis, precio objetivo y recomendaciones sobre las acciones de la compañía.
-  * *El Economista (21-11-2026):* Informes sobre la participación de la SEPI en Telefónica, indicando que una hipotética salida generaría actualmente una plusvalía de 45 millones de euros para el Estado español.
-
----
-
-#### 4. Evidencia Contraria y de Soporte
-* **Argumentos de Soporte (Bullish):**
-  * Atractiva rentabilidad por dividendo del **4.36%** anual.
-  * Un PER adelantado (*forwardPE*) moderado de **8.48x** y un EV/EBITDA de **8.24x**.
-  * Potencial alcista de consenso cercano al **10%** respecto al precio actual de `3.444 EUR`.
-* **Argumentos Contrarios / Riesgos (Bearish):**
-  * Elevado apalancamiento financiero con un ratio Deuda Neta / EBITDA superior a **5x**.
-  * Pérdidas netas significativas registradas en el ejercicio 2025 (`-4.318 millones de EUR`).
-  * Crecimiento negativo de los ingresos (-5.9%), reflejo de la intensa competencia en el sector de telecomunicaciones europeo y latinoamericano.
-
----
-
-#### 5. Datos Faltantes y Limitaciones
-* No se dispone de detalles granulares desagregados por segmentos geográficos específicos (Hispanam, Brasil, Alemania, España) en el snapshot actual más allá de las cifras consolidadas.
-* Las estimaciones de valoración intrínseca detalladas por flujo de caja descontado (FCF) propietario quedan limitadas a las métricas de consenso y múltiplos facilitados.
-
----
-
-### Tabla Resumen de Datos Clave
-
-| Métrica / Concepto | Valor / Dato | Fuente / Referencia |
+| Concepto Clave | Valor / Estado Actual | Fuente / Referencia |
 | :--- | :--- | :--- |
-| **Ticker** | `TEF.MC` | Bolsas y Mercados Españoles (MCE) |
-| **Precio de Cierre** | 3.444 EUR | Snapshot de mercado (2026-11-27) |
-| **Capitalización Bursátil** | 19.383 M EUR | Snapshot fundamental |
-| **PER Adelantado (*Forward PE*)** | 8.47x | Snapshot fundamental |
-| **EV / EBITDA** | 8.23x | Snapshot fundamental |
-| **Deuda Neta / EBITDA** | 5.11x | Calculado a partir de deuda y EBITDA |
-| **Rentabilidad por Dividendo** | 4.36% (0.15 EUR) | Snapshot fundamental |
-| **Precio Objetivo Medio (Consenso)** | 3.786 EUR | Consenso de analistas (22 opiniones) |
-| **Upside de Consenso** | +9.94% | Calculado frente a cotización actual |
-| **Ingresos (2025)** | 35.120 M EUR | Estados Financieros (Income Statement) |
-| **Beneficio Neto (2025)** | -4.318 M EUR | Estados Financieros (Income Statement) |
+| **Ticker Analizado** | `TEF.MC` (Telefónica, S.A.) | Datos de mercado directos |
+| **Precio de Cierre** | 3,444 EUR (27-11-2026) | Snapshot técnico |
+| **Ibex 35 (^IBEX)** | 19.386 puntos (+1,72%) | *Revista Consejeros* (27-11-2026) |
+| **IPC España (Nov 2026)** | 4,1% | *Rankia* (27-11-2026) |
+| **PER Forward / EV-EBITDA** | 8,48x / 8,28x | Snapshot fundamentales |
+| **Dividendo Anual / Yield** | 0,15 EUR / 4,36% | Snapshot fundamentales |
+| **Precio Objetivo Consenso** | 3,786 EUR (+9,94% potencial) | 22 opiniones de analistas |

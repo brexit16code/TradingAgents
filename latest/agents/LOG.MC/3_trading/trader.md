@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: Logista Integral, S.A. (LOG.MC) cotiza actualmente a 39.06 EUR, superando el precio objetivo medio del consenso analista (34.32 EUR) y mostrando un RSI en 69.95 cercano a la sobrecompra. Aunque el momento técnico es fuertemente alcista (con las medias móviles de 20, 50 y 200 sesiones alineadas al alza y una rentabilidad anual del 40.22%) y cuenta con un sólido ROE del 43.62% y un atractivo dividendo del 5.38%, la valoración actual deja un margen de seguridad negativo respecto al consenso, lo que desaconseja nuevas compras netas pero justifica retener las posiciones existentes gracias a su excelente generación de caja y baja deuda neta.
+**Reasoning**: Logista (LOG.MC) muestra un impulso técnico alcista sólido, con precios por encima de todas las medias móviles principales, pero el RSI cercano a 70 y la valoración actual por encima del consenso de los analistas (35,24 EUR) sugieren un potencial de subida limitado a corto plazo. Aunque los fundamentales son estables con una deuda controlada y un dividendo atractivo, el alto payout ratio y la especulación sobre movimientos corporativos externos aconsejan prudencia y evitar nuevas compras en niveles de sobrecompra.
 
-**Entry Price**: not provided
+**Entry Price**: 37.0
 
-**Stop Loss**: 36.31
+**Stop Loss**: 33.5
 
-**Position Sizing**: 5% of portfolio
+**Position Sizing**: Mantener posición actual, no incrementar hasta alcanzar niveles de soporte cercanos a la SMA20.
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

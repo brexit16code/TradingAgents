@@ -1,46 +1,37 @@
-### Informe Fundamental: Aena S.M.E., S.A. (AENA.MC)
+Informe de Análisis Fundamental: Aena S.M.E., S.A. (AENA.MC)
 
-**Fecha de análisis:** 27 de noviembre de 2026
+**Resumen Ejecutivo**
+Aena S.M.E., S.A. (AENA.MC), operador líder de aeropuertos a nivel global, muestra una posición financiera sólida con un crecimiento sostenido en ingresos y beneficios. A fecha de 28 de noviembre de 2026, la empresa exhibe una trayectoria de recuperación y expansión tras los ejercicios precedentes, con una capitalización bursátil de 42.750 millones de EUR.
 
-#### Resumen Ejecutivo y Perfil
-Aena S.M.E., S.A. es el operador aeroportuario líder en España y uno de los principales a nivel mundial. Clasificada dentro del sector industrial (Aeropuertos y Servicios Aeroportuarios), la compañía gestiona la infraestructura aeroportuaria en España y mantiene una presencia global significativa. La empresa cotiza en el mercado español (MCE) y forma parte del índice de referencia ^IBEX.
+**Análisis Financiero**
+*   **Tendencia de Resultados:** Los estados financieros muestran una evolución positiva constante. El EBITDA ha crecido desde los 3.225 millones en 2023 a 3.909 millones al cierre de 2025. El beneficio neto ha seguido una tendencia similar, alcanzando los 2.136 millones de EUR en 2025, lo que confirma la resiliencia y el apalancamiento operativo del negocio aeroportuario.
+*   **Balance y Liquidez:** La empresa ha logrado reducir su deuda total significativamente, pasando de 8.585 millones en 2023 a 7.281 millones en 2025. Con una ratio de deuda neta sobre EBITDA de 1,38x, la estructura de capital es saludable, ofreciendo espacio para futuras inversiones o retribución al accionista.
+*   **Flujo de Caja:** Aena mantiene una fuerte capacidad de generación de efectivo. El flujo de caja libre reportado para 2025 fue de 1.728 millones de EUR, a pesar de mantener un capex (inversión de capital) significativo de 1.059 millones destinado a la mejora de infraestructuras aeroportuarias.
+*   **Valoración:** La acción cotiza a un PER (Price to Earnings Ratio) forward de 17,45x y un PER trailing de 14,32x. Con una rentabilidad por dividendo (dividend yield) del 3,82%, la empresa ofrece un equilibrio atractivo entre crecimiento y retorno. Sin embargo, el consenso de analistas sitúa el precio objetivo medio en 27,48 EUR, lo que implica una ligera sobrevaloración respecto al precio actual de 28,50 EUR (upside del -3,55%).
 
-#### Análisis Financiero
-Los datos financieros reflejan una trayectoria de recuperación y crecimiento sólido tras los años de crisis del sector:
+**Contexto Macroeconómico y Riesgos**
+El entorno de tipos de interés en la Eurozona (previsiones 2026-2027, según Bankinter) y la reciente bajada de la inflación al 4,1% (Rankia, 27/11/2026) influyen directamente en los costes financieros de Aena. La empresa ha mostrado una fortaleza técnica notable con una rentabilidad del 27,14% en los últimos 252 días, superando el comportamiento del mercado general (IBEX). La volatilidad (20,26%) se mantiene dentro de rangos controlados para una empresa de infraestructura industrial.
 
-*   **Ingresos y Rentabilidad:** La compañía ha mostrado una evolución positiva, pasando de 5.047 millones de EUR en 2023 a 6.294 millones de EUR en 2025. El EBITDA ha crecido consistentemente de 3.225 millones (2023) a 3.909 millones (2025).
-*   **Balance y Solvencia:** Aena mantiene una estructura de capital robusta. Al cierre de 2025, contaba con activos totales de 18.192 millones de EUR frente a una deuda total de 7.281 millones de EUR. El ratio de deuda neta sobre EBITDA es de 1,38x, lo que indica una posición financiera saludable.
-*   **Flujos de Caja:** La generación de efectivo es sólida, con un flujo de caja operativo de 2.787 millones de EUR en 2025, lo que permite financiar inversiones de capital (Capex) de 1.059 millones de EUR y mantener una política de dividendos activa (Yield aproximado del 3,82%).
+**Insights para Traders**
+1.  **Soporte y Resistencia:** Con una cotización de 28,50 EUR, el precio se sitúa por encima de sus medias móviles de 20, 50 y 200 días, lo que sugiere una tendencia alcista a medio plazo.
+2.  **Consenso:** Existe una cautela moderada por parte de los 22 analistas que cubren el valor, con un objetivo de precio medio inferior a la cotización actual, sugiriendo que gran parte del optimismo post-resultados podría estar ya reflejado en el precio.
+3.  **Factores a vigilar:** La capacidad de la empresa para mantener márgenes operativos (34,26%) ante posibles presiones inflacionarias y la ejecución de su plan de inversiones de capital (capex).
 
-#### Valoración y Perspectivas
-*   **Múltiplos:** Con un PER (trailing) de 14,11x y un EV/EBITDA de 12,51x, la valoración parece alineada con sus pares del sector (ratio de 1,05 sobre la mediana de pares).
-*   **Expectativas:** El precio objetivo medio fijado por el consenso de analistas se sitúa en 27,48 EUR, frente a una cotización actual de 28,5 EUR, lo que sugiere un potencial de corrección o una valoración ajustada (consenso de subida del -3,55%). El rango de analistas es amplio, desde un mínimo de 20,0 EUR hasta un máximo de 32,5 EUR.
-
-#### Eventos Recientes y Contexto
-Según las noticias del 21 y 24 de noviembre de 2026, Aena se encuentra en un proceso de expansión de inversiones (Plan de inversiones de Barajas), lo cual ha generado tensiones con aerolíneas como Air Europa, que ha presentado recursos contra dichos planes. Los inversores deben monitorizar este frente legal/regulatorio, ya que podría impactar la ejecución de Capex o las futuras tasas aeroportuarias.
-
-#### Factores de Riesgo
-1.  **Regulatorio/Legal:** Conflictos con aerolíneas por planes de inversión y tarifas.
-2.  **Entorno Macro:** A pesar de la resiliencia, factores como la inflación (IPC al 4,1% en noviembre 2026) y el crecimiento económico general pueden impactar el tráfico aéreo.
-3.  **Valoración:** La acción cotiza actualmente por encima de la media del consenso de los analistas, lo que podría limitar el recorrido alcista a corto plazo si no hay revisiones al alza de beneficios.
-
-**Missing Data:** No se dispone de detalles sobre transacciones específicas de *insiders* (compra/venta de directivos) en la última semana ni un desglose detallado por segmentos de negocio más allá del consolidado general.
-
----
-
-### Resumen de Datos Clave (AENA.MC)
-
-| Indicador | Valor |
-| :--- | :--- |
-| **Precio Actual** | 28,5 EUR |
-| **Capitalización de Mercado** | 42.750 M€ |
-| **PER (Trailing)** | 14,11x |
-| **Rentabilidad por Dividendo** | 3,82% |
-| **EBITDA (2025)** | 3.909 M€ |
-| **Deuda Total (2025)** | 7.281 M€ |
-| **Precio Objetivo Medio** | 27,49 EUR |
-| **RSI (14)** | 60,01 |
+**Información Faltante**
+No se dispone de datos detallados sobre el calendario de vencimiento específico de la deuda a largo plazo ni el desglose del impacto del tráfico aéreo por segmento (nacional vs internacional) para el cuarto trimestre de 2026.
 
 **Rating**: Neutral
 
-FINAL TRANSACTION PROPOSAL: The instrument is currently trading above the consensus target price (28.5 EUR vs 27.49 EUR). Investors should watch for the resolution of the conflict with Air Europa regarding investment plans. A neutral stance is recommended until technical support levels are confirmed or there is positive news on the regulatory front.
+FINAL TRANSACTION PROPOSAL: Hold
+
+| Métrica | Valor |
+| :--- | :--- |
+| Capitalización de Mercado | 42.750M EUR |
+| PER (Trailing) | 14,32x |
+| Dividend Yield | 3,82% |
+| Margen Neto | 34,26% |
+| Deuda Neta / EBITDA | 1,38x |
+| Precio Actual | 28,50 EUR |
+| Objetivo Analista (Media) | 27,48 EUR |
+
+*Fuentes consultadas: Yahoo Finance, Bankinter (24/11/2026), Investing.com (27/11/2026).*

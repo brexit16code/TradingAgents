@@ -1,73 +1,34 @@
-**Rating**: REVIEW
+Informe fundamental sobre Unicaja Banco, S.A. (UNI.MC)
 
-**FINAL TRANSACTION PROPOSAL**: HOLD
+**Resumen Ejecutivo**
+Unicaja Banco (UNI.MC) es una entidad financiera de carácter regional que cotiza en el mercado continuo español (MCE). Con una capitalización de mercado de 8.444 millones de euros, el banco ha mostrado una resiliencia notable en el último año, registrando una rentabilidad del 34,79% en los últimos 252 sesiones. A fecha de 27 de noviembre de 2026, la acción cerró en 3,286 EUR.
 
----
+**Análisis Financiero**
+*   **Rentabilidad y Valoración:** Unicaja presenta un PER forward de 11,45x, lo cual, al compararse con el PER forward mediano de sus pares (10,11x), sugiere una valoración con una prima del 13,2% (ratio 1,13). Su rentabilidad por dividendo es atractiva, situándose en el 5,81%, con un payout ratio del 72,87%.
+*   **Balance y Solidez:** El valor contable por acción es de 2,465 EUR, lo que implica un ratio Precio/Valor Contable (P/B) de 1,33x. El banco ha mantenido una base de activos estable, con 98.427 millones de euros al cierre de 2025. La deuda total se sitúa en 4.113 millones, moderándose respecto a ejercicios anteriores.
+*   **Desempeño Operativo:** Según los datos de 2025, el beneficio neto fue de 632,3 millones de euros frente a los 573,3 millones de 2024, lo que demuestra una tendencia de crecimiento positivo en la rentabilidad neta. La rentabilidad sobre recursos propios (ROE) es del 10,11%.
 
-### Informe Fundamental Integral: Unicaja Banco, S.A. (`UNI.MC`)
+**Contexto del Mercado y Noticias**
+El sentimiento reciente del mercado hacia UNI.MC es optimista. El 27 de noviembre de 2026, *Traders Union* reportó subidas superiores al 4% impulsadas por la digitalización y resultados operativos sólidos. Asimismo, el sector bancario español en su conjunto ha recibido un impulso positivo, reflejado en el repunte del IBEX 35 (19.386 puntos al cierre del 27/11/2026), a pesar de la moderación de la inflación (IPC al 4,1% en noviembre).
 
-Fecha del análisis: 27 de noviembre de 2026  
-Mercado: MCE (Bolsa de Madrid)  
-Divisa: EUR  
-Benchmark: `^IBEX`
+**Perspectivas y Riesgos**
+*   **Soportes y Resistencias:** La acción cotiza actualmente por debajo de su media móvil de 20 y 50 días (ambas en 3,32 EUR), lo que indica una fase de consolidación técnica. El RSI de 14 días en 48,93 sugiere una zona neutral.
+*   **Consenso de analistas:** El precio objetivo medio es de 3,27 EUR, lo que implica una ligera infravaloración respecto al precio actual de mercado. Los analistas fijan un rango entre 3,00 EUR y 3,90 EUR.
+*   **Información faltante:** No se dispone de datos detallados sobre el flujo de caja operativo actualizado a finales de 2026 ni detalles específicos sobre transacciones de *insiders* en el último mes en el conjunto de datos proporcionado.
 
----
+**Insights para Traders**
+El título muestra un buen momentum anual, pero se encuentra operando cerca de su media de 50 días, lo que podría indicar una resistencia técnica de corto plazo. La estrategia debe considerar que el mercado ya descuenta gran parte de la mejora operativa, dado que el precio actual está ligeramente por encima de la media del consenso de analistas (3,27 EUR).
 
-#### 1. Perfil de la Compañía y Contexto de Negocio
-**Unicaja Banco, S.A.** (`UNI.MC`) es una entidad financiera española clasificada dentro del sector de Servicios Financieros (*Financial Services*) y subsector de Bancos Regionales (*Banks - Regional*). Con una capitalización de mercado aproximada de 8.444 millones de euros, opera fundamentalmente en el mercado doméstico español, mostrando un fuerte arraigo territorial y una sólida actividad comercial minorista y digital.
+**Rating**: Neutral
 
-Recientemente, las noticias corporativas e informes de mercado de finales de noviembre de 2026 han señalado un tono favorable para el valor. Concretamente, el 27 de noviembre de 2026, la publicación *Traders Union* informaba que las acciones de Unicaja Banco subieron más de un 4% impulsadas por un repunte en la contratación digital y unos resultados operativos alentadores.
+| Indicador | Valor |
+| :--- | :--- |
+| Precio (27-11-2026) | 3,286 EUR |
+| Capitalización | 8.444 M€ |
+| PER Forward | 11,45x |
+| Dividend Yield | 5,81% |
+| Precio Objetivo Medio | 3,27 EUR |
+| ROE | 10,11% |
+| P/B Ratio | 1,33x |
 
----
-
-#### 2. Análisis Financiero y Estados Contables
-Tomando como base los datos financieros provistos por los estados contables de la compañía:
-
-*   **Cuenta de Resultados (Income Statement):**
-    *   **Ingresos Totales (*Total Revenue*):** Se observa una evolución positiva en el medio plazo, pasando de 1.977,10 millones de euros en el ejercicio 2023 a 2.128,43 millones en 2024, situándose en **2.097,19 millones de euros** al cierre del ejercicio 2025.
-    *   **Beneficio Neto (*Net Income*):** Ha mostrado un crecimiento notable y sostenido, escalando desde los 266,70 millones de euros en 2023 hasta los 573,33 millones en 2024, y alcanzando los **632,36 millones de euros** al cierre de 2025. Esto refleja una gran eficiencia operativa y un estricto control de costes y provisiones.
-
-*   **Balance de Situación (Balance Sheet):**
-    *   **Activos Totales:** Cifra estable en torno a los 98.428 millones de euros al cierre de 2025 (frente a los 97.365 millones de 2024 y 97.153 millones de 2023).
-    *   **Patrimonio Neto (*Stockholders Equity*):** Muestra una tendencia claramente ascendente, consolidándose en **7.073,41 millones de euros** al finalizar 2025 (comparado con 6.739,71 millones en 2024 y 6.643,63 millones en 2023), lo que fortalece la solvencia de la entidad.
-    *   **Deuda Total:** La deuda total de la entidad se situaba en **4.113,52 millones de euros** al cierre de 2025, disminuyendo de forma constante desde los 5.089,63 millones registrados en 2023. *(Nota metodológica: No se aplican reglas industriales de deuda/EBITDA a entidades bancarias).*
-
-*   **Flujos de Caja (Cash Flow):**
-    *   Los flujos de caja operativos y de efectivo libre (*Free Cash Flow*) presentan volatilidades típicas del sector bancario y de la gestión de tesorería y activos/pasivos a plazo. Se registraron flujos operativos de -1.420,55 millones de euros y un flujo de caja libre de -1.529,60 millones de euros al cierre de 2025.
-
----
-
-#### 3. Métricas de Valoración y Ratios Clave
-*   **Precio actual:** 3,286 EUR (con fecha 27/11/2026).
-*   **PER (*Trailing P/E*):** 12,17x.
-*   **PER Adelantado (*Forward P/E*):** 11,52x.
-*   **Precio / Valor en Libros (*Price to Book*):** 1,33x (sobre un valor contable por acción de 2,465 EUR).
-*   **Rentabilidad por Dividendo (*Dividend Yield*):** Atractiva rentabilidad estimada en torno al **5,78% - 5,94%**, con un dividendo por acción de 0,19 EUR y un *payout ratio* del 72,87%.
-*   **Rentabilidad sobre el Capital (*Return on Equity* - ROE):** 10,12%, lo que evidencia una capacidad adecuada de generación de beneficios sobre los recursos propios.
-*   **Márgenes de Beneficio:** Margen de beneficio neto excepcional del **32,80%**.
-*   **Consenso de Analistas:** El precio objetivo medio (*targetMeanPrice*) se sitúa en 3,274 EUR (con un rango entre 3,00 EUR y 3,90 EUR aportado por 18 analistas), lo que deja un potencial de retorno plano o consenso de upside del -0,35% respecto a la cotización actual, sugiriendo que el valor se encuentra cotizando muy cerca de su valor razonable de consenso a corto plazo.
-*   **Valoración Relativa sectorial:** Etiquetada como "PER relativo intermedio", con una ratio respecto a la mediana de comparables (*peers*: `SAB.MC`, `SAN.MC`, `BKT.MC`, `BBVA.MC`, `CABK.MC`) de 1,14x.
-
----
-
-#### 4. Análisis Técnico Breve
-*   **Medias móviles:** La cotización (3,286 EUR) se encuentra muy alineada con su media móvil de 20 sesiones (3,326 EUR) y de 50 sesiones (3,326 EUR), y ligeramente por encima de la media de 200 sesiones (3,023 EUR), reflejando una estructura de medio plazo constructiva.
-*   **RSI (14):** 48,93, zona neutral que indica ausencia de sobrecompra o sobreventa inminente.
-*   **Rentabilidad histórica:** Retorno a 21 sesiones del +3,79% y a 252 sesiones del +34,79%, demostrando el buen comportamiento relativo del valor en el último año bursátil impulsado por el sector financiero europeo.
-
----
-
-#### 5. Datos Faltantes y Limitaciones
-*   No se dispone de datos detallados sobre transacciones recientes de iniciadores (*insider transactions*) en la instantánea actual.
-*   El flujo de caja operativo y libre en bancos no debe interpretarse bajo los mismos criterios de caja de las empresas industriales o tecnológicas.
-
----
-
-#### 6. Tabla Resumen de Puntos Clave
-
-| Métrica / Concepto | Valor / Dato | Comentario Analítico |
-| :--- | :--- | :--- |
-| **Ticker y Mercado** | `UNI.MC` (MCE, España) | Entidad financiera de ámbito regional y doméstico. |
-| **Precio de Cierre** | 3,286 EUR (27/11/2026) | En fase de consolidación técnica cerca de medias móviles. |
-| **Capitalización Bursátil** | 8.443.613.696 EUR | Tamaño mediano dentro del sector bancario español. |
-| **Beneficio Neto (2025)** | 632,36 millones de EUR | Crecimiento sostenido frente a 2024 (573,3M) y 2023 (2
+FINAL TRANSACTION PROPOSAL: No action recommended (HOLD). La acción cotiza por encima del objetivo medio de los analistas y bajo indicadores técnicos neutrales, sugiriendo esperar un retroceso hacia niveles de 3,00-3,10 EUR para buscar un mejor punto de entrada.

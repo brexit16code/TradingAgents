@@ -1,11 +1,11 @@
-**Action**: Hold
+**Action**: Buy
 
-**Reasoning**: Aunque Amadeus IT Group presenta unos fundamentos sólidos, excelente rentabilidad con un ROE del 26,44% y un apalancamiento moderado con una deuda neta sobre EBITDA de 1,03x, la cotización actual se encuentra técnicamente sobreextendida con un RSI en 65,98 y una volatilidad anualizada del 25,03%. La desaceleración en el crecimiento de los ingresos al 6,4% y los riesgos cíclicos de la macroeconomía europea contrarrestan el atractivo del PER forward de 16,04x y el potencial de consenso hacia 71,47 EUR. Por consiguiente, se recomienda mantener la posición neutral actual y esperar a un retroceso hacia la media móvil de 20 sesiones en 60,99 EUR antes de replantear nuevas entradas tácticas.
+**Reasoning**: Amadeus IT Group, S.A. (AMS.MC) muestra una sólida salud fundamental con un ROE del 26,43%, un forward P/E atractivo de 16,05x y un potencial de revalorización de consenso hasta los 71,47 EUR (+13,88%). Desde el punto de vista técnico, el precio de cierre de 62,76 EUR se sitúa holgadamente por encima de su media móvil de 50 sesiones (56,90 EUR) y de 200 sesiones (53,05 EUR), con un impulso alcista respaldado por un RSI de 65,97 que aún no alcanza sobrecompra extrema.
 
-**Entry Price**: not provided
+**Entry Price**: 62.76
 
-**Stop Loss**: not provided
+**Stop Loss**: 56.9
 
-**Position Sizing**: Mantener ponderación neutral de mercado
+**Position Sizing**: 5% of portfolio
 
-FINAL TRANSACTION PROPOSAL: **HOLD**
+FINAL TRANSACTION PROPOSAL: **BUY**

@@ -1,42 +1,40 @@
-**Rating**: HOLD
+**Rating**: REVIEW
 
-### Informe de Análisis y Estado Macroeconómico para `NTGY.MC`
+**Informe de Investigación de Noticias, Macroeconomía y Situación Actual para NTGY.MC**
 
-#### 1. Resumen de la Situación y Datos de Mercado (`NTGY.MC`)
-A fecha de 27 de noviembre de 2026, la acción de Naturgy Energy Group, S.A. (`NTGY.MC`) cotiza a **30.38 EUR**, registrando una rentabilidad por dividendo atractiva del **7.80%** (con un dividendo por acción de 2.37 EUR y un ratio de pago o *payout* de aprox. 75.9%). Su capitalización bursátil asciende a aproximadamente 28.140 millones de euros.
+### 1. Resumen Ejecutivo y Entorno Macroeconómico
+El análisis se centra en la compañía **Naturgy Energy Group, S.A.** (`NTGY.MC`), cotizada en la bolsa de Madrid (MCE) y perteneciente al sector de Utilities / Gas Regulado. 
+A fecha de finales de noviembre de 2026, el contexto macroeconómico europeo muestra señales de dinamismo bursátil, con los mercados europeos registrando fuertes repuntes impulsados por sectores clave como la banca y la tecnología. En España, el IPC de noviembre de 2026 se sitúa en el 4,1% (según datos publicados el 27 de noviembre de 2026 por Rankia), lo que plantea desafíos inflacionarios para el poder adquisitivo de los ahorros. Por otro lado, las expectativas de tipos de interés en la Eurozona para 2026 y 2027 siguen siendo objeto de análisis cercano por parte de entidades como Bankinter, en un entorno donde se proyectan subidas adicionales en las bolsas europeas para el próximo año a pesar de los riesgos vigentes.
 
-* **Indicadores Técnicos:**
-  * La cotización se sitúa por encima de sus medias móviles clave (SMA20: 29.97 EUR, SMA50: 29.56 EUR y SMA200: 27.46 EUR), lo que refleja una tendencia alcista a medio y largo plazo.
-  * El RSI de 14 sesiones se encuentra en **56.91**, indicando una zona neutral con sesgo positivo, sin señales claras de sobrecompra o sobreventa.
-  * La volatilidad a 511 sesiones se sitúa en el **16.15%**, y el valor muestra una rentabilidad a 12 meses (*return252_pct*) del **19.69%**.
+### 2. Análisis Fundamental y Situación Financiera de `NTGY.MC`
+Con los datos financieros más recientes disponibles en la instantánea de mercado:
+- **Precio de cotización**: 30,38 EUR (al cierre del 27 de noviembre de 2026).
+- **Capitalización de mercado**: ~28.140 millones de EUR.
+- **Valoración (PER)**: PER retrospectivo (*trailing PE*) de 14,06x y PER adelantado (*forward PE*) de 14,06x. Al compararlo con sus pares del sector (`ANE.MC`, `ENG.MC`, `ELE.MC`, `IBE.MC`, `RED.MC`, `SLR.MC`), el ratio de valoración frente a la mediana de los pares (*peer median forward PE* de 17,71x) se sitúa en 0,79, lo que indica un PER relativo inferior (descuento frente al sector).
+- **Rentabilidad por dividendo**: Destaca fuertemente con una rentabilidad por dividendo (*dividend yield*) del 7,80% y un dividendo de 2,37 EUR por acción, con un ratio de pago (*payout ratio*) del 75,92%.
+- **Deuda y Solvencia**: La deuda total asciende a 17.313 millones de EUR, frente a un efectivo de 4.841 millones de EUR. La ratio de deuda neta sobre EBITDA (*net debt / EBITDA*) se sitúa en un saludable 2,42x, respaldado por un EBITDA de 5.160 millones de EUR y flujos de caja operativos sólidos (4.525 millones de EUR en el ejercicio 2025).
 
-* **Valoración y Fundamentales:**
-  * El PER histórico (*trailing PE*) es de **14.06x** y el PER estimado (*forward PE*) de **14.06x**, operando con un descuento relativo frente a la mediana de sus comparables del sector (*peer median forward PE* de 17.69x, ratio de 0.79).
-  * La deuda neta sobre EBITDA se sitúa en un nivel prudente y manejable de **2.42x** (con una deuda total de 16.750 millones de EUR a cierre de 2025 y un EBITDA anual de 5.543 millones de EUR).
-  * El precio objetivo medio de consenso de los analistas (*targetMeanPrice*) se sitúa en **31.33 EUR**, ofreciendo un potencial de revalorización (*consensus upside*) moderado del **3.13%** sobre el precio actual de 30.38 EUR.
+### 3. Análisis Técnico
+- **Tendencia y Medias Móviles**: `NTGY.MC` cotiza por encima de sus medias móviles clave (SMA20 de 29,97 EUR, SMA50 de 29,56 EUR y SMA200 de 27,46 EUR), confirmando una tendencia alcista a medio y largo plazo.
+- **Momentum**: RSI de 14 periodos en 56,91 (zona neutral con sesgo alcista). El indicador MACD se encuentra en 0,167 frente a una línea de señal de 0,188.
+- **Rentabilidades recientes**: Retorno a 21 sesiones del 4,07%, a 63 sesiones del 5,06% y a 252 sesiones del 19,69%. El valor muestra un rendimiento relativo positivo frente al índice de referencia (`^IBEX`) de +7,26 puntos porcentuales a 63 sesiones.
 
-#### 2. Contexto Macroeconómico y Bursátil (Noviembre de 2026)
-Las bolsas europeas y globales han protagonizado un marcado rebote a finales de noviembre de 2026. Según los flujos de noticias de la semana:
-* Las bolsas europeas han cerrado con fuertes subidas impulsadas por los sectores bancario y tecnológico, registrando el Dow Jones su mejor semana desde 2022.
-* En el plano inflacionario, el IPC de noviembre de 2026 ha mostrado una moderación hasta el **4.1%**, lo que alivia las presiones sobre los costes de financiación y aporta estabilidad a los activos regulados del sector utilities.
-* Las previsiones de gestoras como Ostrum AM apuntan a potenciales subidas del 10% en las bolsas europeas para 2027, a pesar de un nuevo régimen de riesgos macroeconómicos.
+### 4. Noticias Recientes y Factores de Riesgo
+Las noticias recientes sobre `NTGY.MC` y su entorno incluyen:
+- Coberturas de análisis particulares sobre su atractiva política de dividendos y guías de compra desde España (Rankia, 23 de noviembre de 2026).
+- Sucesos operativos locales sin impacto material significativo en las cuentas consolidadas (como incidentes relacionados con infraestructuras en el extranjero, ej. Diario de Cuyo, 26 de noviembre de 2026).
+- *Datos faltantes*: No se dispone en la instantánea de estimaciones detalladas de flujo de caja libre operativo actualizadas a futuro más allá de los estados financieros históricos (ej. FCF de 2.376 millones de EUR en 2025), ni de detalles específicos sobre la evolución de contratos regulatorios internacionales complejos que puedan influir en revisiones de valoración intrínseca profundas.
 
-#### 3. Evidencia y Datos Conflictivos / Faltantes
-* **A Favor (Supporting Evidence):** Rentabilidad por dividendo muy sólida (~7.8%), valoración atractiva por PER en comparación con la mediana de sus peers, deuda neta/EBITDA controlada en 2.42x y tendencia técnica alcista sostenida por encima de la SMA200.
-* **En Contra / Contrario (Contrary Evidence):** El potencial alcista basado en el precio objetivo de consenso de los analistas (3.13%) es estrecho, limitando el margen de ganancia de capital a corto plazo tras las recientes alzas.
-* **Datos Faltantes:** No se dispone en la muestra de estimaciones detalladas de flujo de caja libre operativo desglosado para los próximos ejercicios más allá de los estados históricos cerrados en 2025 (donde el FCF fue de 2.376 millones de EUR).
+### 5. Tabla Resumen
 
----
-
-| Concepto / Métrica | Valor Actual / Dato | Implicación para el Inor / Trader |
+| Métrica / Concepto | Valor / Estado | Comentario / Implicación |
 | :--- | :--- | :--- |
-| **Precio de Cotización** | 30.38 EUR (27-Nov-2026) | Tendencia alcista superando SMA20 y SMA50. |
-| **Rentabilidad por Dividendo** | 7.80% (2.37 EUR) | Atractiva para estrategias de renta e ingresos pasivos. |
-| **PER Operativo** | ~14.06x (Forward/Trailing) | Descuento frente a la mediana del sector (17.69x). |
-| **Deuda Neta / EBITDA** | 2.42x | Perfil de apalancamiento financiero equilibrado y seguro. |
-| **Consenso de Analistas** | 31.33 EUR (Upside: ~3.13%) | Escaso margen de revalorización adicional a corto plazo. |
-| **RSI (14)** | 56.91 | Zona neutral, sin agotamiento comprador inmediato. |
+| **Precio Actual (`NTGY.MC`)** | 30,38 EUR (27/11/2026) | Tendencia alcista por encima de SMA20, SMA50 y SMA200. |
+| **Capitalización Bursátil** | ~28.140 Millones EUR | Gran capitalización dentro del sector Utilities europeo. |
+| **PER (Trailing / Forward)** | 14,06x / 14,06x | Descuento del ~21% frente a la mediana de sus pares sectoriales (17,71x). |
+| **Rentabilidad por Dividendo** | 7,80% (2,37 EUR) | Atractivo rendimiento para inversores orientados a rentas. |
+| **Deuda Neta / EBITDA** | 2,42x | Estructura de apalancamiento controlada y saludable. |
+| **Consenso de Analistas** | Precio objetivo medio: 31,33 EUR | Potencial alcista (*consensus upside*) moderado de ~3,13% (18 opiniones). |
+| **Entorno Macroeconómico** | IPC España: 4,1% (nov 2026) | Entorno de tipos de interés e inflación a vigilar en la Eurozona. |
 
----
-
-FINAL TRANSACTION PROPOSAL: HOLD
+FINAL TRANSACTION PROPOSAL: REVIEW

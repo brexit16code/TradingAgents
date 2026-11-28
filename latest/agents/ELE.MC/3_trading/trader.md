@@ -1,11 +1,11 @@
-**Action**: Sell
+**Action**: Hold
 
-**Reasoning**: Endesa (ELE.MC) cotiza actualmente a 43,74 EUR, lo que representa una prima del 15,67% por encima del precio objetivo medio de consenso de los analistas situado en 36,89 EUR, tras un rally anual del 47,39% y un PER adelantado exigente de 18,07x. Aunque los fundamentales operativos y la generación de flujo de caja son sólidos, la valoración actual descuenta en exceso las buenas noticias y supera ampliamente los niveles de soporte a corto plazo, justificando la ejecución de una recomendación de venta enmarcada en la postura de infraponderación.
+**Reasoning**: A pesar de la solidez operativa y el dividendo anunciado de 0,50 EUR, Endesa (ELE.MC) cotiza actualmente un 15,67% por encima del precio objetivo medio del consenso. Técnicamente, el precio se encuentra consolidando por debajo de su media móvil de 20 días y muestra un momentum del MACD ligeramente bajista, lo que no justifica una nueva entrada en los niveles actuales. La estrategia recomienda mantener la posición y esperar un retroceso hacia soportes estructurales cerca de los 39 EUR para mejorar el margen de seguridad.
 
-**Entry Price**: 43.74
+**Entry Price**: 38.5
 
-**Stop Loss**: 46.5
+**Stop Loss**: 36.5
 
-**Position Sizing**: 3% of portfolio
+**Position Sizing**: Mantener posición actual; no incrementar exposición por encima del 25% de la asignación objetivo.
 
-FINAL TRANSACTION PROPOSAL: **SELL**
+FINAL TRANSACTION PROPOSAL: **HOLD**

@@ -1,11 +1,11 @@
-**Action**: Buy
+**Action**: Hold
 
-**Reasoning**: Fluidra muestra unos sólidos fundamentales con un crecimiento de ingresos del 15%, un flujo de caja libre de 271,5 millones de EUR y un atractivo PER forward de 12.01x frente al consenso de analistas que sitúa el precio objetivo en 25.93 EUR. Aunque cotiza cerca de soportes clave (SMA 50 en 18.31 EUR) y presenta un apalancamiento moderado de 2.95x de deuda neta sobre EBITDA, el potencial de recuperación superior al 38% y la sólida generación de caja justifican la ejecución de una estrategia de compra escalonada.
+**Reasoning**: FDR.MC se encuentra en un rango de neutralidad técnica, cotizando entre su soporte de la media de 50 sesiones (18,31) y su resistencia de la media de 200 sesiones (19,18). Aunque los fundamentales muestran una valoración atractiva mediante un Forward PE de 12,01x, el momentum actual del RSI es neutral y la deuda neta/EBITDA de 2,95x impone prudencia ante un entorno inflacionario. Por tanto, es recomendable esperar a una confirmación de tendencia por encima de 19,18 o una consolidación mayor para gestionar el riesgo de volatilidad.
 
-**Entry Price**: 18.79
+**Entry Price**: 19.2
 
-**Stop Loss**: 17.2
+**Stop Loss**: 18.25
 
-**Position Sizing**: 5% of portfolio
+**Position Sizing**: Mantener posición actual; no aumentar exposición hasta superar 19,20.
 
-FINAL TRANSACTION PROPOSAL: **BUY**
+FINAL TRANSACTION PROPOSAL: **HOLD**

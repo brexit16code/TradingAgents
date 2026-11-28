@@ -1,65 +1,47 @@
 **Rating**: REVIEW
 
-**Análisis Fundamental, Técnico y Macroeconómico de Redeia Corporación, S.A. (`RED.MC`)**
+### Informe de Análisis y Coyuntura Macroeconómica para Redeia (`RED.MC`)
 
-### 1. Resumen de la Empresa y Identidad
-* **Ticker:** `RED.MC` (MCE, Denominación en EUR).
-* **Empresa:** Redeia Corporación, S.A.
-* **Clasificación Sectorial:** Utilities / Utilities - Regulated Electric.
-* **Precio de Cierre Actual:** 17.05 EUR (a 27 de noviembre de 2026).
+A fecha de 28 de noviembre de 2026, realizamos la revisión de la situación fundamental, técnica y de mercado para **Redeia Corporación, S.A.** (`RED.MC`), cotizada en el mercado continuo español (MCE) y parte del selectivo de referencia ^IBEX.
 
----
+#### 1. Contexto Macroeconómico y de Mercado
+Los titulares recientes de la última semana de noviembre de 2026 señalan un entorno de rebote generalizado en las bolsas europeas y españolas (con el Ibex 35 cerrando en torno a los 19.386 puntos al 27 de noviembre de 2026), impulsado por la banca y la tecnología. En el frente macroeconómico, se ha publicado el IPC de noviembre de 2026 en España, que se sitúa a la baja en el 4,1%, mientras que entidades como Bankinter y Ostrum AM evalúan las perspectivas de tipos de interés en la Eurozona y previsiones de subidas bursátiles hacia 2027 en un nuevo régimen de riesgos.
 
-### 2. Análisis Técnico (`RED.MC`)
-* **Momento y Tendencia:** El valor muestra un comportamiento alcista a corto plazo, impulsado por el rebote general de las bolsas europeas a finales de noviembre de 2026. La cotización se sitúa por encima de sus medias móviles clave:
-  * **SMA 20:** 16.06 EUR
-  * **SMA 50:** 15.36 EUR
-  * **SMA 200:** 14.89 EUR
-* **RSI (14):** Se encuentra en niveles de **79.82**, lo que indica una situación de **sobrecompra técnica clara** a 27 de noviembre de 2026.
-* **MACD:** 0.44 (señal: 0.35), confirmando el impulso alcista reciente, con un retorno acumulado a 21 sesiones del 11.29% y a 252 sesiones del 17.57%.
-* **Volatilidad y Drawdown:** Volatilidad anualizada del 14.16% y un *drawdown* actual del 0.0% (máximos recientes).
+#### 2. Análisis Fundamental y Situación de `RED.MC`
+* **Identidad y Negocio:** Redeia (`RED.MC`) opera en el sector de *Utilities* (Utilities - Regulated Electric). Su capitalización bursátil se sitúa en los 9.200 millones de euros.
+* **Valoración y Múltiplos:** 
+  * PER histórico (*trailing PE*) de ~18,14x y *forward PE* de ~17,71x.
+  * Ratio Precio/Valor en Libros (*Price-to-Book*) de 1,55x, con un valor contable por acción de 10,97 EUR.
+  * EV/EBITDA de 13,14x.
+  * Deuda Neta / EBITDA elevada en torno a 4,96x, típica de operadores de redes de transporte de electricidad con uso intensivo de capital. La deuda total asciende a ~5.980-6.144 millones de euros frente a un EBITDA de ~1.128-1.305 millones de euros.
+* **Dividendos:** Ofrece una atractiva rentabilidad por dividendo (*dividend yield*) del 4,69% (dividendo por acción de 0,80 EUR), con un *payout ratio* elevado del 85,3%.
+* **Resultados Financieros recientes:** Para el ejercicio cerrado a 31 de diciembre de 2025, los ingresos totales alcanzaron 1.659,5 millones de euros (frente a 1.594,2 millones en 2024), con un beneficio neto de 505,6 millones de euros (recuperándose desde los 368,4 millones de 2024, pero por debajo de los 689,6 millones de 2023). El flujo de caja libre (*Free Cash Flow*) se mantiene en terreno negativo debido al fuerte esfuerzo inversor en CapEx (-1.407 millones de euros en 2025).
+* **Noticias Corporativas y Regulatorias Recientes:** 
+  * La CNMC ha sometido a consulta la retribución de Redeia como operador del sistema eléctrico para 2027 (noticia de Merca2.es del 25 de noviembre de 2026), lo cual introduce un factor regulatorio clave a seguir.
+  * Redeia y Puig han liderado la resistencia defensiva en el Ibex 35 tras la corrección de noviembre, destacando su perfil defensivo de utilidad regulada.
 
----
+#### 3. Análisis Técnico
+* **Precio de Cierre:** 17,05 EUR (a 27 de noviembre de 2026).
+* **Indicadores Técnicos:** 
+  * Se encuentra en una fase alcista a corto plazo, con un retorno a 21 sesiones del +11,29% y a 252 sesiones del +17,57%.
+  * RSI(14) en **79,82**, lo que denota una clara condición de **sobrecompra** técnica a corto plazo.
+  * MACD positivo (0,44) por encima de su línea de señal (0,35).
+  * Cotiza holgadamente por encima de sus medias móviles de 20 sesiones (16,06 EUR), 50 sesiones (15,37 EUR) y 200 sesiones (14,90 EUR).
+  * Volatilidad anualizada del 14,16%.
+* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en **16,44 EUR** (con un rango entre 13,50 EUR y 19,40 EUR aportado por 22 analistas), lo que implica un potencial de retorno nominal de **-3,60%** frente al precio de cierre actual de 17,05 EUR, dado el fuerte repunte reciente.
 
-### 3. Análisis Fundamental y Financiero
-* **Valoración y Múltiplos:**
-  * **Market Cap:** 9.200 Millones de EUR.
-  * **Trailing P/E:** 18.14x | **Forward P/E:** 17.69x.
-  * **Price to Book:** 1.55x.
-  * **EV/EBITDA:** 13.07x.
-* **Rentabilidad por Dividendo:** El *dividend yield* se sitúa en torno al **4.69% - 4.73%** (con un dividendo por acción de 0.80 EUR y un ratio de pago (*payout ratio*) elevado del 85.3%).
-* **Estructura de Capital y Deuda:**
-  * **Deuda Total:** ~5.980 - 6.144 Millones de EUR.
-  * **EBITDA:** ~1.128 Millones de EUR.
-  * **Ratio Deuda Neta / EBITDA:** ~4.96x, reflejo de la intensa intensidad de capital propia de las utilities reguladas de transporte eléctrico.
-* **Flujos de Caja:** Los datos de flujo de caja libre (*Free Cash Flow*) de los últimos ejercicios muestran cifras negativas (-585.5M EUR en el agregado reciente / -393.9M EUR en cierre de 2025) debido a un fuerte plan de inversiones (*Capex* de 1.400M EUR en 2025).
-* **Consenso de Analistas:** El precio objetivo medio de los analistas (*target mean price*) se sitúa en **16.43 EUR** (con un rango entre 13.50 EUR y 19.40 EUR basados en 22 opiniones), lo que implica un potencial de retorno negativo (*consensus upside*) de aproximadamente **-3.60%** frente al precio de mercado actual de 17.05 EUR.
+#### 4. Evidencia y Supuestos Faltantes
+* **Datos faltantes:** No se dispone de un desglose detallado en tiempo real de las proyecciones de flujo de caja más allá de 2026 ni de la resolución definitiva de la retribución de la CNMC para el operador del sistema en 2027. No se asumen datos de carteras hipotéticas ni supuestos de ejecución de órdenes.
 
 ---
 
-### 4. Entorno de Noticias y Regulación (Última Semana de Noviembre 2026)
-* **Regulación y Consultas:** La Comisión Nacional de los Mercados y la Competencia (CNMC) ha sometido a consulta pública la retribución de Redeia como operador del sistema eléctrico para el ejercicio 2027 (noticia de *Merca2.es* del 25 de noviembre de 2026), un factor regulatorio clave para la visibilidad de flujos de caja futuros.
-* **Comportamiento Bursátil:** Redeia ha destacado junto a Puig liderando la resistencia y el comportamiento defensivo del Ibex 35 tras la corrección general del mercado en noviembre de 2026 (*Traders Union*, 27 de noviembre de 2026).
-* **Contexto Macroeconómico:** Los mercados europeos experimentan fuertes subidas a finales de noviembre de 2026, respaldados por datos de moderación de la inflación en la Eurozona (IPC de noviembre de 2026 bajando al 4.1% según *Rankia*) y un tono optimista general en las bolsas internacionales (*Bolsamania*, *Negocios.com*).
-
----
-
-### 5. Datos Faltantes y Limitaciones
-* No se dispone de las previsiones detalladas de crecimiento de dividendo a 3-5 años más allá de la política actual de retribución.
-* Faltan datos desagregados en tiempo real sobre los avances específicos del Plan Estratégico de inversiones en redes internacionales y fibra óptica (Reintel).
-
----
-
-### Resumen Estructurado
-
-| Concepto / Métrica | Valor / Dato | Comentario Analítico |
+| Concepto Clave | Valor / Estado | Comentario / Implicación |
 | :--- | :--- | :--- |
-| **Precio Actual (`RED.MC`)** | 17.05 EUR | Cotización a 27 de noviembre de 2026. |
-| **RSI (14)** | 79.82 | Condición de **sobrecompra técnica** significativa. |
-| **Forward P/E** | 17.69x | Alineado con la mediana del sector regulado eléctrico. |
-| **Net Debt / EBITDA** | 4.96x | Apalancamiento elevado típico de redes de transporte de electricidad. |
-| **Dividend Yield** | ~4.69% | Atractivo para inversores de renta, con un *payout* del 85.3%. |
-| **Consenso Objetivo** | 16.43 EUR | Implica un potencial de revalorización negativo de -3.60% vs. precio actual. |
-| **Hito Regulatorio** | CNMC (Nov 2026) | Consulta abierta sobre la retribución de Redeia como operador del sistema para 2027. |
+| **Ticker y Mercado** | `RED.MC` (Bolsa de Madrid, EUR) | Utilidad regulada eléctrica defensiva. |
+| **Precio Actual** | 17,05 EUR (27-Nov-2026) | En máximos recientes con fuerte inercia alcista. |
+| **RSI (14)** | 79,82 | Zona técnica de sobrecompra. |
+| **Consenso Analistas** | 16,44 EUR (-3,60% upside) | El precio cotiza ligeramente por encima del objetivo medio. |
+| **Rentabilidad por Dividendo** | 4,69% | Atractivo rendimiento para inversores por dividendo. |
+| **Regulación (CNMC)** | Consulta abierta para 2027 | Factor de riesgo/revisión retributiva en curso. |
 
 FINAL TRANSACTION PROPOSAL: REVIEW

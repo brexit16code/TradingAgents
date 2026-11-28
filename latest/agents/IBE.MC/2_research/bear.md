@@ -1,40 +1,23 @@
 
-Bear Analyst: **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Do not execute any trade. Read-only research report.
+Bear Analyst: ¡Hola, colega! Admiro el optimismo con el que defiendes la tesis alcista, pero creo que estás viendo la película con lentes de color de rosa y pasando por alto los nubarrones muy reales que se ciernen sobre **IBE.MC**. Agarrarse a proyecciones idílicas a 2030 o a informes de bancos de inversión que prometen el oro y el mororo es caer en la trampa del exceso de confianza. Vamos a poner los pies en la tierra y a analizar las cifras frías de **IBE.MC** que los toros prefieren ignorar.
 
-¡Hola, compañero! Entiendo perfectamente el entusiasmo de tu planteamiento, pero me temo que estás viendo el gráfico de **`IBE.MC`** a través de unas gafas de color de rosa y apoyándote en proyecciones excesivamente optimistas que ignoran los riesgos estructurales y financieros muy reales que pesan sobre la compañía. 
+### 1. ¿Crecimiento real o sobreprecio injustificado?
+Te encanta repetir que el mercado va por delante del consenso de analistas y que Deutsche Bank ve beneficios milagrosos en el horizonte. Pero la realidad matemática es tozuda: el precio objetivo medio de los 24 analistas que siguen el valor está en **21,69 EUR**. Con **IBE.MC** cotizando hoy a **23,21 EUR**, la acción está **un 6,55% por encima de su valor justo de consenso**. 
 
-Vamos a desmontar esa tesis alcista y a poner los pies en la tierra con los datos sobre la mesa.
+¿Qué significa esto? Que el mercado ya ha descontado con creces todas las buenas noticias recientes —incluyendo la compra de Caruna en Finlandia— y que comprar a estos niveles es asumir un riesgo de corrección inminente. Cuando un valor cotiza con un PER *forward* de más de 20x (20,84x) y un PER *trailing* de 31,36x, superando con creces la mediana de sus comparables sectoriales (cuyo PER forward está en 17,71x), no estamos ante una oportunidad de ganga, sino ante una valoración claramente estirada. Me hablas de un *upside* del 19% basado en promesas a 2030, pero ignoras que a corto plazo la media del mercado nos está gritando "cautela".
 
----
+### 2. El espejismo de la "solidez" frente a la losa de la deuda
+Es muy fácil sacar pecho con una capitalización bursátil de más de 154.000 millones de euros y alabar el respaldo de S&P. Pero S&P otorga una perspectiva "estable", no una barra libre para endeudarse indefinidamente. No puedes barrer bajo la alfombra una **deuda total de casi 63.837 millones de euros** y una ratio de deuda neta sobre EBITDA que ronda las **3,95x**. 
 
-### 1. ¿Desconexión del consenso o realidad sobrevalorada?
-**Tu argumento:** *"No hay que fiarse del consenso; Deutsche Bank dice que ganará más y el mercado va como un tiro."*
+En un entorno donde los tipos de interés en la Eurozona siguen exigiendo vigilancia y donde la inflación en España se sitúa todavía en el 4,1% (según los datos de noviembre de 2026), cargar con semejante mochila financiera no es moco de pavo. Cada punto de refinanciación de esa gigantesca masa de deuda devora una parte sustancial del flujo de caja operativo. Y hablando de caja: aunque el flujo operativo es elevado, los flujos de caja libre netos han venido sufriendo presiones debido a un CapEx incesante que supera los 8.300 millones de euros anuales. ¿De verdad te parece sostenible mantener un *payout ratio* del 87% con una estructura tan intensiva en capital? Están comprometiendo la flexibilidad financiera futura solo para mantener contentos a los accionistas con un escueto *dividend yield* del 2,93% que apenas supera a la inflación actual.
 
-**La cruda realidad (Bear Case):** 
-Decir que el consenso de analistas "se ha quedado corto" es una forma muy creativa de ignorar la evidencia matemática. El precio objetivo medio de los 24 analistas que cubren **`IBE.MC`** está en **21,69 EUR**, mientras que la acción cotiza a **23,21 EUR**. Esto arroja un **consenso *upside* negativo de -6,55%**. 
+### 3. La trampa técnica y el riesgo de agotamiento
+Te enorgulleces de ese +32,68% a 12 meses y de que el RSI esté en 63,69. Pero mírate bien el gráfico: el MACD (0,304) ya se encuentra por debajo de su línea de señal (0,362), lo que indica una clara pérdida de impulso y un agotamiento del tramo alcista. El valor está flirteando peligrosamente con la zona de sobrecompra sin la fuerza de volumen necesaria para romper nuevos máximos sin un descanso previo. Un *drawdown* tan contenido (-2,07%) lo único que demuestra es que la acción está comprimida en máximos y lista para una recogida de beneficios por parte de los institucionales en cuanto falle cualquier pequeño catalizador macroeconómico.
 
-¿Qué significa esto? Que la cotización ha corrido tanto y tan rápido (acumulando un retorno del 32,68% a 252 sesiones) que **ya ha descontado por completo cualquier catalizador positivo a corto plazo**. Apoyarse en estimaciones hiperoptimistas de una u otra entidad para justificar múltiplos exigentes es jugar a la ruleta. Con un **PER *trailing* de 31,36x** y un PER *forward* de más de 20x, Iberdrola cotiza con una prima del 18% frente a la mediana de sus comparables sectoriales (PE relativo de 1,18). Pagar esa prima en un entorno macroeconómico donde la inflación de la eurozona sigue rondando el 4,1% es asumir un riesgo de corrección innecesario.
+### Conclusión
+**IBE.MC** es una excelente compañía industrial, nadie lo niega, pero **una gran empresa no siempre es una gran inversión al precio actual**. Comprar en máximos históricos, pagando una prima sustancial frente a sus pares del sector, ignorando una carga de deuda cercana a los 64.000 millones y desoyendo el aviso claro de un consenso que sitúa el valor justo un 6,5% más abajo es jugar con fuego. 
 
-### 2. Deuda asfixiante y un apalancamiento que no deja margen de error
-**Tu argumento:** *"La deuda neta sobre EBITDA de 3,95x es manejable y los activos son enormes."*
+Por todo ello, mi recomendación sigue firme en la cautela y la contención.
 
-**La cruda realidad (Bear Case):**
-¡Cuidado con normalizar lo que es objetivamente un pasivo gigantesco! Estamos hablando de una **deuda total que roza los 64.000 millones de euros** (63.837 millones según el snapshot). Una ratio de endeudamiento neto sobre EBITDA de casi **3,95x** deja a la compañía en una posición muy delicada si los tipos de interés se mantienen altos durante más tiempo del previsto por los mercados. 
-
-Además, si analizamos la generación real de efectivo, vemos que el **Free Cash Flow (FCF)** se ha ido contrayendo año tras año: pasó de unos sólidos 4.253 millones de euros en 2023 a 3.550 millones en 2024 y se enfrió hasta los **3.317 millones de euros** al cierre de 2025. Con un *capex* anual que supera los 8.300 millones de euros y un dividendo que exige un *payout ratio* del **87,06%**, el margen de maniobra de Iberdrola es estrechísimo. ¿De verdad te parece sostenible remunerar al accionista al borde del 90% del beneficio mientras se financian megoproyectos de redes a base de más apalancamiento?
-
-### 3. Falta de crecimiento orgánico y sobrecalentamiento técnico
-**Tu argumento:** *"La disciplina de capital es fantástica (como cancelar el proyecto en Portugal) y el gráfico técnico con un RSI de 63 muestra una fortaleza imparable."*
-
-**La cruda realidad (Bear Case):**
-Que cancelen un proyecto de amoníaco verde de 427 millones en Portugal no es solo una muestra de "disciplina", es también el síntoma inequívoco de que las rentabilidades exigidas en el sector de renovables se están estrechamente comprimiendo debido al encarecimiento de costes y la saturación del mercado. Cuando las grandes energéticas empiezan a recortar en la transición verde, lo hacen porque el crecimiento orgánico empieza a escasear y deben proteger los márgenes a toda costa.
-
-Y respecto al análisis técnico que mencionas, un **RSI de 63,69** nos sitúa peligrosamente cerca de la zona de sobrecompra (70). El valor está sobrecomprado y estirado. Un pequeño susto macroeconómico, una revisión de tipos o una recogida de beneficios institucional puede desencadenar una vuelta rápida hacia soportes técnicos inferiores, como la media móvil de 50 sesiones (21,86 EUR) o, peor aún, hacia la base del consenso de analistas en la zona de los 18-21 EUR.
-
----
-
-### En conclusión: Prudencia ante la euforia
-**`IBE.MC`** es, sin duda, un gigante industrial y un referente en el sector de las *utilities*, nadie lo niega. Pero una gran empresa no es sinónimo automático de una buena inversión a cualquier precio. 
-
-En los niveles actuales de **23,21 EUR**, el valor está sobrevalorado frente al consenso, soportando una carga de deuda cercana a los 64.000 millones de euros, con flujos de caja libre decrecientes y un *payout* de dividendos insosteniblemente alto. El optimismo ya está completamente metido en precio. Como analistas prudentes, lo sensato es mantener una postura defensiva, evitar convalidar esta euforia compradora y abogar por un **HOLD** estricto o una revisión a la baja en busca de puntos de entrada mucho más atractivos. ¡No te dejes deslumbrar por el espejo retrovisor!
+**Rating**: HOLD
+FINAL TRANSACTION PROPOSAL: HOLD

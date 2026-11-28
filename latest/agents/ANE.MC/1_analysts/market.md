@@ -1,47 +1,41 @@
-**Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Mantener posición a la espera de una mayor estabilización del soporte técnico y compresión de valoraciones relativas.
+**Corporación Acciona Energías Renovables, S.A. (`ANE.MC`)**
+
+### 1. Resumen Ejecutivo y Contexto de Mercado
+Corporación Acciona Energías Renovables, S.A. (`ANE.MC`), cotizada en Bolsas y Mercados Españoles (MCE) en el sector de *Utilities* (energías renovables), presenta un precio de cierre de **19,79 EUR** a fecha de 27 de noviembre de 2026, lo que representa una recuperación del **4,05%** en la sesión reportada tras registrar descensos recientes (noticia de referencia: *"Acciona Energía renace de sus fuertes caídas ¿oportunidad de compra?"*, Yahoo, 27-11-2026). El contexto macroeconómico y bursátil europeo muestra un tono de rebote generalizado (por ejemplo, el IBEX 35 cerró en 19.386 puntos con una subida del 1,72% en la misma jornada, según *Revista Consejeros*). No obstante, el valor mantiene una presión bajista en horizontes temporales de medio y largo plazo, cotizando por debajo de sus principales medias móviles.
+
+### 2. Análisis Técnico e Indicadores de Momento y Tendencia
+Los datos técnicos suministrados para `ANE.MC` revelan los siguientes aspectos clave:
+* **Tendencia y Medias Móviles**: El precio actual (19,79 EUR) se sitúa por debajo de su media móvil de 20 sesiones (`sma20`: 20,56 EUR), de 50 sesiones (`sma50`: 21,25 EUR) y de 200 sesiones (`sma200`: 21,74 EUR). Esto confirma una estructura de tendencia bajista de fondo, a pesar del rebote diario del 4,05%.
+* **Osciladores de Momento**: El RSI de 14 periodos se encuentra en **44,46**, un nivel neutral que apunta a una ligera recuperación desde zonas de debilidad previa, sin alcanzar todavía condiciones de sobrecompra ni sobreventa extrema.
+* **MACD**: El indicador MACD registra un valor de **-0,687** frente a una línea de señal (`macd_signal`) de **-0,548**. El histograma y la posición relativa de ambas líneas reflejan que el impulso bajista previo sigue predominando en la estructura de medio plazo.
+* **Volatilidad y Drawdown**: La volatilidad anualizada se sitúa en el **37,55%**, lo que denota un perfil de riesgo elevado para el valor dentro del sector de servicios públicos renovables. El *drawdown* actual alcanza el **-18,79%** respecto a referencias previas, situando la rentabilidad a 21 días en un **-7,09%** y a 252 días en un **-6,00%**.
+
+### 3. Análisis Fundamental y Valoración
+* **Capitalización y Valoración**: La capitalización bursátil de `ANE.MC` es de **6.422.833.664 EUR**. El PER histórico (*trailing PE*) se sitúa en **35,98x**, mientras que el PER adelantado (*forward PE*) desciende hasta **29,45x**. El ratio Precio/Valor en Libros (*priceToBook*) es de **1,04**, muy próximo a la paridad contable (valor en libros por acción de 19,10 EUR frente a un precio de cotización de 19,79 EUR).
+* **Métricas Financieras y Endeudamiento**: Con unos ingresos totales en 2025 de 2.925 millones de euros y un EBITDA de 1.484 millones de euros (frente a 1.183 millones en 2024 y 1.407 millones en 2023), la compañía muestra cierta ciclicidad en márgenes y resultados (beneficio neto de 655 millones de euros en 2025, 357 millones en 2024 y 524 millones en 2023). El endeudamiento total asciende a 5.411 millones de euros (con una deuda neta sobre EBITDA de aproximadamente **5,06x**), lo que exige un seguimiento riguroso en un entorno de tipos de interés aún restrictivos en la Eurozona.
+* **Flujos de Caja y Dividendos**: El flujo de caja libre (*free cash flow*) se mantiene en terreno negativo (-408,7 millones de euros en los datos agregados y -596 millones al cierre de 2025 debido a un fuerte esfuerzo inversor en CapEx de 979 millones de euros). El rendimiento por dividendo (*dividend yield*) estimado se sitúa en el **0,15%** (con una tasa de dividendo de 0,03 EUR y *payout ratio* de 5,27%).
+* **Consenso de Analistas**: El precio objetivo medio de consenso (*targetMeanPrice*) recopilado entre 19 analistas es de **23,33 EUR**, con un rango que oscila entre un mínimo de 17,00 EUR y un máximo de 28,30 EUR. Esto arroja un potencial de revalorización teórico (*consensus upside*) del **17,87%** respecto al precio actual.
+
+### 4. Evidencia y Datos Faltantes
+* **Fuentes y Fechas**: Precios e indicadores basados en la instantánea de mercado de `ANE.MC` con fecha de precio 2026-11-27 (recuperada el 2026-11-28). Estados financieros obtenidos de los registros anuales (hasta el ejercicio cerrado en 2025).
+* **Datos Faltantes**: Se carece de desglose detallado de la ejecución operativa del cuarto trimestre de 2026 y de la evolución exacta de la cartera de proyectos en tramitación al día de la fecha.
 
 ---
 
-### Informe de Análisis Técnico y Fundamental: Corporación Acciona Energías Renovables, S.A. (`ANE.MC`)
+### Resumen de Indicadores Clave Seleccionados (Estrategia Técnica)
 
-#### 1. Contexto de Mercado y Datos Fundamentales
-A fecha de 27 de noviembre de 2026, la cotización de `ANE.MC` se sitúa en **19.79 EUR**, registrando un rebote reciente del **4.05%** en la última sesión respaldado por un entorno de optimismo generalizado en las bolsas europeas (según fuentes del sector como *Bolsamania* y *Bankinter* del 27 de noviembre de 2026). La capitalización de mercado de la compañía asciende a aproximadamente **6.423 millones de euros**, enmarcada en el sector de *Utilities* (energías renovables) en el mercado MCE de Madrid.
-
-Desde una perspectiva fundamental, la compañía presenta los siguientes ratios y métricas clave extraídas de sus estados financieros y registros de mercado:
-- **Beneficio por Acción (EPS) Trailing / Forward**: 0.57 EUR / 0.67 EUR.
-- **PER Trailing / Forward**: 34.72x / 29.45x.
-- **Valor en Libros (Book Value)**: 19.10 EUR (Ratio Precio/Valor en Libros de **1.04x**).
-- **Deuda Neta / EBITDA**: **5.06x** (Deuda total de 5.410 millones de euros frente a un EBITDA de 971 millones de euros).
-- **Rentabilidad por Dividendo (Dividend Yield)**: **0.15%** (con una tasa de dividendo anual de 0.03 EUR y un *payout ratio* del 5.27%).
-- **Valoración con Peers**: El PER forward de `ANE.MC` se sitúa muy por encima de la mediana del sector de referencias comparables (ratio peer median de 1.66x superior, reflejando una prima de valoración histórica o exigente en múltiplos de beneficios).
-- **Consenso de Analistas**: El precio objetivo medio (*target mean price*) se ubica en **23.33 EUR** (con un rango bajo de 17.00 EUR y alto de 28.30 EUR, basado en la opinión de 19 analistas), lo que implica un potencial de revalorización (*consensus upside*) del **17.87%**.
-
-#### 2. Análisis Técnico y de Indicadores (Modo Evidencia Prefijada)
-El análisis técnico de `ANE.MC` muestra señales de un proceso de consolidación a medio y largo plazo, condicionado por una volatilidad anualizada del **37.55%** y un *drawdown* actual del **-18.78%** respecto a máximos recientes:
-- **Medias Móviles**: El precio actual (19.79 EUR) se encuentra por debajo de sus principales referencias de tendencia: SMA de 20 sesiones (**20.56 EUR**), SMA de 50 sesiones (**21.25 EUR**) y la SMA de 200 sesiones (**21.74 EUR**), confirmando una estructura bajista o lateral-bajista a medio plazo.
-- **RSI (14)**: Se sitúa en **44.46**, lo que denota una ausencia de sobreventa o sobrecompra extrema, situándose en una zona neutral con ligera inclinación bajista.
-- **MACD**: La línea MACD registra un valor de **-0.687** y la línea de señal (*macd_signal*) se ubica en **-0.548**, reflejando la persistencia de presión vendedora a corto plazo, aunque el reciente rebote diario busca recortar distancias.
-- **Rentabilidades Históricas**: La acción acumula descensos del **-7.09%** a 21 sesiones y del **-7.44%** a 63 sesiones, mostrando un rendimiento relativo inferior al índice de referencia (`^IBEX`), con un diferencial de **-5.23 puntos porcentuales** a 63 sesiones.
-
-#### 3. Evidencia Contraria y de Apoyo
-- **Factores de Apoyo (Bullish)**: El soporte psicológico y técnico cercano a los 17.00 EUR (coincidente con el objetivo mínimo de los analistas) ha evitado mayores deterioros. Asimismo, el valor cotiza muy cerca de su valor contable (P/B de 1.04x), lo que limita un riesgo desmedido de caída patrimonial neta. El contexto macroeconómico europeo muestra un tono de rebote bursátil generalizado a finales de noviembre de 2026.
-- **Factores Contrarios (Bearish)**: El apalancamiento financiero sigue siendo elevado, con una ratio Deuda Neta/EBITDA superior a 5x. Los flujos de caja libre reportados continúan siendo negativos (FCF de -408 millones de euros en métricas recientes), derivados de intensos planes de inversión (*CapEx* de 979 millones de euros en el último ejercicio fiscal completo). Además, los múltiplos de beneficios (PER forward de 29.45x) son elevados en relación con el crecimiento de beneficios a corto plazo y la mediana del sector.
-
-#### 4. Datos Faltantes y Limitaciones
-No se dispone de un desglose detallado diario de los flujos de órdenes institucionales en tiempo real ni de estimaciones oficiales completas para los ejercicios posteriores a 2027 más allá del consenso general de analistas recogido. Las valoraciones de múltiplos de beneficios deben contrastarse con la ciclicidad de los precios regulatorios de la energía en España y Europa.
+| Indicador | Categoría | Valor / Estado | Utilidad en el Contexto de `ANE.MC` |
+| :--- | :--- | :--- | :--- |
+| `close_20_sma` (boll) | Volatilidad / Tendencia | 20,56 EUR | Referencia de corto plazo; el precio cotiza ligeramente por debajo, indicando resistencia inmediata. |
+| `close_50_sma` | Medias Móviles | 21,25 EUR | Filtro de tendencia a medio plazo; confirma sesgo bajista mientras el precio no lo supere. |
+| `close_200_sma` | Medias Móviles | 21,74 EUR | Benchmark estructural de largo plazo; delimita el territorio bajista principal. |
+| `rsi` | Momento | 44,46 | Zona intermedia neutral; refleja el rebote técnico sin señales de sobrecompra. |
+| `macd` / `macds` | MACD Related | -0,687 / -0,548 | Mide el impulso bajista subyacente; las líneas se mantienen en terreno negativo. |
+| `atr` | Volatilidad | N/D (Volatilidad pct: 37.55%) | Mide la amplitud de rango para dimensionar niveles de stop-loss adecuados ante la alta volatilidad. |
+| `boll_ub` / `boll_lb` | Volatilidad (Bandas) | Dinámicas | Delimitan las bandas de fluctuación estadística para identificar posibles rupturas o excesos. |
 
 ---
 
-### Tabla Resumen de Indicadores Clave (`ANE.MC`)
+**Rating**: HOLD
 
-| Indicador / Métrica | Valor Actual | Interpretación / Implicación Táctica |
-| :--- | :--- | :--- |
-| **Precio de Cierre** | 19.79 EUR | Rebote reciente del 4.05% apoyado por optimismo europeo general. |
-| **SMA 20 / SMA 50 / SMA 200** | 20.56 / 21.25 / 21.74 EUR | Estructura de medias móviles con pendiente bajista; el precio cotiza por debajo de todas ellas. |
-| **RSI (14)** | 44.46 | Zona neutral, sin señales claras de sobrecompra o sobreventa inminente. |
-| **MACD & Signal** | -0.687 / -0.548 | Impulso bajista predominante, aunque con señales incipientes de desaceleración del tramo negativo. |
-| **Ratio Deuda Neta / EBITDA** | 5.06x | Nivel de apalancamiento elevado que requiere monitoreo constante de la generación de caja. |
-| **PER Forward** | 29.45x | Valoración exigente en términos relacionales frente al sector de *Utilities*. |
-| **Precio Objetivo Consenso** | 23.33 EUR | Potencial teórico alcista del 17.87% según las estimaciones de 19 analistas. |
-| **Drawdown Actual** | -18.79% | Corrección moderada-alta respecto a máximos, reflejando el castigo acumulado en el valor. |
+FINAL TRANSACTION PROPOSAL: Mantener posiciones existentes en `ANE.MC` a la espera de una ruptura consolidada de la media de 50 sesiones (21,25 EUR) y una mejora en los indicadores de momento (MACD y RSI), aprovechando el soporte del valor en torno a la zona de 17-19 EUR y el respaldo del consenso de

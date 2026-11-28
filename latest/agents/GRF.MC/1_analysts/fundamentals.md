@@ -1,91 +1,79 @@
-**Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: REVIEW  
+**Rating**: REVIEW
 
-# Informe Fundamental de Grifols, S.A. (`GRF.MC`)
-
-Este informe recopila y analiza la información fundamental de **Grifols, S.A. (`GRF.MC`)**, cotizada en las Bolsas de Madrid (MCE) dentro del sector de Salud (*Healthcare*) y la industria de fabricación de medicamentos (*Drug Manufacturers - General*), con base en los datos financieros y las noticias más recientes correspondientes a noviembre de 2026.
+**FINAL TRANSACTION PROPOSAL**: HOLD
 
 ---
 
-## 1. Perfil de la Empresa y Contexto de Negocio
+### Informe Fundamental Integral: Grifols, S.A. (`GRF.MC`)
 
-Grifols es una compañía multinacional farmacéutica y biotecnológica española dedicada principalmente a la mejora de la salud y el bienestar de las personas a través del desarrollo de terapias basadas en plasma sanguíneo, tecnologías de diagnóstico y especialidades farmacéuticas para uso hospitalario.
-
-### Información de Mercado y Valoración Actual
-* **Precio de Cierre (`2026-11-27`)**: 11.55 EUR
-* **Capitalización de Mercado**: 7.861.517.824 EUR (aprox. 7.86 mil millones de EUR)
-* **Acciones en circulación / Valor en libros por acción**: 8.505 EUR
-* **Ratio Precio/Valor en Libros (P/B)**: 1.36x
-* **PER Histórico (Trailing P/E)**: 16.04x
-* **PER Estimado (Forward P/E)**: 10.56x
-* **Beneficio por Acción (EPS Histórico / Estimado)**: 0.72 EUR (Trailing) / 1.09 EUR (Forward)
-* **Rentabilidad por Dividendo (Dividend Yield)**: ~0.69% - 0.72% (con un dividendo anunciado de 0,15 EUR por acción pagadero el próximo 4 de diciembre de 2026 sobre cuentas de 2026).
+Fecha de análisis: 28 de noviembre de 2026.  
+Cotización actual de referencia: **11,55 EUR** (cierre al 27 de noviembre de 2026).
 
 ---
 
-## 2. Análisis de Estados Financieros Históricos
-
-A partir de los datos financieros consolidados para los ejercicios cerrados en 2023, 2024 y 2025, se observa la evolución de las principales magnitudes contables de la compañía:
-
-### Cuenta de Resultados (Income Statement)
-* **Ingresos Totales (Total Revenue)**: 
-  * 2023: 6.592.000.000 EUR
-  * 2024: 7.212.000.000 EUR
-  * 2025: 7.524.000.000 EUR *(Crecimiento interanual reportado en fundamentales del 9.4%)*
-* **EBITDA**: 
-  * 2023: 1.168.000.000 EUR
-  * 2024: 1.484.000.000 EUR
-  * 2025: 1.641.000.000 EUR (Dato consolidado actual de EBITDA en métricas: ~1.736 millones de EUR).
-* **Ingreso Neto (Net Income)**: 
-  * 2023: 42.000.000 EUR
-  * 2024: 157.000.000 EUR
-  * 2025: 402.000.000 EUR
-  * *Observación*: La rentabilidad neta ha mostrado una sólida recuperación progresiva desde los niveles deprimidos de 2023.
-
-### Balance de Situación (Balance Sheet)
-* **Activos Totales**: 
-  * 2023: 20.992.103.000 EUR
-  * 2024: 21.405.000.000 EUR
-  * 2025: 19.712.000.000 EUR
-* **Deuda Total (Total Debt)**: 
-  * 2023: 10.972.953.000 EUR
-  * 2024: 10.113.000.000 EUR
-  * 2025: 9.566.000.000 EUR (Deuda total actual registrada: 9.240.000.051 EUR).
-* **Patrimonio Neto (Stockholders Equity)**: 
-  * 2023: 5.368.376.000 EUR
-  * 2024: 5.883.000.000 EUR
-  * 2025: 5.271.000.000 EUR
-
-### Flujo de Caja (Cash Flow)
-* **Flujo de Caja Operativo (Operating Cash Flow)**: 
-  * 2023: 217.000.000 EUR
-  * 2024: 902.000.000 EUR
-  * 2025: 1.047.000.000 EUR (Métrica actualizada: 1.116.000.000 EUR).
-* **Gastos de Capital (CapEx)**: 
-  * 2023: -310.000.000 EUR
-  * 2024: -372.000.000 EUR
-  * 2025: -423.000.000 EUR
-* **Flujo de Caja Libre (Free Cash Flow)**: 
-  * 2023: -93.000.000 EUR
-  * 2024: 530.000.000 EUR
-  * 2025: 624.000.000 EUR (Flujo de caja libre reportado reciente: 194.451.376 EUR).
+#### 1. Perfil de la Compañía y Negocio
+* **Nombre de la empresa**: Grifols, S.A. (`GRF.MC`)
+* **Sector**: Salud (*Healthcare*)
+* **Industria**: Fabricantes de medicamentos de uso general (*Drug Manufacturers - General*)
+* **Bolsa de cotización**: Madrid (MCE), cotizado en EUR, integrándose en el selectivo bursátil español de referencia (`^IBEX`).
+* **Descripción del negocio**: Grifols es una compañía global del sector farmacéutico y hospitalario centrada en el sector de hemoderivados (plasma sanguíneo), así como en soluciones para diagnóstico clínico y farmacia hospitalaria.
 
 ---
 
-## 3. Indicadores Clave de Solvencia y Eficiencia
+#### 2. Fundamentos Financieros y Métricas Clave
+Los datos financieros cuantitativos extraídos de la compañía reflejan las siguientes métricas clave:
 
-* **Ratio Deuda Neta / EBITDA**: Se sitúa en **5.04x** (`5.041956`). Si bien muestra un apalancamiento elevado característico del sector y de su histórico de adquisiciones, refleja una carga financiera significativa que requiere un seguimiento constante.
-* **Márgenes de Beneficio**: 
-  * Margen de Beneficio Neto (*Profit Margins*): ~6.44%
-  * Retorno sobre el Capital (ROE): ~7.33%
-* **Posición de Liquidez**: Caja y equivalentes por 486.000.000 EUR frente a una deuda total superior a los 9.200 millones de EUR.
+* **Capitalización de mercado**: 7.861.517.824 EUR (~7.86 mil millones de euros).
+* **Valor de Empresa / EBITDA (EV/EBITDA)**: 10,98x.
+* **PER histórico (*Trailing P/E*)**: 16,27x.
+* **PER estimado (*Forward P/E*)**: 10,56x.
+* **Beneficio por acción (BPA / *EPS*) histórico**: 0,71 EUR; estimado (*Forward EPS*): 1,09 EUR.
+* **Precio sobre Valor en Libros (*Price to Book*)**: 1,36x (con un valor contable por acción de 8,50 EUR).
+* **Márgenes de rentabilidad**: Margen de beneficio neto del **6,44%** y rendimiento sobre el capital (*Return on Equity* - ROE) del **7,33%**.
+* **Crecimiento de ingresos**: 9,4% (`revenueGrowth: 0.094`).
+* **Deuda y Solvencia**:
+  * Deuda total: 9.240.000.512 EUR (9.566.000.000 EUR según el cierre fiscal 2025).
+  * Efectivo total: 486.000.000 EUR.
+  * Ratio Deuda Neta / EBITDA: **5,04x** (un nivel de apalancamiento que sigue exigiendo un seguimiento riguroso por parte del mercado).
+* **Flujo de Caja y Dividendos**:
+  * Flujo de caja operativo (*Operating Cashflow*): 1.116.000.000 EUR.
+  * Flujo de caja libre (*Free Cashflow*): 194.451.376 EUR (reforzado hasta 624 millones de euros según el cierre anualizado 2025).
+  * Rentabilidad por dividendo (*Dividend Yield*): ~0,69% - 0,71%, con un dividendo anunciado de 0,15 euros por acción pagadero el próximo 4 de diciembre de 2026.
 
 ---
 
-## 4. Análisis Técnico Rápido (Contexto de Cotización)
+#### 3. Historial Financiero (Estados Financieros Anuales)
 
-* **Precio actual**: 11.55 EUR (Variación positiva reciente de +1.32%).
-* **Medias Móviles**: El precio se encuentra por encima de la SMA de 20 sesiones (11.30 EUR), SMA de 50 sesiones (10.50 EUR) y SMA de 200 sesiones (9.70 EUR), evidenciando una tendencia alcista a medio y largo plazo.
-* **RSI (14)**: 65.67 (zona fuerte pero sin alcanzar niveles extremos de sobrecompra).
-* **Consenso de Analistas (Target Price)**: 
-  * Precio objetivo medio: **15.25 EUR** (con un rango entre 9.00 EUR y 23.70 EUR basado en 11 opiniones de anal
+* **Cuenta de Resultados (Ingresos, EBITDA y Beneficio Neto)**:
+  * **Ejercicio 2023**: Ingresos totales: 6.592.000.000 EUR | EBITDA: 1.168.000.000 EUR | Beneficio Neto: 42.000.000 EUR.
+  * **Ejercicio 2024**: Ingresos totales: 7.212.000.000 EUR | EBITDA: 1.484.000.000 EUR | Beneficio Neto: 157.000.000 EUR.
+  * **Ejercicio 2025**: Ingresos totales: 7.524.000.000 EUR | EBITDA: 1.641.000.000 EUR | Beneficio Neto: 402.000.000 EUR.  
+    *(Se observa una clara trayectoria ascendente de recuperación tanto en la cifra de negocio como en la generación de beneficios netos).*
+
+* **Balance de Situación**:
+  * **2023**: Activos Totales: 20.992.103.000 EUR | Deuda Total: 10.972.953.000 EUR | Patrimonio Neto (*Stockholders Equity*): 5.368.376.000 EUR.
+  * **2024**: Activos Totales: 21.405.000.000 EUR | Deuda Total: 10.113.000.000 EUR | Patrimonio Neto: 5.883.000.000 EUR.
+  * **2025**: Activos Totales: 19.712.000.000 EUR | Deuda Total: 9.566.000.000 EUR | Patrimonio Neto: 5.271.000.000 EUR.  
+    *(Se constata una reducción paulatina de la carga de endeudamiento total a lo largo de los tres últimos ejercicios fiscales).*
+
+* **Flujos de Caja (*Cashflow*)**:
+  * **2023**: OCF: 217.000.000 EUR | Capex: -310.000.000 EUR | FCF: -93.000.000 EUR.
+  * **2024**: OCF: 902.000.000 EUR | Capex: -372.000.000 EUR | FCF: 530.000.000 EUR.
+  * **2025**: OCF: 1.047.000.000 EUR | Capex: -423.000.000 EUR | FCF: 624.000.000 EUR.
+
+---
+
+#### 4. Análisis Técnico y de Mercado Reciente
+* **Indicadores Técnicos**:
+  * Precio de cierre (27/11/2026): **11,55 EUR**.
+  * Medias móviles: SMA20 en 11,30 EUR, SMA50 en 10,50 EUR y SMA200 en 9,70 EUR (la cotización se sitúa por encima de las tres principales medias, lo que denota una tendencia alcista de medio y largo plazo).
+  * RSI (14 sesiones): **65,67** (en zona de fortaleza compradora pero sin alcanzar todavía la sobrecompra extrema).
+  * MACD: 0,197 (con línea de señal en 0,246).
+  * Retornos recientes: +8,20% a 21 sesiones; +16,36% a 63 sesiones.
+* **Consenso de Analistas**:
+  * Precio objetivo medio de consenso (*Target Mean Price*): **15,25 EUR** (con un rango que va desde un mínimo de 9,00 EUR hasta un máximo de 23,70 EUR basado en 11 opiniones de analistas).
+  * Potencial alcista implícito frente al precio actual: **+32,07%**.
+
+---
+
+#### 5.

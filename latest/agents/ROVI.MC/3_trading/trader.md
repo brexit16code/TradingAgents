@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: ROVI.MC presenta fundamentales excepcionales con un ROE del 28.71% y una baja deuda neta, pero su impulso técnico es neutral y cotiza por debajo de su media de 200 sesiones (64.74 EUR) frente a su precio actual de 63.60 EUR. La contracción de ingresos y el Forward P/E de 19.31x justifican mantener la posición actual a la espera de una ruptura de soporte o resistencia más clara.
+**Reasoning**: La cotizacion actual de ROVI.MC en 63.60 EUR se situa en una zona neutral de rango tecnico, operando por debajo de la media movil de 200 sesiones (64.74 EUR) y con el indicador MACD por debajo de su linea de senal, lo que contrasta con unos fundamentos solidos de bajo apalancamiento y un PER de 15.82x. Ante este equilibrio entre el soporte fundamental y la atonía tecnica a corto plazo, la recomendacion mas prudente segun el plan estrategico es mantener la posicion actual sin realizar movimientos hasta una ruptura clara de niveles.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 58.0
+**Stop Loss**: 58.5
 
-**Position Sizing**: 5% de la cartera
+**Position Sizing**: Mantener asignacion estandar actual
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

@@ -1,14 +1,11 @@
 
-Conservative Analyst: Rechazo por completo el entusiasmo imprudente del analista agresivo, cuya confianza ciega en un rally alcista ignora por completo los riesgos de capital evidentes a los que nos expone **RED.MC**. Calificar de "miedo paralizante" la gestión prudente del riesgo no es más que una irresponsabilidad que pone en peligro la estabilidad de la cartera. 
-
-Pretender ignorar un RSI de 79.82 bajo el argumento de que el mercado "premia la audacia" es jugar a la ruleta rusa con los activos de la firma. Un RSI en zona de sobrecompra tan extrema indica que el valor está agotado a corto plazo y que cualquier corrección técnica arrastrará de golpe las ganancias recientes, dejándonos atrapados en máximos relativos. Además, desestimar el precio objetivo medio de consenso de los analistas de 16.43 EUR frente a los actuales 17.05 EUR es un error de bulto; cotizar por encima de dicho consenso implica un potencial de retorno negativo de -3.60%, lo que significa que el mercado ya ha descontado con exceso de optimismo los fundamentales del valor.
-
-Por otra parte, se pasa por alto de manera alarmante la frágil realidad financiera de la compañía. Es cierto que el negocio ofrece una atractiva rentabilidad por dividendo del 4.73%, pero se omite interesadamente que este dividendo está respaldado por un ratio de pago (payout ratio) muy elevado del 85.3% y, peor aún, por un flujo de caja libre (Free Cash Flow) profundamente negativo de -585.5 millones de euros, agravado por un CapEx masivo. ¿Cómo puede el analista agresivo defender la sostenibilidad a largo plazo de esta retribución al accionista cuando la empresa quema caja operativa debido a sus inversiones y arrastra una deuda neta sobre EBITDA de casi 5x (4.96x)? 
-
-Sumemos a esto el factor regulatorio que tanto se intenta minimizar: la reciente consulta pública abierta por la CNMC respecto a la retribución de Redeia como operador del sistema eléctrico para 2027 introduce un elemento ineludible de incertidumbre regulatoria que podría golpear los márgenes futuros. Confiar ciegamente en que el entorno regulatorio es inamovible es una negligencia analítica.
-
-En conclusión, mantener la posición actual es aceptable únicamente como postura de defensa para no deshacer un valor de infraestructura esencial, pero bajo ningún concepto podemos secundar la euforia compradora ni obviar los profundos desequilibrios financieros y técnicos actuales. La protección del capital exige rigor y cautela frente al triunfalismo infundado.
-
-**Rating**: REVIEW
-
+Conservative Analyst: **Rating**: HOLD
 FINAL TRANSACTION PROPOSAL: **HOLD**
+
+Escucho al analista agresivo desestimar los riesgos con una osadía que pone los pelos de punta, celebrando un RSI en sobrecompra extrema de 79.82 como si fuera una medalla al mérito en lugar de una señal de alarma evidente. Confiar ciegamente en que la inercia alcista ignorará los fundamentos es exponer el capital de la firma a una corrección técnica inminente. 
+
+Descartar el precio objetivo de consenso de 16.44 EUR tildándolo de "estático" es un error de cálculo peligroso. Con el título cotizando hoy en 17.05 EUR, el mercado ya ha descontado con creces las expectativas de corto plazo, dejando el potencial de retorno en un -3.60% negativo. Comprar o ampliar exposición en este nivel no es valentía, es perseguir el precio en la cúspide de un movimiento impulsivo.
+
+El analista agresivo también resta importancia al apalancamiento, defendiendo una ratio de deuda neta sobre EBITDA de 4.96x y un flujo de caja libre negativo de -585.47 millones de EUR a causa de un CapEx masivo. En un entorno macroeconómico donde las revisiones regulatorias de la CNMC para 2027 ya están en marcha y los tipos de interés siguen bajo un régimen de estricta vigilancia, ignorar este volumen de endeudamiento es ignorar la realidad financiera de la compañía. Las inversiones intensivas en capital son necesarias, sí, pero absorberlas con caja libre negativa y un apalancamiento cercano a 5x limita seriamente el margen de maniobra de la empresa si las condiciones del mercado se deterioran.
+
+Por todo ello, la única decisión sensata para proteger nuestros activos y minimizar la volatilidad es mantener estrictamente la posición actual sin arriesgar un solo céntimo en nuevas compras a estos precios. Debemos blindar nuestra operativa con el stop loss en 16.06 EUR —alineado con la media móvil de 20 sesiones— y dejar que la euforia ajena se desinfle antes de comprometer más recursos de la firma.

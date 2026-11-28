@@ -1,11 +1,11 @@
 **Action**: Buy
 
-**Reasoning**: IAG.MC muestra sólidos fundamentos con un Forward P/E de 7.18x, un apalancamiento contenido (deuda neta sobre EBITDA de 0.78x) y recompras activas de acciones que respaldan la cotización actual de 5.32 EUR. Técnicamente, el valor cotiza por encima de sus medias móviles clave (SMA 50 en 5.11 EUR y SMA 200 en 4.87 EUR), manteniendo un potencial de revalorización del 15.13% hacia el precio objetivo de consenso de 6.12 EUR.
+**Reasoning**: IAG.MC muestra una estructura técnica sólida al cotizar por encima de sus medias móviles clave (SMA 20, 50 y 200), lo que confirma una tendencia alcista saludable. Fundamentalmente, su valoración actual con un PER forward de 7,18x frente a la mediana del sector, sumado a una política activa de recompra de acciones y una gestión eficiente de la deuda, justifica una entrada con potencial hacia el objetivo de 6,12 EUR.
 
-**Entry Price**: 5.32
+**Entry Price**: 5.318
 
 **Stop Loss**: 4.87
 
-**Position Sizing**: 75% de una asignacion estandar para renta variable
+**Position Sizing**: 1% a 2% del capital total del portafolio
 
 FINAL TRANSACTION PROPOSAL: **BUY**

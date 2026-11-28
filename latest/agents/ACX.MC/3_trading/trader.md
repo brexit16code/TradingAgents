@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: La estructura técnica de ACX.MC es actualmente bajista, cotizando por debajo de sus medias móviles clave (SMA200 en 15,44 EUR). Aunque el valor fundamental sugiere un potencial alcista según el consenso, la debilidad financiera (flujo de caja libre negativo y ratio de payout insostenible) y la ruptura de soportes recientes justifican una postura de espera para proteger el capital contra una mayor volatilidad.
+**Reasoning**: La estructura técnica de ACX.MC es claramente bajista al cotizar por debajo de todas sus medias móviles clave (SMA20, SMA50 y SMA200), lo que sugiere falta de momentum alcista. Aunque el Forward PE de 9.57x y la reciente entrada de capital por parte de Arconas ofrecen un atractivo fundamental y estratégico, el flujo de caja libre negativo y el deterioro de los soportes técnicos justifican la prudencia. Mantener la posición permite aprovechar una posible reversión a largo plazo sin exponer el capital a la tendencia bajista actual.
 
-**Entry Price**: 15.45
+**Entry Price**: not provided
 
-**Stop Loss**: 14.1
+**Stop Loss**: 14.0
 
-**Position Sizing**: 0.5% a 1.0% de la cartera total
+**Position Sizing**: Mantener posición actual, no añadir
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

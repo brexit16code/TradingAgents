@@ -1,104 +1,37 @@
-**Rating**: REVIEW
+Este informe presenta un análisis fundamental de **Fluidra, S.A. (FDR.MC)**, líder global en el sector de equipamiento para piscinas y wellness, con sede en España y cotizada en el mercado español (MCE).
 
-**FINAL TRANSACTION PROPOSAL**: HOLD
+### 1. Perfil Corporativo y Contexto Actual
+Fluidra es una empresa de consumo cíclico centrada en el sector de ocio. A fecha de 28 de noviembre de 2026, la empresa se encuentra operando en un entorno económico caracterizado por una inflación (IPC) en la Eurozona del 4,1% (noviembre 2026) y un mercado bursátil que muestra un rebote generalizado (el IBEX 35 subió un 1,72% recientemente). Fluidra ha publicado recientemente su calendario financiero para 2027, lo que indica una gestión corporativa activa y transparente frente a los inversores.
 
----
+### 2. Análisis Financiero (Basado en datos al 31/12/2025)
+*   **Resultados Operativos:** La empresa ha mostrado un crecimiento sostenido en ingresos, pasando de 2.083 millones de EUR en 2023 a 2.221 millones de EUR en 2025. El EBITDA también ha reflejado esta tendencia positiva, alcanzando los 463,45 millones de EUR al cierre de 2025.
+*   **Solidez del Balance:** La empresa presenta una deuda total de 1.224 millones de EUR frente a un patrimonio neto (Stockholders Equity) de 1.591 millones de EUR. La ratio Deuda Neta/EBITDA se sitúa en 2,95x, un nivel que exige seguimiento dada la ciclicidad del sector.
+*   **Cash Flow:** La capacidad de generación de efectivo es robusta; el flujo de caja libre (Free Cash Flow) fue de 271,5 millones de EUR en 2025.
 
-### Informe Fundamental Integral: Fluidra, S.A. (`FDR.MC`)
+### 3. Valoración y Métricas de Mercado
+*   **Valoración:** Con un precio de 18,79 EUR, la acción cotiza a un PER estimado (Forward PE) de 12,01x, lo que sugiere una valoración más atractiva en comparación con su PER histórico reciente (Trailing PE de 21,35x).
+*   **Dividendos:** Ofrece una rentabilidad por dividendo (Yield) del 3,51%, con una tasa de pago (Payout Ratio) del 70,74%, lo que indica un compromiso con la remuneración al accionista.
+*   **Consenso:** El precio objetivo medio fijado por los analistas se sitúa en 25,93 EUR, lo que implica un potencial alcista teórico del 38,01% sobre el precio actual.
 
-Fecha del informe: 27 de noviembre de 2026.
-Bolsa de cotización: Bolsas y Mercados Españoles (MCE), índice de referencia `^IBEX`.
-Sector: Consumo Cíclico / Ocio (*Consumer Cyclical / Leisure*).
+### 4. Insights para Traders
+*   **Puntos a favor:** El crecimiento en los ingresos y una valoración forward atractiva sugieren una posible recuperación si las condiciones macroeconómicas (inflación y tipos de interés en la Eurozona) se estabilizan como sugieren las previsiones para 2027.
+*   **Riesgos:** La empresa opera en un sector cíclico altamente sensible al gasto discrecional del consumidor. La ratio de endeudamiento es moderada-alta (2,95x Deuda Neta/EBITDA), lo que aumenta el riesgo ante posibles tensiones financieras.
+*   **Datos faltantes:** No se dispone de información detallada sobre compras o ventas recientes por parte de *insiders* (ejecutivos o directores), lo cual sería útil para medir la confianza interna en la dirección de la empresa. Tampoco se cuenta con una comparación sectorial detallada en el reporte actual.
 
----
+**Rating**: HOLD (basado en la dicotomía entre el alto potencial alcista del consenso de analistas y la incertidumbre macroeconómica actual).
 
-### 1. Perfil de la Empresa y Resumen de Negocio
+FINAL TRANSACTION PROPOSAL: Neutral - Observar comportamiento técnico cerca de la SMA200 (19,18 EUR) antes de tomar posiciones.
 
-Fluidra, S.A. (`FDR.MC`) es una multinacional española líder global en el sector del desarrollo de aplicaciones para piscinas y wellness. Su modelo de negocio abarca la fabricación y distribución de una amplia gama de productos para piscinas residenciales y comerciales, incluyendo sistemas de filtración, bombas, iluminación, productos químicos, calefacción y elementos de diseño lúdico. 
+### Tabla Resumen
 
-Al encontrarse en el sector de consumo cíclico, los resultados financieros de la compañía tienden a correlacionarse estrechamente con la confianza del consumidor, el mercado inmobiliario (construcción de nuevas viviendas con piscina) y la actividad de reformas (*aftermarket*).
+| Métrica | Valor / Detalle |
+| :--- | :--- |
+| Precio Actual | 18,79 EUR |
+| Capitalización Bursátil | 3.529 Millones EUR |
+| Forward PE | 12,01x |
+| Dividend Yield | 3,51% |
+| Deuda Neta / EBITDA | 2,94x |
+| Consenso Up-side | 38,01% |
+| Fecha de Datos | 2026-11-28 |
 
----
-
-### 2. Análisis Financiero y Datos Fundamentales
-
-A partir de los datos proporcionados con fecha de instantánea 27 de noviembre de 2026, la situación financiera de Fluidra se compone de las siguientes métricas clave:
-
-*   **Capitalización Bursátil**: 3.529.168.128 EUR (aprox. 3.530 millones de EUR).
-*   **Precio de Cotización**: 18,79 EUR por acción (`FDR.MC`).
-*   **Valor en Libros por Acción (*Book Value*)**: 8,514 EUR.
-*   **Ratio Precio/Valor en Libros (*Price-to-Book*)**: 2,21x.
-*   **PER Trailing (*Trailing P/E*)**: 21,35x (basado en un beneficio por acción histórico de 0,88 EUR).
-*   **PER Adelantado (*Forward P/E*)**: 12,01x (estimando un beneficio por acción adelantado de 1,564 EUR).
-*   **EV/EBITDA**: 12,04x.
-*   **Crecimiento de Ingresos**: 15,0% anual.
-*   **Rentabilidad sobre el Patrimonio (*ROE*)**: 10,52%.
-*   **Margen de Beneficio Neto**: 7,21%.
-*   **Deuda Total**: 1.289.284.992 EUR (frente a 135.363.008 EUR de efectivo total).
-*   **Deuda Neta / EBITDA**: 2,95x.
-*   **Rentabilidad por Dividendo (*Dividend Yield*)**: 3,51% a 3,53% (con un dividendo anual de 0,66 EUR y un ratio de reparto (*payout*) del 70,7%).
-
-#### Consenso de Analistas:
-*   **Precio Objetivo Medio (*Target Mean Price*)**: 25,93 EUR.
-*   **Precio Objetivo Mínimo**: 19,00 EUR.
-*   **Precio Objetivo Máximo**: 31,00 EUR.
-*   **Número de Opiniones de Analistas**: 15.
-*   **Potencial de Subida Consenso (*Consensus Upside*)**: +38,01% respecto al precio de cotización actual (18,79 EUR).
-
----
-
-### 3. Historial Financiero (Estados Financieros Anuales)
-
-Los datos de los últimos ejercicios fiscales muestran la evolución del negocio de Fluidra:
-
-*   **Ingresos Totales**:
-    *   2023: 2.083.496.000 EUR
-    *   2024: 2.136.402.000 EUR
-    *   2025: 2.221.085.000 EUR
-*   **EBITDA**:
-    *   2023: 383.517.000 EUR
-    *   2024: 417.616.000 EUR
-    *   2025: 463.453.000 EUR
-*   **Beneficio Neto (*Net Income*)**:
-    *   2023: 113.827.000 EUR
-    *   2024: 138.068.000 EUR
-    *   2025: 176.026.000 EUR
-*   **Flujo de Caja Operativo (*Operating Cash Flow*)**:
-    *   2023: 428.930.000 EUR
-    *   2024: 310.602.000 EUR
-    *   2025: 342.601.000 EUR
-*   **Flujo de Caja Libre (*Free Cash Flow*)**:
-    *   2023: 364.800.000 EUR
-    *   2024: 237.494.000 EUR
-    *   2025: 271.502.000 EUR
-
-La trayectoria refleja una recuperación y crecimiento sostenido tanto en la cifra de negocio como en la generación de beneficios netos desde 2023 hasta el cierre del ejercicio 2025.
-
----
-
-### 4. Aspectos Técnicos y Noticias Recientes
-
-*   **Indicadores Técnicos**:
-    *   Cierre reciente: 18,79 EUR.
-    *   RSI (14): 51,40 (neutral).
-    *   MACD: 0,018 (con señal en 0,112).
-    *   Medias Móviles: SMA20 en 19,09 EUR, SMA50 en 18,31 EUR y SMA200 en 19,18 EUR. La acción se encuentra operando en un rango lateral consolidando alrededor de sus medias de largo plazo.
-    *   Volatilidad (21,88%) y una caída acumulada desde máximos (*drawdown*) del -26,38%.
-*   **Eventos Recientes**:
-    *   Con fecha **27 de noviembre de 2026**, Fluidra ha comunicado su calendario financiero oficial para el año 2027, destacando cuatro fechas clave de presentación de resultados corporativos a lo largo del ejercicio, según fuentes de *Investing.com España* y *Bolsamania* (URLs referenciadas en el suministro de noticias).
-    *   El contexto macroeconómico general de la bolsa europea muestra un tono de rebote y optimismo en los mercados de renta variable durante finales de noviembre de 2026, aunque persisten datos mixtos sobre la evolución de la economía en la eurozona (por ejemplo, ralentización en Francia e índices de IPC moderándose).
-
----
-
-### 5. Datos Faltantes y Limitaciones
-
-*   No se dispone de los estados intermedios detallados del Q3 de 2026, limitándose la información cuantitativa a los cierres anuales auditados hasta 2025 y a las estimaciones de consenso adelantadas.
-*   No se suministraron transacciones de iniciados (*insider transactions*) recientes para este periodo específico, por lo que no es posible evaluar compras o ventas recientes de directivos.
-*   Cualquier asignación de cartera mencionada es estrictamente hipotética; no se gestiona ninguna cartera real.
-
----
-
-### 6. Tabla Resumen de Puntos Clave
-
-| Métrica / Concepto | Valor / Estado | Comentario Analítico |
-| :--- | :--- | :---
+*Fuentes: Yahoo Finance (FDR.MC), Investing.com España, Bolsamania.*

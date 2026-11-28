@@ -1,80 +1,52 @@
-**Reporte Fundamental Integral para SCYR.MC (Sacyr, S.A.)**
+**Rating**: HOLD  
+
+### Informe Fundamental Integral: Sacyr, S.A. (`SCYR.MC`)
+
+Fecha de análisis: 28 de noviembre de 2026.  
+Cotización de referencia: 4,204 EUR (cierre al 27/11/2026).
 
 ---
 
-### **1. Perfil de la Compañía y Resumen de Negocio**
-* **Ticker:** `SCYR.MC`
-* **Empresa:** Sacyr, S.A.
-* **Clasificación Sectorial:** Industrials / Engineering & Construction (Industriales / Ingeniería y Construcción).
-* **Bolsa de Cotización:** Mercado Continuo Español (MCE), cotizado en EUR.
-* **Índice de Referencia:** ^IBEX.
-* **Perfil de Actividad:** Sacyr es una multinacional española líder en el desarrollo, construcción y gestión de infraestructuras (concesiones de autopistas, hospitales, aeropuertos y proyectos hidráulicos/energéticos). Su modelo de negocio se centra fuertemente en concesiones, lo que le aporta flujos de caja recurrentes y estables a largo plazo, reduciendo la exposición puramente cíclica de la construcción tradicional.
-* **Últimos Desarrollos y Noticias Relevantes:** Recientemente (noticia del 25 de noviembre de 2026 en *Demócrata*), Sacyr se adjudicó la construcción de tres nuevas estaciones del metro de Fortaleza (Brasil) por un importe aproximado de 190 millones de euros, reforzando su cartera de contratos internacionales en Latinoamérica.
+### 1. Perfil de la Compañía y Negocio
+**Sacyr, S.A.** (`SCYR.MC`) es una multinacional española de infraestructuras y servicios de ingeniería y construcción, integrada en el sector industrial de la Bolsa de Madrid (MCE) y cotizada bajo el índice de referencia `^IBEX`. Su modelo de negocio se enfoca fuertemente en el desarrollo, construcción y gestión de concesiones de infraestructuras (autopistas, hospitales, aeropuertos y proyectos hidráulicos), lo que le otorga una alta previsibilidad de ingresos recurrentes a largo plazo, aunque también conlleva una estructura intensiva en capital y deuda corporativa y de proyecto.
 
----
+### 2. Análisis Financiero y Estados (2023 - 2025)
+Los datos financieros extraídos de los estados contables oficiales muestran la evolución reciente de la compañía:
 
-### **2. Análisis Financiero Fundamental**
-Los datos financieros reflejan la evolución de la compañía en los últimos ejercicios (cifras en EUR):
+*   **Cuenta de Resultados (Income Statement):**
+    *   *Total Revenue (Ingresos Totales):* 4.609,43M € (2023), 4.571,00M € (2024) y 4.659,54M € (2025). Los ingresos muestran estabilidad en torno a los 4.600M €.
+    *   *EBITDA:* 1.431,87M € (2023), 1.341,61M € (2024) y 1.301,62M € (2025), experimentando una ligera contracción interanual en el último ejercicio, aunque manteniéndose sobre la cota de los 1.300M €.
+    *   *Net Income (Beneficio Neto):* 153,22M € (2023), 113,37M € (2024) y 85,79M € (2025). Se observa una tendencia a la baja en el beneficio neto atribuible en los últimos tres años.
+*   **Balance de Situación (Balance Sheet):**
+    *   *Total Assets (Activos Totales):* 17.308,65M € (2023), 17.968,42M € (2024) y 17.571,11M € (2025).
+    *   *Total Debt (Deuda Total):* 9.011,77M € (2023), 10.342,91M € (2024) y 9.347,48M € (2025 cerrados, con 9.557,28M € reportados en métricas actuales).
+    *   *Stockholders Equity (Patrimonio Neto):* 795,76M € (2023), 1.006,79M € (2024) y 1.040,33M € (2025), reflejando un fortalecimiento gradual de los fondos propios contables.
+*   **Flujo de Caja (Cash Flow):**
+    *   *Operating Cash Flow (Flujo de Caja Operativo):* 847,59M € (2023), 1.293,88M € (2024) y 1.358,61M € (2025), mostrando una sólida mejora progresiva en la generación de caja operativa.
+    *   *Capital Expenditure (CapEx):* -223,28M € (2023), -332,55M € (2024) y -255,05M € (2025).
+    *   *Free Cash Flow (Flujo de Caja Libre - FCF):* 624,31M € (2023), 961,34M € (2024) y 1.103,55M € (2025), evidenciando una excelente conversión de caja libre que supera los 1.100 millones de euros en 2025.
 
-#### **A. Cuenta de Resultados (Income Statement)**
-* **Ingresos Totales (Total Revenue):**
-  * Ejercicio 2023: 4.609.428.000 €
-  * Ejercicio 2024: 4.571.004.000 €
-  * Ejercicio 2025: 4.659.539.000 € (Crecimiento de ingresos del 14% interanual según métrica fundamental).
-* **EBITDA:**
-  * Ejercicio 2023: 1.431.868.000 €
-  * Ejercicio 2024: 1.341.614.000 €
-  * Ejercicio 2025: 1.301.616.000 € (Mantiene una sólida generación bruta de explotación superior a los 1.300 millones de euros anuales).
-* **Beneficio Neto (Net Income):**
-  * Ejercicio 2023: 153.222.000 €
-  * Ejercicio 2024: 113.373.000 €
-  * Ejercicio 2025: 85.787.000 €
-* **Márgenes y Crecimiento:** Los márgenes de beneficio neto se sitúan en torno al 2,78% (`profitMargins`), condicionados por los costes financieros y operativos inherentes al sector de infraestructuras pesadas y concesiones.
+### 3. Métricas de Valoración y Fundamentales Actuales
+*   **Capitalización de Mercado:** ~3.342,73 millones de EUR.
+*   **Valor en Bolsa y Rangos:** Cierre reciente a 4,204 EUR, con una rentabilidad a 1 año (`return252_pct`) del 14,06%. El precio se encuentra un -14,62% por debajo de sus máximos recientes (drawdown).
+*   **Múltiplos de Valoración:**
+    *   *Trailing P/E:* 23,36x.
+    *   *Forward P/E:* 18,00x (con un beneficio por acción estimado `forwardEps` de 0,234 EUR).
+    *   *Ratio P/B (Precio/Valor Contable):* 3,14x (sobre un valor en libros por acción de 1,338 EUR).
+    *   *EV/EBITDA:* 8,82x, un múltiplo razonable para el sector de infraestructuras y concesiones.
+*   **Endeudamiento:**
+    *   *Net Debt / EBITDA:* 5,41x. Ratio elevado, característico de empresas concesionales con grandes volúmenes de financiación de proyectos (*project finance*), mitigado parcialmente por los flujos de caja estables a largo plazo.
+*   **Rentabilidad por Dividendo:**
+    *   *Dividend Yield:* 4,76% (con un dividendo de 0,20 EUR por acción y un *payout ratio* del 83,83%).
+*   **Consenso de Analistas:**
+    *   El precio objetivo medio (*targetMeanPrice*) de consenso de 10 analistas se sitúa en **5,329 EUR** (rango entre 4,80 EUR y 5,75 EUR), lo que representa un potencial de revalorización (*consensus upside*) del **26,76%**.
 
-#### **B. Balance de Situación (Balance Sheet)**
-* **Activos Totales:** 17.571.110.000 € (cierre 2025).
-* **Patrimonio Neto (Stockholders Equity):** 1.040.326.000 € (cierre 2025), recuperándose frente a los 795.759.000 € de 2023.
-* **Deuda Total (Total Debt):** 9.347.476.000 € (cierre 2025) / 9.557.276.672 € (dato actualizado snapshot).
-* **Caja y Equivalentes (Total Cash):** 2.285.412.096 €.
-* **Deuda Neta / EBITDA:** Se sitúa en **5.41x**, un nivel elevado típico de empresas concesionarias donde la deuda está respaldada por proyectos de infraestructuras con flujos de caja regulados y a largo plazo.
+### 4. Análisis Técnico Breve y Contexto de Mercado
+*   **Indicadores Técnicos:** RSI(14) en 55,10 (zona neutral/saludable), MACD ligeramente positivo (0,0097) y cotización situada por encima de su media móvil de 20 sesiones (4,158 EUR) y 50 sesiones (4,065 EUR), aunque por debajo de la media de 200 sesiones (4,361 EUR).
+*   **Entorno Macroeconómico:** Los mercados europeos han mostrado resiliencia y rebotes recientes (el Ibex 35 cerró recientemente en torno a los 19.386 puntos, impulsado por sectores bancarios y tecnológicos), con expectativas de estabilización de tipos de interés en la Eurozona para 2026-2027.
 
-#### **C. Estado de Flujos de Caja (Cash Flow)**
-* **Flujo de Caja Operativo (Operating Cash Flow):** 
-  * Ejercicio 2024: 1.293.882.000 €
-  * Ejercicio 2025: 1.358.605.000 €
-* **Inversión en CapEx:** 
-  * Ejercicio 2024: -332.546.000 €
-  * Ejercicio 2025: -255.053.000 €
-* **Flujo de Caja Libre (Free Cash Flow):**
-  * Ejercicio 2024: 961.336.000 €
-  * Ejercicio 2025: **1.103.552.000 €** (Muestra una excelente y robusta capacidad de conversión de caja libre por encima de los 1.100 millones de euros).
+### 5. Datos Faltantes
+*   No se dispone de desglose detallado para el flujo de caja operativo ni del flujo de caja libre específico del año en curso intradía (`operatingCashflow` y `freeCashflow` devuelven nulos en el snapshot actual, aunque se disponen de los estados auditados anuales hasta 2025). Tampoco se reportan transacciones recientes de iniciados (*insider transactions*) en el snapshot provisto.
 
----
-
-### **3. Valoración y Métricas de Mercado**
-* **Precio de Cotización Actual:** 4,204 EUR (al cierre del 27 de noviembre de 2026).
-* **Capitalización Bursátil:** 3.342.731.008 EUR (~3.340 millones de euros).
-* **PER (Trailing):** 23,36x
-* **PER Forward:** 18,00x (basado en un EPS estimado de 0,234 €).
-* **Precio/Valor en Libros (Price to Book):** 3,14x (con un valor contable por acción de 1,338 €).
-* **EV/EBITDA:** 8,77x, indicando una valoración razonable en términos de valor de empresa frente a su generación operativa.
-* **Rentabilidad por Dividendo (Dividend Yield):** **4,76%** (con un dividendo anual de 0,20 € por acción y un *payout ratio* del 83,83%).
-* **Consenso de Analistas (Target Price):** 
-  * Precio Objetivo Medio: **5,33 EUR** (con un rango entre un mínimo de 4,80 EUR y un máximo de 5,75 EUR, basado en la opinión de 10 analistas).
-  * **Potencial de Subida (Consensus Upside):** **+26,76%** desde los niveles actuales de 4,20 EUR.
-
----
-
-### **4. Análisis Técnico Breve**
-* **Cotización:** 4,204 EUR (+2,34% en la sesión).
-* **Medias Móviles:** SMA20 en 4,158 EUR, SMA50 en 4,065 EUR y SMA200 en 4,361 EUR. El precio cotiza por encima de sus medias de corto plazo, apuntando a un sesgo neutral-alcista de corto plazo.
-* **RSI (14):** 55,10 (zona neutral, sin sobrecompra ni sobreventa).
-* **Volatilidad (24,12%)** y **Drawdown** de -14,62% respecto a máximos recientes.
-
----
-
-### **5. Conclusiones e Insights Accionables para Traders**
-* **Argumentos a Favor (Supporting Evidence):** 
-  1. Sólido incremento del Free Cash Flow hasta superar los 1.103 millones de euros en 2025.
-  2. Atractiva rentabilidad por dividendo cercana al 4,8%.
-  3. Potencial de revalorización de consenso anal
+### 6. Insights Accionables para Traders
+1.  **Potencial de Subida vs. Valoración:** El consenso de analistas otorga un precio objetivo de 

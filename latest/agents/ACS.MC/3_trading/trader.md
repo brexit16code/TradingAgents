@@ -1,11 +1,11 @@
 **Action**: Buy
 
-**Reasoning**: A pesar de la debilidad técnica a corto plazo y de cotizar por debajo de sus medias móviles clave, los sólidos fundamentales de ACS.MC, respaldados por un incremento de ingresos del 19,4%, un ROE del 25% y un flujo de caja libre robusto, justifican una acumulación gradual aprovechando el descuento frente al precio objetivo de consenso. La relación riesgo-recompensa es atractiva para construir una posición con sobreponderación (Overweight), gestionando la volatilidad histórica mediante un estricto control de stop-loss.
+**Reasoning**: A pesar de la fase correctiva técnica y de cotizar por debajo de sus medias móviles de 50 y 200 sesiones, ACS.MC presenta fundamentales muy sólidos respaldados por una fuerte generación de flujo de caja libre, un apalancamiento neto moderado de 1.02x EBITDA y un importante potencial de revalorización de consenso hacia los 128.50 EUR. Los catalizadores estructurales en centros de datos compensan los riesgos de margen y justifican iniciar una acumulación gradual aprovechando el soporte actual.
 
 **Entry Price**: 82.85
 
 **Stop Loss**: 74.5
 
-**Position Sizing**: 3% of portfolio
+**Position Sizing**: 5% of portfolio
 
 FINAL TRANSACTION PROPOSAL: **BUY**

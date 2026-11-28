@@ -1,42 +1,52 @@
 **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Mantener la posición actual (HOLD) a la espera de mayor claridad en la tendencia a corto plazo y la estabilización regulatoria tras la prórroga del impuesto a la banca.
+FINAL TRANSACTION PROPOSAL: Mantener posición a la espera de mayor claridad en la tendencia a medio plazo y la evolución del entorno regulatorio e impositivo del sector bancario.
 
 ---
 
-### Análisis Financiero y Técnico de CaixaBank (`CABK.MC`)
+### Análisis detallado y Nuance Report de CaixaBank, S.A. (`CABK.MC`)
 
-A continuación se presenta un análisis detallado y matizado de la situación de **CaixaBank, S.A. (`CABK.MC`)**, cotizada en el mercado español (MCE), basado estrictamente en la instantánea de datos y evidencias proporcionadas con fecha de referencia 27 de noviembre de 2026.
+#### 1. Contexto de Mercado y Entorno Macroeconómico
+A fecha de 28 de noviembre de 2026, el valor de cotización de `CABK.MC` se sitúa en **11.52 EUR** (según el cierre del 27 de noviembre de 2026). El contexto europeo y español reciente está marcado por la publicación del IPC de noviembre de 2026 en España (que descendió al 4,1%, según los titulares analizados de Rankia) y por un tono de rebote generalizado en las bolsas europeas impulsado por el sector financiero y tecnológico a finales de noviembre. 
 
-#### 1. Contexto de Mercado y Eventos Recientes
-La cotización de `CABK.MC` se sitúa en los **11,52 EUR** al cierre del 27 de noviembre de 2026, experimentando una ganancia diaria del **2,04%**, en línea con un rebote más amplio en las bolsas europeas y el sector bancario (como señalan los boletines de prensa de finales de noviembre de 2026: *"Las bolsas europeas cierran con fuertes subidas impulsadas por la banca y la tecnología"*). No obstante, el valor ha sufrido presiones recientes, destacando una caída del **4,2%** registrada el día en que se oficializó la prórroga del impuesto extraordinario a la banca en España (según publicaciones de Rankia del 26 de noviembre de 2026). 
+No obstante, `CABK.MC` ha sufrido turbulencias normativas recientes, destacando la prórroga del impuesto extraordinario a la banca en España, lo que provocó correcciones puntuales en la cotización del valor (por ejemplo, una caída cercana al 4,2% reportada a finales de noviembre).
 
-#### 2. Análisis Técnico e Indicadores de Momento
-* **Precio y Medias Móviles**: El precio actual (11,52 EUR) se encuentra muy próximo a su media móvil de 200 sesiones (`sma200` en **11,53 EUR**), actuando esta como un nivel pivote fundamental de largo plazo. Por otro lado, cotiza ligeramente por debajo de la media de 20 sesiones (`sma20` en **11,78 EUR**) y de la de 50 sesiones (`sma50` en **11,82 EUR**), lo que refleja una corrección a medio plazo (con un descenso del **10,47%** a 63 sesiones, aunque mantiene un retorno positivo a 252 sesiones del **21,99%**).
-* **RSI (14)**: Se sitúa en **46,77**, un nivel neutral que indica ausencia de sobrecompra o sobreventa inminente, sugiriendo indecisión o consolidación lateral tras los recientes vaivenes normativos.
-* **MACD**: Muestra un valor de **-0,1148** frente a su línea de señal (`macd_signal`) de **-0,0496**, reflejando un sesgo de momento todavía bajista en el corto plazo, coherente con la reciente presión vendedora por el impuesto a la banca.
-* **Volatilidad y Drawdown**: La volatilidad anualizada se registra en el **31,55%**, mientras que el retroceso desde máximos (`drawdown_pct`) alcanza el **-13,42%**.
+#### 2. Análisis Técnico y de Indicadores
+Con base en los datos técnicos verificados para `CABK.MC`:
+* **Precio de cierre**: 11.52 EUR (con una variación del +2.04% en la última sesión disponible del 27/11/2026).
+* **Medias Móviles**: 
+  * `sma20` (Media Móvil de 20 sesiones): 11.78 EUR.
+  * `sma50` (Media Móvil de 50 sesiones): 11.82 EUR.
+  * `sma200` (Media Móvil de 200 sesiones): 11.53 EUR.
+  * *Observación*: La cotización actual (11.52 EUR) se encuentra ligeramente por debajo de sus medias de corto y medio plazo (SMA20 y SMA50) y prácticamente en línea con la SMA200, lo que denota una fase de consolidación lateral o corrección moderada tras haber registrado un rendimiento a 252 días positivo (+21.99%), pero un rendimiento a 63 días negativo (-10.47%).
+* **RSI (14)**: Se ubica en **46.77**, reflejando una zona neutral (ligeramente sesgada hacia la debilidad), sin señales claras de sobrecompra ni de sobreventa extrema.
+* **MACD**: Muestra un valor negativo de **-0.1148** y su línea de señal (`macd_signal`) en **-0.0496**, lo que confirma un momentum bajista a corto plazo pero con señales de compresión.
+* **Volatilidad y Drawdown**: La volatilidad de 31.55% y el nivel de *drawdown* de **-13.42%** desde máximos recientes muestran que el valor experimenta correcciones normales dentro de su ciclo de mercado, exigiendo prudencia en la gestión de riesgo (ATR no disponible en los datos exactos precargados).
 
-#### 3. Fundamentos, Valoración y Retorno al Accionista
-* **Capitalización y Valoración**: Con una capitalización bursátil de aproximadamente **79.930 millones de EUR**, `CABK.MC` cotiza a un `trailingPE` de **12,13x** y un `forwardPE` de **10,61x**, con un ratio Precio/Valor en Libros (`priceToBook`) de **2,01x** (sobre un valor contable por acción de **5,72 EUR**). En comparación con el panel de pares del sector (`peer_median_forward_pe` de **10,11x**), `CABK.MC` muestra un ratio relativo de **1,05x**, lo que indica una valoración ligeramente superior a la mediana de sus comparables ("PER relativo intermedio").
-* **Rentabilidad y Dividendos**: La entidad presenta unos fundamentales muy sólidos, con un `returnOnEquity` (ROE) del **16,52%** y unos márgenes de beneficio netos elevados (**40,56%**). La compañía ofrece una atractiva rentabilidad por dividendo (`dividendYield`) estimada en torno al **4,51% - 4,57%**, con un dividendo por acción de **0,52 EUR** y un `payoutRatio` de aproximadamente el **56,8%**.
-* **Consenso de Analistas**: El precio objetivo medio de consenso (`targetMeanPrice`) se sitúa en **13,30 EUR** (con un rango entre 6,80 EUR y 15,30 EUR basado en 21 opiniones de analistas), lo que representa un potencial de revalorización (`consensus_upside_pct`) del **15,49%** sobre el precio actual.
+#### 3. Fundamentos, Valoración y Dividendos
+* **Capitalización Bursátil**: ~79.920 millones de EUR.
+* **PER (Trailing)**: 12.52x | **PER (Forward)**: 10.62x.
+* **Precio/Valor en Libros (P/B)**: 2.01x, reflejando una valoración intermedia frente al sector bancario regional europeo (mediana de PER *forward* de pares de referencia en torno a 10.11x, situando a `CABK.MC` con un ratio de 1.05 respecto a sus pares según el modelo de valoración sectorial precargado).
+* **Rentabilidad por Dividendo**: Atractiva tasa de **4.51%** (dividend yield), con un dividendo por acción de 0.52 EUR y un *payout ratio* aproximado del 56.8%.
+* **Consenso de Analistas**: El precio objetivo medio (*target mean price*) se sitúa en **13.30 EUR**, con un rango que va desde un mínimo de 6.80 EUR hasta un máximo de 15.30 EUR (basado en 21 opiniones de analistas), lo que arroja un potencial de revalorización (*consensus upside*) del **15.49%**.
 
-#### 4. Evidencia y Datos Faltantes
-* **Datos Faltantes**: No se dispone de flujos de caja operativos ni de libre flujo de caja normalizados completos para el ejercicio más reciente en algunas métricas operativas individuales, y la cifra de EBITDA no aplica de forma convencional para entidades bancarias (de acuerdo con las buenas prácticas financieras donde no se deben aplicar reglas de deuda industrial/EBITDA a bancos).
-* **Fuentes Consultadas**: Datos de cotización y estados financieros extraídos de Yahoo Finance (`CABK.MC`), complementados con noticias de Rankia, Canarias7 y Yahoo News de noviembre de 2026.
+#### 4. Evidencia Contrary e Incertidumbres
+* **Apoyo**: Sólidos fundamentales con un ROE estimado del 16.5%, márgenes de beneficio elevados (>40%) y un atractivo dividendo del 4.5% respaldado por un beneficio neto recurrente sólido en los últimos ejercicios (5.890 millones de EUR en 2025 y 5.787 millones de EUR en 2024).
+* **Contrario**: La incertidumbre regulatoria e impositiva en España (como la prórroga del gravamen especial a la banca) genera volatilidad política y presión compradora a corto plazo. Además, técnicamente el precio perfora ligeramente las medias de 20 y 50 sesiones, y el MACD permanece en terreno negativo.
+* **Datos Faltantes**: No se dispone de flujos de caja operativos ni de EBITDA normalizado para 2026 debido a la naturaleza contable específica de la banca regional. Las métricas de deuda total (54.370 millones de EUR) deben interpretarse bajo la óptica de pasivos financieros típicos de entidades de crédito, evitando aplicar ratios industriales de deuda/EBITDA.
 
 ---
 
-### Tabla Resumen de Indicadores Clave (`CABK.MC`)
+### Resumen Clave (Tabla Organizativa)
 
-| Categoría / Indicador | Valor Actual / Métrica | Interpretación Analítica para `CABK.MC` |
-| :--- | :--- | :--- |
-| **Precio de Cierre** | 11,52 EUR (2026-11-27) | Rebote diario del 2,04%; cotiza cerca de su media de 200 sesiones. |
-| **Media Móvil (50 SMA)** | 11,82 EUR | Resistencia dinámica a medio plazo; ligera presión correctiva reciente. |
-| **Media Móvil (200 SMA)** | 11,53 EUR | Benchmark clave de largo plazo; el precio oscila milimétricamente en torno a este nivel. |
-| **RSI (14)** | 46,77 | Zona completamente neutral; sin señales extremas de sobrecompra o sobreventa. |
-| **MACD & Señal** | -0,1148 / -0,0496 | Momento de corto plazo ligeramente bajista, reflejando cautela por la regulación fiscal. |
-| **Volatilidad (30d)** | 31,55% | Volatilidad moderada-alta, acentuada por noticias macro y sectoriales recientes. |
-| **PER Forward / Trailing** | 10,61x / 12,13x | Valoración razonable frente a la mediana de pares bancarios (10,11x). |
-| **Rentabilidad por Dividendo** | 4,51% - 4,57% | Atractivo flujo de retorno al inversor mediante dividendo (0,52 EUR por acción). |
-| **Consenso de Analistas** | 13,30 EUR (Objetivo medio) | Potencial alcista estimado del **15,49%** según el consenso de 21 analistas. |
+| Categoría | Métrica / Indicador | Valor / Estado Actual | Interpretación y Perspectiva |
+| :--- | :--- | :--- | :--- |
+| **Precio y Tendencia** | Precio de Cierre (`CABK.MC`) | 11.52 EUR (27/11/2026) | Consolidación lateral tras corrección de corto plazo (-10.47% a 63 días). |
+| **Medias Móviles** | SMA 20 / SMA 50 / SMA 200 | 11.78 / 11.82 / 11.53 EUR | Cotización cotizando por debajo de SMA20 y SMA50; en zona de soporte de la SMA200. |
+| **Momentum** | RSI (14) | 46.77 | Zona neutral, sin señales de sobrecompra ni sobreventa. |
+| **MACD** | MACD / Señal | -0.1148 / -0.0496 | Momentum bajista a corto plazo, requiere confirmación de cruce alcista. |
+| **Valoración** | PER Forward / P/B | 10.62x / 2.01x | Valoración intermedia justa respecto a la mediana sectorial de pares (10.11x). |
+| **Retorno al Accionista**| Dividend Yield | 4.51% (0.52 EUR por acción) | Atractivo flujo de rentabilidad por dividendo con un *payout* sostenible (~56.8%). |
+| **Consenso de Mercado** | Target Mean Price | 13.30 EUR (21 opiniones) | Potencial alcista (*upside*) estimado del 15.49% según el consenso de analistas. |
+| **Riesgos Clave** | Factores Regulatorios e Impositivos| Prórroga impuesto a la banca | Genera presión bajista coyuntural y volatilidad en la cotización. |
+
+*Fuentes de referencia de datos y noticias: Yahoo Finance (`CABK.MC`), Rankia, Bolsamania, Bankinter y Revista Consejeros (fechas de referencia: noviembre de 2

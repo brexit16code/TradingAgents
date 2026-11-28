@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: La recomendacion de mantener se fundamenta en la neutralidad tecnica actual y la contradiccion entre la mejora del flujo de caja libre y un elevado apalancamiento financiero con perdidas netas recurrentes. Aunque el consenso apunta a un precio objetivo de 34.18 EUR, la estructura de precios por debajo de la SMA200 de 26.83 EUR y la ratio de deuda neta sobre EBITDA cercana a 8x aconsejan prudencia y evitar nuevas asignaciones hasta observar una ruptura tecnica o una reduccion efectiva de la deuda.
+**Reasoning**: La estructura técnica actual muestra a CLNX.MC en una zona de indecisión, cotizando entre la SMA de 50 (25,08) y la SMA de 200 (26,82). Aunque la mejora en el flujo de caja operativo es positiva, el elevado apalancamiento (ratio deuda neta/EBITDA de 7,96x) y la tendencia bajista de largo plazo dictan una postura de prudencia hasta que el precio supere con convicción la resistencia de los 26,82 EUR.
 
-**Entry Price**: not provided
+**Entry Price**: 26.83
 
-**Stop Loss**: not provided
+**Stop Loss**: 24.5
 
-**Position Sizing**: 0% de la cartera (mantener posicion actual)
+**Position Sizing**: 0.5% de la cartera
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

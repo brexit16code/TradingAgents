@@ -1,11 +1,11 @@
 **Action**: Buy
 
-**Reasoning**: Banco Santander muestra fundamentales robustos con un Forward P/E atractivo de 8,75x, un ROE del 13,06% y un potencial alcista del consenso hasta los 13,70 EUR. Aunque cotiza por debajo de sus medias móviles de 50 y 200 sesiones, la reciente ruptura de resistencias y el rebote técnico con un volumen de subidas superior al 4% justifican una entrada táctica y gradual aprovechando la coyuntura actual.
+**Reasoning**: La valoración fundamental con un Forward PE de 8,75x frente a la mediana de los competidores justifica una entrada, respaldada por un ROE sólido del 13,06%. Técnicamente, la superación de la media móvil de 20 días indica un cambio de tendencia a corto plazo, y el objetivo de consenso sugiere un potencial alcista significativo que supera los riesgos operativos identificados en el flujo de caja.
 
-**Entry Price**: 10.9
+**Entry Price**: 10.902
 
-**Stop Loss**: 10.15
+**Stop Loss**: 10.2
 
-**Position Sizing**: 5% of portfolio
+**Position Sizing**: 50% de la asignación estándar
 
 FINAL TRANSACTION PROPOSAL: **BUY**

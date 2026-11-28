@@ -1,11 +1,11 @@
-**Action**: Buy
+**Action**: Hold
 
-**Reasoning**: Repsol presenta fundamentos extremadamente atractivos con un P/E histórico de 4.94x, un balance sólido con deuda neta sobre EBITDA de 0.32x y un potencial alcista de consenso hasta los 31.16 EUR. Aunque el momentum técnico a corto plazo es neutral-bajista (RSI en 41.63 y cotizando bajo las medias móviles de 20 y 50 sesiones), la tendencia estructural de largo plazo se mantiene alcista sobre la SMA de 200 en 24.79 EUR. Se propone una entrada escalonada aprovechando la valoración deprimida actual para acumular con horizonte constructivo.
+**Reasoning**: Repsol mantiene fundamentales sólidos con una valoración atractiva y bajo apalancamiento, lo que justifica mantener la posición actual. Sin embargo, la debilidad técnica a corto plazo, con el precio cotizando por debajo de las medias móviles de 20 y 50 días, desaconseja nuevas compras hasta que se observe una reversión en el momentum o una consolidación sobre los 29,45 EUR.
 
-**Entry Price**: 27.8
+**Entry Price**: not provided
 
-**Stop Loss**: 24.5
+**Stop Loss**: 24.79
 
-**Position Sizing**: 5% of portfolio
+**Position Sizing**: Mantener exposición neutral, reducir al 50% de la posición actual si el precio perfora los 24,79 EUR.
 
-FINAL TRANSACTION PROPOSAL: **BUY**
+FINAL TRANSACTION PROPOSAL: **HOLD**

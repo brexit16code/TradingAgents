@@ -1,36 +1,38 @@
+A continuación, se presenta un informe detallado sobre **ArcelorMittal (MTS.MC)** basado en la evidencia proporcionada con fecha de corte al 28 de noviembre de 2026.
+
 ### Informe de Análisis Fundamental: ArcelorMittal (MTS.MC)
 
-**Fecha de análisis:** 27 de noviembre de 2026
-**Instrumento:** ArcelorMittal (MTS.MC)
+#### 1. Perfil de la Compañía y Situación Actual
+ArcelorMittal es una compañía líder en el sector de materiales básicos (acero), con sede en Luxemburgo y cotización en el mercado español (MCE). La compañía ha mostrado una actividad reciente destacada en el IBEX 35, actuando frecuentemente como líder en los rebotes y correcciones del índice. Según los titulares de prensa del 26 y 27 de noviembre de 2026, el valor ha sido protagonista en la recuperación del selectivo español, reflejando una alta sensibilidad al sentimiento del mercado y a los ciclos económicos.
 
-#### 1. Perfil y Situación de Mercado
-ArcelorMittal, clasificada en el sector de materiales básicos (acero), cotiza en la bolsa de Madrid (MCE). Con una capitalización de mercado de aproximadamente 40.920 millones de EUR, la compañía ha mostrado una volatilidad significativa (40,38%) en las últimas 511 sesiones. La acción cotiza actualmente a 54,42 EUR, situándose ligeramente por debajo de su media móvil de 20 días (54,88 EUR) y de 50 días (56,26 EUR), lo que refleja una presión correctiva reciente tras haber acumulado una subida del 47,3% en los últimos 252 días.
+#### 2. Análisis Financiero y Valoración
+*   **Valoración:** Con un precio de cierre de 54,42 EUR, la acción presenta un **PER forward de 9,84x**, lo que sugiere una valoración atractiva en términos de beneficios futuros estimados (5,53 EUR por acción). Sin embargo, el **PER trailing es significativamente más alto (46,12x)**, indicando una base de beneficios actual comprimida.
+*   **Balance y Solidez:** La compañía mantiene una posición financiera considerable, con activos totales de 97,7 mil millones EUR y una deuda total de 13,56 mil millones EUR. El ratio de **Net Debt/EBITDA de 2,08x** se sitúa en un rango manejable para una empresa industrial de su escala.
+*   **Rentabilidad y Dividendos:** El rendimiento por dividendo es del **1,01%**, con un payout ratio del 52,89%, lo que refleja una política de retribución prudente pero constante. La rentabilidad sobre el capital propio (ROE) es baja (1,83%), lo cual es un punto de atención crítico para los inversores.
+*   **Flujo de Caja:** Los estados financieros muestran una cifra desafiante en el **Free Cash Flow (-802,87 millones EUR)**, lo que indica una alta intensidad de capital necesaria para mantener sus operaciones.
 
-#### 2. Análisis Financiero
-*   **Resultados Recientes:** Los estados financieros muestran una estabilidad moderada. Los ingresos pasaron de 68.275 millones en 2023 a 61.352 millones en 2025. El EBITDA ha mostrado una recuperación significativa, pasando de 4.650 millones (2023) a 7.124 millones (2025).
-*   **Rentabilidad y Valoración:** La compañía presenta un PER *forward* atractivo de 9,84x, frente a un PER *trailing* de 46,12x, lo que sugiere una expectativa de crecimiento de beneficios (*forward EPS* de 5,53 EUR frente a 1,18 EUR actuales). La relación precio-valor contable (P/B) de 0,85 indica que la acción cotiza por debajo de su valor en libros (63,98 EUR), sugiriendo un posible descuento.
-*   **Deuda y Flujo de Caja:** La deuda neta/EBITDA es de 2,08x, una métrica saludable para una empresa industrial de este calibre. Sin embargo, el flujo de caja libre (FCF) muestra debilidad, situándose en 471 millones de EUR en 2025, tras fuertes inversiones en CAPEX (4.337 millones de EUR).
-
-#### 3. Sentimiento y Noticias (Datos al 27/11/2026)
-El sentimiento en las últimas 72 horas ha sido mixto. Mientras que a principios de semana la acción lideró subidas en el IBEX 35 (23/11 y 26/11), hubo reportes de ventas (24/11) que provocaron caídas en el selectivo. Es relevante destacar el informe de *Bolsamania* (24/11) sobre la recomendación de *Renta 4* de cambiar MTS.MC por Acerinox, lo cual representa una visión contraria a la de *Citi* (22/11), que ve un potencial de subida del 34% fundamentado en expectativas de mejora en el precio del acero para 2027.
+#### 3. Análisis Técnico y Sentimiento
+*   **Tendencia:** El valor cotiza cerca de sus medias móviles (SMA20: 54,88, SMA50: 56,27, SMA200: 55,77), lo que indica una fase de consolidación técnica. El RSI de 48,96 sugiere un sentimiento neutral, lejos de zonas de sobrecompra o sobreventa.
+*   **Volatilidad:** La volatilidad reportada del 40,38% subraya el carácter cíclico y a veces errático del valor en el corto plazo.
+*   **Noticias:** El comportamiento reciente (24-27 de noviembre) muestra una correlación estrecha entre los rebotes del IBEX 35 y el desempeño de MTS.MC, confirmando su rol como valor beta alto en la cartera del mercado español.
 
 #### 4. Riesgos y Observaciones
-*   **Datos faltantes:** No se dispone del *guidance* específico de deuda a largo plazo detallado más allá de las cifras de 2025, ni se cuenta con datos desglosados de *earnings growth* para el año en curso, lo que limita la precisión de las proyecciones de crecimiento orgánico.
-*   **Consenso:** El precio objetivo medio es de 59,10 EUR, con un *upside* del 8,6% respecto al precio actual.
+*   **Datos faltantes:** No se dispone de información detallada sobre transacciones de *insiders* (compras/ventas de directivos) ni un desglose detallado del crecimiento de beneficios (Earnings Growth), lo cual impide una evaluación completa de la confianza de la gestión.
+*   **Entorno Macroeconómico:** Los titulares citan presiones inflacionarias (IPC al 4,1%) y una ralentización en economías clave como la francesa, factores que impactan directamente en la demanda de acero y, por ende, en los ingresos de ArcelorMittal.
 
-#### 5. Conclusión para Operadores
-MTS.MC se encuentra en una zona de soporte técnico interesante cercana a sus medias móviles. La valoración fundamental sugiere que, si se cumplen las proyecciones de *forward EPS*, la acción podría estar infravalorada. Se recomienda monitorear la capacidad de la empresa para generar FCF positivo de manera más consistente, dado que el CAPEX intensivo sigue drenando gran parte del flujo operativo.
+**Rating**: REVIEW
 
-**Rating**: HOLD
+#### Resumen de Datos Clave (MTS.MC)
 
-| Métrica | Valor / Detalle |
+| Métrica | Valor |
 | :--- | :--- |
 | Precio Actual | 54,42 EUR |
-| Precio Objetivo (Consenso) | 59,10 EUR |
-| Forward P/E | 9,84x |
-| P/B Ratio | 0,85x |
+| Capitalización de Mercado | 40,92 mil millones EUR |
+| PER Forward | 9,84x |
+| Precio/Libro | 0,85x |
 | Dividend Yield | 1,01% |
 | Net Debt/EBITDA | 2,08x |
-| Sentimiento Reciente | Mixto (Volatilidad alta) |
+| Precio Objetivo (Media) | 59,10 EUR |
+| Upside Consenso | 8,60% |
 
-FINAL TRANSACTION PROPOSAL: No trade execution suggested. Monitor price action around the 54.00 EUR support level; potential accumulation if bullish momentum on steel prices confirms analyst expectations for 2027.
+FINAL TRANSACTION PROPOSAL: Mantener una postura de vigilancia (Hold) dado el entorno macroeconómico incierto y la neutralidad técnica, esperando una mejora en la generación de flujo de caja libre antes de incrementar exposición, basándose en la discrepancia entre el PER trailing y el forward.

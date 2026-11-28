@@ -1,11 +1,11 @@
-**Action**: Buy
+**Action**: Hold
 
-**Reasoning**: Sacyr muestra una sólida generación de caja libre y un modelo concesional resiliente que respalda su rentabilidad por dividendo del 4,76%, superando los temores sobre el beneficio neto contable y el apalancamiento. Con un potencial de revalorización superior al 26% frente al precio objetivo de consenso y cotizando por encima de su SMA50, se justifica una posición compradora de acumulación gradual. El nivel técnico actual ofrece un punto de entrada atractivo condicionado a una gestión estricta del riesgo.
+**Reasoning**: El valor presenta argumentos encontrados: un sólido flujo de caja libre de 1.103 millones de euros y un atractivo dividendo del 4,76% respaldan la tesis alcista de los analistas, pero la contracción del beneficio neto hasta los 85,79 millones de euros y un apalancamiento elevado con una deuda neta sobre EBITDA de 5,41x frenan una recomendación de compra. Técnicamente, la cotización se encuentra rebotando por encima de la SMA20 y SMA50 pero aún por debajo de la SMA200 (4,361 EUR), lo que refleja una tendencia de largo plazo indecisa. Se recomienda mantener a la espera de una ruptura clara de la resistencia o una reducción del apalancamiento.
 
-**Entry Price**: 4.204
+**Entry Price**: not provided
 
-**Stop Loss**: 3.85
+**Stop Loss**: not provided
 
-**Position Sizing**: 3% de la cartera
+**Position Sizing**: Mantener peso neutral actual en cartera
 
-FINAL TRANSACTION PROPOSAL: **BUY**
+FINAL TRANSACTION PROPOSAL: **HOLD**

@@ -1,11 +1,11 @@
-**Action**: Hold
+**Action**: Sell
 
-**Reasoning**: ENG.MC cotiza a EUR 18.31, superando las principales medias móviles y mostrando un buen rendimiento anual y una atractiva rentabilidad por dividendo del 5.5%. Sin embargo, el precio actual supera el precio objetivo medio del consenso de analistas situado en EUR 17.23 (implicando un upside negativo de -5.9%), sumado a un apalancamiento elevado con una deuda neta sobre EBITDA de 6.15x y un payout ratio cercano al 80%. Ante este balance equilibrado entre el soporte técnico y los riesgos de valoración a corto plazo, la estrategia más prudente es mantener la posición actual sin realizar nuevas entradas.
+**Reasoning**: ENG.MC cotiza actualmente a 18.31 EUR, superando el precio objetivo de consenso fijado en 17.23 EUR, lo que implica un potencial bajista del -5.90% y un RSI de 66.36 cercano a la sobrecompra. Aunque el dividendo es atractivo (5.46%), un apalancamiento elevado de 6.15x Deuda Neta/EBITDA y un payout cercano al 80% justifican la recomendación de venta para mitigar riesgos de corrección fundamental.
 
-**Entry Price**: not provided
+**Entry Price**: 18.31
 
-**Stop Loss**: not provided
+**Stop Loss**: 19.5
 
-**Position Sizing**: Mantener exposición actual
+**Position Sizing**: Desinversión total de la posición actual hipotética.
 
-FINAL TRANSACTION PROPOSAL: **HOLD**
+FINAL TRANSACTION PROPOSAL: **SELL**

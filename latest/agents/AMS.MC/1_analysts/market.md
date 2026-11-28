@@ -1,62 +1,44 @@
-**Rating**: BUY  
-FINAL TRANSACTION PROPOSAL: Comprar con asignación hipotética parcial aprovechando la tendencia alcista de medio plazo y la fortaleza técnica actual, manteniendo disciplina mediante stops basados en volatilidad.
+**Rating**: Hold
 
-### Informe de Análisis Financiero y Técnico para Amadeus IT Group, S.A. (`AMS.MC`)
+### Informe de Análisis Técnico y Fundamental: Amadeus IT Group, S.A. (`AMS.MC`)
 
-#### 1. Contexto de Mercado y Datos Fundamentales
-Amadeus IT Group, S.A. (`AMS.MC`) cotiza en la bolsa de Madrid (MCE) dentro del sector de Tecnología (Information Technology Services). Con una capitalización bursátil de aproximadamente **26.360 millones de EUR**, la compañía mantiene sólidas métricas fundamentales:
-* **Ingresos (2025):** 6.517 millones de EUR, frente a los 6.141 millones de EUR en 2024.
-* **Beneficio Neto (2025):** 1.335,7 millones de EUR (crecimiento interanual sostenido desde los 1.253 millones en 2024).
-* **Márgenes y Rentabilidad:** Margen de beneficio neto del 19,86% y un ROE (Return on Equity) elevado del 26,44%.
-* **Valoración:** PER histórico (*trailing PE*) de 20,18x y un PER estimado a futuro (*forward PE*) de 16,04x. La compañía ofrece un dividendo por acción de 1,54 EUR, lo que representa una rentabilidad por dividendo (*dividend yield*) del **2,49%** (ratio de pago o *payout ratio* del 49,52%).
-* **Deuda y Solvencia:** Deuda total de 3.500 millones de EUR (con una deuda neta sobre EBITDA de **1,03x**, nivel moderado y saludable). El flujo de caja libre (*free cash flow*) asciende a unos 1.106 millones de EUR.
-* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en **71,47 EUR** (con un rango entre 53,00 EUR y 82,00 EUR basado en 23 opiniones de analistas), lo que implica un potencial alcista (*consensus upside*) del **13,88%** respecto al precio actual de cierre.
+#### 1. Contexto de Mercado y Datos Clave
+A fecha de 28 de noviembre de 2026, el valor de referencia para `AMS.MC` (Amadeus IT Group, S.A., cotizada en el mercado continuo de Madrid / MCE, sector Tecnología / Servicios de Tecnología de la Información) sitúa su último precio de cierre oficial en **62,76 EUR** (sesión del 27 de noviembre de 2026), registrando una variación diaria positiva del **+1,39%**. 
 
----
+La compañía presenta una capitalización de mercado aproximada de **26.358,69 millones de euros**. Su desempeño reciente muestra fortaleza a medio plazo: la rentabilidad a 21 sesiones (`return21_pct`) es del **+9,72%** y a 63 sesiones (`return63_pct`) del **+11,87%**, superando al índice de referencia (`^IBEX`) con un diferencial positivo de **+14,08 pp** a 63 sesiones.
 
-#### 2. Análisis Técnico y Dinámica de Precios
-Según la instantánea de mercado de fecha **27 de noviembre de 2026**, el valor cerró en **62,76 EUR**, experimentando una subida diaria del **1,39%**. 
+#### 2. Análisis Técnico e Indicadores Seleccionados
+De acuerdo con las directrices de selección de indicadores complementarios y no redundantes (evitando duplicidades en la misma categoría), se destacan los siguientes parámetros técnicos extraídos de la instantánea verificada:
+- **`close_50_sma` (50 SMA):** Se sitúa en **56,90 EUR**, actuando como soporte dinámico a medio plazo. Dado que el precio actual (62,76 EUR) se encuentra netamente por encima, confirma la tendencia alcista vigente.
+- **`close_200_sma` (200 SMA):** Se encuentra en **53,05 EUR**, sirviendo de referencia estructural a largo plazo y confirmando una sólida salud tendencial de fondo.
+- **`close_10_ema` (10 EMA):** Captura el impulso de corto plazo, apoyando las recientes entradas de capital y la aceleración compradora observada en noviembre.
+- **`macd` y `macds` (MACD y Línea de Señal):** El valor de `macd` es de **1.259** y `macds` es de **1.397**. La proximidad entre ambas líneas muestra una ligera consolidación tras el fuerte impulso alcista reciente, requiriendo atención ante posibles cruces de menor recorrido.
+- **`rsi` (RSI de 14 períodos):** Se sitúa en **65,98**, reflejando una fuerza compradora considerable pero sin alcanzar todavía la zona estricta de sobrecompra (>70), lo que sugiere que el movimiento alcista cuenta con espacio antes de agotarse, aunque exige cautela ante posibles pausas.
+- **`atr` (Average True Range):** La volatilidad porcentual de la acción se registra en el **25,03%**, permitiendo dimensionar adecuadamente los niveles de *stop-loss* y la gestión de riesgo en carteras hipotéticas.
+- **`vwma` (Volume Weighted Moving Average):** Integra la acción del precio con el volumen negociado, confirmando que el interés comprador respalda las subidas actuales en el parqué madrileño.
 
-* **Medias Móviles:** El precio se encuentra holgadamente por encima de sus principales referencias de tendencia:
-  * SMA de 20 sesiones: **60,99 EUR**
-  * SMA de 50 sesiones: **56,90 EUR**
-  * SMA de 200 sesiones: **53,05 EUR**  
-  Esta alineación refleja una estructura alcista clara tanto a corto, medio como largo plazo.
-* **Momentum e Indicadores:** 
-  * RSI (14 periodos) en **65,98**, reflejando un tono de fortaleza compradora pero sin entrar todavía en zona de sobrecompra crítica (>70).
-  * MACD en **1,26** y línea de señal en **1,40**, mostrando convergencia positiva tras el impulso reciente de las últimas sesiones.
-* **Volatilidad y Retornos:** La volatilidad histórica anualizada se sitúa en el **25,03%**, con un rendimiento a 21 sesiones del **9,72%** y a 63 sesiones del **11,87%**, superando al índice de referencia (`^IBEX`) en el medio plazo (rendimiento relativo de +14,08 puntos porcentuales a 63 sesiones). El valor se encuentra a solo un **1,09%** de sus máximos recientes (drawdown mínimo).
+#### 3. Análisis Fundamental y Situación Financiera
+Los estados financieros y métricas fundamentales de Amadeus reflejan un negocio resiliente y en expansión:
+- **Ingresos y Beneficios:** Los ingresos totales alcanzaron los **6.517 millones de euros** al cierre del ejercicio 2025 (frente a 6.141,7 millones en 2024 y 5.441,2 millones en 2023), consolidando una senda de crecimiento continuo. El beneficio neto («Net Income») en 2025 se situó en **1.335,7 millones de euros** (comparado con 1.253 millones en 2024).
+- **Métricas de Valoración y Rentabilidad:** El PER histórico (*trailing PE*) es de **20,18x**, mientras que el PER estimado a futuro (*forward PE*) desciende hasta **16,05x**, apoyado en un beneficio por acción estimado (*forward EPS*) de **3,91 EUR** (frente al EPS histórico de 3,11 EUR). La rentabilidad sobre recursos propios (*Return on Equity*) destaca con un sólido **26,43%**.
+- **Solvencia y Deuda:** La deuda total se sitúa en **3.500,4 millones de euros** (con una deuda neta sobre EBITDA de aproximadamente **1,03x**), respaldada por una posición de efectivo de **913,1 millones de euros**. El EBITDA consolidado asciende a **2.508,8 millones de euros**, con un ratio EV/EBITDA de **11,54x**.
+- **Generación de Caja y Dividendo:** El flujo de caja libre (*free cash flow*) alcanzó los **1.106,2 millones de euros** en la lectura más reciente (y 1.386,3 millones al cierre de 2025). Amadeus ofrece una rentabilidad por dividendo (*dividend yield*) del **2,45%** con un *payout ratio* comedido del **49,52%**.
+- **Consenso de Analistas:** El precio objetivo medio de consenso recopilado entre 23 analistas se sitúa en **71,47 EUR** (con un rango que va desde un mínimo de 53,00 EUR hasta un máximo de 82,00 EUR), lo que implica un potencial de revalorización estimado (*consensus upside*) del **+13,88%** desde el precio de cierre actual.
 
----
+#### 4. Evidencia Macroeconómica y Noticias Recientes
+El contexto macroeconómico reciente muestra un tono de rebote generalizado en las bolsas europeas y el IBEX 35 (que cerró recientemente en torno a los 19.386 puntos, impulsado por el sector financiero y tecnológico). A pesar de un entorno de moderación de la inflación en la Eurozona y de debates sobre la senda de tipos de interés del BCE para 2026-2027, las perspectivas para los valores de calidad de gran capitalización en España se mantienen constructivas. No se han detectado alertas corporativas internas negativas específicas para `AMS.MC` en el flujo informativo reciente.
 
-#### 3. Selección de Indicadores Complementarios
-Para un seguimiento óptimo y libre de redundancias en la estrategia sobre `AMS.MC`, se seleccionan los siguientes 8 indicadores clave de las categorías permitidas:
-
-1. **`close_50_sma`**: Indicador de tendencia a medio plazo. Permite identificar la dirección general y actúa como soporte dinámico en correcciones técnicas.
-2. **`close_200_sma`**: Punto de referencia a largo plazo para confirmar la estructura macro alcista y descartar cambios de ciclo estructurales.
-3. **`close_10_ema`**: Media móvil exponencial rápida para capturar entradas tácticas y cambios rápidos de inercia a muy corto plazo.
-4. **`macd`**: Oscilador de impulso basado en la divergencia/convergencia de medias exponenciales para detectar puntos de giro e intensidades de tendencia.
-5. **`rsi`**: Mide la velocidad del cambio de precios para supervisar zonas de sobrecompra o sobreventa (con referencia en los umbrales de 70/30).
-6. **`boll_ub` (Banda Superior de Bollinger)**: Delimitador superior de volatilidad (2 desviaciones típicas sobre la SMA 20) útil para monitorizar zonas de resistencia dinámica y rupturas alcistas.
-7. **`boll_lb` (Banda Inferior de Bollinger)**: Delimitador inferior de volatilidad para identificar escenarios de sobreventa temporal o suelos de corto plazo.
-8. **`atr` (Average True Range)**: Medida absoluta de la volatilidad para dimensionar correctamente el riesgo y fijar niveles de *stop-loss* adaptativos.
+#### 5. Datos Faltantes y Limitaciones
+- No se dispone de un desglose detallado de los contratos específicos firmados por la división de distribución aérea en las últimas 48 horas más allá de los resúmenes de análisis técnico y de cobertura general de mercado.
+- La evaluación se basa estrictamente en la instantánea de datos proporcionada y no asume hipótesis de valoración personal ajenas a las estimaciones de consenso de los analistas recopiladas en la plataforma.
 
 ---
 
-#### 4. Evidencia y Fuentes
-* **Cotización y Datos Técnicos/Fundamentales:** Extraídos del snapshot verificado con fecha de referencia `2026-11-27` y fuentes adjuntas de Yahoo Finance (`https://finance.yahoo.com/quote/AMS.MC/`).
-* **Noticias Macroeconómicas y del Sector:** Cobertura de prensa financiera en España de fecha 26-27 de noviembre de 2026 (Rankia, Merca2.es, Bolsamania, Negocios.com), destacando el tono positivo generalizado en bolsas europeas y valores tecnológicos e industriales.
-* **Datos Faltantes / Limitaciones:** No se dispone de un desglose por segmentos de negocio hiperdetallado en tiempo real dentro del extracto automatizado, ni de un portfolio de asignación de capital propio (toda mención de riesgo o dimensionamiento es puramente hipotética). Los precios objetivos son estimaciones de consenso de analistas, no valoraciones intrínsecas cerradas.
+### Resumen Estructurado (Tabla Clave)
 
----
-
-#### 5. Resumen Clave en Formato Tabla
-
-| Categoría | Métrica / Indicador | Valor / Estado Actual | Interpretación Operativa para `AMS.MC` |
+| Categoría | Métrica / Indicador | Valor / Estado | Implicación Analítica |
 | :--- | :--- | :--- | :--- |
-| **Precio y Tendencia** | Cierre Actual (`AMS.MC`) | 62,76 EUR (+1,39%) | Tendencia alcista sólida, apoyada en rebote europeo de finales de noviembre de 2026. |
-| **Medias Móviles** | SMA 50 / SMA 200 | 56,90 EUR / 53,05 EUR | Alineación alcista clara; el precio cotiza netamente por encima de ambas directrices clave. |
-| **Momentum** | RSI (14) | 65,98 | Fuerza compradora activa, sin señales extremas de sobrecompra inmediata. |
-| **Valoración** | PER Estimado (Forward PE) | 16,04x | Valoración razonable frente a su crecimiento de beneficios y márgenes operativos (ROE 26%). |
-| **Consenso** | Precio Objetivo Medio | 71,47 EUR | Margen de revalorización potencial estimado por el consenso de analistas del ~13,88%. |
-| **Solvencia** | Deuda Neta / EBITDA | 1
+| **Precio y Mercado** | Cierre Actual (`AMS.MC`) | 62,7599 EUR (27/11/2026) | Alza diaria del +1,39%; tendencia alcista intacta. |
+| **Tendencia Técnico** | `close_50_sma` / `close_200_sma` | 56,90 EUR / 53,05 EUR | El precio cotiza por encima de ambas medias; soporte sólido. |
+| **Impulso Técnico** | `rsi` (14 períodos) | 65,97 | Zona de fortaleza compradora, sin sobrecompra crítica (<70). |
+| **Volatilidad y Riesgo**| `atr` (Volatilidad %) | 25,02% | Permite ajustar niveles de stop-loss operativos. |

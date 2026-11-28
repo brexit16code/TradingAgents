@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: La cotización de SAB.MC en 3,561 EUR se encuentra consolidando en una zona neutral, atrapada entre la presión vendedora a corto plazo por debajo de la SMA50 (3,593 EUR) y el soporte estructural en la media de 200 sesiones (3,192 EUR). Aunque el programa de recompras y el BPA proyectado apoyan los fundamentales, el escaso potencial de subida frente al precio objetivo de consenso (3,713 EUR) y el estancamiento técnico desaconsejan incrementar la exposición en este momento.
+**Reasoning**: La cotizacion de SAB.MC se situa en 3,561 EUR, respaldada por un BPA fortalecido por recompras de acciones y una SMA de 200 en 3,19 EUR que valida la tendencia de fondo, pero contrarrestada por una caida reciente en los ingresos totales y un potencial de revalorizacion segun analistas muy ajustado (4,28%). Ante estas señales mixtas y la presion vendedora cerca de soportes tecnicos, se recomienda mantener la posicion actual sin realizar ampliaciones.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 3.19
+**Stop Loss**: 3.34
 
-**Position Sizing**: Mantener asignación actual sin nuevas compras
+**Position Sizing**: 5% of portfolio
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

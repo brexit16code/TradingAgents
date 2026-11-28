@@ -1,43 +1,32 @@
-**Rating**: HOLD
-**FINAL TRANSACTION PROPOSAL:** No actual trade executed; hypothetical stance is neutral/HOLD given fair valuation metrics, 5.94% dividend yield support, and neutral technical momentum.
+Este informe analiza la situación financiera y bursátil de **Unicaja Banco, S.A. (`UNI.MC`)** basándose en la evidencia proporcionada a fecha de 28 de noviembre de 2026.
 
-### Informe de Análisis y Estado Actual para `UNI.MC` (Unicaja Banco, S.A.)
+### Análisis Fundamental y de Mercado de `UNI.MC`
 
-#### 1. Resumen de Mercado y Contexto Macroeconómico
-Durante la última semana de noviembre de 2026, los mercados bursátiles europeos y globales han prolongado un marcado rebote, impulsados especialmente por el sector bancario y tecnológico. Las bolsas europeas han experimentado fuertes subidas a pesar de datos mixtos, como el frenazo económico en Francia, y la inflación en España de noviembre de 2026 se moderó hasta el 4,1%. 
+**Resumen Operativo:**
+`UNI.MC` cotiza actualmente a 3,286 EUR, experimentando una tendencia positiva reciente con un incremento del 2,18% en la última sesión. La acción ha mostrado una recuperación notable con un retorno del 34,79% en los últimos 252 días, superando su media móvil de 200 días (3,02 EUR), lo que indica una estructura de tendencia alcista a largo plazo, a pesar de una ligera corrección en el corto plazo (retorno de 63 días de -5,63%).
 
-En este contexto favorable de apetito por el riesgo en la renta variable europea, las acciones de `UNI.MC` han registrado un comportamiento positivo, destacando recientemente una subida superior al 4% respaldada por el repunte en la actividad de contratación digital y unos resultados operativos alentadores.
+**Métricas Clave:**
+*   **Valoración:** Con un Forward PE de 11,45 y un ratio Precio/Valor Contable (P/B) de 1,33, la entidad presenta una valoración razonable en comparación con sus pares (mediana del sector de 10,11).
+*   **Rentabilidad y Dividendos:** Ofrece una rentabilidad por dividendo del 5,81%, lo que la posiciona como un activo atractivo para inversores orientados a ingresos. Sin embargo, su ratio de distribución de beneficios (*payout ratio*) es elevado (72,87%), lo que requiere un seguimiento estricto para asegurar la sostenibilidad del dividendo.
+*   **Contexto Macro:** Los datos recientes (27/11/2026) señalan una caída del IPC en España al 4,1%, en un entorno donde las bolsas europeas han mostrado resiliencia y fuertes subidas, impulsadas por el sector bancario y tecnológico.
 
-#### 2. Fundamentos y Valoración de `UNI.MC`
-- **Precio de Cierre (`2026-11-27`):** 3,286 EUR.
-- **Capitalización Bursátil:** ~8.440 millones de EUR.
-- **Valoración Relativa:** La compañía cotiza con un PER a 12 meses vista (forward PE) de 11,52x (y trailing PE de 12,17x), frente a una mediana del sector de pares de 10,11x, situándose en un PER relativo intermedio (ratio de 1,14 frente a la mediana de peers).
-- **Ratio Precio/Valor en Libros (P/B):** 1,33x, con un valor contable por acción (*book value*) de 2,465 EUR y un ROE de 10,12%.
-- **Retorno por Dividendo:** Atractivo rendimiento por dividendo de aproximadamente 5,94% (tasa de dividendo de 0,19 EUR y un *payout ratio* del 72,87%).
-- **Consenso de Analistas:** El precio objetivo medio (*target mean price*) se sitúa en 3,274 EUR, con un rango entre 3,00 EUR (mínimo) y 3,90 EUR (máximo) basado en las opiniones de 18 analistas. Esto refleja que la cotización actual se encuentra muy alineada con el consenso fundamental de mercado (consenso *upside* de -0,35%).
+### Perspectiva Estratégica
+La subida reciente de `UNI.MC` (+4% reportado por *Traders Union* el 27/11/2026) se atribuye a un repunte en la actividad de contratación digital y resultados operativos sólidos. No obstante, los analistas mantienen un precio objetivo medio de 3,27 EUR, lo que implica que, al precio actual de 3,286 EUR, la acción cotiza ligeramente por encima de la media de consenso, sugiriendo una valoración justa o una consolidación de corto plazo.
 
-#### 3. Análisis Técnico
-- **Medias Móviles:** La cotización (3,286 EUR) se encuentra muy cerca de sus medias móviles de corto plazo (SMA 20 en 3,326 EUR y SMA 50 en 3,326 EUR), mientras se mantiene por encima de la media de largo plazo (SMA 200 en 3,023 EUR), lo que denota una tendencia alcista estructural de fondo pero con consolidación reciente.
-- **RSI (14):** 48,93, indicando una zona de neutralidad total, sin señales de sobrecompra ni de sobreventa.
-- **MACD:** -0,020 (con señal en -0,004), reflejo de un leve sesgo bajista u horizontal en el muy corto plazo que contrasta con el rebote semanal.
-- **Volatilidad y Drawdown:** Volatilidad anualizada del 25,97% y un *drawdown* actual del -9,38% respecto a máximos recientes.
+**Evidencia de soporte y riesgos:**
+*   **A favor:** Sólida rentabilidad por dividendo, tendencia de precio por encima de la media de 200 días y buenos indicadores de margen operativo (márgenes de beneficio del 32,8%).
+*   **En contra:** Ratio de *payout* exigente y un rendimiento relativo a 63 días que muestra una presión vendedora en los meses recientes (-3,42 pp frente al mercado).
 
-#### 4. Evidencia y Fuentes de Noticias
-- *Traders Union* (2026-11-27): Destaca el repunte de más del 4% en `UNI.MC` impulsado por la contratación digital y operativos favorables ([Enlace a la noticia](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMElrS1RSWTQ0dGFiSmdmUTN3WkFIY3ZvMVZLZHAtX1dvQk1ua1BTWnV4OTNBMW1NeWZGQ3VHUnlkalc0c1QzYWJzSEhjOXcwYzh0ak5JM1dYcHFfQTVRODJiT3YzUWNhZTlRSERYam91bUpQVlFwRzgyUUotRE1mY1hFb2ltTGR1bjNuMnVqck9LeFpXWkE?oc=5)).
-- *Rankia* (2026-11-23): Análisis sobre la conveniencia de la inversión en Unicaja ([Enlace a la noticia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVVXdlVmWXFkWTRFenBjT1VJX3BZSlZaSklkOW1Cb2VYakp5NXFOc3ZqSlozQk9iUGxnMUppcTJWdUtkaXFLc25nSl9CVzJyaGJ0NnBjSFl2V0RDSE1pN0Noa0NfQUlhSWI1SFpYRUdGZmczTFc0bHF2LVZfTnlfczRvX3AwLWlzYVFyZnhUY2c5dlB3TlR4cl9ybWlvc0FuLVdyTDFROVl5Zw?oc=5)).
+### Datos faltantes
+No se dispone de datos de flujo de caja libre (*free cash flow*) operativos normalizados ni proyecciones detalladas de crecimiento de beneficios a largo plazo, lo que limita una valoración intrínseca más profunda.
 
-#### 5. Datos Faltantes y Limitaciones
-No se dispone de datos detallados sobre flujos de efectivo operativos normalizados recientes (se registran cifras negativas en los estados de flujos de caja contables debido a la naturaleza de los movimientos de pasivo y depósitos típicos de entidades bancarias), ni proyecciones de EBITDA industrial (no aplicable a entidades financieras).
-
----
-
-### Tabla Resumen
-
-| Componente de Análisis | Métrica / Dato Clave | Implicación para el Trading / Macro |
+| Indicador | Valor / Estado | Comentario |
 | :--- | :--- | :--- |
-| **Precio y Ticker** | `UNI.MC` (3,286 EUR, +2,18%) | Cotización en zona de resistencia técnica a corto plazo. |
-| **Valoración (PER)** | Forward P/E: 11,52x | Alineado de forma justa con los pares del sector bancario español. |
-| **Dividendo** | 5,94% Yield | Atractivo pilar de retribución al accionista que sostiene el interés comprador. |
-| **Consenso de Analistas** | Media: 3,274 EUR (18 analistas) | Potencial de revalorización limitado de acuerdo con el precio actual. |
-| **Indicadores Técnicos** | RSI: 48,93 / SMA200: 3,023 EUR | Neutralidad a corto plazo con soporte estructural alcista de fondo. |
-| **Entorno Macroeconómico** | Rebote bursátil europeo y banca impulsada | Apoyo sectorial generalizado a pesar de la moderación de la inflación (4,1%). |
+| **Precio (`UNI.MC`)** | 3,286 EUR | Tendencia alcista anual sólida. |
+| **Dividend Yield** | 5,81% | Atractivo, pero requiere vigilancia de *payout*. |
+| **Forward PE** | 11,45 | Ligeramente por encima de la mediana del sector. |
+| **Tendencia técnica** | Alcista (>SMA200) | La acción cotiza por encima de su media a largo plazo. |
+| **Consenso Analista** | 3,27 EUR | El mercado ve poco potencial alcista inmediato. |
+
+**Rating**: HOLD
+FINAL TRANSACTION PROPOSAL: Mantener posiciones actuales considerando el cumplimiento del precio objetivo del consenso; la rentabilidad por dividendo justifica la retención, pero la entrada en nuevos niveles técnicos requiere una corrección hacia la media de 50 días (3,32 EUR).

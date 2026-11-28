@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: El valor MAP.MC se encuentra cotizando en un rango lateral muy próximo a sus medias móviles clave (SMA20 y SMA200 en torno a 4,05-4,08 EUR), con un RSI neutral de 46,07 y un MACD ligeramente negativo que refleja falta de impulso alcista a corto plazo. Aunque los fundamentales muestran una sólida generación de beneficios y un atractivo dividendo cercano al 4,76%, el potencial de subida hacia el precio objetivo de consenso es limitado y existen advertencias analíticas recientes en el sector. Por tanto, se aconseja mantener la posición actual sin realizar nuevas entradas hasta que se supere con claridad la resistencia o se acerque a soportes estructurales.
+**Reasoning**: La cotizacion de MAP.MC en 4.054 EUR se encuentra consolidando en una franja lateral-bajista, presionado por un MACD negativo y cotizando ligeramente por debajo de sus medias moviles de 20 y 50 sesiones. A pesar de los sólidos fundamentales (beneficio neto de 1.132 millones de EUR en 2025 y una rentabilidad por dividendo del 4.69%), las advertencias institucionales recientes y la debilidad del impulso tecnico aconsejan mantener la posicion actual sin incrementar riesgo hasta que el precio supere con claridad resistencias clave o se acerque a soportes estructurales.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 3.75
+**Stop Loss**: 3.8
 
-**Position Sizing**: Mantener tamaño de posición actual sin incrementar exposición
+**Position Sizing**: 5% of portfolio
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: Naturgy Energy Group, S.A. (NTGY.MC) cotiza a 30.38 EUR, manteniéndose por encima de sus medias móviles clave (SMA20, SMA50 y SMA200) y mostrando un RSI neutral-alcista de 56.91 junto a una atractiva rentabilidad por dividendo del 7.80%. Sin embargo, el potencial alcista frente al precio objetivo de consenso (31.33 EUR) es de apenas un 3.13%, limitando los catalizadores a corto plazo y justificando mantener la posición actual sin realizar nuevas compras.
+**Reasoning**: Naturgy presenta sólidos fundamentos, incluyendo una atractiva rentabilidad por dividendo del 7,8% y un PER de 14,06x con descuento frente a sus pares, apoyado por una ratio de deuda neta sobre EBITDA manejable de 2,42x. Sin embargo, la contracción en los ingresos observada desde 2023 y el limitado potencial alcista según el consenso de analistas (+3,13% hasta el precio objetivo medio de 31,33 EUR frente a los 30,38 EUR actuales) aconsejan no incrementar la exposición en este momento. Por tanto, se recomienda mantener la posición actual, vigilando los soportes técnicos de la media móvil de 50 sesiones en 29,56 EUR para proteger las rentabilidades obtenidas.
 
 **Entry Price**: not provided
 
-**Stop Loss**: not provided
+**Stop Loss**: 29.56
 
-**Position Sizing**: Manejar según ponderación estándar de cartera existente; no añadir nueva exposición.
+**Position Sizing**: Manejar según ponderación actual de la cartera, sin aportaciones adicionales
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

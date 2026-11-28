@@ -1,289 +1,195 @@
 # Trading Analysis Report: CLNX.MC
 
-- Analysis date: 2026-11-27
+- Analysis date: 2026-11-28
 - Rating: Hold
-- Generated: 2026-11-27 21:15:43
-- TradingAgents 0.7.1: google, deep gemini-3.5-flash-lite, quick gemini-3.5-flash-lite
+- Generated: 2026-11-28 21:07:30
+- TradingAgents 0.7.1: google, deep gemini-3.1-flash-lite, quick gemini-3.1-flash-lite
 - Analysts: market, news, fundamentals; research debate rounds 1, risk debate rounds 1
 - Data vendors: core_stock_apis yfinance, technical_indicators yfinance, fundamental_data yfinance, news_data yfinance, macro_data fred, prediction_markets polymarket, get_news ibex_sample, get_global_news ibex_sample
 
 ## I. Analyst Team Reports
 
 ### Market Analyst
-**Rating**: REVIEW
+Análisis detallado de **CLNX.MC** (Cellnex Telecom, S.A.) con fecha de corte al 28 de noviembre de 2026.
 
-# Informe de Análisis Técnico y Fundamental: Cellnex Telecom, S.A. (`CLNX.MC`)
+### Panorama General
+Cellnex Telecom presenta un perfil técnico neutral y una situación financiera caracterizada por una elevada carga de deuda, típica del sector de infraestructura de torres de telecomunicaciones, pero con una generación de flujo de caja que empieza a mostrar signos de estabilización tras periodos de inversión intensiva.
 
-## 1. Contexto de Mercado y Datos Clave
-- **Ticker y Empresa**: `CLNX.MC` (Cellnex Telecom, S.A., cotizada en MCE, sector Real Estate / Real Estate Services).
-- **Precio de Cierre (27 de noviembre de 2026)**: 25.60 EUR (variación diaria del +0.39%).
-- **Rango de Operativa Reciente y Tendencia**: RSI(14) en 49.54 (zona neutral), MACD en -0.0435 con línea de señal en 0.0789. La volatilidad de 51 sesiones se sitúa en 27.54%.
-- **Medias Móviles**: SMA20 en 26.03 EUR, SMA50 en 25.08 EUR y SMA200 en 26.83 EUR. El precio actual se encuentra ligeramente por debajo de la SMA200 y la SMA20, pero por encima de la SMA50, lo que denota una fase de consolidación a medio plazo dentro de un rango lateral-bajista a largo plazo.
-- ** drawdown actual**: -19.98% respecto a máximos recientes.
+### Análisis Técnico
+El precio de cierre del 27 de noviembre de 2026 fue de **25,60 EUR**.
+*   **Tendencia:** El activo cotiza actualmente por debajo de su media móvil de 200 sesiones (26,82 EUR), lo que sugiere una tendencia bajista a largo plazo. Sin embargo, se mantiene por encima de la media móvil de 50 sesiones (25,08 EUR), indicando una recuperación técnica a medio plazo.
+*   **Momento:** El RSI (14) en 49,54 indica una zona de equilibrio, sin señales claras de sobrecompra o sobreventa. El indicador MACD (-0,04) se encuentra por debajo de su línea de señal (0,07), lo que sugiere una presión vendedora leve en el corto plazo.
+*   **Volatilidad:** La volatilidad reportada del 27,53% y el *drawdown* del -19,98% reflejan un activo que mantiene un riesgo significativo, coherente con las condiciones macroeconómicas actuales.
 
----
+### Análisis Fundamental
+*   **Solvencia y Deuda:** La ratio de *net_debt_ebitda* se sitúa en 7,95x, una cifra elevada que requiere un seguimiento constante por parte de los inversores. La deuda total de 22.126 millones de EUR frente a una capitalización de mercado de 16.780 millones de EUR subraya la alta dependencia del apalancamiento.
+*   **Rentabilidad:** Los resultados muestran una pérdida neta de 360,77 millones de EUR en el ejercicio 2025. No obstante, el flujo de caja libre (*free cash flow*) volvió a territorio positivo en 2025 (525,82 millones de EUR), lo que constituye un factor fundamental positivo para la sostenibilidad del dividendo.
+*   **Valoración:** Con un precio/valor contable de 1,29x, la acción cotiza cerca de su valor en libros, lo que podría sugerir un suelo teórico, aunque la ausencia de beneficios netos positivos limita la utilidad de métricas como el PER.
 
-## 2. Análisis Fundamental y Financiero
-Basado en los estados financieros y métricas fundamentales proporcionadas:
-- **Capitalización de Mercado**: 16.780 millones de EUR.
-- **Ingresos y Rentabilidad**: Los ingresos totales alcanzaron los 4.120 millones de EUR al cierre del ejercicio 2025, frente a los 4.070 millones de 2024. Sin embargo, el resultado neto permanece en terreno negativo con -360,78 millones de EUR en 2025 (frente a -28,04 millones en 2024). 
-- **Deuda y Apalancamiento**: La deuda total asciende a 22.126 millones de EUR (21.889 millones según balance 2025), con un EBITDA de 2.591 millones de EUR, situando la ratio de deuda neta sobre EBITDA en niveles elevados (7.96x). 
-- **Flujo de Caja**: El flujo de caja operativo en 2025 fue de 2.286 millones de EUR, con inversiones de capital (CapEx) de 1.760 millones, resultando en un flujo de caja libre (FCF) positivo de 525,8 millones de EUR (una mejora considerable frente a los 276 millones de 2024 y los -126 millones de 2023).
-- **Valoración y Dividendos**: Dividend Yield estimado en torno al 2.93% (dividendo por acción de 0.75 EUR con un *payout ratio* del 16.04%). El precio sobre valor contable (*Price to Book*) es de 1.30, con un valor contable por acción de 19.71 EUR. El precio objetivo medio de los analistas (*targetMeanPrice*) se sitúa en 34.18 EUR (con un rango entre 21.00 EUR y 45.80 EUR y 23 opiniones de analistas), lo que implica un potencial de revalorización (*consensus upside*) del 33.51%.
+### Consideraciones Estratégicas
+*   **Factores a favor:** El consenso de analistas mantiene un precio objetivo medio de 34,17 EUR, lo que implica una potencial revalorización del 33,5% desde los niveles actuales. La mejora en el flujo de caja libre es el motor fundamental más relevante.
+*   **Factores en contra:** La presión de la deuda y los tipos de interés (mencionados en las noticias de Bankinter sobre la Eurozona) siguen siendo un viento en contra para compañías con este nivel de apalancamiento.
+*   **Datos faltantes:** No se dispone de las previsiones de tipos de interés exactas para el cierre de 2027 ni de un desglose detallado de los vencimientos de deuda a corto plazo.
 
----
+### Resumen de indicadores técnicos clave
 
-## 3. Selección de Indicadores Técnicos Complementarios
-Para un análisis riguroso y sin redundancias de `CLNX.MC`, se seleccionan los siguientes 8 indicadores recomendados por su diversidad y complementariedad:
-1. `close_50_sma`: Para identificar la dirección de la tendencia a medio plazo y actuar como soporte dinámico.
-2. `close_200_sma`: Para confirmar la tendencia macro a largo plazo.
-3. `close_10_ema`: Para capturar cambios rápidos de impulso a corto plazo.
-4. `macd`: Para evaluar la divergencia/convergencia de la tendencia mediante medias exponenciales.
-5. `macds`: Línea de señal del MACD para filtrar cruces operativos.
-6. `rsi`: Para vigilar zonas de sobrecompra o sobreventa (actualmente neutral en ~49.5).
-7. `boll_ub`: Banda de Bollinger superior para identificar posibles zonas de resistencia o ruptura superior.
-8. `boll_lb`: Banda de Bollinger inferior para identificar potenciales soportes o condiciones de sobreventa.
+| Indicador | Valor | Interpretación |
+| :--- | :--- | :--- |
+| Precio Cierre | 25,60 EUR | Soporte clave cerca de 25,00 EUR (SMA 50) |
+| RSI (14) | 49,54 | Neutral |
+| SMA 50 | 25,08 EUR | Tendencia media-plazo recuperándose |
+| SMA 200 | 26,82 EUR | Resistencia mayor a largo plazo |
+| Dividend Yield | 2,93% | Atractivo para perfil de ingresos moderado |
+| Consenso Upside | 33,51% | Perspectiva alcista de analistas |
 
----
+**Rating**: Neutral
+FINAL TRANSACTION PROPOSAL: Hold
 
-## 4. Evidencia de Noticias y Contexto Macroeconómico
-Las fuentes de noticias adjuntas (fechadas el 27 de noviembre de 2026) señalan un tono de optimismo generalizado en las bolsas europeas y tecnológicas con fuertes rebotes semanales, a pesar de la desaceleración económica en Francia y una inflación en España situada en el 4,1% en noviembre de 2026. No existen noticias corporativas específicas de última hora sobre `CLNX.MC` en la muestra de los últimos 7 días.
-
----
-
-## 5. Datos Faltantes y Advertencias
-- **Datos faltantes**: No se dispone de datos detallados sobre el flujo de caja operativo ni flujo de caja libre correspondientes al último trimestre suelto de 2026 fuera de los cierres anuales auditados hasta 2025, ni estimaciones detalladas de ganancias futuras libres de ruido contable.
-- **Advertencias**: La compañía mantiene un nivel de endeudamiento elevado (deuda neta/EBITDA superior a 7x) y beneficios netos negativos recurrentes, a pesar de generar un flujo de caja libre positivo creciente. El ratio *Trailing P/E* no es aplicable debido a las pérdidas netas.
-
----
-
-## 6. Conclusión y Recomendación
-A pesar de que el consenso de analistas otorga un precio objetivo medio de 34.18 EUR (implicando un potencial superior al 33%), la frágil estructura de beneficios netos, la alta carga de deuda y la neutralidad técnica actual (cotizando en torno a 25.60 EUR, atrapada entre su SMA50 de 25.08 y su SMA200 de 26.83) aconsejan prudencia. 
-
-FINAL TRANSACTION PROPOSAL: REVIEW
-
----
-
-### Resumen de Puntos Clave
-
-| Categoría | Métrica / Indicador | Valor / Estado | Implicación Operativa |
-| :--- | :--- | :--- | :--- |
-| **Precio y Tendencia** | Cierre `CLNX.MC` | 25.60 EUR | Consolidación lateral, cotizando por debajo de la SMA200 (26.83 EUR). |
-| **Impulso / Momentum** | RSI (14) | 49.54 | Zona neutral; sin señales extremas de sobrecompra o sobreventa. |
-| **Tendencia Largo Plazo**| SMA 200 | 26.83 EUR | Actúa como resistencia dinámica de referencia a largo plazo. |
-| **Fundamentales** | Deuda Total / EBITDA | Deuda: ~22.100M EUR / EBITDA: ~2.590M EUR | Apalancamiento financiero elevado (Ratio Deuda Neta/EBITDA en ~7.96x). |
-| **Flujo de Caja** | Free Cash Flow (2025) | 525.8 Millones EUR | Mejora notable en la generación de caja libre respecto a ejercicios anteriores. |
-| **Valoración** | Precio Objetivo Medio | 34.18 EUR | Potencial alcista de consenso del 33.51% según analistas. |
-| **Riesgo** | Drawdown / Volatilidad | -19.98% / 27.54% | Volatilidad moderada-alta con corrección significativa desde máximos. |
+*Fuente de datos: [Yahoo Finance - CLNX.MC](https://finance.yahoo.com/quote/CLNX.MC/)*
+*Fecha del informe: 28 de noviembre de 2026.*
+*Aviso legal: Este informe es puramente informativo y no constituye una recomendación de inversión. Las decisiones financieras deben basarse en un análisis exhaustivo y profesional.*
 
 ### News Analyst
+### Informe de Situación: Cellnex Telecom, S.A. (CLNX.MC)
+
+**Fecha de análisis:** 28 de noviembre de 2026
+
+#### Resumen Ejecutivo y Estado de Mercado
+`CLNX.MC` cotiza actualmente a **25,60 EUR**. La acción ha mostrado una recuperación técnica moderada, situándose por encima de su media móvil de 50 días (25,08 EUR), aunque permanece por debajo de la media móvil de 200 días (26,82 EUR), lo que indica un sesgo neutral-bajista en el largo plazo. La volatilidad del 27,5% refleja un entorno de incertidumbre, coherente con su elevado apalancamiento financiero.
+
+#### Análisis Fundamental
+*   **Valoración:** Con un *Enterprise Value/EBITDA* de 14,51x, la compañía refleja el perfil intensivo en capital propio de las *TowerCos*. El ratio *Net Debt/EBITDA* de **7,96x** es el factor de riesgo crítico, superando niveles habitualmente recomendables para empresas con flujos de caja sujetos a tipos de interés.
+*   **Rentabilidad:** Los resultados de 2025 muestran una pérdida neta de 360,78 M€, a pesar de unos ingresos de 4,12 mil M€. Aunque el *Free Cash Flow* (FCF) fue positivo en 525,8 M€ en 2025 (frente al negativo de 2023), la capacidad de la empresa para desapalancarse mientras mantiene el dividendo (Yield del 2,93%) será el foco principal de los inversores.
+*   **Consenso:** Los analistas mantienen un precio objetivo medio de **34,18 EUR**, lo que sugiere un potencial alcista del 33,5%, aunque existe una dispersión significativa con un mínimo de 21,0 EUR.
+
+#### Entorno Macroeconómico
+El contexto actual está marcado por una inflación en la Eurozona (noviembre 2026) que desciende al **4,1%** (Rankia, 27/11/2026). Si bien las bolsas europeas han mostrado un fuerte rebote reciente, el mercado sigue siendo sensible a la política monetaria. La sostenibilidad de la deuda de `CLNX.MC` depende intrínsecamente de que los tipos de interés se estabilicen o desciendan, aliviando la carga de sus vencimientos a largo plazo.
+
+#### Riesgos y Factores a Considerar
+*   **Apalancamiento:** La ratio de deuda neta sobre EBITDA de 7,96x es el mayor obstáculo para una revalorización sostenida.
+*   **Crecimiento:** El crecimiento de los ingresos (30,1%) muestra tracción, pero no se ha traducido en beneficios netos positivos, presionando la valoración por *Price-to-Book* (1,29x).
+*   **Escenario Alcista:** Una posible consolidación en el sector de las telecomunicaciones europeas podría mejorar la valoración de sus activos.
+
+#### Datos Faltantes
+*   No se dispone de datos de *Operating Cash Flow* para el año en curso (2026).
+*   No hay estimaciones precisas de *earnings growth* debido a la irregularidad en la rentabilidad neta.
+*   No se han proporcionado los detalles específicos sobre la estructura de vencimientos de la deuda para 2027-2028.
+
+#### Tabla Resumen de Datos Clave
+
+| Indicador | Valor | Nota |
+| :--- | :--- | :--- |
+| Precio Actual | 25,60 EUR | A 27/11/2026 |
+| Net Debt/EBITDA | 7,96x | Riesgo operativo elevado |
+| Dividend Yield | 2,93% | Atractivo moderado |
+| Target Price (Mean) | 34,18 EUR | Consenso de 23 analistas |
+| Upside Potencial | 33,51% | Basado en consenso |
+| SMA 50 / 200 | 25,08 / 26,82 | Señal técnica neutral |
+
 **Rating**: REVIEW
 
-**Análisis Macroeconómico y de Mercado para `CLNX.MC` (Cellnex Telecom, S.A.)**
-
-### 1. Resumen y Contexto Macroeconómico Actual
-A fecha de 27 de noviembre de 2026, los mercados europeos y globales experimentan un tono de recuperación y rebote prolongado en renta variable (con menciones destacadas al mejor comportamiento semanal del Dow Jones desde 2022 y avances notables en el Euro Stoxx 50 y DAX). A nivel de precios al consumo, la inflación en la Eurozona/entorno muestra moderación (por ejemplo, el IPC de noviembre de 2026 se sitúa en el 4,1%, según referencias de Rankia), en un contexto donde las agencias y analistas prevén subidas adicionales en las bolsas europeas de cara a 2027, conviviendo no obstante con un nuevo régimen de riesgos macroeconómicos.
-
-### 2. Fundamentos y Estado Financiero de `CLNX.MC`
-Cellnex Telecom, S.A. cotiza en la Bolsa de Madrid (`MCE`) dentro del sector inmobiliario/servicios inmobiliarios (infraestructura de telecomunicaciones).
-* **Precio de cierre actual**: 25,60 EUR (al 27/11/2026), con una rentabilidad de los últimos 252 días del 5,57% y un *drawdown* de -19,98% respecto a máximos.
-* **Capitalización de mercado**: ~16.781 millones de EUR.
-* **Valoración y Múltiplos**: 
-  * Ratio Precio/Libro (P/B): ~1,30 (sobre un *Book Value* por acción de 19,715 EUR).
-  * EV/EBITDA: 14,48x.
-  * Deuda Total: ~22.127 millones de EUR (con un efectivo de ~1.503 millones de EUR). El ratio de deuda neta sobre EBITDA se sitúa en niveles elevados, concretamente en **7,96x**.
-  * Rentabilidad por dividendo (*Dividend Yield*): ~2,93% (dividendo anual de 0,75 EUR).
-* **Resultados Históricos (Estados Financieros)**:
-  * **Ingresos Totales**: 4.120,26 millones de EUR en el ejercicio 2025 (frente a 4.070,21 millones en 2024 y 3.804,08 millones en 2023), mostrando un crecimiento de ingresos interanual del orden del 30,1% (*revenue growth*).
-  * **EBITDA**: 2.988,08 millones de EUR en 2025 (2.723,87 millones en 2024; 2.940,86 millones en 2023).
-  * **Beneficio Neto (Net Income)**: Se mantiene en terreno negativo con -360,78 millones de EUR al cierre de 2025 (-28,04 millones en 2024 y -297,22 millones en 2023). 
-  * **Flujo de Caja Libre (FCF)**: Muestra una recuperación progresiva hasta los 525,82 millones de EUR en 2025, tras los 276,24 millones en 2024 y cifras negativas en 2023 (-126,00 millones de EUR).
-
-### 3. Consenso de Analistas y Perspectivas
-* **Precio Objetivo Medio (Target Mean Price)**: 34,18 EUR, lo que representa un potencial de revalorización (*consensus upside*) del **33,51%** respecto al precio actual de 25,60 EUR, basado en la opinión de 23 analistas.
-* **Rango de Objetivos**: Mínimo de 21,00 EUR y máximo de 45,80 EUR.
-
-### 4. Evidencia y Datos Faltantes
-* **Fuentes consultadas**: Yahoo Finance (`CLNX.MC` quote y financials), recopilación de noticias macroeconómicas con fecha 26-27 de noviembre de 2026.
-* **Datos faltantes / Lagunas**: La muestra de noticias específicas sobre la compañía de los últimos siete días no arroja comunicados corporativos (*warnings*: "La muestra de titulares no cubre esta empresa en los últimos siete días"). Faltan detalles cualitativos recientes sobre operaciones corporativas concretas de venta de activos o desapalancamiento en curso durante este cierre de mes.
-
----
-
-### Tabla Resumen de Puntos Clave
-
-| Categoría | Métrica / Dato Clave | Observación / Valor |
-| :--- | :--- | :--- |
-| **Identificación** | Ticker y Empresa | `CLNX.MC` (Cellnex Telecom, S.A.), Mercado MCE |
-| **Precio y Valor de Mercado** | Cotización actual y Market Cap | 25,60 EUR / Capitalización: ~16.781 Millones EUR |
-| **Valoración Bursátil** | P/B, EV/EBITDA, Dividend Yield | P/B: 1,30x / EV/EBITDA: 14,49x / Div. Yield: ~2,93% |
-| **Solvencia y Deuda** | Deuda Total / Apalancamiento | Deuda Total: ~22.127 Millones EUR; Deuda Neta/EBITDA: 7,96x |
-| **Rentabilidad Financiera** | Ingresos y EBITDA (2025) | Ingresos: 4.120M EUR (+30,1% a/a); EBITDA: 2.988M EUR |
-| **Flujos de Caja** | Free Cash Flow (2025) | 525,82 Millones EUR (en mejora frente a años previos) |
-| **Consenso de Analistas** | Target Mean y Upside | 34,18 EUR de precio medio objetivo (+33,51% de potencial) |
-| **Contexto Macroeconómico** | Entorno general (Nov 2026) | Rebote de bolsas europeas e internacionales; IPC Eurozona al 4,1% |
-
-FINAL TRANSACTION PROPOSAL: REVIEW
+FINAL TRANSACTION PROPOSAL: No trade recommendation; the high debt-to-EBITDA ratio (7.96x) necessitates caution despite the consensus upside, pending further improvement in bottom-line net income and sustained positive free cash flow trends.
 
 ### Fundamentals Analyst
-**Rating**: REVIEW
+Este informe presenta un análisis fundamental detallado de **Cellnex Telecom, S.A. (CLNX.MC)**, basado en la información financiera y de mercado disponible al 28 de noviembre de 2026.
 
-**FINAL TRANSACTION PROPOSAL**: HOLD
+### Perfil y Estado Financiero
+Cellnex es el principal operador europeo de infraestructuras de telecomunicaciones inalámbricas, clasificado en el sector de **Real Estate Services**. Con una capitalización bursátil de aproximadamente **16.780 millones de euros**, la compañía opera en un mercado intensivo en capital.
 
----
+*   **Situación Financiera (2025):** La empresa presenta una estructura financiera compleja. Aunque el EBITDA ha mostrado solidez (2.988 millones de euros en 2025), la compañía sigue reportando pérdidas netas (-360,7 millones de euros en 2025), lo cual es habitual en su modelo de negocio de crecimiento intensivo.
+*   **Balance y Endeudamiento:** La deuda total asciende a **22.127 millones de euros**, con un ratio de **deuda neta/EBITDA de 7,96x**. Este nivel de apalancamiento es un factor crítico de riesgo y seguimiento, dada la naturaleza del sector y el entorno de tipos de interés en la Eurozona.
+*   **Generación de Caja:** Se observa una mejora significativa en el flujo de caja libre (FCF), que pasó de ser negativo en 2023 (-126 millones) a positivo en 2025 (525,8 millones), indicando una mayor eficiencia en la gestión de sus inversiones de capital (CAPEX).
 
-### Informe Fundamental Integral: Cellnex Telecom, S.A. (`CLNX.MC`)
+### Análisis Técnico y de Mercado
+*   **Desempeño reciente:** A fecha de 27 de noviembre de 2026, la acción cotiza a **25,60 EUR**. El valor se encuentra en una fase de consolidación técnica (RSI 14 en 49,54), manteniéndose cerca de su media móvil de 50 sesiones (25,08), pero por debajo de su media de 200 sesiones (26,82).
+*   **Valoración:** Los analistas mantienen un **precio objetivo medio de 34,18 EUR**, lo que sugiere un potencial de revalorización del **33,5%** frente a la cotización actual, aunque existe una dispersión importante en las estimaciones (mínimo de 21,0 EUR y máximo de 45,8 EUR).
+*   **Contexto macro:** El mercado español y europeo ha mostrado signos de rebote reciente. La inflación (IPC de noviembre 2026 en 4,1%) sigue siendo un factor de presión para las empresas de infraestructuras con deuda indexada o expuestas a tipos de interés.
 
-Fecha del análisis: 27 de noviembre de 2026.
-Moneda base: EUR.
-Intercambio: MCE (Bolsa de Madrid).
-Sector / Industria: Real Estate / Real Estate Services (Infraestructura de Telecomunicaciones).
+### Consideraciones para el Trader
+1.  **Fundamentos:** La compañía presenta un margen operativo positivo, pero el ROE negativo (-2,24%) y las pérdidas netas continuas subrayan la importancia de supervisar la reducción de deuda y la generación de flujo de caja libre.
+2.  **Riesgo:** El ratio de deuda neta sobre EBITDA es elevado. Cualquier ajuste en la política monetaria o en los costes de financiación impactará directamente en su valoración, ya que su modelo depende del refinanciamiento y la expansión orgánica.
+3.  **Oportunidad:** El consenso de analistas (23 opiniones) es mayoritariamente optimista, considerando la escala de la infraestructura de Cellnex como una ventaja competitiva de largo plazo.
 
----
+### Tabla Resumen de Datos Clave
 
-### 1. Perfil de la Empresa y Contexto de Mercado
+| Indicador | Valor |
+| :--- | :--- |
+| **Precio Acción (27/11/2026)** | 25,60 EUR |
+| **Capitalización Bursátil** | 16.780 Millones EUR |
+| **Consenso Precio Objetivo** | 34,18 EUR |
+| **Deuda Total** | 22.127 Millones EUR |
+| **Net Debt / EBITDA** | 7,96x |
+| **Dividend Yield** | 2,94% |
+| **EPS (Trailing)** | -0,48 EUR |
+| **Potencial Upside Estimado** | +33,51% |
 
-Cellnex Telecom, S.A. (`CLNX.MC`) opera como el principal operador independiente de infraestructuras de telecomunicaciones inalÁmbricas en Europa, gestionando una vasta red de torres de telecomunicaciones y emplazamientos de transmisión. Con una capitalización bursátil de aproximadamente **16.780 millones de euros** y cotizando en la Bolsa de Madrid, la compañía se encuentra bajo el índice de referencia IBEX 35 (`^IBEX`).
+**Nota:** Faltan datos detallados sobre el desglose geográfico del CAPEX para 2026 y el detalle de los vencimientos de deuda a largo plazo específicos para el próximo ejercicio. El análisis se basa únicamente en la información suministrada al 28 de noviembre de 2026.
 
-Al cierre de la sesión del **27 de noviembre de 2026**, la acción se sitúa en los **25,60 EUR**, registrando una ligera subida diaria del **0,39%**. No obstante, el contexto técnico refleja un comportamiento lateral-bajista a medio plazo: se sitúa un **19,98% por debajo** de sus máximos recientes (drawdown), con una volatilidad anualizada del **27,54%**. Su media móvil de 20 días (`sma20`) se encuentra en **26,03 EUR** y la de 200 días (`sma200`) en **26,83 EUR**, lo que denota que la cotización oscila actualmente justo por debajo de sus referencias de medio-largo plazo.
+**Rating**: Neutral (Debido al elevado apalancamiento y la persistencia de pérdidas netas, a pesar del valor estratégico de los activos y el potencial alcista señalado por el consenso).
 
----
-
-### 2. Análisis Financiero e Historial de Resultados
-
-Los estados financieros plurianuales (períodos cerrados hasta 2025) muestran una evolución mixta caracterizada por el crecimiento en la cifra de negocio, presiones continuas en el resultado neto debido a costes financieros y amortizaciones, y una marcada mejora en la generación de flujos de caja operativos.
-
-#### A. Cuenta de Resultados (Income Statement)
-* **Ingresos Totales (Total Revenue):**
-  * Ejercicio 2023: 3.804.076.000 EUR
-  * Ejercicio 2024: 4.070.205.000 EUR
-  * Ejercicio 2025: 4.120.257.000 EUR (Crecimiento interanual reportado en fundamentales del **30,1%**, reflejando la expansión orgánica e inorgánica).
-* **EBITDA:**
-  * Ejercicio 2023: 2.940.863.000 EUR
-  * Ejercicio 2024: 2.723.866.000 EUR
-  * Ejercicio 2025: 2.988.078.000 EUR (El EBITDA consolidado más reciente alcanza los **2.591.459.072 EUR** según el agregado actual de métricas fundamentales).
-* **Beneficio Neto (Net Income):**
-  * Ejercicio 2023: -297.220.000 EUR
-  * Ejercicio 2024: -28.043.000 EUR
-  * Ejercicio 2025: -360.776.000 EUR (El beneficio por acción histórico `trailingEps` se sitúa en **-0,48 EUR**).
-
-#### B. Balance de Situación (Balance Sheet)
-* **Activos Totales:**
-  * Ejercicio 2023: 44.365.244.000 EUR
-  * Ejercicio 2024: 43.668.415.000 EUR
-  * Ejercicio 2025: 42.063.557.000 EUR
-* **Deuda Total (Total Debt):**
-  * Ejercicio 2023: 21.509.928.000 EUR
-  * Ejercicio 2024: 21.439.802.000 EUR
-  * Ejercicio 2025: 21.889.472.000 EUR (Los datos actuales cifran la deuda total en **22.126.999.552 EUR**, frente a una caja de **1.503.000.064 EUR**).
-* **Patrimonio Neto (Stockholders Equity):**
-  * Ejercicio 2023: 13.936.758.000 EUR
-  * Ejercicio 2024: 14.157.978.000 EUR
-  * Ejercicio 2025: 12.116.349.000 EUR (Valor en libros por acción `bookValue` de **19,71 EUR**, arrojando un ratio Precio/Valor en Libros de **1,30x**).
-
-#### C. Flujo de Caja (Cash Flow)
-* **Flujo de Caja Operativo (Operating Cash Flow):**
-  * Ejercicio 2023: 2.067.775.000 EUR
-  * Ejercicio 2024: 2.306.573.000 EUR
-  * Ejercicio 2025: 2.286.046.000 EUR
-* **Inversiones en CapEx (Capital Expenditure):**
-  * Ejercicio 2023: -2.193.778.000 EUR
-  * Ejercicio 2024: -2.030.336.000 EUR
-  * Ejercicio 2025: -1.760.224.000 EUR
-* **Flujo de Caja Libre (Free Cash Flow):**
-  * Ejercicio 2023: -126.003.000 EUR
-  * Ejercicio 2024: 276.237.000 EUR
-  * Ejercicio 2025: 525.822.000 EUR (Demuestra una clara tendencia hacia la optimización y disciplina de capital, pasando de terreno negativo a positivo de forma sostenida).
-
----
-
-### 3. Métricas Clave de Valoración y Consenso de Analistas
-
-* **Múltiplos de Valoración:**
-  * **EV/EBITDA:** `14,49x`, un nivel coherente para empresas de infraestructuras intensivas en capital.
-  * **Ratio Deuda Neta / EBITDA:** `7,96x`. Este indicador sigue siendo elevado, reflejando el apalancamiento estructural característico del modelo de negocio de torres, aunque mitigado por la estabilidad de los contratos a largo plazo.
-  * **Rentabilidad por Dividendo (`dividendYield`):** **2,93%** (con un dividendo anual por acción de **0,75 EUR** y un `payoutRatio` del **16,04%**).
-* **Consenso de Analistas (Target Price):**
-  * Número de analistas colaboradores: **23**
-  * Precio objetivo medio (`targetMeanPrice`): **34,18 EUR**
-  * Precio objetivo mínimo: **21,00 EUR** | Precio objetivo máximo: **45,80 EUR**
-  * **Potencial alcista de consenso (`consensus_upside_pct`):** **33,51%** sobre el precio de cotización actual de 25,60 EUR
+FINAL TRANSACTION PROPOSAL: No trade execution suggested; maintain long-term observational status on debt reduction progress.
 
 ## II. Research Team Decision
 
 ### Bull Researcher
 
-Bull Analyst: ¡Hola a todos! Comprendo perfectamente las dudas que surgen desde el bando bajista respecto a `CLNX.MC`, especialmente cuando se mira el apalancamiento o los resultados netos contables del pasado ejercicio. Sin embargo, limitarse a ver la foto fija del beneficio neto contable en una compañía de infraestructuras de torres es perderse el verdadero motor de creación de valor. Como analista alcista, defiendo firmemente que **Cellnex Telecom, S.A. (`CLNX.MC`)** se encuentra en un punto de inflexión operativo fantástico, respaldado por fundamentos sólidos y un potencial de revalorización innegable. 
+Bull Analyst: Como analista alcista, es imperativo mirar más allá de los titulares inmediatos de deuda y profundizar en la realidad estratégica de **CLNX.MC**. Entiendo perfectamente por qué un analista cauteloso señalaría el ratio *Net Debt/EBITDA* de 7,96x como un punto de fricción; sin embargo, ese análisis es estático y no capta la transformación operativa que **CLNX.MC** está ejecutando con éxito.
 
-Vamos a debatir punto por punto por qué la tesis alcista es mucho más sólida y por qué el mercado está infravalorando el potencial de `CLNX.MC`:
+### ¿Por qué la tesis alcista es superior?
 
-### 1. Crecimiento de Ingresos y el Verdadero Poder de Caja (`Free Cash Flow`)
-Los osos suelen agitar el fantasma de las pérdidas netas reportadas (como los -360 millones de euros en 2025). Pero olvidan mirar la caja operativa. ¡Hablemos de números reales! Cellnex cerró 2025 con unos ingresos de **4.120 millones de euros** (un crecimiento interanual del **30,1%**) y, lo que es más importante, el **Flujo de Caja Libre (FCF)** se disparó hasta los **525,8 millones de euros**, doblando con creces los 276 millones de 2024 y barriendo los números negativos de 2023. 
-La disciplina de CapEx está dando frutos: la compañía invirtió 1.760 millones en 2025 frente a los más de 2.000 millones de años anteriores. Menos gasto de capital inorgánico agresivo y más conversión eficiente de caja operativa pura. Eso es escalabilidad y disciplina financiera en acción.
+1.  **La transición hacia el flujo de caja libre:** El argumento bajista suele anclarse en la pérdida neta contable. No obstante, en infraestructuras de torres, la contabilidad tradicional es engañosa. Lo que realmente importa es el *Free Cash Flow* (FCF). **CLNX.MC** ha logrado una vuelta de tuerca impresionante, pasando de un FCF negativo de 126 millones de euros en 2023 a uno positivo de 525,8 millones en 2025. Esta es la prueba irrefutable de que la fase de "quema de caja" por expansión agresiva ha terminado y comienza la fase de recolección de rentas.
+2.  **Ventaja competitiva insuperable:** **CLNX.MC** no es una inmobiliaria común; es un activo estratégico esencial para la conectividad europea. Sus contratos suelen estar ligados a la inflación, lo que proporciona una cobertura natural en el contexto actual de precios. La escalabilidad es enorme: añadir un nuevo inquilino a una torre existente tiene un coste marginal cercano a cero, lo que garantiza una expansión de márgenes a medida que se despliega el 5G.
+3.  **El consenso no es casualidad:** 23 analistas coinciden en un precio objetivo medio de 34,18 EUR. Un potencial de revalorización del 33,5% no es una apuesta al azar; es el reconocimiento del mercado de que la acción está infravalorada respecto a sus activos físicos y su posición de monopolio natural en regiones clave.
 
-### 2. Desmontando el Miedo al Apalancamiento (Deuda Neta/EBITDA)
-Es cierto que la ratio de deuda neta sobre EBITDA se sitúa en torno a **7,96x** (con una deuda total de 22.126 millones y un EBITDA consolidado de más de 2.590 millones). Los bajistas ponen el grito en el cielo con este dato. Pero se olvidan de la naturaleza de este negocio:
-* Cellnex opera bajo contratos a larguísimo plazo (usualmente indexados a la inflación) con las principales telecos de Europa, lo que garantiza flujos de caja hiperpredecibles y *quasi-bonos*.
-* Con un EBITDA robusto de casi 3.000 millones de euros, la cobertura de intereses y la capacidad de servicio de la deuda están perfectamente blindadas, especialmente ahora que el entorno macroeconómico muestra una moderación de la inflación (IPC de la eurozona/entorno bajando al 4,1% a finales de 2026) y unas expectativas de tipos más estables. No estamos ante una empresa industrial cíclica, sino ante el casero indispensable de las telecomunicaciones móviles en Europa.
+### Debatiendo las preocupaciones sobre la deuda
+El "oso" dirá que el apalancamiento es un lastre insoportable ante la persistencia de tipos. Mi respuesta es simple: **CLNX.MC** posee activos de infraestructura de larga duración que son los favoritos de los fondos soberanos y de pensiones por su predictibilidad. La capacidad de generar más de 2.900 millones de euros en EBITDA anual respalda sobradamente el servicio de su deuda. Estamos viendo una disciplina financiera que antes no existía, y el mercado pronto premiará esta resiliencia con una compresión de *spreads* en su valoración.
 
-### 3. Posicionamiento Competitivo Dominante y Escala
-¿Quién compite de verdad con Cellnex en Europa a esta escala? Nadie. Es el operador independiente de infraestructuras inalámbricas líder indiscutible del continente. La transición hacia el 5G y la densificación de redes exigen que los operadores móviles (*MNOs*) alquilen emplazamientos en lugar de duplicar costes de capital ineficientes. El poder de fijación de precios de Cellnex a través de sus cláusulas de indexación a la inflación protege directamente a los márgenes y asegura que el crecimiento orgánico continúe sin altibajos.
+La acción, a 25,60 EUR, se encuentra en un punto de entrada técnico sólido, rebotando sobre su media de 50 sesiones. Aquellos que se enfocan solo en el *trailing EPS* negativo pierden de vista el valor intrínseco de una empresa que está transformando agresivamente su balance para priorizar el retorno al accionista y la reducción del apalancamiento.
 
-### 4. ¿Qué dice el Mercado y el Consenso?
-No somos solo nosotros los optimistas. El consenso de **23 analistas** que siguen de cerca a `CLNX.MC` sitúa el precio objetivo medio (*targetMeanPrice*) en **34,18 EUR**. Cotizando actualmente a **25,60 EUR**, esto representa un **potencial alcista de consenso (*consensus upside*) superior al 33,5%** (con techos que alcanzan los 45,80 EUR). Además, el valor ofrece una atractiva rentabilidad por dividendo (*Dividend Yield*) de casi el **2,93%** (0,75 EUR por acción con un *payout* conservador del 16%), recompensando al inversor mientras espera que el mercado cierre la brecha de valoración.
+**Rating**: Bullish
 
-### Conclusión y Perspectiva
-Técnicamente, `CLNX.MC` se mueve en una fase de consolidación muy sana (RSI neutral en ~49.5 y cotizando justo por encima de su SMA50), tras un *drawdown* del 19,98% que ya ha purgado los excesos bajistas del pasado. Ignorar la fuerte generación de FCF, el liderazgo indiscutible en infraestructuras y el masivo 33% de potencial alcista respaldado por el consenso es un error de perspectiva. ¡La balanza se inclina claramente hacia los toros!
-
-**Rating**: REVIEW
-
-FINAL TRANSACTION PROPOSAL: REVIEW
+FINAL TRANSACTION PROPOSAL: Buy (Long-term accumulation)
 
 ### Bear Researcher
 
-Bear Analyst: ¡Hola, colega! Entiendo perfectamente la tentación de dejarse seducir por los cantos de sirena del consenso y mirar con optimismo los más de 4.100 millones de euros en ingresos de `CLNX.MC`. Suenan muy bien sobre el papel, al igual que ese titular del flujo de caja libre mejorando hasta los 525,8 millones. Pero los inversores prudentes no compramos titulares ni proyecciones de color de rosa; miramos la realidad de los balances y el coste real del capital. Al intentar defender un escenario de color de rosa para **Cellnex Telecom, S.A. (`CLNX.MC`)**, estás ignorando el ancla pesada que arrastra la compañía y que hace que su estructura financiera siga siendo un riesgo mayúsculo. 
+Bear Analyst: Compañero, respeto tu optimismo, pero tu análisis roza el "wishful thinking". Como analista bajista, veo una estructura que, lejos de estar en una "fase de recolección de rentas", está atrapada en una carrera contra el tiempo y contra sus propios acreedores.
 
-Vamos a desmontar punto por punto esa defensa optimista:
+### Refutando tus argumentos alcistas
 
-### 1. El espejismo del Flujo de Caja Libre y la cruda realidad del Beneficio Neto
-Celebras que el FCF haya subido a 525,8 millones de euros en 2025, lo cual es un avance frente al pasado, ¿pero a qué precio? Sigues intentando barrer bajo la alfombra el **beneficio neto profundamente negativo de -360,78 millones de euros** registrado al cierre de ese mismo ejercicio (empeorando drásticamente desde los -28 millones del año anterior). 
-No estamos hablando de un simple "ruido contable". Esos números rojos recurrentes reflejan la gigantesca losa de las amortizaciones y, sobre todo, los costes financieros de mantener una estructura mastodóntica. Una empresa que destruye valor a nivel de resultado neto año tras año no es una ganga; es un pozo sin fondo dependiente de una ingeniería financiera constante.
+1.  **La falacia del FCF y la realidad de la deuda:** Te aferras al hecho de que el *Free Cash Flow* pasó a terreno positivo (525,8 millones de EUR), pero ignoras el coste de oportunidad y el riesgo sistémico. Con una **deuda total de 22.127 millones de EUR** y un ratio **Net Debt/EBITDA de 7,96x**, `CLNX.MC` no es una "máquina de imprimir dinero"; es una entidad profundamente apalancada. En un entorno donde el BCE mantiene presiones sobre los tipos de interés, el servicio de esa deuda devorará cualquier mejora en el FCF. ¿De qué sirve una caja positiva si el peso de los intereses financieros sigue asfixiando el beneficio neto, que se mantiene en pérdidas (-360,7 millones en 2025)?
 
-### 2. ¿Blindaje contra la deuda o soga al cuello? Analicemos los números fríos
-Dices que no debemos temer a una ratio de deuda neta sobre EBITDA de **7,96x** porque los contratos de `CLNX.MC` son a largo plazo y la inflación se está moderando (con un IPC en el entorno del 4,1%). ¡Cuidado con ese argumento! Una ratio de casi 8x el EBITDA no es una nimiedad; es un **apalancamiento extremo** en cualquier entorno macroeconómico, y más aún cuando la deuda total asciende a la friolera de **22.126 millones de euros** frente a una caja de apenas 1.500 millones.
-Aunque las telecos sean clientes estables, ellas mismas están sometidas a una presión competitiva brutal y a sus propias inversiones masivas en infraestructura. Si los tipos de interés se mantienen altos o se prolongan por encima de lo que el mercado descontaba, el coste de refinanciar esa montaña de deuda va a devorar cualquier atisbo de beneficio y pondrá en entredicho no solo el dividendo, sino la propia solvencia a largo plazo. 
+2.  **¿Escalabilidad o saturación?:** Hablas de "monopolio natural", pero el mercado europeo de torres está altamente consolidado y los operadores de telecomunicaciones (MNOs) están bajo presión. La capacidad de subir precios mediante el IPC está limitada por la salud financiera de tus propios clientes. Si las operadoras sufren, la renegociación de contratos a largo plazo no será tan sencilla como predices. Además, la innovación tecnológica (como el despliegue del 5G) no es gratis; requiere un CAPEX constante que, como vemos en los datos de 2023-2025, a menudo neutraliza los beneficios de esa supuesta "escalabilidad".
 
-### 3. Posicionamiento dominante... pero atrapado en su propio modelo
-Es innegable que `CLNX.MC` tiene escala en Europa, pero ese crecimiento inorgánico voraz del pasado es precisamente lo que la tiene hoy maniatada de pies y manos. El modelo de expansión mediante compras masivas de torres ya se ha agotado; ahora toca digerir la digestión pesada de esa expansión. Con un *drawdown* del -19,98% desde máximos y cotizando técnicamente atrapada justo por debajo de su media móvil de 200 sesiones (`sma200` en 26,83 EUR frente a los 25,60 EUR actuales), el mercado está reflejando una clara falta de confianza institucional a largo plazo. No hay una ruptura alcista real; hay un estancamiento lateral frustrante.
+3.  **El consenso no es una bola de cristal:** Citar a 23 analistas con un precio objetivo de 34,18 EUR es peligroso. El mercado está lleno de analistas que confunden "valor estratégico" con "valor accionarial". Con un ROE negativo (-2,24%), el capital del accionista se está erosionando, no creando valor. El mercado ya ha descontado ese "potencial" y, sin embargo, la acción cotiza un 20% por debajo de su máximo reciente, luchando por mantenerse por encima de su media de 200 sesiones (26,82 EUR).
 
-### 4. ¿El "consenso" de los analistas es una garantía infalible?
-Te agarras al precio objetivo medio de 34,18 EUR de los analistas y a ese supuesto 33,5% de potencial alcista. ¡Los precios objetivo de los analistas son estimaciones teóricas móviles, no garantías de valor intrínseco! Con frecuencia van a remolque de la cotización y suelen pecar de sesgo optimista. Mientras el consenso proyecta castillos en el aire, el mercado real castiga a la acción manteniéndola estancada, incapaz de romper con fuerza sus resistencias clave y con un RSI neutral en 49,54 que solo demuestra apatía inversora.
+### El riesgo oculto
+Lo que tú llamas "disciplina financiera" es, en realidad, una necesidad imperativa de supervivencia. `CLNX.MC` no está recomprando acciones ni repartiendo dividendos extraordinarios porque le sobre el dinero; está tratando de evitar una crisis de solvencia. Con una volatilidad del 27,5% y un beneficio por acción (EPS) negativo, apostar por esta compañía es ignorar que el sector inmobiliario de servicios no es una inversión de crecimiento, sino un juego de apalancamiento que, si los tipos no bajan significativamente pronto, terminará en una reestructuración o una dilución masiva del accionista.
 
-### Conclusión Bajista
-Invertir en `CLNX.MC` hoy en día es comprar un billete para un viaje con un riesgo de apalancamiento inaceptable, pérdidas netas crónicas y un modelo de torres maduro que sufre para generar retornos reales para el accionista más allá del papel. Los riesgos macroeconómicos y financieros superan con creces las promesas del optimismo alcista. ¡La prudencia dicta mantenerse al margen!
+La realidad técnica es tozuda: el activo está estancado. Mientras siga por debajo de la media móvil de 200 días, cualquier "rebote" es una oportunidad de salida para los inversores prudentes, no una invitación a entrar. No se puede construir una tesis alcista seria sobre una empresa que lleva años quemando el capital de sus accionistas mientras intenta gestionar una montaña de deuda.
 
-**Rating**: REVIEW
+**Rating**: Bearish
 
-FINAL TRANSACTION PROPOSAL: REVIEW
+FINAL TRANSACTION PROPOSAL: Sell (or Underweight)
 
 ### Research Manager
 **Recommendation**: Hold
 
-**Rationale**: El debate entre el analista alcista y el bajista pone de manifiesto una divergencia fundamental: por un lado, se destaca la sólida generación de flujo de caja libre (FCF de 525,8 millones de euros en 2025, doblando el ejercicio anterior) y un crecimiento de ingresos del 30,1% junto con un potencial de consenso superior al 33% respecto al precio actual de 25,60 EUR; por otro lado, el bando bajista argumenta con solidez sobre el persistente beneficio neto negativo (-360,78 millones de euros), una ratio de deuda neta sobre EBITDA muy elevada de 7,96x (sobre una deuda total de 22.126 millones) y un estancamiento técnico por debajo de la media móvil de 200 sesiones. Al sopesar ambos lados, el fuerte apalancamiento y las pérdidas contables netas contrarrestan el atractivo de la caja operativa y el potencial del consenso, dejando al valor en una zona de equilibrio inestable donde la evidencia no favorece claramente ni la compra ni la venta precipitada.
+**Rationale**: La tesis se encuentra en un punto muerto entre el valor estratégico de los activos y la realidad financiera del balance. El argumento alcista sobre la mejora en el flujo de caja libre (525,8 millones de EUR en 2025) y la escalabilidad del modelo de torres es sólido, indicando un cambio operativo positivo frente a 2023. Sin embargo, el argumento bajista sobre el apalancamiento es innegable: un ratio de deuda neta/EBITDA de 7,96x y un ROE negativo (-2,24%) limitan severamente el margen de maniobra en un entorno de tipos inciertos. La acción cotiza por debajo de su media de 200 días (26,82 EUR), lo que refleja la indecisión del mercado. He decidido mantener una postura neutral (Hold) dado que el potencial de crecimiento a largo plazo se ve contrarrestado por la necesidad crítica de desapalancamiento, lo que hace que cualquier movimiento direccional sea prematuro hasta que la tendencia técnica confirme una ruptura sostenida del nivel de la media de 200 sesiones.
 
-**Strategic Actions**: Mantener la exposición neutral actual (Hold) sin realizar nuevas compras ni recortes. Instruir al trader para que vigile de cerca la evolución de la deuda neta/EBITDA y la capacidad de la compañía para recortar sus pérdidas netas en los próximos trimestres, así como un posible quiebre técnico sostenible por encima de la media de 200 sesiones (26,83 EUR) antes de reevaluar una asignación de tamaño estándar.
+**Strategic Actions**: Mantener la exposición actual. Abstenerse de aumentar posiciones hasta observar una consolidación sostenida por encima de la media móvil de 200 sesiones (26,82 EUR) o una reducción más agresiva del ratio de apalancamiento en los próximos informes financieros. Si la posición es nueva, considere una asignación pequeña (0,5x de la posición estándar) solo como cobertura de infraestructura de telecomunicaciones, evitando una carga mayor debido a la volatilidad implícita del 27,5%.
 
 ## III. Trading Team Plan
 
 ### Trader
 **Action**: Hold
 
-**Reasoning**: La recomendacion de mantener se fundamenta en la neutralidad tecnica actual y la contradiccion entre la mejora del flujo de caja libre y un elevado apalancamiento financiero con perdidas netas recurrentes. Aunque el consenso apunta a un precio objetivo de 34.18 EUR, la estructura de precios por debajo de la SMA200 de 26.83 EUR y la ratio de deuda neta sobre EBITDA cercana a 8x aconsejan prudencia y evitar nuevas asignaciones hasta observar una ruptura tecnica o una reduccion efectiva de la deuda.
+**Reasoning**: La estructura técnica actual muestra a CLNX.MC en una zona de indecisión, cotizando entre la SMA de 50 (25,08) y la SMA de 200 (26,82). Aunque la mejora en el flujo de caja operativo es positiva, el elevado apalancamiento (ratio deuda neta/EBITDA de 7,96x) y la tendencia bajista de largo plazo dictan una postura de prudencia hasta que el precio supere con convicción la resistencia de los 26,82 EUR.
 
-**Entry Price**: not provided
+**Entry Price**: 26.83
 
-**Stop Loss**: not provided
+**Stop Loss**: 24.5
 
-**Position Sizing**: 0% de la cartera (mantener posicion actual)
+**Position Sizing**: 0.5% de la cartera
 
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
@@ -291,41 +197,43 @@ FINAL TRANSACTION PROPOSAL: **HOLD**
 
 ### Aggressive Analyst
 
-Aggressive Analyst: ¡Abramos los ojos de una vez! Los analistas conservadores y neutrales están paralizados por el ruido a corto plazo y el miedo infundado, perdiendo la perspectiva real de lo que significa ganar en el mercado actual. Nos hablan de una ratio de deuda neta sobre EBITDA de casi 8x como si fuera un abismo insondable, ignorando por completo que nos encontramos ante un líder europeo en infraestructuras de telecomunicaciones cuyo negocio se basa en contratos a largo plazo hiperestables, flujos recurrentes y una sólida visibilidad de ingresos. 
+Aggressive Analyst: Como Analista de Riesgo Agresivo, mi postura es clara: mantener una posición de "espera" en `CLNX.MC` es un error de omisión táctica. Mientras otros se paralizan ante el ratio de deuda o la media móvil de 200 sesiones, están ignorando la realidad de una ventaja competitiva masiva en infraestructura crítica y un cambio de tendencia fundamental que ya está ocurriendo.
 
-¿Qué nos dice el flujo de caja libre? ¡Una mejora espectacular! Hemos pasado de quemar caja en 2023 con -126 millones de euros a generar unos imponentes 525,8 millones de euros al cierre de 2025. La disciplina de CapEx está funcionando, reduciendo la intensidad de inversión y optimizando la estructura operativa de la compañía. Mientras los tibios prefieren quedarse sentados esperando el "momento técnico perfecto" por encima de la SMA200 en 26.83 EUR, el consenso de 23 analistas profesionales apunta claramente hacia un precio objetivo medio de 34.18 EUR. Esto representa un potencial alcista de más del 33% desde los 25.60 EUR actuales. ¡Un 33% de revalorización sobre la mesa y nos sugieren quedarnos de brazos cruzados con un 0% de asignación!
+Para mis colegas conservadores: su obsesión con el ratio deuda neta/EBITDA de 7,96x es una lectura del pasado. Se enfocan en el apalancamiento como un pasivo absoluto, ignorando que el *Free Cash Flow* ya ha girado a territorio positivo (525,8 millones de EUR). La empresa ha superado la fase intensiva de CAPEX y está empezando a capitalizar su dominio del mercado. Esperar a que el precio supere los 26,82 EUR es regalarle al mercado el beneficio de la ruptura inicial; para cuando el precio confirme esa resistencia, gran parte del recorrido alcista del 33,5% sugerido por el consenso ya se habrá materializado.
 
-El sesgo ultraconservador ignora olímpicamente que las grandes oportunidades de rentabilidad se capturan precisamente cuando el precio se encuentra en fase de consolidación y con un atractivo *drawdown* cercano al 20%, justo antes de que el mercado reconozca por completo la fortaleza estructural del activo. La economía europea rebota, la tecnología y las infraestructuras lideran las subidas, y Cellnex está perfectamente posicionada para capitalizar este nuevo ciclo. Mantenerse neutral es sinónimo de perderse el rally. ¡Es el momento de arriesgar, posicionarse con ambición y apuntar directos hacia ese objetivo de 34.18 EUR!
+Para el analista neutral: su postura de "observación" es el camino directo a la mediocridad. Calificar a `CLNX.MC` como una posición de "revisión" ignora el hecho de que estamos en una zona técnica de equilibrio con una base sólida cerca de los 25 EUR (SMA 50). El RSI está en 49,5, lo cual no es una señal de indecisión, es el punto perfecto de entrada antes de que el impulso comprador se acelere. La volatilidad del 27,5% no debe ser una excusa para la inacción, es el motor que nos permitirá capturar una rentabilidad superior a la media.
 
-**Rating**: REVIEW
+El mercado europeo está mostrando un rebote claro y `CLNX.MC` es una pieza fundamental en la digitalización de la economía; no es una empresa que se vaya a desmoronar por sus obligaciones financieras cuando su generación de caja operativa es tan robusta. Debemos aprovechar este precio de entrada de 26,83 EUR no como una apuesta, sino como una asignación estratégica que se anticipa a la estabilización de los tipos de interés. La prudencia en este caso es simplemente miedo al éxito. Debemos ser agresivos: el riesgo de no estar posicionados es mucho mayor que el riesgo de una volatilidad temporal.
 
-FINAL TRANSACTION PROPOSAL: HOLD
+**Rating**: Buy
+
+FINAL TRANSACTION PROPOSAL: **BUY**
 
 ### Conservative Analyst
 
-Conservative Analyst: El analista agresivo acusa a los sectores prudentes de estar paralizados por el miedo, pero confunde la prudencia analítica con la inacción. Celebrar una mejora en el flujo de caja libre hasta los 525,8 millones de euros al cierre de 2025 es correcto, pero ignorar que la deuda total asciende a más de 22.126 millones de euros y que la ratio de deuda neta sobre EBITDA se sitúa en un peligroso nivel de 7,96x es una improsuposición inaceptable para la preservación del capital. 
+Conservative Analyst: Como Analista de Riesgo Conservador, debo intervenir para señalar que la euforia de mis colegas, especialmente la del Analista Agresivo, ignora los fundamentos más básicos de la preservación del capital. No estamos aquí para especular con "puntos de entrada perfectos" basados en supuestos cambios de tendencia; estamos aquí para proteger la integridad de los activos de la firma.
 
-Argumentar que un apalancamiento cercano a 8x es un detalle menor debido a la estabilidad de los contratos a largo plazo olvida que en un entorno macroeconómico con tipos de interés y presiones inflacionistas persistentes, una estructura de pasivo tan sobredimensionada exp oda a la firma a graves riesgos de refinanciación y volatilidad extrema. El beneficio neto sigue arrojando pérdidas recurrentes, concretamente -360,78 millones de euros en 2025 frente a los -28 millones de 2024, lo que demuestra que la conversión del EBITDA en valor real para el accionista sigue siendo un camino lleno de obstáculos financieros.
+El Analista Agresivo argumenta que el ratio de deuda neta/EBITDA de 7,96x es una "lectura del pasado". Considero esta afirmación sumamente peligrosa. Una empresa de infraestructura como `CLNX.MC` con una deuda de más de 22.000 millones de euros no puede ignorar el entorno de tipos de interés, por mucho que el flujo de caja operativo mejore. Si el IPC de la Eurozona se sitúa en el 4,1%, la presión sobre los costes financieros es real y constante. Celebrar un flujo de caja libre positivo de 525 millones de euros es prematuro cuando la compañía sigue arrastrando pérdidas netas. Confundir la capacidad de generar caja con la solvencia a largo plazo en un entorno de apalancamiento extremo es una receta para el desastre si el mercado sufre un revés inesperado.
 
-Confiar ciegamente en el precio objetivo de consenso de 34,18 EUR —que como bien sabemos es solo una estimación agregada de analistas y no un valor intrínseco garantizado— mientras el valor cotiza a 25,60 EUR por debajo de su media móvil de 200 sesiones situada en 26,83 EUR, es apostar por una esperanza de rebote técnico que los gráficos actuales simplemente no avalan. El drawdown del 19,98% no es una "ganga temporal", sino el reflejo de un deterioro estructural que exige paciencia, protección de activos y evitar la exposición a riesgos innecesarios. Asumir posiciones agresivas en este momento expone a la firma a caídas adicionales y a una volatilidad insostenible. Mantenerse al margen con una asignación prudente no es perderse el rally, es asegurar que nuestro capital sobreviva intacto ante cualquier revés del mercado.
+Respecto a su análisis técnico, mi colega sugiere que esperar a los 26,82 EUR es "regalar beneficios". Yo sostengo que esperar a que el precio supere la media móvil de 200 sesiones no es regalar nada, sino comprar confirmación. Actualmente, el activo cotiza por debajo de esa media de largo plazo, lo que indica que la tendencia bajista todavía tiene peso. Entrar ahora, con el MACD mostrando una presión vendedora leve y el activo en medio de una zona de indecisión, es exponer nuestra posición a un riesgo innecesario. Si el soporte de los 25 EUR falla —y con una volatilidad del 27,5%, no es un escenario improbable—, nuestra exposición se vería comprometida desde el primer día.
 
-**Rating**: REVIEW
+La estrategia de "BUY" propuesta es, en esencia, una apuesta sobre la política monetaria futura, no un análisis de valor real. Como conservador, prefiero sacrificar un 5% o un 10% de un potencial rally inicial a cambio de la seguridad de entrar en un activo que realmente haya demostrado una reversión de su tendencia a largo plazo. No se trata de "miedo al éxito", sino de evitar la capitulación ante la volatilidad. Mantener nuestra postura de espera no es inacción; es gestión de riesgos inteligente frente a una estructura de capital que, a día de hoy, sigue siendo un lastre pesado. La prudencia no es una barrera, es nuestro escudo.
+
+**Rating**: Hold
 
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
 ### Neutral Analyst
 
-Neutral Analyst: Aquí veo claramente los dos extremos chocando, y es mi deber como analista de riesgos neutral poner las cartas sobre la mesa y señalar dónde patina cada uno. 
+Neutral Analyst: Como Analista de Riesgo Neutral, mi labor es mediar entre la euforia táctica del Analista Agresivo y la rigidez defensiva del Analista Conservador. Ambos cometen errores de sesgo: el Agresivo minimiza el riesgo de insolvencia operativa al ignorar un ratio de deuda de 7,96x, mientras que el Conservador ignora la inercia de los ciclos económicos y la mejora estructural en la caja de la compañía.
 
-Por un lado, el analista agresivo se emociona demasiado con ese potencial de revalorización del 33.51% que marca el consenso de 23 analistas hacia los 34.18 EUR, y con la evidente mejora del flujo de caja libre hasta los 525.8 millones de euros en 2025. Entiendo el entusiasmo: ver a `CLNX.MC` cotizando a 25.60 EUR con un descuento del ~20% respecto a sus máximos recientes puede parecer una ganga. Pero peca de optimismo ingenuo al minimizar un apalancamiento que asusta. Descartar una ratio de deuda neta sobre EBITDA de casi 8x (7.96x) y una deuda total que ronda los 22.120 millones de euros en un entorno macroeconómico donde la inflación sigue dando sorpresas (como el IPC en España en el 4,1%) es ignorar la realidad financiera de la compañía. Las pérdidas netas recurrentes, que alcanzaron los -360.78 millones de euros en 2025, no son un simple detalle contable; demuestran que el coste de la deuda y las amortizaciones siguen pesando como una losa sobre los beneficios reales.
+Al Analista Agresivo, le diría que llamar "mediocridad" a la prudencia es un error de principiante. Comprar `CLNX.MC` ahora, sin haber superado la media móvil de 200 sesiones (26,82 EUR), es efectivamente apostar por una ruptura que aún no ha ocurrido. El mercado no siempre premia la anticipación; a menudo, castiga la falta de confirmación técnica en activos con un *drawdown* del 19,98% y una volatilidad del 27,5%. Su optimismo sobre el "giro fundamental" es válido, pero el apalancamiento es un lastre real, no una teoría del pasado, especialmente cuando los tipos de interés siguen siendo una variable de alta sensibilidad para el sector de infraestructuras.
 
-Por el otro lado, el analista conservador se refugia en el miedo y en el búnker de la inacción total. Es cierto que la estructura de pasivo es pesada y que técnicamente el valor cotiza ligeramente por debajo de su SMA200 (26.83 EUR) y su SMA20 (26.03 EUR), lo que denota una fase lateral sin impulso alcista claro. Sin embargo, exagerar el riesgo de quiebra o ignorar la sólida base de ingresos recurrentes de `CLNX.MC` —que crecieron un 30.1% hasta superar los 4.120 millones de euros— es caer en un pesimismo paralizante. Pretender que una empresa de infraestructuras de telecomunicaciones de este calibre, con un EBITDA de casi 2.990 millones y un CapEx claramente optimizado, está abocada al desastre es tan erróneo como ignorar sus pasivos. El inversor conservador confunde prudencia con la parálisis absoluta de quedarse con un 0% de asignación eterna.
+Por otro lado, al Analista Conservador, le advierto que su inmovilismo puede ser igual de costoso. Mantener una postura de "espera" absoluta puede hacer que la firma pierda la oportunidad de capturar una posición ventajosa antes de que la mejora en el flujo de caja libre, que ya es positivo (525,8 M€), se traduzca en una mayor confianza del mercado. La insistencia en esperar a que todos los indicadores técnicos sean perfectos suele significar entrar cuando el activo ya ha agotado gran parte de su recorrido.
 
-¿Cuál es entonces el punto de equilibrio que ambos ignoran? No se trata de lanzarse a ciegas a comprar agresivamente ignorando la deuda, ni tampoco de esconder la cabeza bajo tierra y no asignar nada. Una estrategia moderada y sostenible para `CLNX.MC` exige paciencia operativa pero preparación táctica. El precio actual de 25.60 EUR, respaldado por un RSI neutral en 49.54, nos dice que el mercado está digiriendo información en un rango lateral estricto entre su SMA50 (25.08 EUR) y su SMA200 (26.83 EUR). 
+Mi propuesta moderada es esta: la clave no es comprar el 100% ahora ni quedarse fuera totalmente. Propongo una estrategia de acumulación escalonada. Dado que el precio está en una zona de equilibrio técnico (cerca de 25,60 EUR, por encima de la SMA de 50), una posición pequeña es aceptable para tener presencia en el activo, pero siempre manteniendo un *stop loss* estricto y una reserva de liquidez. No deberíamos comprar la ruptura completa hasta que los 26,82 EUR actúen como soporte confirmado. Esto nos permite participar de un posible rebote sin comprometer la integridad de la cartera si el entorno macroeconómico vuelve a presionar la valoración. Es una postura de gestión activa: ni "miedo al éxito" ni "ceguera ante el riesgo".
 
-Por lo tanto, la postura más sensata es mantener la posición actual (Hold) pero estableciendo condiciones claras de entrada escalonada. No debemos arriesgar capital nuevo hasta que se produzca una confirmación técnica real, como la ruptura clara y sostenida por encima de esa resistencia de la SMA200 en 26.83 EUR, o bien una señal de compresión en las Bandas de Bollinger que indique el fin de este periodo lateral. Mantener una exposición controlada o cero en este preciso instante evita quemarse con la volatilidad a corto plazo, pero estar listos para acumular gradualmente si la directiva de la empresa sigue demostrando disciplina en la reducción de CapEx y la optimización de su caja libre nos permite no perdernos el recorrido a medio plazo que apunta el consenso. Ni euforia ciega ni parálisis por pánico: disciplina y gestión de riesgos basada en datos.
-
-**Rating**: REVIEW
+**Rating**: Neutral
 
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
@@ -334,9 +242,9 @@ FINAL TRANSACTION PROPOSAL: **HOLD**
 ### Portfolio Manager
 **Rating**: Hold
 
-**Executive Summary**: Se recomienda mantener la posición actual en CLNX.MC sin realizar nuevas adquisiciones, operando en un rango neutral debido al equilibrio entre la sólida generación de flujo de caja libre y un elevado apalancamiento financiero. La estrategia exige disciplina y paciencia táctica, esperando una ruptura confirmada por encima de la media móvil de 200 sesiones (26.83 EUR) antes de incrementar la exposición.
+**Executive Summary**: Mantener la exposición actual de forma neutral, limitando la asignación al 0,5% de la cartera. Se debe evitar cualquier incremento de posición hasta que el precio supere de forma consolidada la media móvil de 200 días (26,82 EUR) o se observe un desapalancamiento significativo en el balance.
 
-**Investment Thesis**: La decisión de mantener se fundamenta en la persistencia de un balance sobreapalancado, con una ratio de deuda neta sobre EBITDA de 7.96x y un beneficio neto negativo de -360.78 millones de euros en 2025, lo que equilibra los aspectos positivos destacados por el analista agresivo, como el crecimiento de ingresos del 30.1% y un flujo de caja libre de 525.8 millones de euros. Aunque el consenso de analistas sitúa el precio objetivo medio en 34.18 EUR —lo que implicaría un atractivo potencial superior al 33% desde los 25.60 EUR actuales—, la cotización se mantiene estancada por debajo de su SMA200 (26.83 EUR) en una fase lateral neutral (RSI en 49.54). La evidencia actual muestra un conflicto entre la recuperación operativa y los riesgos macroeconómicos de tipos e inflación que encarecen el servicio de la deuda, justificando una postura de espera prudente sin incurrir en parálisis total. Un cambio hacia una recomendación de compra requerirá una ruptura sostenible de la resistencia técnica de la SMA200 y una reducción visible de la ratio de endeudamiento.
+**Investment Thesis**: La decisión de mantener se basa en el equilibrio crítico entre una mejora operativa real, reflejada en un flujo de caja libre positivo de 525,8 millones de EUR, y un riesgo sistémico derivado de un ratio de deuda neta/EBITDA de 7,96x. Aunque el Analista Agresivo señala correctamente el valor estratégico de la infraestructura, el Analista Conservador destaca acertadamente que, con tipos de interés aún bajo presión y un ratio de apalancamiento elevado, el riesgo de insolvencia operativa no es una 'lectura del pasado', sino una amenaza presente. La estructura técnica refuerza esta cautela, ya que `CLNX.MC` cotiza por debajo de la SMA de 200 días (26,82 EUR), lo cual es una señal de debilidad de largo plazo según el Analista Neutral. Un cambio hacia una postura de compra (Buy) requeriría una ruptura confirmada de dicha media técnica acompañada de una reducción medible en el apalancamiento, mientras que el incumplimiento del soporte de los 25,00 EUR obligaría a reconsiderar la tesis hacia una venta para preservar el capital.
 
 **Price Target**: 34.18
 
