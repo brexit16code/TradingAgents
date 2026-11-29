@@ -1,80 +1,68 @@
 **Rating**: REVIEW
 
-FINAL TRANSACTION PROPOSAL: HOLD
+**FINAL TRANSACTION PROPOSAL**: HOLD
 
 ---
 
-# Informe Fundamental y Análisis Financiero de Bankinter, S.A. (`BKT.MC`)
+### Informe Fundamental Integral: Bankinter, S.A. (`BKT.MC`)
 
-**Fecha del informe:** 28 de noviembre de 2026  
-**Ticker:** `BKT.MC`  
-**ISIN / Identidad Resuelta:** Bankinter, S.A. (Sector: Servicios Financieros / Bancos Regionales, Bolsa de Madrid - MCE)  
-**Divisa:** EUR  
+#### 1. Perfil de la Compañía y Contexto de Mercado
+* **Identidad Resuelta**: Bankinter, S.A. (`BKT.MC`), cotizada en la Bolsa de Madrid (MCE) y perteneciente al sector de servicios financieros, subsector de banca regional.
+* **Fecha de Análisis**: 29 de noviembre de 2026.
+* **Precio de Cierre Reciente**: 13,96 EUR (fecha de precio: 27 de noviembre de 2026), reflejando un movimiento alcista del 1,82% en la sesión previa en consonancia con el rebote general de las bolsas europeas y del sector bancario (como recogen los titulares fechados el 27 de noviembre de 2026, por ejemplo, en *Revista Consejeros* y *el boletin*).
+* **Capitalización Bursátil**: 12.545.800.192 EUR.
 
----
+#### 2. Análisis de Estados Financieros e Historial Financiero
+Tomando como base los estados financieros anuales suministrados para el periodo cerrado:
 
-## 1. Perfil de la Compañía y Resumen de Negocio
+* **Cuenta de Resultados (Income Statement)**:
+  * **Ingresos Totales (Total Revenue)**: 
+    * 2025: 3.128.426.000 EUR
+    * 2024: 3.082.391.000 EUR
+    * 2023: 2.913.716.000 EUR
+    * *Evolución*: Demuestra un crecimiento constante y positivo en la línea de ingresos operativos de la entidad.
+  * **Beneficio Neto (Net Income)**:
+    * 2025: 1.089.976.000 EUR
+    * 2024: 952.971.000 EUR
+    * 2023: 844.787.000 EUR
+    * *Evolución*: Sólida tendencia alcista en la rentabilidad neta, superando la barrera de los mil millones de euros en el ejercicio 2025.
 
-Bankinter, S.A. (`BKT.MC`) opera como uno de los bancos regionales de referencia en el mercado español, cotizando en la Bolsa de Madrid y formando parte del selectivo nacional. Su modelo de negocio abarca banca comercial, banca de empresas, banca privada y gestión de activos, destacando históricamente por su eficiencia operativa y calidad de activos dentro del sector financiero europeo.
+* **Balance de Situación (Balance Sheet)**:
+  * **Total de Activos**:
+    * 2025: 131.018.892.000 EUR
+    * 2024: 121.971.823.000 EUR
+    * 2023: 113.011.642.000 EUR
+  * **Deuda Total (Total Debt)**:
+    * 2025: 11.940.846.000 EUR (con cifras actualizadas de fundamentales situándola en 10.998.782.976 EUR para el último tramo). Nota metodológica: No se aplican reglas industriales de deuda/EBITDA a entidades bancarias.
+  * **Patrimonio Neto (Stockholders Equity)**:
+    * 2025: 6.411.484.000 EUR
+    * 2024: 5.877.665.000 EUR
+    * 2023: 5.322.940.000 EUR
 
----
+* **Flujos de Caja (Cash Flow Statement)**:
+  * **Flujo de Caja Operativo (Operating Cash Flow)**: Registró -598.882.000 EUR en 2025, en contraste con los 1.941.443.000 EUR de 2024 y 658.419.000 EUR en 2023.
+  * **Gasto de Capital (CapEx)**: -167.737.000 EUR (2025), -151.101.000 EUR (2024) y -90.382.000 EUR (2023).
+  * **Flujo de Caja Libre (Free Cash Flow)**: -766.619.000 EUR (2025), frente a los positivos 1.790.342.000 EUR de 2024.
 
-## 2. Análisis Financiero Fundamental y de Valoración
+#### 3. Métricas Financieras y de Valoración Clave
+* **PER (Trailing PE)**: 10,99x
+* **PER Adelantado (Forward PE)**: 9,61x
+* **Precio / Valor en Libros (Price to Book)**: 1,87x
+* **Beneficio por Acción (EPS)**: 1,27 EUR (Trailing) / 1,45 EUR (Forward estimado).
+* **Rentabilidad por Dividendo (Dividend Yield)**: ~4,44% (con un dividendo de 0,62 EUR y un *payout ratio* de aproximadamente 48,64%).
+* **Rentabilidad sobre el Recursos Propios (ROE)**: 17,64%, denotando una alta eficiencia en la generación de beneficios sobre el capital de los accionistas.
+* **Márgenes de Beneficio (Profit Margins)**: 41,13%.
+* **Consenso de Analistas**: El precio objetivo medio (*targetMeanPrice*) se sitúa en 16,70 EUR (con un rango entre 10,30 EUR y 22,50 EUR aportado por 22 opiniones de analistas), lo que implica un potencial alcista de consenso (*consensus_upside_pct*) del 19,66% frente al precio actual de 13,96 EUR.
+* **Valoración Relativa**: El PER adelantado de `BKT.MC` se sitúa en línea con la mediana de sus pares comparables en el mercado español (`SAB.MC`, `SAN.MC`, `BBVA.MC`, `CABK.MC`, `UNI.MC`), registrando un ratio frente a la mediana peer de 0,95x (catalogado como PER relativo intermedio).
 
-A partir de los datos financieros más recientes recopilados (con cierre al ejercicio anual y reportes actualizados a noviembre de 2026):
+#### 4. Indicadores Técnicos
+* **Medias Móviles**: SMA20 en 14,26 EUR, SMA50 en 14,93 EUR y SMA200 en 14,80 EUR. El precio actual (13,96 EUR) cotiza por debajo de sus principales medias móviles de corto y medio plazo.
+* **RSI (14)**: 43,33 (zona neutral, ligeramente sesgada hacia la debilidad reciente).
+* **MACD**: -0,31 (con línea de señal en -0,28), mostrando presión bajista de corto plazo.
+* **Volatilidad (28,28%)** y **Drawdown** de -17,66% desde máximos recientes. Los retornos a 63 sesiones muestran una contracción del -16,00% (con un rendimiento relativo frente al índice de referencia de -13,79 puntos porcentuales).
 
-* **Capitalización de Mercado:** 12.545.800.192 EUR (~12.550 millones de EUR).
-* **Cotización Actual:** 13,96 EUR (precio a fecha 27 de noviembre de 2026).
-* **PER (Trailing P/E):** 10,99x
-* **PER Futuro (Forward P/E):** 9,61x
-* **Precio / Valor en Libros (Price to Book):** 1,87x (con un valor en libros por acción de 7,455 EUR).
-* **Beneficio por Acción (EPS):** 1,27 EUR (Trailing) / 1,4531 EUR (Forward estimado).
-* **Rentabilidad por Dividendo (Dividend Yield):** 4,44% (con un dividendo ordinario de 0,62 EUR por acción y un *payout ratio* del 48,64%).
-* **Rentabilidad sobre Recursos Propios (ROE):** 17,64%, lo que refleja una sólida eficiencia en la generación de beneficios sobre el capital de los accionistas.
-* **Márgenes de Beneficio:** Margen de beneficio neto del 41,13%, evidenciando una alta rentabilidad estructural sobre los ingresos totales.
-* **Valoración relativa sectorial:** Su ratio frente a la mediana de *forward P/E* de sus comparables (*peers* en el mercado español como `SAB.MC`, `SAN.MC`, `BBVA.MC`, `CABK.MC`, `UNI.MC`) se sitúa en 0,95x (catalogado como un PER relativo intermedio).
-* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) de los analistas se sitúa en **16,705 EUR** (con un rango entre un mínimo de 10,30 EUR y un máximo de 22,50 EUR, cubierto por 22 opiniones de analistas), lo que arroja un potencial alcista de consenso (*consensus upside*) del **19,66%**.
+#### 5. Evidencia Externa y Noticias Macroeconómicas Recientes
+Durante la semana analizada (fines de noviembre de 2026), la agenda financiera ha estado marcada por la evolución del IPC de noviembre en España (descendiendo al 4,1% según datos de Rankia del 27 de noviembre de 2026) y el comportamiento general de las bolsas europeas impulsadas por el sector bancario y tecnológico. No obstante, la muestra de titulares específicos de noticias de la compañía en los últimos siete días no cubre la totalidad de eventos corporativos internos, por lo que se debe extremar la cautela operativa.
 
----
-
-## 3. Estados Financieros Históricos
-
-### Cuenta de Resultados (Income Statement)
-* **Total Revenue (Ingresos Totales):**
-  * 2025: 3.128.426.000 EUR
-  * 2024: 3.082.391.000 EUR
-  * 2023: 2.913.716.000 EUR
-* **Net Income (Beneficio Neto):**
-  * 2025: 1.089.976.000 EUR
-  * 2024: 952.971.000 EUR
-  * 2023: 844.787.000 EUR
-  * *Nota de actualidad (Noviembre 2026):* Los resultados comunicados recientemente a septiembre de 2026 reflejan un beneficio neto acumulado de 901 millones de euros (Fuente: [Rankia](https://news.google.com/rss/articles/CBMioAFBVV95cUxPc28xOFgxcUo2SE9CRXkzakVqZEVNWWdBUjBsYVA3UDB2YkZwWi1PbWprSFpJQjJpNjhUVjhaLU5YdG8zS1Q2RTNMcXBfU2haMVE5XzVMVU1EWVd6SmE4QWZ4cGlBOHE3NGNJeVVUc0RuRElMdm1pSGdxQlFrQ3loRmdjZG1semEwcWhoWVp0YjloU1Q5RnVWQm1mMHNoSlJy?oc=5), 26-11-2026).
-
-### Balance de Situación (Balance Sheet)
-* **Total Assets (Activos Totales):**
-  * 2025: 131.018.892.000 EUR
-  * 2024: 121.971.823.000 EUR
-  * 2023: 113.011.642.000 EUR
-* **Total Debt (Deuda Total):**
-  * 2025: 11.940.846.000 EUR (y 10.998.782.976 EUR según el registro general de snapshot más reciente).
-* **Stockholders Equity (Patrimonio Neto):**
-  * 2025: 6.411.484.000 EUR
-  * 2024: 5.877.665.000 EUR
-  * 2023: 5.322.940.000 EUR
-
-### Flujos de Caja (Cash Flow)
-* **Operating Cash Flow (Flujo de Caja Operativo):**
-  * 2025: -598.882.000 EUR
-  * 2024: 1.941.443.000 EUR
-  * 2023: 658.419.000 EUR
-* **Free Cash Flow (Flujo de Caja Libre):**
-  * 2025: -766.619.000 EUR
-  * 2024: 1.790.342.000 EUR
-  * 2023: 568.037.000 EUR
-  * *Nota metodológica:* En el análisis de entidades financieras y bancarias, los flujos de caja operativos y libres tradicionales basados en el formato industrial estándar experimentan una gran volatilidad contable debido a la naturaleza de la captación de depósitos, concesión de créditos y gestión de tesorería, por lo que el análisis de solvencia debe centrarse prioritariamente en el ROE, la ratio de capital y la evolución del margen de intereses.
-
----
-
-## 4. Aspectos Técnicos Recientes y Contexto de Mercado
-
-* **Indicadores Técnicos:** Cierre a 13,96 EUR. RSI(14) en 43,33 (zona neutral). MACD negativo (-0,315) con línea de señal en -0,286. Las medias móviles reflejan corrección a corto plazo (SMA20: 14,26 EUR, SMA50: 14,93 EUR, SMA200: 14,80 EUR). La volatilidad de 30 sesiones se sitúa
+#### 6. Datos Faltantes e Información No Disponible
+* No se dispone de datos detallados sobre

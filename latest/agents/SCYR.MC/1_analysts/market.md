@@ -1,63 +1,61 @@
-Análisis detallado y matizado de **SCYR.MC** (Sacyr, S.A.) basado en la evidencia proporcionada con fecha de referencia 28 de noviembre de 2026.
+**Rating**: Hold
+
+**FINAL TRANSACTION PROPOSAL:** Maintain a prudent "Hold" posture on **SCYR.MC** (Sacyr, S.A.), leveraging the current consolidation phase near EUR 4.20 while monitoring fundamental valuation metrics and macroeconomic drivers in Spain.
 
 ---
 
-### 1. Contexto de Mercado y Situación Fundamental
-Sacyr, S.A. (**SCYR.MC**) cotiza en la Bolsa de Madrid (MCE) dentro del sector industrial (Ingeniería y Construcción). A fecha de cierre del 27 de noviembre de 2026, el precio de la acción se sitúa en **4,20 €** (con un cierre ajustado idéntico de **4,204 EUR** y una variación positiva del **2,34%** en la última sesión registrada). 
+### Análisis Financiero y de Mercado de Sacyr (`SCYR.MC`)
 
-* **Capitalización de mercado:** 3.342.731.008,00 EUR (aprox. 3.340 millones de EUR).
-* **Valoraciones clave:** Trailing P/E de **23,36**, Forward P/E de **18,00** y Price to Book de **3,14**.
-* **Rentabilidad por dividendo:** Atractiva tasa de dividendo de **4,76%** (dividendo anual de 0,20 EUR con un *payout ratio* de 83,83%).
-* **Deuda y Apalancamiento:** La compañía registra una deuda total de **9.557.276.672,00 EUR** frente a una caja total de **2.285.412.096,00 EUR**, arrojando un ratio de deuda neta sobre EBITDA de **5,41x** (con un EBITDA de 1.344.260.480,00 EUR). Cabe destacar que no se deben aplicar reglas de deuda industrial a entidades financieras, pero para Sacyr, S.A. este ratio elevado refleja un perfil intensivo en capital propio de concesiones de infraestructuras.
-* **Consenso de Analistas:** El precio objetivo medio (*targetMeanPrice*) se sitúa en **5,33 EUR**, con un rango que oscila entre un mínimo de **4,80 EUR** y un máximo de **5,75 EUR** (basado en la opinión de **10 analistas**). Esto otorga un potencial de revalorización (*consensus_upside_pct*) del **26,76%**.
+#### 1. Contexto de Mercado y Datos Actuales
+Con fecha de cierre al 27 de noviembre de 2026, la acción de Sacyr (`SCYR.MC`) cotiza a **4.20 EUR** en la Bolsa de Madrid (`MCE`), experimentando una variación positiva reciente del 2.34% en las sesiones analizadas. La capitalización bursátil de la compañía asciende aproximadamente a **3.340 millones de EUR**, respaldada por fundamentales estables dentro del sector de Ingeniería y Construcción (clasificación sectorial Industrials).
 
----
+El análisis técnico muestra las siguientes métricas clave suministradas por la instantánea de mercado:
+- **RSI (14)**: 55.10, indicando una zona neutral ligeramente sesgada hacia el optimismo, sin señales inmediatas de sobrecompra ni sobreventa.
+- **MACD**: 0.0097 frente a una línea de señal (`macd_signal`) de 0.0207, reflejando una compresión de impulso a corto plazo.
+- **Medias Móviles**: El precio actual se encuentra muy cerca de su media móvil de 20 sesiones (`sma20` en 4.16 EUR) y de 50 sesiones (`sma50` en 4.06 EUR), mientras que la media a 200 sesiones (`sma200`) se sitúa en 4.36 EUR, delimitando un rango lateral de consolidación a medio plazo.
+- **Volatilidad y Drawdown**: La volatilidad del periodo se sitúa en 24.12%, con un *drawdown* de -14.62% respecto a máximos recientes.
 
-### 2. Análisis Técnico e Indicadores de Momento
-El comportamiento técnico de **SCYR.MC** muestra un tono constructivo a corto plazo respaldado por el contexto general de rebote en los mercados europeos (el Ibex 35 cerró recientemente en 19.386 puntos con subidas del 1,72% según los titulares macroeconómicos del 27 de noviembre de 2026).
+#### 2. Fundamentales y Valoración
+Los estados financieros recientes de Sacyr muestran una evolución sólida en ingresos y generación de caja operativa:
+- **Ingresos Totales (2025)**: 4.660 millones de EUR (frente a 4.571 millones en 2024 y 4.609 millones en 2023).
+- **EBITDA (2025)**: 1.302 millones de EUR, manteniendo la robustez operativa característica de sus concesiones de infraestructuras.
+- **Flujo de Caja Libre (FCF 2025)**: 1.104 millones de EUR, mejorando sustancialmente desde los 961 millones de EUR de 2024.
+- **Deuda y Apalancamiento**: La deuda total consolidada a cierre de 2025 se sitúa en 9.347 millones de EUR, con un ratio de Deuda Neta / EBITDA de aproximadamente 5.41x, coherente con la naturaleza intensiva en capital de los proyectos concesionales.
+- **Valoración y Dividendos**: Cotiza a un PER estimado (forward PE) de 17.99x y un PER histórico de 23.36x. Ofrece una rentabilidad por dividendo (*dividend yield*) atractiva del **4.76%**, con un dividendo por acción de 0.20 EUR.
+- **Consenso de Analistas**: El precio objetivo medio (*targetMeanPrice*) de los analistas se sitúa en **5.33 EUR** (con un rango entre 4.80 EUR y 5.75 EUR), lo que implica un potencial de revalorización (*consensus_upside_pct*) del **26.76%** sobre el precio actual de 4.20 EUR.
 
-* **Medias Móviles:** 
-  * El precio cotiza por encima de su media móvil de 20 sesiones (**SMA20** en **4,16 EUR**) y de 50 sesiones (**SMA50** en **4,06 EUR**), lo que denota fortaleza a corto y medio plazo.
-  * No obstante, se mantiene por debajo de su media de largo plazo (**SMA200** en **4,36 EUR**), indicando que la tendencia principal a largo plazo aún lucha por consolidar un cambio alcista definitivo.
-* **RSI (14):** Se sitúa en **55,10**, reflejando una zona neutral-alcista sin señales de sobrecompra ni sobreventa inminente, lo que deja margen para la continuidad del movimiento.
-* **MACD:** El valor del MACD es **0,01** y su línea de señal (*macd_signal*) es **0,02**. Ambas líneas se encuentran muy próximas y en terreno ligeramente positivo, indicando una consolidación del impulso tras el reciente rebote.
-* **Volatilidad y Drawdown:** La volatilidad anualizada a este periodo es del **24,12%**, mientras que el retroceso máximo acumulado (*drawdown_pct*) desde picos recientes se sitúa en el **-14,62%**.
-* **Rentabilidades Históricas:** Muestra una rentabilidad a 21 sesiones (*return21_pct*) del **+2,74%**, una rentabilidad a 63 sesiones (*return63_pct*) prácticamente plana (**-0,33%**) y una rentabilidad a 252 sesiones (*return252_pct*) del **+14,06%**.
+#### 3. Contexto Macroeconómico e Informativo
+El entorno bursátil europeo e ibérico ha mostrado signos de rebote a finales de noviembre de 2026. Según fuentes informativas recientes:
+- El IPC de noviembre de 2026 en España se moderó al 4.1% (*Rankia*, 27 de noviembre de 2026).
+- El índice Ibex 35 cerró recientemente en torno a los 19.386 puntos, impulsado por el tono positivo general en las bolsas europeas (*Revista Consejeros*, 27 de noviembre de 2026).
+- Sacyr continúa centrando el interés de los inversores particulares e institucionales como vehículo de exposición a infraestructuras y concesiones de largo plazo.
 
----
+#### 4. Indicadores Técnicos Recomendados para el Seguimiento
+Siguiendo la metodología de selección de herramientas de análisis complementarias (evitando redundancias y limitándose a un máximo de 8 indicadores clave):
+1. **close_50_sma**: Para identificar la tendencia a medio plazo y actuar como soporte dinámico.
+2. **close_200_sma**: Como referencia estructural de largo plazo para confirmar cambios de ciclo.
+3. **close_10_ema**: Para capturar con agilidad los impulsos de corto plazo en momentos de volatilidad.
+4. **macd**: Para detectar divergencias de momento y cruces de tendencia.
+5. **rsi**: Para vigilar zonas de giro potencial ante lecturas extremas de mercado.
+6. **atr**: Esencial para dimensionar el riesgo y fijar niveles de *stop-loss* adaptados a la volatilidad de la acción.
+7. **boll_ub**: Para identificar posibles zonas de resistencia superior y sobrecompra a corto plazo.
+8. **boll_lb**: Para detectar niveles de soporte dinámico inferior y posibles suelos de corrección.
 
-### 3. Datos Financieros y Resultados Recientes
-Los estados financieros anuales de Sacyr, S.A. muestran la siguiente evolución:
-* **Ingresos Totales:** 4.659.539.000,00 EUR en el ejercicio cerrado a diciembre de 2025 (frente a 4.571.004.000,00 EUR en 2024 y 4.609.428.000,00 EUR en 2023).
-* **EBITDA:** 1.301.616.000,00 EUR en 2025 (disminuyendo ligeramente desde los 1.341.614.000,00 EUR de 2024).
-* **Beneficio Neto:** 85.787.000,00 EUR en 2025 (comparado con 113.373.000,00 EUR en 2024 y 153.222.000,00 EUR en 2023).
-* **Flujo de Caja Libre (Free Cash Flow):** Registró una fuerte mejora en 2025 alcanzando los **1.103.552.000,00 EUR** (frente a 961.336.000,00 EUR en 2024 y 624.311.000,00 EUR en 2023).
-
----
-
-### 4. Datos Ausentes y Limitaciones de Información
-* No se dispone de estimaciones formales automatizadas para el flujo de caja operativo ni del desglose operativo detallado del último trimestre de 2026 más allá del snapshot proporcionado. 
-* Los analistas mencionados emiten opiniones orientativas de consenso, las cuales no constituyen por sí mismas una valoración intrínseca garantizada.
-
----
-
-### 5. Selección de Indicadores Clave (Trading & Seguimiento)
-De acuerdo con la metodología solicitada, se seleccionan los siguientes 8 indicadores complementarios y no redundantes para supervisar la evolución técnica de **SCYR.MC**:
-
-1. `close_50_sma` (Tendencia a medio plazo / soporte dinámico)
-2. `close_200_sma` (Benchmark de tendencia a largo plazo)
-3. `close_10_ema` (Captura de giros rápidos de precio a corto plazo)
-4. `macd` (Cálculo base de divergencia e impulso)
-5. `macds` (Línea de señal para confirmación de cruces en el MACD)
-6. `rsi` (Medición de zonas de sobrecompra/sobreventa relativas al nivel 55.1 actual)
-7. `atr` (Medida de volatilidad actual para la gestión de stops y dimensionamiento de posición)
-8. `vwma` (Integración de la acción del precio con el volumen negociado en la bolsa de Madrid)
+#### 5. Evidencia y Datos Faltantes
+- **Datos aportados**: Precios de cierre actuales, ratios fundamentales, estados financieros consolidados (ingresos, EBITDA, FCF), estimaciones de consenso de analistas y titulares de prensa macroeconómica fechados a finales de noviembre de 2026.
+- **Datos faltantes / Limitaciones**: No se dispone de un desglose granular intradiario en tiempo real ni de un inventario completo de flujos de caja detallados por cada concesión individual en este informe resumido. Las estimaciones de PER *forward* y precios objetivo se basan en el consenso de mercado disponible en las fuentes referenciadas, no debiendo interpretarse como un valor intrínseco garantizado.
 
 ---
 
-### 6. Tabla Resumen Clave
+### Resumen en Tabla Organizada
 
-| Concepto / Métrica | Valor / Dato | Comentario Analítico |
+| Categoría / Métrica | Valor / Dato Clave | Implicación Operativa |
 | :--- | :--- | :--- |
-| **Ticker** | `SCYR.MC` | Sacyr, S.A. (MCE, EUR) |
-| **Precio de Cierre** | 4
+| **Cotización Actual (`SCYR.MC`)** | 4.20 EUR (al 27/11/2026) | Base de valoración para la toma de posiciones. |
+| **Capitalización Bursátil** | ~3.343 millones de EUR | Empresa de mediana-gran capitalización en el MCE. |
+| **RSI (14)** | 55.10 | Neutro, sin excesos de sobrecompra o sobreventa. |
+| **Medias Móviles (SMA 20 / 50 / 200)** | 4.16 EUR / 4.06 EUR / 4.36 EUR | Consolidación en rango estrecho alrededor de la media de 50 sesiones. |
+| **EBITDA y FCF (2025)** | 1.302 M€ (EBITDA) / 1.104 M€ (FCF) | Sólida conversión de caja operativa y estabilidad de negocio. |
+| **Rentabilidad por Dividendo** | 4.76% (Payout: ~83.8%) | Atractivo flujo de retorno vía dividendo para el inversor paciente. |
+| **Precio Objetivo Consenso** | 5.33 EUR (Upside: +26.76%) | Potencial alcista estimado por el consenso de analistas. |
+| **Indicadores Clave Seleccionados

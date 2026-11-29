@@ -1,39 +1,36 @@
-### Informe de Situación: Cellnex Telecom, S.A. (CLNX.MC)
-
-**Fecha de análisis:** 28 de noviembre de 2026
-
-#### Resumen Ejecutivo y Estado de Mercado
-`CLNX.MC` cotiza actualmente a **25,60 EUR**. La acción ha mostrado una recuperación técnica moderada, situándose por encima de su media móvil de 50 días (25,08 EUR), aunque permanece por debajo de la media móvil de 200 días (26,82 EUR), lo que indica un sesgo neutral-bajista en el largo plazo. La volatilidad del 27,5% refleja un entorno de incertidumbre, coherente con su elevado apalancamiento financiero.
-
-#### Análisis Fundamental
-*   **Valoración:** Con un *Enterprise Value/EBITDA* de 14,51x, la compañía refleja el perfil intensivo en capital propio de las *TowerCos*. El ratio *Net Debt/EBITDA* de **7,96x** es el factor de riesgo crítico, superando niveles habitualmente recomendables para empresas con flujos de caja sujetos a tipos de interés.
-*   **Rentabilidad:** Los resultados de 2025 muestran una pérdida neta de 360,78 M€, a pesar de unos ingresos de 4,12 mil M€. Aunque el *Free Cash Flow* (FCF) fue positivo en 525,8 M€ en 2025 (frente al negativo de 2023), la capacidad de la empresa para desapalancarse mientras mantiene el dividendo (Yield del 2,93%) será el foco principal de los inversores.
-*   **Consenso:** Los analistas mantienen un precio objetivo medio de **34,18 EUR**, lo que sugiere un potencial alcista del 33,5%, aunque existe una dispersión significativa con un mínimo de 21,0 EUR.
-
-#### Entorno Macroeconómico
-El contexto actual está marcado por una inflación en la Eurozona (noviembre 2026) que desciende al **4,1%** (Rankia, 27/11/2026). Si bien las bolsas europeas han mostrado un fuerte rebote reciente, el mercado sigue siendo sensible a la política monetaria. La sostenibilidad de la deuda de `CLNX.MC` depende intrínsecamente de que los tipos de interés se estabilicen o desciendan, aliviando la carga de sus vencimientos a largo plazo.
-
-#### Riesgos y Factores a Considerar
-*   **Apalancamiento:** La ratio de deuda neta sobre EBITDA de 7,96x es el mayor obstáculo para una revalorización sostenida.
-*   **Crecimiento:** El crecimiento de los ingresos (30,1%) muestra tracción, pero no se ha traducido en beneficios netos positivos, presionando la valoración por *Price-to-Book* (1,29x).
-*   **Escenario Alcista:** Una posible consolidación en el sector de las telecomunicaciones europeas podría mejorar la valoración de sus activos.
-
-#### Datos Faltantes
-*   No se dispone de datos de *Operating Cash Flow* para el año en curso (2026).
-*   No hay estimaciones precisas de *earnings growth* debido a la irregularidad en la rentabilidad neta.
-*   No se han proporcionado los detalles específicos sobre la estructura de vencimientos de la deuda para 2027-2028.
-
-#### Tabla Resumen de Datos Clave
-
-| Indicador | Valor | Nota |
-| :--- | :--- | :--- |
-| Precio Actual | 25,60 EUR | A 27/11/2026 |
-| Net Debt/EBITDA | 7,96x | Riesgo operativo elevado |
-| Dividend Yield | 2,93% | Atractivo moderado |
-| Target Price (Mean) | 34,18 EUR | Consenso de 23 analistas |
-| Upside Potencial | 33,51% | Basado en consenso |
-| SMA 50 / 200 | 25,08 / 26,82 | Señal técnica neutral |
-
 **Rating**: REVIEW
 
-FINAL TRANSACTION PROPOSAL: No trade recommendation; the high debt-to-EBITDA ratio (7.96x) necessitates caution despite the consensus upside, pending further improvement in bottom-line net income and sustained positive free cash flow trends.
+**Análisis Macroeconómico y de Mercado (Semana al 29 de noviembre de 2026)**
+
+Durante la semana que finaliza el 29 de noviembre de 2026, el entorno macroeconómico europeo y español ha estado marcado por la publicación de datos de inflación y un tono general de rebote en los mercados bursátiles (con el IBEX 35 cerrando en torno a los 19.386 puntos el 27 de noviembre y bolsas europeas impulsadas por la banca y la tecnología, a pesar de preocupaciones puntuales sobre el frenazo de la economía francesa). En España, el IPC de noviembre de 2026 descendió hasta el 4,1%, lo que sigue planteando desafíos para el poder adquisitivo de los ahorradores, mientras que temas estructurales como el paro y la vivienda acaparan la agenda financiera local.
+
+**Análisis Fundamental y Financiero de Cellnex Telecom, S.A. (`CLNX.MC`)**
+
+- **Precio y Datos Técnicos**: A fecha del 27 de noviembre de 2026, `CLNX.MC` cotiza a **25.60 EUR**, registrando una ligera variación semanal positiva pero encontrándose en un nivel de RSI de 49.54 (neutral) y un MACD ligeramente negativo (-0.043). Su drawdown de 52 semanas se sitúa en -19.98%, con una volatilidad del 27.54%.
+- **Valoración y Fundamentación**: 
+  - Capitalización de mercado: ~16.780 millones de EUR.
+  - Deuda total elevada: ~22.127 millones de EUR, con un ratio de deuda neta sobre EBITDA de ~7.96x, lo cual es característico de su modelo de negocio intensivo en capital en el sector de torres de telecomunicaciones (clasificado bajo Real Estate Services).
+  - Resultados financieros recientes (ejercicio 2025): Ingresos totales de 4.120 millones de EUR (frente a 4.070 millones en 2024), con un EBITDA de 2.988 millones de EUR. Sin embargo, registra un beneficio neto negativo de -360,7 millones de EUR en 2025 (y -28 millones en 2024).
+  - Flujo de caja: El flujo de caja operativo en 2025 se situó en 2.286 millones de EUR, con un Capex de 1.760 millones de EUR, arrojando un Free Cash Flow positivo de 525,8 millones de EUR (una mejora considerable frente a los -126 millones de 2023).
+  - Dividendos: Ofrece una rentabilidad por dividendo (dividend yield) de aproximadamente **2.93%** (dividendo anual de 0.75 EUR por acción).
+  - Consenso de analistas: El precio objetivo medio (target mean price) se sitúa en **34.18 EUR**, lo que representa un potencial de revalorización (*consensus upside*) del **33.51%** basado en las opiniones de 23 analistas.
+
+**Evidencia y Fuentes de Datos**
+- Datos de cotización y estados financieros obtenidos del snapshot integrado para `CLNX.MC` con fecha de recuperación 2026-11-29.
+- Titulares de noticias macroeconómicas y sectoriales extraídos de fuentes como Bolsamania, Investing.com España, Rankia, y El Boletín (fechados entre el 26 y el 29 de noviembre de 2026).
+- URLs de referencia incluidas en el contexto pre-cargado (ej. `https://finance.yahoo.com/quote/CLNX.MC/`, RSS feeds de Google News).
+
+**Datos Faltantes y Limitaciones**
+- No se dispone de estimaciones de valor intrínseco detalladas mediante flujo de caja descontado (DCF) propio en este informe; los objetivos de precio provienen estrictamente del consenso de analistas.
+- Cifras de flujo operativo y libre flujo de caja detalladas para el ejercicio completo actual dependen de los registros históricos provistos (hasta el cierre fiscal 2025).
+
+| Aspecto Clave | Indicador / Métrica | Detalle / Valor Actual |
+| :--- | :--- | :--- |
+| **Cotización (`CLNX.MC`)** | Precio de Cierre (27/11/2026) | 25.60 EUR |
+| **Valor de Mercado** | Capitalización Bursátil | 16.780.753.920 EUR |
+| **Deuda y Solvencia** | Deuda Total / Net Debt to EBITDA | 22.126.999.552 EUR / ~7.96x |
+| **Rentabilidad / Flujo** | EBITDA / FCF (2025) | 2.988.078.000 EUR / 525.822.000 EUR |
+| **Consenso de Mercado** | Precio Objetivo Medio (Target Mean) | 34.18 EUR (+33.51% potencial) |
+| **Entorno Macroeconómico** | IPC España (Nov 2026) / IBEX 35 | 4,1% / ~19.386 puntos |
+
+FINAL TRANSACTION PROPOSAL: REVIEW

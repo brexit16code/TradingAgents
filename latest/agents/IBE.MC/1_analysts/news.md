@@ -1,44 +1,38 @@
 **Rating**: REVIEW
 
-Análisis detallado de la situación actual y macroeconómica para **IBE.MC** (Iberdrola, S.A.) basado exclusivamente en los datos y evidencias recopilados a fecha de 28 de noviembre de 2026.
+Informe de análisis para **IBE.MC** (Iberdrola, S.A.), elaborado sobre la base de los datos suministrados en la plataforma al 29 de noviembre de 2026.
 
-### 1. Resumen de Mercado y Datos Técnicos de IBE.MC
-* **Precio de Cierre (27/11/2026):** 23,21 EUR
-* **Rendimiento Reciente:** Subida diaria del 0,78% (sesión del 27/11/2026), retorno a 21 días de +5,02% y un rendimiento a 252 días del +32,68%.
-* **Indicadores Técnicos:** RSI(14) en 63,69 (zona neutral-favorable sin sobrecompra extrema), MACD de 0,304 (por debajo de su línea de señal 0,361), cotizando por encima de sus medias móviles clave (SMA20: 22,86 EUR, SMA50: 21,85 EUR, SMA200: 20,40 EUR). Volatilidad del 14,87% y un *drawdown* contenido del -2,07%.
-* **Valoración Fundamental y Consenso:** Capitalización bursátil de ~154.071 millones de EUR. PER estimado *forward* de 20,84x frente a un PER *trailing* de 31,36x. El precio objetivo medio de los analistas se sitúa en 21,69 EUR (con un rango entre 18,00 EUR y 26,00 EUR), lo que implica un potencial de consenso de -6,55% (sobreprecio frente al cierre actual de 23,21 EUR). La rentabilidad por dividendo (*dividend yield*) se encuentra en el 2,93%.
+### 1. Resumen Ejecutivo y Entorno Macroeconómico
+Durante la semana analizada (fines de noviembre de 2026), las bolsas europeas han experimentado un importante rebote impulsado por sectores tecnológicos y bancarios, mientras que la macroeconomía europea sigue digiriendo datos de inflación (el IPC de noviembre de 2026 en el ámbito de referencia desciende al 4,1%) y las dudas sobre el ritmo de crecimiento en países clave como Francia. En España, la agenda financiera se centra en los datos de paro, vivienda y el empleo en EE.UU. 
 
-### 2. Contexto Macroeconómico y Sectorial
-* **Entorno Bursátil y Sector Utilities:** Las bolsas europeas experimentan un fuerte rebote a finales de noviembre de 2026 (por ejemplo, el Ibex 35 cerró en 19.386 puntos el 27/11/2026, con alzas del 1,72%, impulsadas por banca y tecnología, ver fuentes de *Revista Consejeros* y *Negocios.com*). 
-* **Datos de Inflación y Tipos:** La tasa de IPC de noviembre de 2026 baja al 4,1% (según datos publicados por *Rankia* el 27/11/2026), mientras que el Banco Central Europeo y Bankinter evalúan la senda de los tipos de interés para la Eurozona de cara a 2026 y 2027.
-* **Noticias Corporativas Recientes de IBE.MC:**
-  * S&P confirmó el rating de Iberdrola con perspectiva "estable", avalando su estrategia enfocada en redes de transporte y distribución (26/11/2026).
-  * Obtuvo la aprobación final para adquirir la participación mayoritaria en la finlandesa Caruna (26/11/2026).
-  * Ha descartado planes para un proyecto de amoníaco verde de 427 millones de euros en Portugal (26/11/2026).
-  * Informes de analistas externos (como Deutsche Bank) apuntan a proyecciones muy optimistas de beneficios hacia 2030 (potenciales de hasta el 19% en bolsa según titulares de mercado y expectativas de mayores ganancias impulsadas por el ciclo de crecimiento en redes).
-  * Iberdrola ha alcanzado recientemente a Banco Santander en capitalización bursátil.
+Para **IBE.MC**, el contexto fundamental y técnico muestra a una compañía sólida, líder global en utilities diversificadas (redes y renovables), que continúa ejecutando su estrategia de apuesta por las redes eléctricas con el respaldo de agencias de calificación (S&P confirmó recientemente su rating con perspectiva estable) y hitos corporativos relevantes (como la aprobación final para adquirir la participación mayoritaria en la finlandesa Caruna y la simplificación de proyectos, descartando iniciativas como la de amoníaco verde en Portugal).
 
-### 3. Evidencias Contrarias y de Riesgo
-* **Valoración frente a Consenso:** El precio actual de la acción (23,21 EUR) supera el precio objetivo medio de consenso de los analistas (21,69 EUR), lo que arroja una lectura teórica de sobrevaloración temporal o de que el mercado se está adelantando a las previsiones a largo plazo (2030).
-* **Ratio Deuda / EBITDA:** La deuda total asciende a 63.837 millones de EUR (con una caja de 6.634 millones y un EBITDA de 14.494 millones), situando la ratio de deuda neta sobre EBITDA en aproximadamente 3,95x, un nivel típico en utilities intensivas en capital pero que requiere constante vigilancia en entornos de tipos elevados.
-* **Crecimiento de Resultados Recientes:** Aunque los ingresos muestran crecimiento (44.076 millones de EUR en 2025 frente a 42.988 millones en 2024), las métricas de crecimiento de beneficios netos y ganancias por acción muestran contracciones puntuales en ciertos periodos anuales (-13,4% de crecimiento de ganancias según datos fundamentales estáticos).
+### 2. Análisis Fundamental y Valoración
+* **Capitalización de Mercado:** ~154.071 millones de EUR.
+* **Métricas de Valoración:** Cotizando a un PER *trailing* de 31,36x y un PER *forward* de 20,84x. Su ratio de valoración relativa frente a pares muestra un PER relativo intermedio (ratio de 1,17 frente a la mediana del sector de 17,69x).
+* **Crecimiento y Rentabilidad:** Con ingresos de 44.076 millones de EUR y un beneficio neto de 6.285 millones de EUR registrados en el ejercicio cerrado a diciembre de 2025, la compañía muestra un margen de beneficio neto del 14,74% y un ROE del 9,49%.
+* **Dividendos y Deuda:** Ofrece una rentabilidad por dividendo (*dividend yield*) aproximada del 2,93% (dividendo por acción de 0,68 EUR) con una ratio de pago (*payout*) del 87,06%. Su deuda total asciende a ~63.837 millones de EUR, situando la relación deuda neta/EBITDA en torno a 3,95x.
+* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en 21,69 EUR (con un rango entre 18,00 EUR y 26,00 EUR a partir de 24 opiniones de analistas), lo que implica una ligera prima negativa frente al precio de cierre actual de **23,21 EUR** (consiguiendo una rentabilidad reciente que ha llevado a la acción a igualar la capitalización de gigantes bancarios como Santander en el mercado español). Entidades como Deutsche Bank mantienen recomendaciones favorables de compra.
 
-### 4. Datos Faltantes
-* No se dispone de un desglose detallado en tiempo real de los flujos de caja operativos actualizados correspondientes al cierre exacto del ejercicio en curso (los campos de *operatingCashflow* y *freeCashflow* aparecen nulos en la instantánea estática, aunque se cuenta con los estados financieros consolidados a cierre de 2025).
-* Tampoco se adjuntó una cartera de inversión propia, por lo que toda consideración sobre asignación de activos debe ser estrictamente hipotética.
+### 3. Análisis Técnico
+* **Precio de Cierre (27/11/2026):** 23,21 EUR.
+* **Medias Móviles:** El valor se sitúa holgadamente por encima de sus medias móviles clave (SMA20: 22,86 EUR, SMA50: 21,86 EUR, y SMA200: 20,40 EUR), lo que confirma una tendencia alcista estructural a medio y largo plazo.
+* **Momentum y Volatilidad:** El RSI de 14 sesiones se encuentra en 63,68 (cercano a zona de sobrecompra pero con espacio), mientras que el MACD (0,30) se sitúa por debajo de su línea de señal (0,36), sugiriendo un periodo de consolidación a corto plazo tras el fuerte rally del 16,69% en los últimos 63 días y un retorno anualizado superior al 32%.
+* **Volatilidad y Drawdown:** La volatilidad de 14,87% y un *drawdown* moderado de -2,07% reflejan el perfil defensivo habitual de la compañía combinada con su actual fortaleza bursátil.
+
+### 4. Datos Faltantes y Advertencias
+* **Datos Faltantes:** No se dispone en el conjunto de datos de flujos de caja operativos y libres actualizados detallados para los periodos más recientes (valores reportados como nulos en la instantánea de Yahoo Finance para flujos de caja operativos/libres, aunque se conservan los estados de cierre anuales hasta 2025). Tampoco se dispone de una cartera de inversión o asignación de activos específica.
+* **Advertencias:** Los precios objetivos de los analistas son estimaciones de consenso y no deben interpretarse como un valor intrínseco definitivo. Las noticias recientes son muestras informativas y no instrucciones operativas.
 
 ---
 
-### Tabla Resumen de Puntos Clave
-
-| Categoría | Indicador / Evento | Valor / Detalle | Fuente / Referencia |
+| Concepto Clave | Detalle / Valor Actual | Implicación para el Inversor | Fuente / Fecha |
 | :--- | :--- | :--- | :--- |
-| **Precio y Mercado** | Precio de Cierre IBE.MC | 23,21 EUR (+0,78%) | Yahoo Finance / 27-11-2026 |
-| **Valoración** | PER Forward / Trailing | 20,84x / 31,36x | Yahoo Finance |
-| **Consenso Analistas** | Precio Objetivo Medio | 21,69 EUR (Upside: -6,55%) | Yahoo Finance / 24 analistas |
-| **Fundamentales** | Capitalización / Deuda Total | ~154.071 M EUR / ~63.837 M EUR | Yahoo Finance / Estados Financieros |
-| **Calidad Crediticia** | Rating S&P | Confirmado con perspectiva 'estable' | Yahoo News / 26-11-2026 |
-| **Expansión** | Adquisición Caruna (Finlandia) | Aprobación final obtenida | Yahoo News / 26-11-2026 |
-| **Macro / Entorno** | IPC Noviembre 2026 (España) | Baja al 4,1% | Rankia / 27-11-2026 |
+| **Ticker y Cotización** | `IBE.MC` / 23,21 EUR | Tendencia alcista sólida, cotizando por encima de SMA200. | Yahoo Finance / 2026-11-27 |
+| **Valoración (PER)** | PER Forward: 20,84x | Valorable frente a pares (mediana sectorial en ~17,69x). | Datos Fundamentales / 2026-11-29 |
+| **Consenso de Mercado** | Precio objetivo medio: 21,69 EUR | Ligero desfase negativo a corto plazo (-6,55%) debido al reciente rally bursátil. | Datos Fundamentales / 2026-11-29 |
+| **Calificación Crediticia** | S&P confirma rating (Estable) | Avala la estrategia de enfoque en redes reguladas. | Yahoo / 2026-11-26 |
+| **Dividend Yield** | ~2,93% (0,68 EUR por acción) | Atractivo para perfiles conservadores, con payout de ~87%. | Datos Fundamentales / 2026-11-29 |
+| **Hitos Corporativos** | Adquisición de Caruna (Finlandia) | Expansión en mercados regulados estables del norte de Europa. | Yahoo / 2026-11-26 |
 
 FINAL TRANSACTION PROPOSAL: REVIEW

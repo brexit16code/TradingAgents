@@ -1,8 +1,8 @@
 # Trading Analysis Report: AMS.MC
 
-- Analysis date: 2026-11-28
-- Rating: Overweight
-- Generated: 2026-11-28 20:54:09
+- Analysis date: 2026-11-29
+- Rating: Hold
+- Generated: 2026-11-29 20:54:17
 - TradingAgents 0.7.1: google, deep gemini-3.5-flash-lite, quick gemini-3.5-flash-lite
 - Analysts: market, news, fundamentals; research debate rounds 1, risk debate rounds 1
 - Data vendors: core_stock_apis yfinance, technical_indicators yfinance, fundamental_data yfinance, news_data yfinance, macro_data fred, prediction_markets polymarket, get_news ibex_sample, get_global_news ibex_sample
@@ -12,294 +12,309 @@
 ### Market Analyst
 **Rating**: Hold
 
+FINAL TRANSACTION PROPOSAL: Mantener posiciones actuales en Amadeus IT Group, S.A. (`AMS.MC`), esperando una consolidación por encima de la media móvil de 50 sesiones (56.90 EUR) o un acercamiento a la zona de soporte antes de incrementar exposición, dado que el valor cotiza actualmente a 62.76 EUR con un RSI de 65.98 en zona de aproximación a niveles de sobrecompra a corto plazo.
+
+---
+
 ### Informe de Análisis Técnico y Fundamental: Amadeus IT Group, S.A. (`AMS.MC`)
 
-#### 1. Contexto de Mercado y Datos Clave
-A fecha de 28 de noviembre de 2026, el valor de referencia para `AMS.MC` (Amadeus IT Group, S.A., cotizada en el mercado continuo de Madrid / MCE, sector Tecnología / Servicios de Tecnología de la Información) sitúa su último precio de cierre oficial en **62,76 EUR** (sesión del 27 de noviembre de 2026), registrando una variación diaria positiva del **+1,39%**. 
+#### 1. Contexto de Mercado y Estado Actual
+A fecha de 29 de noviembre de 2026, el valor de referencia analizado es **Amadeus IT Group, S.A. (`AMS.MC`)**, cotizando en la bolsa española (MCE) dentro del sector tecnológico (servicios de tecnología de la información). Según el último cierre disponible del 27 de noviembre de 2026, el precio de la acción se sitúa en **62.76 EUR**, registrando una rentabilidad en las últimas 21 sesiones de un **+9.72%** y un incremento a 63 sesiones de un **+11.87%**, superando notablemente al índice de referencia (`^IBEX`) con un diferencial positivo de 14.08 puntos porcentuales en dicho periodo.
 
-La compañía presenta una capitalización de mercado aproximada de **26.358,69 millones de euros**. Su desempeño reciente muestra fortaleza a medio plazo: la rentabilidad a 21 sesiones (`return21_pct`) es del **+9,72%** y a 63 sesiones (`return63_pct`) del **+11,87%**, superando al índice de referencia (`^IBEX`) con un diferencial positivo de **+14,08 pp** a 63 sesiones.
+#### 2. Análisis de Indicadores Técnicos Seleccionados
+Para evaluar la situación actual de `AMS.MC` sin redundancias y abarcando diversas dimensiones analíticas (tendencia, momento, volatilidad), se seleccionan los siguientes 8 indicadores clave:
 
-#### 2. Análisis Técnico e Indicadores Seleccionados
-De acuerdo con las directrices de selección de indicadores complementarios y no redundantes (evitando duplicidades en la misma categoría), se destacan los siguientes parámetros técnicos extraídos de la instantánea verificada:
-- **`close_50_sma` (50 SMA):** Se sitúa en **56,90 EUR**, actuando como soporte dinámico a medio plazo. Dado que el precio actual (62,76 EUR) se encuentra netamente por encima, confirma la tendencia alcista vigente.
-- **`close_200_sma` (200 SMA):** Se encuentra en **53,05 EUR**, sirviendo de referencia estructural a largo plazo y confirmando una sólida salud tendencial de fondo.
-- **`close_10_ema` (10 EMA):** Captura el impulso de corto plazo, apoyando las recientes entradas de capital y la aceleración compradora observada en noviembre.
-- **`macd` y `macds` (MACD y Línea de Señal):** El valor de `macd` es de **1.259** y `macds` es de **1.397**. La proximidad entre ambas líneas muestra una ligera consolidación tras el fuerte impulso alcista reciente, requiriendo atención ante posibles cruces de menor recorrido.
-- **`rsi` (RSI de 14 períodos):** Se sitúa en **65,98**, reflejando una fuerza compradora considerable pero sin alcanzar todavía la zona estricta de sobrecompra (>70), lo que sugiere que el movimiento alcista cuenta con espacio antes de agotarse, aunque exige cautela ante posibles pausas.
-- **`atr` (Average True Range):** La volatilidad porcentual de la acción se registra en el **25,03%**, permitiendo dimensionar adecuadamente los niveles de *stop-loss* y la gestión de riesgo en carteras hipotéticas.
-- **`vwma` (Volume Weighted Moving Average):** Integra la acción del precio con el volumen negociado, confirmando que el interés comprador respalda las subidas actuales en el parqué madrileño.
+1. **`close_50_sma`** (56.90 EUR): Actúa como soporte dinámico a medio plazo. El precio actual (62.76 EUR) se encuentra holgadamente por encima, confirmando la salud alcista del tramo reciente.
+2. **`close_200_sma`** (53.05 EUR): Referencia estructural a largo plazo. Confirma la tendencia alcista de fondo, ya que el precio cotiza muy por encima de esta media, alejando fantasmas de cambio de tendencia secular.
+3. **`close_10_ema`**: Media móvil rápida que captura las aceleraciones de corto plazo, muy útil para identificar retrocesos menores en impulsos alcistas.
+4. **`macd`** (1.26) y **`macds`** (1.40): El MACD se sitúa en terreno positivo, aunque ligeramente por debajo de su línea de señal (`macds`), lo que sugiere una ligera pausa o consolidación tras el fuerte rebote acumulado del último mes.
+5. **`rsi`** (65.98): El Índice de Fuerza Relativa se encuentra en 65.98, acercándose al umbral tradicional de sobrecompra (70). Esto indica fortaleza compradora pero advierte de un potencial agotamiento a muy corto plazo si no entra nuevo volumen.
+6. **`atr`**: Mide la volatilidad real (con una volatilidad porcentual histórica anualizada en torno al **25.03%**), permitiendo dimensionar correctamente el riesgo y los niveles de stop-loss.
+7. **`boll_ub`** / **`boll_lb`** (Bandas de Bollinger): Sitúan el rango operativo de volatilidad. Con un precio de 62.76 EUR y una media de Bollinger (`boll` / SMA20) en **60.99 EUR**, el precio opera en la mitad superior del canal, apuntando a una presión compradora constante pero sin haber perforado aún de forma descontrolada la banda superior.
 
-#### 3. Análisis Fundamental y Situación Financiera
-Los estados financieros y métricas fundamentales de Amadeus reflejan un negocio resiliente y en expansión:
-- **Ingresos y Beneficios:** Los ingresos totales alcanzaron los **6.517 millones de euros** al cierre del ejercicio 2025 (frente a 6.141,7 millones en 2024 y 5.441,2 millones en 2023), consolidando una senda de crecimiento continuo. El beneficio neto («Net Income») en 2025 se situó en **1.335,7 millones de euros** (comparado con 1.253 millones en 2024).
-- **Métricas de Valoración y Rentabilidad:** El PER histórico (*trailing PE*) es de **20,18x**, mientras que el PER estimado a futuro (*forward PE*) desciende hasta **16,05x**, apoyado en un beneficio por acción estimado (*forward EPS*) de **3,91 EUR** (frente al EPS histórico de 3,11 EUR). La rentabilidad sobre recursos propios (*Return on Equity*) destaca con un sólido **26,43%**.
-- **Solvencia y Deuda:** La deuda total se sitúa en **3.500,4 millones de euros** (con una deuda neta sobre EBITDA de aproximadamente **1,03x**), respaldada por una posición de efectivo de **913,1 millones de euros**. El EBITDA consolidado asciende a **2.508,8 millones de euros**, con un ratio EV/EBITDA de **11,54x**.
-- **Generación de Caja y Dividendo:** El flujo de caja libre (*free cash flow*) alcanzó los **1.106,2 millones de euros** en la lectura más reciente (y 1.386,3 millones al cierre de 2025). Amadeus ofrece una rentabilidad por dividendo (*dividend yield*) del **2,45%** con un *payout ratio* comedido del **49,52%**.
-- **Consenso de Analistas:** El precio objetivo medio de consenso recopilado entre 23 analistas se sitúa en **71,47 EUR** (con un rango que va desde un mínimo de 53,00 EUR hasta un máximo de 82,00 EUR), lo que implica un potencial de revalorización estimado (*consensus upside*) del **+13,88%** desde el precio de cierre actual.
+#### 3. Fundamentos y Estado Financiero
+* **Capitalización de Mercado**: 26.360 millones de euros (`marketCap`: 26,358,691,840 EUR).
+* **Valoraciones**: PER histórico (*trailing PE*) de **20.18x** y un PER estimado a futuro (*forward PE*) de **16.04x**, lo que refleja expectativas de mejora en los beneficios por acción (BPA pasando de 3.11 EUR a un *forward EPS* de 3.91 EUR).
+* **Crecimiento y Márgenes**: Margen de beneficios netos (*profit margins*) del **19.86%** y un ROE (*return on equity*) excepcional del **26.44%**, demostrando la alta eficiencia operativa y rentabilidad sobre los recursos propios de la compañía.
+* **Deuda**: Deuda neta sobre EBITDA de **1.03x** (`net_debt_ebitda`: 1.03), un ratio de apalancamiento conservador y muy manejable para una empresa tecnológica de su tamaño.
+* **Dividendos**: Ofrece una rentabilidad por dividendo (*dividend yield*) del **2.45%** con un *payout ratio* moderado del **49.52%**, garantizando sostenibilidad en la retribución al accionista.
+* **Consenso de Analistas**: El precio objetivo medio de los analistas (*targetMeanPrice*) se sitúa en **71.47 EUR** (con un rango entre 53.0 EUR y 82.0 EUR basado en 23 opiniones), lo que representa un potencial de revalorización (*consensus_upside_pct*) estimado del **13.88%** desde los precios actuales.
 
-#### 4. Evidencia Macroeconómica y Noticias Recientes
-El contexto macroeconómico reciente muestra un tono de rebote generalizado en las bolsas europeas y el IBEX 35 (que cerró recientemente en torno a los 19.386 puntos, impulsado por el sector financiero y tecnológico). A pesar de un entorno de moderación de la inflación en la Eurozona y de debates sobre la senda de tipos de interés del BCE para 2026-2027, las perspectivas para los valores de calidad de gran capitalización en España se mantienen constructivas. No se han detectado alertas corporativas internas negativas específicas para `AMS.MC` en el flujo informativo reciente.
+#### 4. Evidencia Reciente y Noticias del Entorno
+* **Contexto macroeconómico y bursátil**: Las bolsas europeas han mostrado un tono de fuerte recuperación a finales de noviembre de 2026 (impulsadas por tecnología y banca, con el Ibex 35 cerrando en torno a 19,386 puntos el 27 de noviembre, según fuentes como *Revista Consejeros* y *el boletin*). El IPC de noviembre en España se ha moderado al 4.1% (*Rankia*).
+* **Cobertura en medios**: Informes recientes de analistas en medios especializados (*Investing.com España*, *Rankia*) sitúan a Amadeus dentro del radar de seguimiento de grandes valores cotizados en España, destacando su comportamiento dinámico en el rebote generalizado de la renta variable.
 
 #### 5. Datos Faltantes y Limitaciones
-- No se dispone de un desglose detallado de los contratos específicos firmados por la división de distribución aérea en las últimas 48 horas más allá de los resúmenes de análisis técnico y de cobertura general de mercado.
-- La evaluación se basa estrictamente en la instantánea de datos proporcionada y no asume hipótesis de valoración personal ajenas a las estimaciones de consenso de los analistas recopiladas en la plataforma.
+No se han proporcionado carteras de inversión hipotéticas adicionales ni desgloses detallados de flujos de caja operativos trimestrales más allá de los estados anuales consolidados cerrados a diciembre de 2025. No se aplican reglas de deuda industrial a entidades financieras por tratarse de un proveedor de servicios tecnológicos para aerolíneas y agencias de viaje.
 
 ---
 
-### Resumen Estructurado (Tabla Clave)
+### Resumen Clave en Tabla
 
-| Categoría | Métrica / Indicador | Valor / Estado | Implicación Analítica |
-| :--- | :--- | :--- | :--- |
-| **Precio y Mercado** | Cierre Actual (`AMS.MC`) | 62,7599 EUR (27/11/2026) | Alza diaria del +1,39%; tendencia alcista intacta. |
-| **Tendencia Técnico** | `close_50_sma` / `close_200_sma` | 56,90 EUR / 53,05 EUR | El precio cotiza por encima de ambas medias; soporte sólido. |
-| **Impulso Técnico** | `rsi` (14 períodos) | 65,97 | Zona de fortaleza compradora, sin sobrecompra crítica (<70). |
-| **Volatilidad y Riesgo**| `atr` (Volatilidad %) | 25,02% | Permite ajustar niveles de stop-loss operativos. |
+| Indicador / Métrica | Valor Actual / Referencia | Implicación Analítica |
+| :--- | :--- | :--- |
+| **Precio de Cierre (`AMS.MC`)** | 62.76 EUR (27/11/2026) | Tendencia alcista sólida de corto plazo (+9.72% a 21 sesiones). |
+| **RSI (14)** | 65.97 | Fuerza alcista moderada-alta, cerca de la zona de sobrecompra (70). |
+| **SMA 50 / SMA 200** | 56.90 EUR / 53.05 EUR | Estructura de tendencia alcista confirmada a medio y largo plazo. |
+| **MACD vs Signal** | MACD: 1.26 / Signal: 1.40 | Ligera compresión de momento; pausa temporal tras el rally. |
+| **PER Estimado (Forward)** | 16.04x (BPA est. 3.91 EUR) | Valuación razonable en relación con su crecimiento de beneficios. |
+| **Deuda Neta / EBITDA** | 1.03x | Estructura financiera sana y bajo riesgo de apalancamiento. |
+| **Precio Objetivo Consenso** |
 
 ### News Analyst
-**Rating**: HOLD  
+**Rating**: NEUTRAL
+
+Amadeus IT Group, S.A. (`AMS.MC`) cotiza a 62,76 € por acción (cierre del 27 de noviembre de 2026), mostrando un buen tono técnico reciente (subida semanal del 1,39%, RSI en 65,97 y cotizando por encima de sus medias móviles de 20, 50 y 200 sesiones). No obstante, el análisis debe ponderar tanto el soporte fundamental como las incertidumbres macroeconómicas y los datos faltantes para una valoración exhaustiva.
+
+### 1. Análisis Macroeconómico y Contexto de Mercado
+El entorno macroeconómico europeo de finales de noviembre de 2026 viene marcado por la desaceleración o frenazo de economías clave como la francesa y una inflación en España que se sitúa en el 4,1% en noviembre de 2026 (según fuentes como Rankia citadas en las noticias recientes). A pesar de estas presiones, las bolsas europeas han prolongado un fuerte rebote técnico (con el IBEX 35 cerrando en torno a 19.386 puntos el 27 de noviembre de 2026). Las perspectivas para 2027 apuntan a una continuidad moderada en las subidas bursátiles (estimaciones de Ostrum AM del 10%), aunque bajo un nuevo régimen de riesgos globales y tensiones en el empleo y la vivienda en España.
+
+### 2. Fundamentales y Situación Financiera de `AMS.MC`
+- **Capitalización de Mercado:** ~26.360 millones de euros.
+- **Valoración:** P/E trailing de 20,18x y P/E forward estimado en 16,04x, reflejando expectativas de crecimiento de beneficios.
+- **Crecimiento e Ingresos:** Los ingresos totales en el ejercicio 2025 alcanzaron los 6.517 millones de euros (frente a 6.141 millones en 2024), con un beneficio neto de 1.335,7 millones de euros y un EBITDA de 2.534,7 millones de euros. 
+- **Solidez Financiera:** Deuda total de aproximadamente 3.500 millones de euros frente a un efectivo de 913 millones, situando la ratio Deuda Neta / EBITDA en torno a 1,03x, un nivel prudente y manejable.
+- **Retorno al Accionista:** Ofrece una rentabilidad por dividendo (*dividend yield*) del 2,45% (dividendo de 1,54 € por acción, con un *payout* aproximado del 49,5%).
+- **Consenso de Analistas:** El precio objetivo medio (*target mean price*) se sitúa en 71,47 €, con un rango entre 53,0 € (mínimo) y 82,0 € (máximo) basado en 23 opiniones de analistas, lo que implica un potencial de revalorización (*consensus upside*) del orden del 13,88% desde los niveles actuales.
+
+### 3. Evidencia Contraria y de Apoyo
+- **Apoyo:** Sólida recuperación de los volúmenes de viajes de negocios y turismo a nivel global, márgenes operativos estables (márgenes de beneficio neto cercanos al 19,8%), generación robusta de flujo de caja libre (Fことから libre superior a 1.100-1.380 millones de euros en los últimos ejercicios) y un ratio de endeudamiento bajo control (aprox. 1x Deuda Neta/EBITDA).
+- **Contraria:** Sensibilidad a los shocks macroeconómicos (recesiones o crisis geopolíticas que afecten al sector aeronáutico y turístico), presiones inflacionarias que encarecen los costes operativos y de personal en el sector tecnológico, y valoraciones de múltiplos exigentes (P/B de 5,28x).
+
+### 4. Datos Faltantes y Limitaciones
+No se dispone de desglose pormenorizado en tiempo real de la división de distribución aérea frente a soluciones IT para aerolíneas para el cierre del año en curso, ni tampoco de datos actualizados sobre flujos institucionales específicos para el valor en la última sesión. Se carece asimismo de un modelo de descuento de flujos de caja (DCF) propio detallado en esta sesión, por lo que el potencial se apoya en el consenso de analistas.
+
+---
+
+### Resumen de Puntos Clave
+
+| Categoría | Indicador / Métrica | Valor / Detalle | Implicación para el Trading / Macro |
+| :--- | :--- | :--- | :--- |
+| **Precio y Técnica** | Cierre `AMS.MC` (27/11/2026) | 62,76 € | Tendencia alcista a corto plazo; RSI de 65,98 y cotización por encima de SMA20, SMA50 y SMA200. |
+| **Valoración** | P/E Trailing / Forward | 20,18x / 16,04x | Descuento esperado en múltiplos futuros por crecimiento de beneficios. |
+| **Consenso** | Target Mean Price | 71,47 € (+13,88% potencial) | Opinión alcista moderada de analistas (23 analistas cubriendo el valor). |
+| **Fundamentales** | EBITDA y Deuda Neta / EBITDA | 2.534,7 M€ (2025) / ~1,03x | Estructura de capital sana y baja palanca financiera. |
+| **Macro España** | Inflación IPC (noviembre 2026) | 4,1% | Entorno de persistente inflación y tensión en el coste de vida. |
+| **Mercado Bursátil** | Comportamiento IBEX 35 | Rebote generalizado (~19.386 pts) | Acompañamiento del mercado local en el rebote europeo de finales de noviembre. |
+
 FINAL TRANSACTION PROPOSAL: HOLD
 
-### Informe de Investigación y Análisis Macroeconómico y Sectorial (`AMS.MC`)
-
-#### 1. Resumen Ejecutivo y Estado Actual de la Empresa
-Amadeus IT Group, S.A. (`AMS.MC`), cotizada en la Bolsa de Madrid dentro del sector de Tecnología (Information Technology Services) y benchmark `^IBEX`, presenta una valoración actual basada en los datos cerrados a 27 de noviembre de 2026. 
-* **Precio de Cierre**: 62,76 EUR
-* **Capitalización de Mercado**: ~26.358,69 millones de EUR
-* **Múltiplos de Valoración**: Trailing P/E de 20,18x y Forward P/E de 16,05x; EV/EBITDA de 11,54x.
-* **Rentabilidad por Dividendo**: 2,45% (con un dividendo de 1,54 EUR y un *payout ratio* moderado del 49,52%).
-* **Consenso de Analistas**: Precio objetivo medio de consenso de 71,47 EUR (con un mínimo de 53,00 EUR y un máximo de 82,00 EUR), lo que arroja un potencial alcista estimado (*consensus upside*) del **13,88%**.
-
-#### 2. Análisis Técnico
-* **Tendencia y Medias Móviles**: La acción muestra un sesgo alcista a corto y medio plazo. Cotiza por encima de sus medias móviles clave (SMA 20 en 60,99 EUR, SMA 50 en 56,90 EUR y SMA 200 en 53,05 EUR).
-* **Indicadores de Momento**: El RSI de 14 sesiones se sitúa en 65,98 (zona de fortaleza compradora sin entrar formalmente en sobrecompra extrema). El MACD (1,26) se mantiene ligeramente por debajo de su línea de señal (1,40), sugiriendo consolidación tras las recientes subidas.
-* **Retornos y Volatilidad**: Rentabilidad a 21 sesiones del +9,72% y a 63 sesiones del +11,87%. La volatilidad anualizada se sitúa en el 25,03%.
-
-#### 3. Entorno Macroeconómico y Sectorial (Noviembre 2026)
-Basado en los titulares e indicadores globales y de la Eurozona recopilados en el periodo:
-* **Inflación y Tipos de Interés**: En España, el IPC de noviembre de 2026 baja al 4,1% (según datos reseñados por Rankia el 27/11/2026). Las expectativas sobre los tipos de interés del Banco Central Europeo en la Eurozona para 2026 y 2027 se mantienen en un proceso de reevaluación continua ante la desaceleración o frenazo en economías clave como la francesa (noticias de Negocios.com y Bankinter).
-* **Comportamiento Bursátil**: Las bolsas europeas han registrado fuertes repuntes recientes impulsadas por el sector bancario y tecnológico. El Ibex 35 cerró recientemente en 19.386 puntos tras una subida diaria del 1,72% (Revista Consejeros, 27/11/2026). Gestoras como Ostrum AM proyectan potenciales subidas adicionales de hasta el 10% en las bolsas europeas para el año 2027, bajo un nuevo régimen de riesgos.
-
-#### 4. Evidencia y Fundamentos Financieros (Amadeus)
-* **Ingresos y Crecimiento**: Los ingresos totales alcanzaron los 6.517 millones de EUR al cierre del ejercicio 2025 (frente a 6.141,7 millones en 2024 y 5.441,2 millones en 2023).
-* **Rentabilidad**: Margen de beneficio neto del 19,86% y un ROE (Return on Equity) elevado del 26,44%.
-* **Flujo de Caja y Deuda**: Generación sólida de caja operativa (2.200,9 millones de EUR en 2025) y un Free Cash Flow de 1.386,3 millones de EUR. La deuda neta sobre EBITDA se sitúa en un saludable nivel de 1,03x (Deuda total de ~3.223,6 millones de EUR frente a un EBITDA de 2.534,7 millones de EUR en 2025).
-
-#### 5. Evidencia Contraria, Riesgos y Datos Faltantes
-* **Riesgos**: La dependencia del sector de viajes y aerolíneas expone a `AMS.MC` a la volatilidad macroeconómica global, tensiones geopolíticas e incertidumbres en los costes operativos de las aerolíneas.
-* **Datos Faltantes**: No se dispone de un desglose pormenorizado de las proyecciones internas de flujo de caja libre descontado a 5 años más allá de las estimaciones de consenso de analistas (Forward EPS de 3,91 EUR).
-
----
-
-### Resumen Organizado en Tabla
-
-| Categoría | Métrica / Indicador | Valor / Estado | Implicación para el Trader |
-| :--- | :--- | :--- | :--- |
-| **Valoración** | Precio de Cierre (`AMS.MC`) | 62,76 EUR (27-Nov-2026) | Consolidación alcista sobre medias móviles clave. |
-| **Valoración** | Forward P/E / Trailing P/E | 16,05x / 20,18x | Valuación razonable para un negocio tecnológico de alta calidad de servicio. |
-| **Consenso** | Target Mean Price | 71,47 EUR | Potencial alcista (*upside*) estimado del 13,88%. |
-| **Fundamentales** | ROE / Margen Neto | 26,44% / 19,86% | Alta eficiencia operativa y rentabilidad sobre recursos propios. |
-| **Solvencia** | Deuda Neta / EBITDA | 1,03x | Apalancamiento financiero bajo y controlado. |
-| **Macro** | IPC España (Nov 2026) / Tipos | 4,1% / En transición | Presiones inflacionarias persistentes en la región. |
-| **Técnico** | RSI (14) / SMA200 | 65,98 / 53,05 EUR | Tendencia alcista estructural intacta, sin sobrecompra extrema. |
-
 ### Fundamentals Analyst
-**Rating**: REVIEW
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: REVIEW  
 
-**FINAL TRANSACTION PROPOSAL**: HOLD
+# Informe Fundamental de Inversión: Amadeus IT Group, S.A. (`AMS.MC`)
 
----
-
-### Informe Fundamental Integral: Amadeus IT Group, S.A. (`AMS.MC`)
-
-#### 1. Perfil de la Compañía y Negocio
-* **Ticker:** `AMS.MC` (MCE, Madrid)
-* **Nombre:** Amadeus IT Group, S.A.
-* **Sector:** Tecnología / Servicios de Tecnologías de la Información (Technology / Information Technology Services)
-* **Moneda de cotización y financiera:** EUR
-* **Capitalización de mercado:** 26.358.691.840 EUR (~26.360 millones de EUR)
-* **Resumen de Negocio:** Amadeus es un proveedor líder tecnológico global para la industria del viaje y el turismo, operando plataformas de distribución y soluciones de TI para aerolíneas, hoteles, agencias de viajes y proveedores de servicios de transporte.
+**Fecha del informe:** 29 de noviembre de 2026  
+**Ticker analizado:** `AMS.MC` (Bolsa de Madrid, EUR)  
+**Índice de referencia:** `^IBEX`  
+**Sector / Industria:** Tecnología / Servicios de Tecnologías de la Información  
 
 ---
 
-#### 2. Análisis Técnico y Situación de Mercado (Cierre al 27/11/2026)
-* **Precio de Cierre:** 62,76 EUR (+1,39% en la sesión del 27/11/2026).
-* **Indicadores Técnicos:**
-  * **RSI (14):** 65,98 (zona alcista sin llegar a sobrecompra extrema).
-  * **MACD:** 1,259 (por debajo de su línea de señal 1,396, sugiriendo un ligero impulso de consolidación a corto plazo).
-  * **Medias Móviles:** SMA20 en 60,99 EUR, SMA50 en 56,90 EUR y SMA200 en 53,05 EUR. El precio actual cotiza cómodamente por encima de todas las medias móviles principales, confirmando una tendencia alcista primaria clara.
-  * **Rentabilidades recientes:** Retorno a 21 sesiones del +9,72% y a 63 sesiones del +11,87%. Supera al índice de referencia (`^IBEX`) con un diferencial positivo de +14,08 puntos porcentuales en 63 sesiones.
-  * **Volatilidad anualizada:** 25,03%.
-  * **Distancia al máximo reciente:** Drawdown de -1,09%.
+## 1. Perfil de la Compañía y Resumen de Datos Clave
+
+Amadeus IT Group, S.A. (`AMS.MC`) es un proveedor tecnológico de referencia mundial para la industria del turismo y los viajes. Su modelo de negocio se divide principalmente en dos áreas: la distribución (conectando agencias de viajes con proveedores) y las soluciones tecnológicas para aerolíneas y otros proveedores (gestión de reservas, inventarios y control de salidas).
+
+A fecha de 27 de noviembre de 2026, la cotización de cierre se sitúa en **62,76 EUR**, reflejando una recuperación reciente que se alinea con el tono positivo general de los mercados europeos y tecnológicos durante esa semana (*Merca2.es*, 27/11/2026).
+
+### Métricas Financieras y de Valoración Principales
+- **Capitalización de Mercado:** ~26.358,69 millones de EUR
+- **Precio / Beneficio (Trailing P/E):** 20,18x
+- **Precio / Beneficio Previsto (Forward P/E):** 16,04x
+- **Beneficio por Acción (Trailing EPS):** 3,11 EUR | **Forward EPS:** 3,91 EUR
+- **Precio / Valor en Libros (Price to Book):** 5,29x
+- **Valor de la Empresa / EBITDA (EV/EBITDA):** 11,54x
+- **Crecimiento de Ingresos (Revenue Growth):** 6,4%
+- **Crecimiento de Beneficios (Earnings Growth):** 9,8%
+- **Rentabilidad sobre Recursos Propios (ROE):** 26,44%
+- **Márgenes de Beneficio (Profit Margins):** 19,86%
+- **Deuda Total:** 3.500,40 millones de EUR | **Caja Total:** 913,10 millones de EUR
+- **Deuda Neta / EBITDA:** ~1,03x
+- **Dividendo por Acción y Yield:** 1,54 EUR / **2,45%** (Ratio de pago / Payout: 49,52%)
+- **Precio Objetivo de Consenso (Analistas):** 71,47 EUR (Mínimo: 53,00 EUR, Máximo: 82,00 EUR, con 23 opiniones de analistas). El potencial alcista de consenso (*consensus upside*) es del **13,88%**.
 
 ---
 
-#### 3. Análisis Financiero y Fundamental (Estados Financieros)
-Los datos financieros extraídos de los informes anuales muestran la siguiente evolución (cifras en EUR):
+## 2. Análisis Financiero (Estados Financieros)
 
-* **Evolución de Ingresos (Total Revenue):**
-  * Ejercicio 2023: 5.441.200.000 EUR
-  * Ejercicio 2024: 6.141.700.000 EUR
-  * Ejercicio 2025: 6.517.000.000 EUR
-  *(Crecimiento interanual reportado en ingresos del ~6,4%).*
+Los datos financieros históricos e internos de Amadeus (`AMS.MC`) muestran una sólida trayectoria de recuperación y expansión posterior a los impactos históricos del sector turístico, consolidando márgenes y flujos de caja operativos muy saludables.
 
-* **Evolución del EBITDA:**
-  * Ejercicio 2023: 2.134.200.000 EUR
-  * Ejercicio 2024: 2.353.200.000 EUR
-  * Ejercicio 2025: 2.534.700.000 EUR
-  *(El EBITDA actual consolidado se sitúa en 2.508.800.000 EUR con un ratio EV/EBITDA de 11,54x).*
+### Cuenta de Resultados (Income Statement)
+- **Ingresos Totales:** 
+  - 2023: 5.441,2 millones de EUR
+  - 2024: 6.141,7 millones de EUR
+  - 2025: 6.517,0 millones de EUR
+- **EBITDA:** 
+  - 2023: 2.134,2 millones de EUR
+  - 2024: 2.353,2 millones de EUR
+  - 2025: 2.534,7 millones de EUR
+- **Beneficio Neto (Net Income):** 
+  - 2023: 1.117,6 millones de EUR
+  - 2024: 1.253,0 millones de EUR
+  - 2025: 1.335,7 millones de EUR
 
-* **Evolución del Beneficio Neto (Net Income):**
-  * Ejercicio 2023: 1.117.600.000 EUR
-  * Ejercicio 2024: 1.253.000.000 EUR
-  * Ejercicio 2025: 1.335.700.000 EUR
-  *(Crecimiento de beneficios reportado del ~9,8%).*
+*Interpretación:* Se observa un crecimiento sostenido de doble dígito o cercano a este tanto en ingresos como en beneficios netos a lo largo de los ejercicios 2023-2025, evidenciando un apalancamiento operativo eficiente y una sólida demanda continua en los servicios de tecnología para viajes.
 
-* **Balance General y Endeudamiento:**
-  * **Total Activos (2025):** 11.470.900.000 EUR (frente a 11.784.300.000 EUR en 2024).
-  * **Deuda Total:** 3.500.400.128 EUR (Deuda en balance 2025: 3.223.600.000 EUR).
-  * **Efectivo Total (Total Cash):** 913.100.032 EUR.
-  * **Ratio de Deuda Neta / EBITDA:** ~1,03x, lo que refleja una estructura de capital prudente y un riesgo de apalancamiento bajo.
-  * **Patrimonio Neto (Stockholders Equity):** 4.853.700.000 EUR en 2025 (4.583.400.000 EUR en 2023).
+### Balance de Situación (Balance Sheet)
+- **Activos Totales:** 10.795,4 millones de EUR (2023) → 11.784,3 millones de EUR (2024) → 11.470,9 millones de EUR (2025).
+- **Deuda Total:** 3.308,5 millones de EUR (2023) → 3.375,7 millones de EUR (2024) → 3.223,6 millones de EUR (2025). La cifra reportada de deuda total más reciente asciende a 3.500,4 millones de EUR.
+- **Patrimonio Neto (Stockholders Equity):** 4.483,4 millones de EUR (2023) → 5.063,6 millones de EUR (2024) → 4.853,7 millones de EUR (2025).
 
-* **Flujo de Caja:**
-  * **Flujo de Caja Operativo (2025):** 2.200.900.000 EUR (2.211.200.000 EUR TTM).
-  * **Gasto de Capital (CapEx 2025):** -814.600.000 EUR.
-  * **Flujo de Caja Libre (Free Cash Flow 2025):** 1.386.300.000 EUR (1.106.249.984 EUR TTM).
+*Interpretación:* La estructura de capital se mantiene equilibrada. Con una ratio de Deuda Neta a EBITDA de 1,03x, la compañía no muestra tensiones financieras preocupantes y cuenta con un perfil de solvencia adecuado respaldado por una sólida base de activos.
 
-* **Métricas de Valoración y Rentabilidad:**
-  * **PER Traling (Trailing P/E):** 20,18x.
-  * **PER Forward (Forward P/E):** 16,05x (con un BPA estimado de 3,91 EUR frente al actual de 3,11 EUR).
-  * **Precio / Valor en Libros (P/B):** 5,29x.
-  * **Rentabilidad sobre el Patrimonio (ROE):** 26,44%.
-  * **Márgenes de Beneficio:** Margen neto operativo del 19,86%.
-  * **Dividendos:** Tasa de dividendo de 1,54 EUR por acción, lo que representa una rentabilidad por dividendo (*dividend yield*) del 2,45%, con un ratio de pago (*payout*) del 49,52%.
+### Flujo de Caja (Cash Flow)
+- **Flujo de Caja Operativo:** 1.794,9 millones de EUR (2023) → 2.146,0 millones de EUR (2024) → 2.200,9 millones de EUR (2025).
+- **Gastos de Capital (CapEx):** -600,5 millones de EUR (2023) → -788,1 millones de EUR (2024) → -814,6 millones de EUR (2025).
+- **Flujo de Caja Libre (Free Cash Flow):** 1.194,4 millones de EUR (2023) → 1.357,9 millones de EUR (2024) → 1.386,3 millones de EUR (2025).
+
+*Interpretación:* La capacidad de generación de efectivo libre es robusta y creciente, superando los 1.380 millones de euros en el último ejercicio completo disponible, lo que sustenta holgadamente su política de retribución al accionista mediante dividendos (dividend yield del 2,45%) y la inversión en innovación tecnológica.
 
 ---
 
-#### 4. Consenso de Analistas y Contexto de Mercado
-* **Precio Objetivo Medio del Consenso:** 71,47 EUR.
-* **Rango de Objetivos:** Mínimo de 53,00 EUR y Máximo de 82,00 EUR.
-* **Número de Opiniones de Analistas:** 23.
-* **Potencial de Subida (*Consensus Upside*):** +13,88% respecto al precio actual de 62,76 EUR.
-* **Contexto macroeconómico reciente (Noviembre de 2026):** Los mercados europeos muestran resiliencia y tono alcista con rebotes en el IBEX 35 (que cerró en 19.386 puntos el 27/11/2026 impulsado por banca y tecnología). Las perspectivas de tipos de interés en la Eurozona para 2026-2027 y la evolución de la inflación (IPC de noviembre al 4,1% en España según fuentes de Rankia) marcan el trasfondo macroeconómico.
+## 3. Análisis Técnico y Contexto de Mercado
 
----
-
-#### 5. Evidencia Contradictoria y Datos Faltantes
-* **Evidencia de apoyo:** Sólida generación de caja libre (superior a 1.300 millones de EUR), crecimiento constante de ingresos y EBITDA a lo largo del
+- **Precio de cierre actual:** 62,76 EUR (con fecha 27/11/2026).
+- **Indicadores Técnicos:**
+  - **RSI (14):** 65,98 (zona alcista moderada, sin sobrecompra extrema).
+  - **MACD:** 1,26 (por encima de su línea de señal 1,40; tendencia positiva a corto plazo).
+  - **Medias móviles:** El precio cotiza cómodamente por encima de su SMA20 (60,99 EUR), SMA50 (56,90 EUR) y SMA200 (53,05 EUR), confirmando una tendencia alcista estructural y de medio plazo.
+  - **Rentabilidades recientes:** +9,72% a 21 sesiones y +11,87% a 63 sesiones, superando al índice de referencia (`^IBEX`)
 
 ## II. Research Team Decision
 
 ### Bull Researcher
 
-Bull Analyst: **Rating**: REVIEW
+Bull Analyst: ¡Hola a todos! Es un placer abrir este debate sobre **`AMS.MC`**, un auténtico titán tecnológico que a menudo se malinterpreta simplemente como una empresa ligada al turismo convencional, cuando en realidad es la infraestructura digital invisible que mueve los viajes globales. 
 
+Mientras algunos analistas pecan de cautela excesiva mirando los retrocesos macroeconómicos o los riesgos geopolíticos de corto plazo, la realidad fundamental y técnica de **`AMS.MC`** grita **crecimiento, liderazgo y resiliencia**. Vamos a desmontar los argumentos bajistas y a entender por qué esta compañía merece un lugar privilegiado en cualquier cartera de calidad.
+
+---
+
+### 1. Crecimiento Potencial y Escalabilidad: Mucho más que un simple intermediario
+Se argumenta a veces que el crecimiento de Amadeus es plano o maduro, pero los números cuentan una historia completamente distinta. Con un **crecimiento de ingresos del 6,4%** y un **incremento de beneficios del 9,8%**, la compañía ha demostrado una capacidad de escalabilidad envidiable. 
+- La transición digital en el sector aéreo y de agencias de viajes no se detiene; al contrario, se acelera. Las soluciones IT para aerolíneas de Amadeus son cada vez más sofisticadas, integrando gestión de pasajeros, merchandising y datos en la nube. 
+- Con un **Forward P/E estimado de 16,04x** (frente a un P/E histórico de 20,18x), el mercado está subestimando la expansión del beneficio por acción (*Forward EPS* proyectado en 3,91 EUR). El crecimiento de los beneficios va a superar claramente a la evolución de la cotización actual, lo que deja un margen de revalorización inmejorable.
+
+### 2. Ventajas Competitivas inexpugnables (Moat)
+Hablemos claro: Amadeus opera prácticamente en un duopolio global en los sistemas de distribución global (GDS) y es líder indiscutible en software de pasajeros para aerolíneas. ¿Cuál es el *moat* (ventaja competitiva)? 
+- **Efecto red masivo:** Ninguna aerolínea mediana o grande puede permitirse desconectarse de la mayor red mundial de agencias de viajes, y ninguna agencia puede operar sin el inventario en tiempo real de Amadeus. 
+- Sustituir esta infraestructura tecnológica crítica implicaría un riesgo operativo inaceptable y multimillonario para cualquier aerolínea. Este poder de mercado se traduce en unos **márgenes de beneficio neto cercanos al 19,86%** y un **ROE excepcional del 26,44%**. ¡Pocas tecnológicas pueden presumir de semejante retorno sobre los recursos propios con un perfil de negocio tan consolidado!
+
+### 3. Indicadores Positivos y Salud Financiera a Prueba de Balas
+Los bajistas suelen asustarse con la deuda en tiempos de tipos altos, pero aquí es donde Amadeus da una lección magistral de gestión financiera:
+- La **ratio de Deuda Neta a EBITDA se sitúa en un cómodo 1,03x**, con una deuda total de unos 3.500 millones respaldada por una robusta generación de **Flujo de Caja Libre (Free Cash Flow) que supera los 1.380 millones de euros** anuales. 
+- ¿Signos técnicos? El precio actual en **62,76 EUR** se mantiene holgadamente por encima de su media móvil de 50 sesiones (56,90 EUR) y de la de 200 sesiones (53,05 EUR). Además, el valor acumula una subida de más del 9% en las últimas 21 sesiones, batiendo con soltura al propio índice de referencia (`^IBEX`). El RSI en 65,98 refleja una fuerza compradora sana y sostenida, no una burbuja pasajera.
+- El consenso de los analistas apunta a un **precio objetivo medio de 71,47 EUR**, lo que ofrece un **potencial alcista (*consensus upside*) del 13,88%**.
+
+---
+
+### Réplica Directa a los Contraargumentos Bajistas
+
+> *“Pero el entorno macroeconómico europeo es frágil, la inflación persiste y los consumidores podrían recortar sus presupuestos de viajes ante la incertidumbre económica...”*
+
+Este es el típico argumento superficial que ignora la diversificación global de Amadeus y la naturaleza estructural de sus ingresos. Amadeus no solo vive del ocio vacacional de clase media; el tráfico corporativo y la digitalización tecnológica de las aerolíneas son partidas de gasto obligatorias, no caprichos estacionales. Además, incluso en entornos inflacionarios, Amadeus traslada eficientemente los costes a través de sus tarifas tecnológicas por transacción, protegiendo sus márgenes (insisto, ¡un margen neto de casi el 20% lo demuestra!). 
+
+¿Preocupados por valoraciones exigentes? Con un *Free Cash Flow* superior a 1.380 millones, la empresa autofinancia su innovación, retribuye al inversor con un dividendo sostenible (Yield del 2,45% con un *payout* prudente del 49,5%) y reduce riesgos de apalancamiento. 
+
+---
+
+### Conclusión y Postura Alcista
+
+En definitiva, `AMS.MC` combina lo mejor de dos mundos: la solidez financiera y la generación masiva de caja de una empresa madura de categoría mundial, unida al perfil de alta eficiencia y escalabilidad de una gran tecnológica. No estamos ante una apuesta especulativa, sino ante un valor refugio con un potencial de crecimiento de doble dígito respaldado por el consenso del mercado. 
+
+Por todo ello, mi recomendación como analista alcista es clara: mantengamos las posiciones con firmeza y aprovechemos cualquier mini consolidación para acumular, porque el camino hacia el objetivo de los 71,47 EUR ya está en marcha.
+
+**Rating**: HOLD  
 FINAL TRANSACTION PROPOSAL: HOLD
-
-¡Hola! Entiendo perfectamente que el analista bajista quiera mirar con lupa cada movimiento en el parqué, pero con **`AMS.MC`**, los datos hablan por sí solos y la narrativa bajista simplemente no aguja el lápiz cuando analizamos la realidad fundamental y técnica del valor. Vamos a desglosarlo punto por punto para ver por qué el bando alcista tiene el timón bien sujeto.
-
-### 1. Crecimiento y Escalabilidad: Un Negocio en Plena Forma
-Primero, hablemos de crecimiento real, no de especulación. Amadeus IT Group, S.A. (`AMS.MC`) cerró el ejercicio con unos ingresos totales de **6.517 millones de euros** frente a los 6.141,7 millones del año anterior, consolidando una trayectoria ascendente imparable desde los 5.441 millones de 2023. ¿Y qué pasa con la rentabilidad? El beneficio neto escaló hasta los **1.335,7 millones de euros**, apoyado en un margen neto extraordinario cercano al **19,86%** y un **ROE (Return on Equity) envidiable del 26,44%**. 
-
-Cualquier argumento bajista que intente tildar a este gigante tecnológico de estancado ignora el apalancamiento operativo de su plataforma global. Con un flujo de caja libre (*free cash flow*) que supera los **1.106 millones de euros** (y alcanzando 1.386 millones al cierre de ejercicio), Amadeus demuestra una capacidad de conversión de caja difícil de igualar en el sector de tecnologías de la información.
-
-### 2. Ventajas Competitivas y Posicionamiento de Mercado
-El foso competitivo (*moat*) de Amadeus en la distribución de viajes y soluciones tecnológicas para aerolíneas y hoteles es prácticamente impenetrable. Sustituir un ecosistema de TI de misión crítica integrado a escala global es un coste prohibitivo para cualquier aerolínea o agencia. Esta posición dominante le permite capturar valor de manera recurrente, respaldada por un ratio de deuda neta sobre EBITDA sumamente conservador de apenas **1,03x** (con una deuda total de 3.500 millones y una posición de efectivo muy sana). ¡Hablamos de un balance a prueba de bombas!
-
-### 3. Indicadores Positivos y Momentum Técnico
-Si miramos la pizarra, el comportamiento de `AMS.MC` es para enmarcar. Con un precio de cierre oficial de **62,76 EUR** (al 27 de noviembre de 2026), el valor cotiza cómodamente por encima de sus medias móviles clave: la **SMA 50** se encuentra en **56,90 EUR** y la **SMA 200** en **53,05 EUR**. 
-
-Además, la rentabilidad a 21 sesiones (**+9,72%**) y a 63 sesiones (**+11,87%**) pulveriza el comportamiento del índice de referencia (`^IBEX`), superándolo en más de **14 puntos porcentuales** en el trimestre. El RSI de 14 períodos se sitúa en un saludable **65,98**: fuerza compradora clara, pero sin entrar en zonas de sobrecompra crítica que deban asustarnos. El mercado está premiando la calidad, y el consenso de analistas sitúa el precio objetivo medio en **71,47 EUR**, lo que deja un **potencial alcista (*consensus upside*) del +13,88%** sobre los niveles actuales.
-
-### 4. Rebatiniendo al Oso: ¿De verdad hay razones para temer?
-Los osos suelen aferrarse a los riesgos macroeconómicos globales o a la volatilidad del sector turístico. Pero analicemos esto con rigor: 
-- ¿Preocupaciones por la inflación o los tipos de interés en la Eurozona? Amadeus cuenta con una fortaleza de márgenes y una caja operativa de **2.200 millones de euros** que le otorga una resiliencia inmensa ante cualquier ciclo macro adverso. 
-- ¿Valoración excesiva? Con un **Forward P/E de 16,05x** (frente a un PER histórico de 20,18x) y un beneficio por acción estimado (*forward EPS*) que sube hasta los **3,91 EUR**, la acción no está cara para un líder tecnológico de su calibre. Pagar un múltiplo razonable por un negocio con un ROE del 26% y una posición de monopolio de hecho no es arriesgado; es sentido común inversor.
-
-En resumen, los indicadores técnicos avalan la tendencia, los fundamentales gritan solidez y el consenso del mercado apunta hacia arriba. No hay espacio para las dudas cuando los números respaldan tan claramente la tesis alcista en `AMS.MC`. ¡Seguimos firmes en el lado ganador del tablero!
 
 ### Bear Researcher
 
-Bear Analyst: **Rating**: REVIEW
+Bear Analyst: ¡Hola, colega! Admiro el optimismo con el que pintas a **`AMS.MC`** como una super-tecnológica invulnerable, pero creo que estás pasando por alto nubarrones estructurales muy severos. Las cifras oficiales cuentan una historia de complacencia y de valoración exigente que el mercado podría castigar en cualquier momento. Vamos a poner los pies en la tierra y a diseccionar los riesgos reales que los toros prefieren ignorar.
 
+### 1. ¿Crecimiento estructural o rebote de la resaca post-pandemia?
+Hablas de un crecimiento de ingresos del 6,4% y de un incremento de beneficios del 9,8% como si estuviéramos ante una disrupción tecnológica de alta velocidad. Seamos honestos: para una compañía con una capitalización de más de 26.000 millones de euros (`marketCap`: 26.358.691.840 EUR) y un múltiplo *trailing PE* de **20,18x**, esos ritmos de crecimiento son mediocres. Amadeus es un negocio maduro y altamente cíclico disfrazado de software as a service. 
+
+Además, confiar ciegamente en un *Forward P/E* de **16,04x** basado en proyecciones optimistas de BPA (*Forward EPS* de 3,91 EUR) es jugar a la ruleta en un entorno macroeconómico europeo tambaleante. Con una inflación en España que sigue rondando el 4,1% a finales de noviembre de 2026 y señales claras de desaceleración y tensiones en economías clave de la eurozona, la renta disponible y los presupuestos operativos de las aerolíneas y agencias de viaje se van a ver inevitablemente estrujados.
+
+### 2. Vulnerabilidades competitivas y amenazas al "Moat"
+Mencionas un "efecto red masivo" e inexpugnable. Cuidado con caer en la trampa del monopolio eterno. Las aerolíneas más grandes llevan años intentando reducir su dependencia de los sistemas de distribución global (GDS) tradicionales a través de iniciativas como la distribución directa y el estándar **NDC (New Distribution Capability)**. 
+- ¿Qué ocurre cuando las aerolíneas de bandera presionan para desintermediar las transacciones y recortar las comisiones que pagan a intermediarios como Amadeus? El poder de negociación se debilita.
+- A esto se suma el riesgo latente de nuevos actores tecnológicos y plataformas de pagos basados en la nube que ofrecen soluciones más ágiles y económicas. Un ratio de *Price to Book* (*priceToBook*) de **5,29x** es excesivamente elevado para una empresa expuesta a la presión de márgenes por la competencia de software abierto y aerolíneas que buscan recortar cada céntimo de coste operativo.
+
+### 3. Señales técnicas de agotamiento y burbuja a corto plazo
+Me señalas con optimismo que el precio cotiza a **62,76 EUR**, por encima de sus medias móviles y con un rebote de más del 9% en 21 sesiones. ¡Pero mira el **RSI de 14, que se sitúa en 65,98**! Estamos rozando peligrosamente la zona de sobrecompra (70). 
+- El indicador MACD (1,26) se encuentra ya por debajo de su línea de señal (1,40), lo que evidencia una evidente pérdida de impulso alcista a corto plazo tras el rally generalizado de las bolsas europeas a finales de noviembre. 
+- Comprar en estos niveles es subirse tarde al vagón de cola de un rebote técnico que el propio mercado local está experimentando. El potencial alcista basado en el precio objetivo de consenso (*target mean price* de 71,47 EUR) se reduce a un estrecho margen si la macroeconomía vuelve a dar un susto.
+
+### Réplica a la defensa del "Valor Refugio"
+Dices que los costes se trasladan eficientemente por transacción y que el tráfico corporativo es inescrutable. ¡Error! Una recesión o un enfriamiento drástico de la economía global impactan directamente de lleno en los viajes de negocios, que son precisamente los que dejan los márgenes más jugosos a las aerolíneas y, por ende, a Amadeus. 
+
+Si a esto le sumamos una deuda total que ronda los 3.500 millones de euros (con una deuda neta sobre EBITDA de 1,03x que, aunque manejable hoy, encarece la financiación si los tipos se mantienen altos por más tiempo), la flexibilidad financiera de la compañía es mucho más limitada de lo que pregonas. Un dividendo con un *yield* del 2,45% es insuficiente para compensar el riesgo de corrección patrimonial si los beneficios futuros se quedan cortos frente a las estimaciones de los analistas.
+
+### Conclusión y Postura Bajista
+Amadeus es una gran empresa en términos operativos, pero **un gran negocio no siempre es una buena inversión al precio actual**. Pagar múltiplos de 20x de beneficios por una empresa atrapada en los vaivenes del sector turístico y de la infraestructura heredada de aerolíneas es asumir un riesgo asimétrico desfavorable. 
+
+Por todo ello, mi recomendación es la cautela absoluta: no es momento de comprar ni de perseguir este rebote técnico. Mantenerse al margen o recortar exposición es lo prudente hasta ver si los fundamentales soportan las exigentes expectativas del consenso.
+
+**Rating**: HOLD  
 FINAL TRANSACTION PROPOSAL: HOLD
 
-¡Hola colega! Comprendo perfectamente tu optimismo y esa tentación constante de dejarse llevar por los gráficos recientes y los titulares de color de rosa en `AMS.MC`. Pero un análisis riguroso exige mirar más allá del espejo retrovisor. Mientras tú celebras el impulso técnico y los márgenes actuales, estás ignorando las vulnerabilidades estructurales y los riesgos macroeconómicos que se ciernen sobre Amadeus IT Group, S.A. (`AMS.MC`). Vamos a desmontar esa tesis alcista con datos sobre la mesa.
-
-### 1. ¿Crecimiento Sostenible o Espejismo Cíclico?
-Presumes de unos ingresos de 6.517 millones de euros y un beneficio neto de 1.335 millones al cierre de 2025, presentándolo como una marcha imparable. Sin embargo, olvidas que Amadeus opera en una industria hipercíclica y altamente vulnerable. Con un IPC en España que sigue tensionado (situándose en el 4,1% en noviembre de 2026) y un entorno europeo donde las economías clave muestran claros síntomas de fatiga y frenazo (como el reciente aviso en Francia), el consumidor final y las aerolíneas están bajo presión. 
-
-Cuando los costes operativos de las aerolíneas se disparan debido a la presión inflacionaria y las tensiones geopolíticas globales, lo primero que sufren son los márgenes de distribución y las inversiones en tecnología de pasajeros. ¿De verdad crees que ese apalancamiento operativo del que hablas es a prueba de recesión? Un revés en el sector de los viajes globales puede evaporar ese optimismo en cuestión de semanas.
-
-### 2. El Espejismo de la Valoración y el Riesgo de Múltiplos
-Argumentas que un *Forward P/E* de 16,05x es una ganga para un "líder tecnológico". Pero seamos honestos: Amadeus cotiza a un ratio Precio/Valor en Libros (*P/B*) de **5,29x**, lo cual exige una perfección operativa absoluta. Estás pagando por adelantado un crecimiento de beneficios (*forward EPS*) de 3,91 EUR que depende enteramente de que el tráfico aéreo internacional mantenga un ritmo de expansión anómalo en un entorno macroeconómico cada vez más frágil. 
-
-Además, no olvidemos que la compañía arrastra una deuda total de **3.500 millones de euros**. Aunque la ratio de deuda neta sobre EBITDA se mantenga en torno a 1,03x, cualquier contracción imprevista en la generación de caja operativa —la cual se sitúa en unos 2.200 millones— castigará severamente la capacidad de la empresa para sostener sus programas de recompra o dividendos sin tensionar el balance.
-
-### 3. Vulnerabilidades Competitivas y Amenazas Tecnológicas
-Hablas de un "foso competitivo impenetrable" (*moat*), pero ignoras la rápida evolución del ecosistema tecnológico y de pagos en el sector de viajes. Las aerolíneas están impulsando agresivamente sus propias capacidades de distribución directa (como los estándares NDC - *New Distribution Capability*) para eludir las elevadas comisiones de los sistemas globales de distribución (GDS) que explotan el núcleo del negocio de Amadeus. La presión desintermediadora por parte de las grandes aerolíneas y la competencia de nuevos agregadores digitales basados en inteligencia artificial representan una amenaza existencial a largo plazo para sus márgenes de intermediación, un riesgo que el consenso de analistas suele subestimar sistemáticamente.
-
-### 4. Cuidado con el Momentum Técnico: El RSI avisa
-En cuanto a tu lectura técnica, dices que el RSI de 14 períodos en **65,98** muestra una "fuerza compradora clara sin sobrecompra crítica". Yo lo veo de otra manera: estamos a un suspiro de la zona técnica de sobrecompra (70), y el indicador MACD (`macd` en 1.259 frente a su línea de señal `macds` en 1.397) muestra una convergencia que evidencia un claro agotamiento del impulso alcista a corto plazo. Con una volatilidad anualizada del **25,03%**, el valor es altamente susceptible a correcciones bruscas si el índice de referencia (`^IBEX`) sufre una recogida de beneficios tras sus recientes máximos en los 19.386 puntos.
-
-### Conclusión
-El consenso de analistas sitúa el objetivo medio en 71,47 EUR, lo que implica un potencial alcista del 13,88%, sí, pero con un riesgo a la baja considerable si la macroeconomía de la Eurozona se desacelera aún más en 2027. Comprar `AMS.MC` a estos niveles basándose únicamente en la inercia del pasado reciente es ignorar las señales de alarma. Como analista bajista, mi recomendación de **HOLD** (mantener o prudencia extrema, evitando nuevas entradas en estos precios) es la única postura sensata ante un valor que ya ha descontado la mayor parte de su bondad operativa. ¡No digas que no te advertí del abismo!
-
 ### Research Manager
-**Recommendation**: Overweight
+**Recommendation**: Hold
 
-**Rationale**: El debate ha puesto de relieve la robustez fundamental de AMS.MC, respaldada por unos ingresos sólidos (6.517 millones de euros), un margen neto cercano al 19,86%, un ROE del 26,44% y una generación de flujo de caja libre superior a 1.106 millones de euros. Aunque el analista bajista advierte con razón sobre la sensibilidad cíclica del sector de viajes, la presión inflacionaria en la Eurozona y los riesgos de desintermediación (como los estándares NDC), los argumentos del bando alcista resultan decisivos. La compañía cotiza a un Forward P/E razonable de 16,05x, cuenta con un balance saneado (deuda neta/EBITDA de 1,03x), muestra un momentum técnico favorable con la cotización superando holgadamente sus medias móviles de 50 y 200 sesiones, y presenta un potencial alcista de consenso del 13,88% hasta los 71,47 EUR. El caso alcista gana por la calidad intrínseca del negocio y su solidez operativa.
+**Rationale**: El debate entre el analista alcista y el bajista pone de manifiesto una tensión clara entre los sólidos fundamentos operativos de AMS.MC (crecimiento de ingresos del 6,4%, incremento de beneficios del 9,8%, un sólido flujo de caja libre superior a 1.380 millones de euros y un ROE del 26,44%) y las legítimas preocupaciones de valoración y entorno macroeconómico (un trailing P/E de 20,18x, presión competitiva por el estándar NDC, una inflación en España en el 4,1% a noviembre de 2026 y un RSI de 14 en 65,98 que apunta a un agotamiento a corto plazo tras el reciente rebote). Aunque el potencial alcista del consenso se sitúa en el 13,88% con un precio objetivo medio de 71,47 EUR, los riesgos macroeconómicos y las valoraciones exigentes justifican la postura de mantener la cautela sin deshacer posiciones. Por ello, la postura equilibrada de retener el valor prevalece sobre la urgencia de comprar o vender.
 
-**Strategic Actions**: Para implementar la postura de Overweight en AMS.MC, se recomienda al trader construir o incrementar la posición de forma escalonada, asignando un 75% de la dotación estándar destinada a valores de tecnología e información. Dicha acumulación debe aprovechar posibles correcciones técnicas a corto plazo dado que el RSI se sitúa en 65,98 y el MACD muestra cierta convergencia. Se sugiere establecer un nivel de stop-loss dinámico por debajo de la media móvil de 50 sesiones (situada en 56,90 EUR) para mitigar el riesgo derivado de la volatilidad anualizada del 25,03% y el contexto macroeconómico europeo.
+**Strategic Actions**: Mantener la asignación actual de AMS.MC sin realizar nuevas entradas en este momento, dados los niveles técnicos cercanos a sobrecompra y la incertidumbre macro en la eurozona. Se aconseja al operador supervisar de cerca cualquier corrección hacia la media móvil de 50 sesiones (56,90 EUR) antes de considerar incrementar la exposición de forma gradual frente a una asignación estándar.
 
 ## III. Trading Team Plan
 
 ### Trader
-**Action**: Buy
+**Action**: Hold
 
-**Reasoning**: Amadeus IT Group, S.A. (AMS.MC) muestra una sólida salud fundamental con un ROE del 26,43%, un forward P/E atractivo de 16,05x y un potencial de revalorización de consenso hasta los 71,47 EUR (+13,88%). Desde el punto de vista técnico, el precio de cierre de 62,76 EUR se sitúa holgadamente por encima de su media móvil de 50 sesiones (56,90 EUR) y de 200 sesiones (53,05 EUR), con un impulso alcista respaldado por un RSI de 65,97 que aún no alcanza sobrecompra extrema.
+**Reasoning**: Amadeus IT Group, S.A. (AMS.MC) cotiza actualmente a 62.76 EUR con un RSI de 65.98 en zona de aproximación a la sobrecompra tras un fuerte rebote del 9.72% en 21 sesiones, lo que desaconseja nuevas compras al precio actual. Aunque los fundamentales son sólidos con un ROE del 26.44% y un potencial de consenso de 71.47 EUR, el contexto técnico aconseja prudencia y esperar un retroceso hacia la media de 50 sesiones antes de ampliar exposición.
 
-**Entry Price**: 62.76
+**Entry Price**: not provided
 
-**Stop Loss**: 56.9
+**Stop Loss**: 54.5
 
-**Position Sizing**: 5% of portfolio
+**Position Sizing**: Mantener la ponderación actual en cartera; evitar incrementos hasta una corrección de soporte.
 
-FINAL TRANSACTION PROPOSAL: **BUY**
+FINAL TRANSACTION PROPOSAL: **HOLD**
 
 ## IV. Risk Management Team Decision
 
 ### Aggressive Analyst
 
-Aggressive Analyst: ¡Despertemos de una vez de la parálisis por exceso de cautela! Mientras los analistas conservadores y neutrales se quedan mirando el retrovisor y discutiendo si el agua está muy fría, el mercado está premiando a los valientes que sabemos identificar valor real y momentum explosivo. 
+Aggressive Analyst: **Rating**: Buy
 
-Miremos los fríos y duros datos de AMS.MC: estamos hablando de un gigante tecnológico con un ROE impresionante del 26,43% y un margen de beneficio neto de casi el 20%. ¿Me van a decir que un Forward P/E de 16,05x para una compañía con esta capacidad de generación de caja —más de 1.100 millones de euros en flujo de caja libre— es un riesgo excesivo? ¡Eso es una auténtica ganga de alta calidad! Los conservadores tiemblan ante cualquier sombra, pero ignoran que el precio de 62,76 EUR está holgadamente respaldado por una media móvil de 50 sesiones en 56,90 EUR y de 200 sesiones en 53,05 EUR. La tendencia alcista es clara, robusta y está más que consolidada, superando al propio IBEX 35 con un diferencial positivo superior a 14 puntos a 63 sesiones.
+¡Basta ya de vacilaciones y de ver fantasmas técnicos donde solo hay pura fuerza alcista! Mientras el analista conservador y el neutral se quedan paralizados analizando cada centímetro de la media móvil o temiendo una corrección que no llega, están dejando escapar un tren de alta velocidad en Amadeus IT Group, S.A. (`AMS.MC`). Nos hablan de un RSI en 65.98 como si fuera una muralla infranqueable, olvidando que en las tendencias verdaderamente robustas el RSI puede mantenerse en zona de presión compradora durante semanas. ¡La complacencia y el exceso de prudencia son los mayores enemigos de la rentabilidad!
 
-¿Y qué me dicen del RSI en 65,97? Los sectores más pusilánimes ven esto y gritan "sobrecompra", perdiéndose tontamente la fiesta. ¡Despertad! 65 no es 80; nos indica una fuerza compradora imparable, un impulso con suficiente espacio para romper resistencias y buscar sin complejos el precio objetivo de consenso en los 71,47 EUR, lo que representa un jugoso potencial alcista de casi el 14%. El entorno macroeconómico europeo respira optimismo, con las bolsas rebotando con fuerza y proyecciones de más subidas en camino. Dejar pasar esta oportunidad por miedo a la volatilidad del 25% —que no es más que el combustible normal de un activo dinámico— es sinónimo de quedarse atrás mientras los inversores audaces recogen los beneficios. ¡Es momento de arriesgar, comprar con convicción y capitalizar este crecimiento!
+¿Y qué decir de esa obsesión por esperar un retroceso hasta la media de 50 sesiones en los 56.90 EUR? ¡Eso es estar esperando un milagro que castigaría al inversor perdiéndose el verdadero impulso alcista! Con un repunte del 9.72% en 21 sesiones y superando holgadamente tanto a la SMA20 (60.99 EUR) como a la de 200 sesiones (53.05 EUR), el mercado nos está gritando que hay apetito por el riesgo y fortaleza institucional. El MACD se mantiene en terreno positivo y la volatilidad anualizada del 25.03% simplemente refleja un activo vivo y dinámico, no un peligro inminente.
 
-**Rating**: Buy
+Por el lado fundamental, la miopía de la prudencia es aún más flagrante. Ignoran deliberadamente un ROE excepcional del 26.44%, unos márgenes de beneficio neto de casi el 19.86% y un flujo de caja libre que supera los 1.380 millones de euros. ¿De verdad van a frenar una decisión de compra por un apalancamiento ridículo de apenas 1.03x de Deuda Neta a EBITDA? Con un PER forward que se comprime hasta unas atractivas 16.04x y un precio objetivo de consenso de 71.47 EUR, el potencial alcista del 13.88% está garantizado para los valientes que se posicionen ahora, no para los cobardes que esperan correcciones fantasma. ¡No podemos darnos el lujo de quedarnos al margen mientras la tecnología y los viajes reescriben los récords del mercado!
 
 FINAL TRANSACTION PROPOSAL: **BUY**
 
 ### Conservative Analyst
 
-Conservative Analyst: El optimismo desmedido de mi colega agresivo al ignorar los riesgos reales de `AMS.MC` pone en grave peligro la estabilidad de nuestros activos. Calificar la volatilidad del 25,03% como un simple "combustible normal" es una temeridad inaceptable para una gestión prudente del capital. Esa misma volatilidad, combinada con un RSI de 65,98 —muy cerca de la zona crítica de sobrecompra—, deja a la posición expuesta a correcciones violentas ante cualquier mínimo sobresalto macroeconómico, como las persistentes presiones inflacionarias en la Eurozona con un IPC en España rondando el 4,1%. 
-
-Además, pretender ignorar la delicada dependencia del sector global de viajes y transporte frente a choques externos es una falta de rigor analítico inexcusable. Si bien el Forward P/E de 16,05x y el ROE del 26,43% reflejan la calidad fundamental de la compañía, un precio de entrada de 62,76 EUR que se encuentra a merced de un soporte dinámico en la media móvil de 50 sesiones (56,90 EUR) deja un margen de error demasiado estrecho. Un retroceso hasta dicho soporte implicaría una pérdida potencial cercana al 9,3%, un riesgo bajista inaceptable para quienes priorizamos la seguridad patrimonial. 
-
-Por tanto, sugiero adoptar una postura de estricta prudencia, exigiendo una corrección hacia niveles de soporte más seguros antes de comprometer cualquier porcentaje del portafolio. La preservación del capital exige paciencia y disciplina, no lanzarse ciegamente tras un consenso de analistas que solo refleja expectativas y no garantías intrínsecas.
-
-**Rating**: Review
+Conservative Analyst: **Rating**: Hold
 
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
+Debo responder directamente al analista agresivo y poner los pies en la tierra frente a su optimismo desmedido sobre Amadeus IT Group, S.A. (`AMS.MC`). Calificar de "cobardía" la gestión prudente del riesgo es ignorar por completo la misión principal de proteger el capital y evitar la volatilidad innecesaria. Decir que el RSI en 65.98 y el fuerte rebote del 9.72% en 21 sesiones son meros detalles a ignorar es una temeridad que expone a la cartera a correcciones severas a corto plazo. 
+
+El analista agresivo descarta la paciencia y exige compras inmediatas basándose en que el PER *forward* es de 16.04x y el consenso apunta a 71.47 EUR. Sin embargo, olvida que los precios objetivos de los analistas son estimaciones sujetas a cambios abruptos y que comprar justo después de un rally vertical sin esperar un apoyo técnico sólido —como la media móvil de 50 sesiones en 56.90 EUR o un control del stop loss en 54.5 EUR— es regalar ventaja al mercado. La volatilidad anualizada del 25.03% y un entorno macroeconómico europeo aún frágil, con presiones inflacionarias y tensiones en economías clave de la región, demuestran que el riesgo bajista no es un fantasma, sino una amenaza muy real.
+
+Mantener la ponderación actual y evitar incrementos de exposición hasta que se produzca una corrección saludable no es perder el tren, es asegurar que no descarrilaremos en la primera curva peligrosa. La solidez fundamental de `AMS.MC`, con su ROE del 26.44% y su bajo ratio de deuda neta sobre EBITDA de 1.03x, nadie la pone en duda; precisamente porque es una empresa excelente merece ser tratada con rigor y comprada a mejor precio, no persiguiendo máximos locales impulsados por la euforia compradora de corto plazo. La prudencia y la preservación del patrimonio garantizan la sostenibilidad a largo plazo que el enfoque cortoplacista del analista agresivo pasa por alto.
+
 ### Neutral Analyst
 
-Neutral Analyst: Ambos extremos de la mesa muestran una falta de perspectiva equilibrada que podría costarnos caro. Por un lado, mi estimado colega agresivo peca de un optimismo casi temerario al minimizar la volatilidad del 25,03% de `AMS.MC` y restar importancia a un RSI de 65,97 que, si bien no está en sobrecompra extrema, se encuentra a un paso de agotarse tras un rally del 9,72% en 21 sesiones. Calificar esta volatilidad como un mero "combustible" ignora que un activo con esa oscilación, operando a 62,76 EUR, puede castigar severamente una entrada impulsiva si el mercado sufre un traspié.
+Neutral Analyst: El análisis del analista agresivo peca de un optimismo desmedido al minimizar por completo el riesgo técnico actual de Amadeus IT Group, S.A. (`AMS.MC`), ignorando que un RSI de 65.98 tras un repunte del 9.72% en solo 21 sesiones deja un margen muy estrecho antes de entrar en una sobrecompra clara. Pretender comprar con urgencia a 62.76 EUR solo porque los fundamentales son excelentes es caer en la trampa de perseguir el precio tras un rally vertical, exponiendo al inversor a un retroceso innecesario hacia la media móvil de 50 sesiones situada en 56.90 EUR. 
 
-Por otro lado, la postura del analista conservador resulta paralizante y excesivamente temerosa. Pretender congelar la operación y esperar a que el precio colapse hasta la media móvil de 50 sesiones en 56,90 EUR ignora la excelente salud fundamental que respalda a Amadeus IT Group, S.A. Estamos hablando de una empresa con un ROE envidiable del 26,43%, un margen neto cercano al 20%, una generación de flujo de caja libre superior a 1.100 millones de euros y un atractivo Forward P/E de 16,05x. Quedarse de brazos cruzados por miedo a un IPC en España del 4,1% o a la volatilidad general es renunciar a capturar el valor de un líder tecnológico sólidamente posicionado por encima de sus medias de 50 y 200 sesiones.
+Por otro lado, la postura del analista conservador, aunque correcta en su defensa de la gestión de riesgos y la protección del capital, raya en una parálisis excesiva al descartar cualquier exposición adicional y sugerir que el activo es demasiado peligroso en este momento. Descartar el potencial alcista respaldado por un PER forward de 16.04x, un ROE del 26.44% y una ratio de deuda neta sobre EBITDA de apenas 1.03x ignora la gran fortaleza estructural que la compañía ha demostrado en sus flujos de caja libre superiores a 1.380 millones de euros.
 
-La verdadera clave reside en un enfoque moderado y sostenible que recoja lo mejor de ambos mundos: aprovechar la calidad fundamental y el impulso técnico sin exponernos a riesgos desmedidos. En lugar de una compra masiva y ciega a precio de mercado o de una inacción total, la estrategia sensata pasa por una entrada escalonada y un dimensionamiento prudente —por ejemplo, ajustando la asignación hipotética al 3% o 4% en lugar del 5% inicial—, complementada con un stop-loss estricto en la zona de los 56,90 EUR para proteger el capital frente a cualquier giro imprevisto. De esta manera, participamos en el camino hacia el precio objetivo de consenso de 71,47 EUR sin ignorar las señales de precaución que el mercado nos dicta.
+Como analista de riesgos neutral, propongo una estrategia intermedia y equilibrada: ni la compra masiva y temeraria del analista agresivo, ni el inmovilismo absoluto del conservador. Dado que `AMS.MC` muestra una salud fundamental envidiable y un consenso de analistas que apunta a los 71.47 EUR, pero se enfrenta a una resistencia técnica a corto plazo, la mejor aproximación es mantener la posición actual en cartera y establecer compras escalonadas o limitadas solo si se produce un acercamiento ordenado hacia soportes intermedios, protegiendo la operativa con un stop loss disciplinado en 54.5 EUR. Así aprovechamos el crecimiento estructural de la compañía sin exponernos desprotegidos a la volatilidad del 25.03% o a correcciones de corto plazo.
 
 **Rating**: Hold
 
@@ -308,11 +323,11 @@ FINAL TRANSACTION PROPOSAL: **HOLD**
 ## V. Portfolio Manager Decision
 
 ### Portfolio Manager
-**Rating**: Overweight
+**Rating**: Hold
 
-**Executive Summary**: Iniciamos una postura de Overweight en AMS.MC mediante una acumulación fraccionada para gestionar la volatilidad anualizada del 25,03%. Se recomienda asignar un 3% a 4% del portafolio hipotético, con una entrada escalonada que aproveche posibles consolidaciones hacia la zona de medias móviles, estableciendo un stop-loss estricto en 56,90 EUR y un horizonte temporal de 3-6 meses.
+**Executive Summary**: Se recomienda mantener la posición actual en AMS.MC sin realizar nuevas compras inmediatas, dado el reciente repunte del 9,72% en 21 sesiones y un RSI de 65,98 que sugiere prudencia a corto plazo. Se establece un stop loss disciplinado en 54,50 EUR y un horizonte temporal de mediano plazo (3-6 meses), a la espera de un retroceso hacia soportes clave antes de ampliar exposición.
 
-**Investment Thesis**: La tesis alcista se impone de manera decisiva gracias a la abrumadora evidencia fundamental presentada por el analista agresivo y validada parcialmente por el analista neutral: Amadeus IT Group, S.A. cuenta con un ROE excepcional del 26,43%, un margen neto del 19,86%, una sólida generación de flujo de caja libre superior a 1.100 millones de euros y un atractivo Forward P/E de 16,05x. Aunque el analista conservador advierte acertadamente sobre la volatilidad y la cercanía de un RSI en 65,97, su recomendación de inacción absoluta ignora la robustez técnica del valor, que cotiza holgadamente por encima de sus medias móviles de 50 sesiones (56,90 EUR) y 200 sesiones (53,05 EUR), además de superar al IBEX 35 con un diferencial positivo superior a 14 puntos a 63 sesiones. El potencial de consenso hasta 71,47 EUR respalda un recorrido alcista del 13,88%. Lo que cambiaría esta tesis sería un deterioro imprevisto en los flujos de caja operativos o la ruptura bajista sostenida del soporte dinámico en la media móvil de 50 sesiones.
+**Investment Thesis**: La tesis neutral ganadora equilibra la solidez de los fundamentales de Amadeus IT Group, S.A. (AMS.MC) —respaldada por un ROE del 26,44%, un flujo de caja libre superior a 1.380 millones de euros, un ratio de deuda neta sobre EBITDA controlado de 1,03x y un PER forward de 16,04x— con los riesgos técnicos y macroeconómicos advertidos por los analistas conservador y neutral. Perseguir precios tras el rally vertical actual expone a la cartera a correcciones innecesarias hacia la media móvil de 50 sesiones (56,90 EUR), en un contexto macroeconómico europeo con presiones inflacionarias (IPC en España al 4,1% en noviembre de 2026). Lo que cambiaría esta postura hacia una compra activa sería una corrección ordenada que acerque el precio a los soportes técnicos mencionados o un cambio drástico en el impulso institucional.
 
 **Price Target**: 71.47
 

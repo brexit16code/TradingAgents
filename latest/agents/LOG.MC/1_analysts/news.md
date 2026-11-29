@@ -1,34 +1,47 @@
-Este informe presenta un análisis actualizado de **Logista (LOG.MC)** a fecha de 28 de noviembre de 2026, utilizando los datos fundamentales, técnicos y el entorno macroeconómico suministrados.
-
-### Análisis de Situación: Logista (LOG.MC)
-
-**1. Estado Financiero y Valoración:**
-*   **Desempeño:** Logista muestra una solidez operativa notable. Con un margen de beneficio neto del 2.04% sobre unos ingresos masivos (~13.84 mil millones EUR), la compañía mantiene una estructura eficiente. El ratio de apalancamiento es bajo (Net Debt/EBITDA de 0.60x), lo que indica una posición de balance saludable frente al entorno de tipos de interés actual.
-*   **Valoración:** La acción cotiza a un PER forward de 15.58x, lo que, al compararlo con una mediana de los pares de 16.64x, sugiere que el valor está ligeramente infravalorado (ratio de 0.936).
-*   **Retribución al accionista:** La rentabilidad por dividendo del 5.2% es un atractivo clave, aunque el *payout ratio* del 95.3% es elevado, lo que sugiere que gran parte del flujo de caja libre se destina a mantener este dividendo, limitando potencialmente la capacidad de reinversión agresiva.
-
-**2. Contexto Técnico:**
-*   El precio actual (39.06 EUR) se encuentra por encima de sus medias móviles clave (SMA20: 37.01, SMA50: 36.31, SMA200: 33.93), confirmando una tendencia alcista estructural.
-*   El RSI de 69.95 indica que el valor se acerca a territorio de sobrecompra, lo que sugiere cautela a corto plazo, a pesar del fuerte impulso del 3.6% en la última sesión.
-
-**3. Entorno Macroeconómico y Noticias:**
-*   La inflación en la Eurozona ha descendido al 4.1% (Rankia, 27/11/2026), lo que proporciona un respiro a la economía. Las bolsas europeas muestran un comportamiento positivo, impulsadas por una rotación hacia sectores cíclicos y financieros.
-*   **Evento clave:** Existe una posible operación corporativa de gran calado: Altria estudia comprar Imperial Brands (propietaria de Altadis, socio estratégico de Logista). Esto genera incertidumbre sobre el futuro de la cadena de suministro y la estrategia de distribución de Logista, un factor crítico que los inversores deben monitorizar (Cinco Días, 26/11/2026).
-
-**4. Evidencia faltante:**
-*   No se dispone de datos detallados sobre la composición específica del flujo de caja operativo post-2026 para evaluar la sostenibilidad del dividendo a largo plazo.
-*   No hay confirmación oficial sobre el impacto exacto en los contratos de distribución en caso de que la fusión Altria/Imperial Brands se materialice.
-
-**Resumen de la situación para inversores:**
-Logista presenta un perfil de dividendo atractivo y una tendencia técnica robusta. Sin embargo, la posible consolidación en el sector tabacalero añade una prima de riesgo estratégica que podría alterar su modelo de negocio.
-
-| Indicador | Valor / Estado | Comentario |
-| :--- | :--- | :--- |
-| Precio | 39.06 EUR | Tendencia alcista, sobre SMA20/50/200 |
-| PER Forward | 15.58x | Infravalorado vs sector (16.64x) |
-| Yield | 5.2% | Atractiva, pero payout alto (95%) |
-| Net Debt/EBITDA | 0.60x | Balance muy sólido |
-| RSI 14 | 69.95 | Próximo a zona de sobrecompra |
-
 **Rating**: HOLD
-FINAL TRANSACTION PROPOSAL: Mantener posiciones existentes; esperar claridad sobre la posible reestructuración corporativa de Imperial Brands antes de incrementar exposición.
+
+### Informe de Análisis y Estado de Situación para `LOG.MC` (Logista Integral, S.A.)
+
+#### 1. Resumen Ejecutivo y Entorno Macroeconómico
+El análisis se centra en `LOG.MC` (Logista Integral, S.A.), compañía cotizada en la Bolsa de Madrid dentro del sector industrial (Integrated Freight & Logistics) y referenciada al índice selectivo español `^IBEX`. 
+
+Durante la semana de finales de noviembre de 2026, los mercados europeos y globales han mostrado un tono de recuperación y rebote técnico (con el índice Dow Jones y las bolsas europeas registrando fuertes subidas semanales a pesar de la ralentización de economías clave como la francesa). En España, la agenda macroeconómica reciente destaca la moderación del IPC de noviembre de 2026 hasta el 4,1% y la atención continua sobre el empleo y la vivienda.
+
+#### 2. Análisis Fundamental y Financiero de `LOG.MC`
+Basándonos en la última información financiera disponible (cierre de periodo fiscal a septiembre de 2026):
+* **Capitalización de Mercado:** 5.162,47 millones de EUR.
+* **Ingresos Totales (2026):** 13.837,00 millones de EUR (superando los 12.985,53 millones de EUR de 2024).
+* **Beneficio Neto (2026):** 282,04 millones de EUR (frente a 308,24 millones de EUR en 2024).
+* **EBITDA (2026):** 568,20 millones de EUR.
+* **Múltiplos de Valoración:** PER histórico (*trailing PE*) de 18,34x y PER estimado (*forward PE*) de 15,46x. La ratio EV/EBITDA se sitúa en 13,26x.
+* **Solidez Financiera y Deuda:** Deuda total de aproximadamente 309,26 millones de EUR (con una caja total de 82,94 millones de EUR), lo que arroja una ratio de deuda neta sobre EBITDA muy controlada de ~0,60x.
+* **Rentabilidad por Dividendo:** Destaca positivamente por su atractivo rendimiento, ofreciendo una rentabilidad por dividendo (*dividend yield*) del **5,20%**, respaldada por un dividendo de 2,03 EUR por acción (aunque con un *payout ratio* elevado del 95,31%).
+* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en 35,24 EUR (con un rango entre 32,10 EUR y 40,00 EUR basado en 10 opiniones de analistas), lo que representa una ligera corrección potencial de -9,77% frente al precio actual de mercado de 39,06 EUR.
+
+#### 3. Análisis Técnico y Momentum
+* **Precio de Cierre (2026-11-27):** 39,06 EUR.
+* **Tendencia y Medias Móviles:** La acción muestra un fuerte sesgo alcista a corto y medio plazo, cotizando por encima de sus medias móviles clave (SMA20 de 37,01 EUR, SMA50 de 36,31 EUR y SMA200 de 33,93 EUR).
+* **Indicadores de Momento:** El RSI de 14 sesiones se encuentra en **69,95**, rozando la zona de sobrecompra pero reflejando un fuerte impulso comprador reciente. El MACD (0,31) se sitúa por encima de su línea de señal (0,23).
+* **Rentabilidad Reciente:** Retornos positivos del 7,96% a 21 sesiones y del 40,22% a 252 sesiones, batiendo holgadamente al mercado de referencia (*relative63_pp* de +10,88 pp).
+
+#### 4. Eventos Corporativos y Noticias Relevantes
+En el plano informativo recientes (noviembre de 2026), han surgido noticias de interés sectorial que afectan indirectamente a la estructura accionarial de Logista: Altria está estudiando una potencial oferta de adquisición sobre Imperial Brands (dueña de Altadis y accionista histórico/vinculado a Logista). Aunque esto ha despertado el interés de los inversores y foros especializados como Rankia y Cinco Días, no altera fundamentalmente el negocio operativo diario de la compañía de distribución logística.
+
+#### 5. Datos Faltantes y Limitaciones
+* No se dispone de las estimaciones detalladas de desgloses de flujo de caja libre operativo futuro más allá de los datos anuales cerrados en septiembre de 2026.
+* Ausencia de carteras de inversión hipotéticas suministradas (cualquier asignación futura debe ser estrictamente evaluada por el inversor de forma independiente).
+
+---
+
+| Concepto / Métrica | Valor Actual / Referencia | Comentario / Implicación |
+| :--- | :--- | :--- |
+| **Ticker y Mercado** | `LOG.MC` (MCE, EUR) | Empresa de logística integrada en España |
+| **Precio de Acción** | 39,06 EUR (2026-11-27) | Tendencia alcista sólida por encima de medias móviles |
+| **Capitalización Bursátil** | ~5.162 Millones de EUR | Empresa de mediana-gran capitalización en el IBEX |
+| **PER Adelantado (Forward PE)** | 15,46x | Valoración razonable frente al sector industrial |
+| **Dividend Yield** | 5,20% | Atractivo flujo de rentabilidad para el inversor por dividendo |
+| **Ratio Deuda Neta / EBITDA** | ~0,60x | Balance saludable con bajo apalancamiento financiero |
+| **RSI (14)** | 69,95 | Cerca de niveles de sobrecompra técnica |
+| **Precio Objetivo Consenso** | 35,24 EUR | Ligeramente por debajo de la cotización actual actual |
+
+FINAL TRANSACTION PROPOSAL: HOLD

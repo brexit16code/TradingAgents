@@ -1,11 +1,11 @@
-**Action**: Hold
+**Action**: Buy
 
-**Reasoning**: FDR.MC se encuentra en un rango de neutralidad técnica, cotizando entre su soporte de la media de 50 sesiones (18,31) y su resistencia de la media de 200 sesiones (19,18). Aunque los fundamentales muestran una valoración atractiva mediante un Forward PE de 12,01x, el momentum actual del RSI es neutral y la deuda neta/EBITDA de 2,95x impone prudencia ante un entorno inflacionario. Por tanto, es recomendable esperar a una confirmación de tendencia por encima de 19,18 o una consolidación mayor para gestionar el riesgo de volatilidad.
+**Reasoning**: La valoración fundamental proyecta un Forward P/E atractivo de 12.01x con un incremento de beneficios y un potencial de consenso del 38%, superando el riesgo de la deuda neta sobre EBITDA de 2.95x. El precio actual de 18.79 EUR se apoya cerca de la media móvil de 50 sesiones, lo que justifica una acumulación táctica estructurada con gestión rigurosa del riesgo.
 
-**Entry Price**: 19.2
+**Entry Price**: 18.79
 
-**Stop Loss**: 18.25
+**Stop Loss**: 17.5
 
-**Position Sizing**: Mantener posición actual; no aumentar exposición hasta superar 19,20.
+**Position Sizing**: 1% of portfolio
 
-FINAL TRANSACTION PROPOSAL: **HOLD**
+FINAL TRANSACTION PROPOSAL: **BUY**

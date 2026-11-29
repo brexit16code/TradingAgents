@@ -1,32 +1,63 @@
-El análisis de **Fluidra, S.A. (FDR.MC)** se realiza bajo el contexto de mercado al cierre del 27 de noviembre de 2026. La compañía opera en el sector de consumo discrecional (ocio) y cotiza en el Mercado Continuo Español (MCE).
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: Mantener posición actual a la espera de confirmación de ruptura de soportes o resistencias clave, gestionando el riesgo mediante stop-loss basado en volatilidad.
 
-### Análisis Técnico y Fundamental
-*   **Situación Técnica:** Fluidra presenta una estructura de mercado consolidada pero con sesgo de indecisión. Con un precio de cierre de **18,79 EUR**, el valor se encuentra operando prácticamente en línea con su media móvil de 200 sesiones (**19,18 EUR**) y ligeramente por debajo de su media de 20 sesiones (**19,09 EUR**), lo que sugiere una fase de lateralización a medio plazo.
-*   **Momentum:** El RSI de 14 días en **51,4** confirma la ausencia de una tendencia clara, situándose en territorio neutral. El MACD (**0,018**) y su línea de señal (**0,112**) muestran una convergencia cercana al nivel cero, indicando una falta de impulso direccional definido.
-*   **Valuación y Fundamentos:** La empresa muestra una mejora en sus fundamentales con un *Forward PE* de **12,01x**, sensiblemente inferior al *Trailing PE* de **21,35x**, lo que refleja una expectativa del mercado de aumento en los beneficios futuros. El crecimiento de ingresos del 15% y un dividendo atractivo del **3,51%** (tasa de 0,66 EUR) posicionan a la acción como una opción de valor dentro de su sector, a pesar de un ratio de endeudamiento neto/EBITDA de **2,95x**, que requiere seguimiento cercano.
+### Informe de Análisis Técnico y Fundamental: Fluidra, S.A. (`FDR.MC`)
 
-### Eventos Recientes
-Las noticias más recientes (27 de noviembre de 2026, *Investing.com* y *Bolsamania*) se centran en la comunicación del **calendario financiero de 2027**, un evento estándar de gobernanza que no debería alterar el precio de mercado a corto plazo. El contexto macroeconómico (IPC al 4,1% en España y rebote general del Ibex 35) sugiere un entorno de recuperación en las bolsas europeas que podría beneficiar a Fluidra por correlación sectorial.
+A continuación, se presenta un análisis detallado y matizado de la evolución bursátil y financiera de **Fluidra, S.A. (`FDR.MC`)**, compañía cotizada en la Bolsa de Madrid (MCE) perteneciente al sector de Consumo Cíclico e industria de ocio, utilizando la instantánea de datos verificados a fecha **29 de noviembre de 2026**.
 
-### Perspectivas
-El consenso de analistas sitúa el precio objetivo medio en **25,93 EUR**, lo que representa un potencial de revalorización teórico del **38%**. Sin embargo, la volatilidad del 21,88% y la caída desde máximos del 26,38% exigen prudencia.
+---
 
-**Resumen de métricas clave:**
-*   **Soporte/Resistencia:** La SMA 50 (**18,31 EUR**) actúa como soporte dinámico inmediato, mientras que la zona de 19,20 EUR (SMA 200) actúa como resistencia técnica.
-*   **Faltantes de información:** No se dispone de datos detallados sobre el desglose geográfico específico de las ventas del Q3 2026 en el informe de estados financieros, ni proyecciones de flujo de caja libre para el ejercicio 2027 más allá de la tendencia histórica.
+### 1. Contexto de Mercado y Datos de Cotización
+* **Precio de Cierre (27/11/2026):** 18,79 EUR
+* **Variación en sesión:** +0,48%
+* **Rango de 52 semanas / Drawdown:** El valor experimenta una caída acumulada (drawdown) de **-26,38%** desde sus máximos de referencia, cotizando por debajo de su media móvil de 200 sesiones (`sma200` en **19,18 EUR**) y ligeramente por debajo de la media de 20 sesiones (`sma20` en **19,09 EUR**), aunque se sitúa por encima de la media de 50 sesiones (`sma50` en **18,31 EUR**).
+* **Volatilidad (21,88%):** Indica un perfil de riesgo moderado para el valor en el corto/medio plazo.
 
-**Rating**: Neutral
-FINAL TRANSACTION PROPOSAL: Hold
+---
 
-| Indicador / Métrica | Valor / Estado | Significado |
-| :--- | :--- | :--- |
-| Precio Actual | 18,79 EUR | Referencia de cierre 27-nov |
-| SMA 50 | 18,31 EUR | Soporte dinámico |
-| SMA 200 | 19,18 EUR | Resistencia estructural |
-| RSI 14 | 51,40 | Neutralidad |
-| Forward PE | 12,01x | Valuación atractiva prospectiva |
-| Yield Dividendo | 3,51% | Retorno por dividendo sólido |
-| Consenso Objetivo | 25,93 EUR | Potencial alcista según mercado |
-| Deuda Neta/EBITDA | 2,95x | Nivel de apalancamiento moderado |
+### 2. Análisis Fundamental y Financiero
+Los datos financieros de cierre de ejercicio facilitados muestran la siguiente progresión:
+* **Ingresos Totales:** Crecimiento sostenido desde los 2.083,49 millones de euros en 2023 hasta los **2.221,09 millones de euros** en 2025 (`revenueGrowth` interanual del **15%** reportado en métricas recientes).
+* **EBITDA:** Se sitúa en **463,45 millones de euros** al cierre de 2025 (por encima de los 417,62 millones de 2024 y 383,52 millones de 2023).
+* **Beneficio Neto:** Ha repuntado hasta los **176,03 millones de euros** en 2025, frente a los 138,07 millones de 2024.
+* **Valoración y Múltiplos:** 
+  * Capitalización bursátil: ~3.529 millones de EUR.
+  * *Trailing P/E*: **21,35x**; *Forward P/E*: **12,01x**, lo que refleja una expectativa de mejora en los beneficios por acción futuros (`forwardEps` estimado en **1,56 EUR** frente al `trailingEps` de **0,88 EUR**).
+  * *Enterprise Value to EBITDA* (`enterpriseToEbitda`): **12,08x**.
+  * Deuda Neta / EBITDA (`net_debt_ebitda`): **2,95x**, con una deuda total de 1.289 millones de EUR y una posición de caja de 135,36 millones de EUR.
+* **Retorno y Dividendos:** Rentabilidad sobre el capital propio (`returnOnEquity`) del **10,52%**. Rentabilidad por dividendo (`dividend_yield_pct`) estimada en el **3,51%** (con un dividendo de 0,66 EUR y un ratio de reparto de payout del 70,74%).
+* **Consenso de Analistas:** El precio objetivo medio de consenso (*targetMeanPrice*) se sitúa en **25,93 EUR** (con un rango entre un mínimo de 19,00 EUR y un máximo de 31,00 EUR a partir de 15 opiniones de analistas), lo que arroja un potencial de revalorización (*consensus_upside_pct*) del **38,01%**.
 
-*Descargo de responsabilidad: Este análisis utiliza datos proporcionados hasta el 28 de noviembre de 2026 y no constituye asesoramiento financiero. Toda inversión en renta variable conlleva riesgos de capital.*
+---
+
+### 3. Selección de Indicadores Técnicos Clave
+Siguiendo los criterios de selección para optimizar la lectura del mercado sin redundancias, se han escogido los siguientes 8 indicadores técnicos de la plataforma:
+
+1. **`close_50_sma`**: Indicador de tendencia a medio plazo. Permite identificar la dirección general del precio y actúa como soporte dinámico en torno a los 18,31 EUR.
+2. **`close_200_sma`**: Referencia estructural a largo plazo (19,18 EUR). Su posición por encima del precio actual de 18,79 EUR confirma que el valor se mantiene en una fase de consolidación o ligera debilidad de largo plazo.
+3. **`macd`**: Oscilador de momento basado en diferencias de medias móviles. Registra un valor actual de 0,018, indicando un equilibrio plano en el impulso reciente.
+4. **`macds`** (Línea de Señal MACD): Situada en 0,112. Al encontrarse ligeramente por encima de la línea MACD, sugiere prudencia a corto plazo ante la ausencia de un cruce alcista confirmado.
+5. **`rsi`** (RSI de 14 períodos): En **51,40**, se sitúa exactamente en la zona neutral (50), descartando condiciones de sobrecompra o sobreventa y reflejando indecisión en el mercado.
+6. **`boll_ub`** / **`boll_lb`** (Bandas de Bollinger Superior e Inferior): Delimitadas por la volatilidad del 21,88%, proporcionan los canales de desviación estándar. El precio actual (18,79 EUR) oscila en la parte media del canal, cerca de la media móvil de 20 sesiones (`sma20` en 19,09 EUR).
+7. **`atr`** (Average True Range): Utilizado para medir la volatilidad real del activo y establecer bandas de stop-loss adaptadas a la horquilla de precios actual.
+8. **`vwma`** (Volume Weighted Moving Average): Integra la acción del precio con el volumen negociado, permitiendo validar si los movimientos de precio cuentan con respaldo institucional o liquidez suficiente.
+
+---
+
+### 4. Noticias Recientes y Catalizadores
+* **Calendario Financiero 2027:** Comunicado oficial por parte de Fluidra el 27 de noviembre de 2026 detallando las cuatro fechas clave para sus presentaciones de resultados y eventos corporativos del próximo ejercicio.
+* **Entorno Macroeconómico:** Los mercados europeos y el índice español IBEX 35 han mostrado un tono de rebote técnico a finales de noviembre de 2026 (con cierres recientes en torno a los 19.386 puntos y previsiones optimistas de entidades como Ostrum AM para 2027), a pesar de la persistencia de tensiones en materia de IPC (en España moderándose al 4,1% en noviembre de 2026) y la evolución del empleo en EE.UU.
+
+---
+
+### 5. Datos Faltantes y Limitaciones
+* No se dispone de un desglose por segmentos geográficos detallados en tiempo real dentro del paquete de datos actual para evaluar el impacto exacto por regiones (Norteamérica vs. Europa).
+* Las estimaciones de beneficios futuros se basan en el consenso recopilado a fecha de corte y están sujetas a variaciones macroeconómicas.
+
+---
+
+### Resumen en Tabla Organizada
+
+| Categoría | Métrica / Indicador | Valor / Estado Actual | Interpretación Operativa |
+| :--- | :--- | :--- | :--- |
+| **Precio y Tendencia** | Precio de Cierre (`FDR.MC`) | 18,79 EUR (27/11/2026) |

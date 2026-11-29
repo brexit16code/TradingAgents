@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: La cotizacion de ITX.MC se encuentra en 58.64 EUR, justo antes de su inminente publicacion de resultados del 2 de diciembre de 2026 y operando de manera muy cercana a su media movil de 20 sesiones (58.91 EUR) y por encima de la de 50 sesiones (55.84 EUR). Aunque los fundamentales muestran una solidez financiera impecable con caja neta positiva y un ROE elevado, los multiplos de valoracion actuales (PER trailing de 28.47x y un precio sobre valor en libros superior a 10x) limitan el potencial alcista inmediato frente al precio objetivo de consenso (61.36 EUR). Por consiguiente, se aconseja mantener posiciones a la espera de observar la reaccion del mercado tras los resultados, evitando nuevas compras en estos niveles exigentes de precio.
+**Reasoning**: La cotizacion de ITX.MC se encuentra en 58,64 EUR en una fase de consolidacion lateral con un RSI neutral (54,55) y volatilidad contenida (22,89%), justo antes de la publicacion de resultados del 2 de diciembre de 2026. A pesar de contar con unos fundamentales excepcionales y caja neta positiva, el PER de 28,47x y un potencial alcista de consenso muy ajustado limitan el margen de seguridad actual. Por tanto, se recomienda mantener la posicion actual y no realizar nuevas entradas hasta evaluar la reaccion del mercado tras el informe de resultados.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 55.84
+**Stop Loss**: 53.78
 
-**Position Sizing**: Mantener asignacion neutral existente
+**Position Sizing**: Mantener la exposicion actual sin ampliaciones adicionales.
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

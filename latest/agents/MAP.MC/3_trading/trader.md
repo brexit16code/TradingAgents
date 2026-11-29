@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: La cotizacion de MAP.MC en 4.054 EUR se encuentra consolidando en una franja lateral-bajista, presionado por un MACD negativo y cotizando ligeramente por debajo de sus medias moviles de 20 y 50 sesiones. A pesar de los sólidos fundamentales (beneficio neto de 1.132 millones de EUR en 2025 y una rentabilidad por dividendo del 4.69%), las advertencias institucionales recientes y la debilidad del impulso tecnico aconsejan mantener la posicion actual sin incrementar riesgo hasta que el precio supere con claridad resistencias clave o se acerque a soportes estructurales.
+**Reasoning**: Mapfre cotiza en una fase de consolidación técnica sobre su media móvil de 200 sesiones (4.08 EUR) con indicadores de momento neutrales (RSI en 46.07), reflejando un equilibrio entre sus sólidos fundamentales, su atractivo dividendo del 4.7% y los riesgos de márgenes estrechos y presión inflacionaria. Dado el contexto de mercado lateral y la recomendación estratégica de la gerencia de investigación, se aconseja mantener la posición existente sin realizar nuevas operaciones hasta una ruptura direccional clara de los niveles actuales.
 
 **Entry Price**: not provided
 
 **Stop Loss**: 3.8
 
-**Position Sizing**: 5% of portfolio
+**Position Sizing**: Posición neutra estándar de cartera
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

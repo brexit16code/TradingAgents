@@ -1,48 +1,59 @@
-**Rating**: HOLD  
-**FINAL TRANSACTION PROPOSAL**: HOLD  
+**Rating**: HOLD
 
-### Informe de Análisis y Estado Macrofinanciero de Banco de Sabadell, S.A. (`SAB.MC`)
+### Informe de Investigación y Análisis Macroeconómico - SAB.MC
 
-A continuación se presenta un análisis exhaustivo y estructurado de la situación macroeconómica y bursátil actual para **Banco de Sabadell, S.A. (`SAB.MC`)**, cotizado en la bolsa de Madrid (MCE) y vinculado al selectivo `^IBEX`. El presente informe se basa exclusivamente en los datos y titulares precargados con fecha de referencia a finales de noviembre de 2026.
-
----
-
-### 1. Contexto Macrofinanciero Global y Local
-El entorno macroeconómico europeo muestra señales mixtas a finales de noviembre de 2026:
-* **Inflación en España:** De acuerdo con datos publicados en noviembre de 2026 (Rankia), el IPC de noviembre se sitúa en el **4,1%**, lo que plantea desafíos sobre la pérdida de poder adquisitivo de los ahorradores y el comportamiento de los tipos de interés en la Eurozona.
-* **Dinámica de los Mercados:** A pesar del frenazo económico observado en economías clave como la francesa, las bolsas europeas han registrado fuertes repuntes impulsadas por los sectores bancario y tecnológico (como señalan los informes de cierre de noviembre de Negocios.com y *el boletin*). El índice Ibex 35 cerró recientemente en los **19.386 puntos**, tras una subida del 1,72% (Revista Consejeros, 27 de noviembre de 2026). Las previsiones de gestoras como Ostrum AM apuntan a subidas adicionales del 10% en las bolsas europeas de cara a 2027, aunque bajo un nuevo régimen de riesgos.
+El presente informe analiza la situación de **Banco de Sabadell, S.A. (`SAB.MC`)**, entidad financiera cotizada en la Bolsa de Madrid (MCE) en EUR, integrando el contexto macroeconómico reciente de finales de noviembre de 2026.
 
 ---
 
-### 2. Análisis Fundamental y Situación Financiera de `SAB.MC`
-Banco de Sabadell presenta una sólida valoración dentro del sector de Bancos Diversificados en España:
-* **Capitalización Bursátil y Valoración:** La capitalización de mercado alcanza los **16.651,6 millones de EUR**. Su *Trailing P/E* se sitúa en **14,24**, mientras que el *Forward P/E* estimado baja atractivamente hasta **10,67**. La métrica de valoración relativa de PER («PER relativo intermedio») arroja una ratio de **1,055**, en línea con la mediana de sus comparables directos (`SAN.MC`, `BKT.MC`, `BBVA.MC`, `CABK.MC`, `UNI.MC`).
-* **Rentabilidad y Beneficios:** La entidad muestra márgenes estables de beneficio neto sobre ingresos (*profit margins* de **41,57%**). Los analistas destacan que Banco de Sabadell ha mejorado su beneficio por acción (BPA) en más de un 20% tras ejecutar una agresiva recompra de acciones que ha abarcado cerca del 17% de su capital desde 2023 (*El Español*, 26 de noviembre de 2026).
-* **Dividendos:** La compañía ofrece un rendimiento por dividendo (*dividend yield*) estimado en torno al **1,97%** (con un *dividend rate* de 0,07 EUR), manteniendo un ratio de reparto (*payout ratio*) prudente del **28,51%**.
-* **Solidez Patrimonial:** Los estados financieros reflejan un total de activos de **245.392 millones de EUR** (cierre de 2025), con unos fondos propios (*Stockholders Equity*) de **14.047 millones de EUR** y un ratio *Price-to-Book* (P/B) de **1,39**.
+### 1. Análisis Técnico y de Mercado
+* **Precio de Cierre y Cotización:** Al cierre de la sesión del 27 de noviembre de 2026, `SAB.MC` cotiza a **3,56 EUR** (`3.561`), registrando una variación diaria positiva del +2,24%. 
+* **Medias Móviles e Indicadores Técnicos:** 
+  * RSI (14 periodos): 48,20 (neutral, sin sobrecompra ni sobreventa).
+  * MACD: -0,0186 (línea de señal en 0,0038), reflejando una ligera presión bajista a corto plazo pero dentro de una fase de consolidación.
+  * Medias móviles: La acción se sitúa ligeramente por debajo de su media de 20 sesiones (`sma20` = 3,62 EUR) y de 50 sesiones (`sma50` = 3,59 EUR), pero mantiene una estructura alcista de más largo plazo por encima de la media de 200 sesiones (`sma200` = 3,19 EUR).
+  * Rentabilidad a 252 sesiones: +33,15%, mostrando un comportamiento anual sólido en comparación con el índice de referencia `^IBEX`.
+* **Volatilidad y Drawdown:** La volatilidad anualizada se sitúa en el 26,66% y el *drawdown* actual es moderado, del -5,47%.
 
 ---
 
-### 3. Análisis Técnico y Comportamiento Bursátil
-* **Cotización Actual:** Las acciones de `SAB.MC` cotizan a **3,561 EUR** (cierre del 27 de noviembre de 2026), experimentando un incremento diario del **2,24%**.
-* **Indicadores Técnicos:** 
-  * El RSI de 14 períodos se encuentra en zona neutral (**48,20**).
-  * El MACD muestra valores ligeramente negativos (-0,018), sugiriendo una fase de consolidación lateral.
-  * Medias móviles: La cotización se sitúa por encima de su media móvil de 200 sesiones (**3,19 EUR**), pero experimenta una leve presión vendedora en el corto plazo cerca de soportes clave ubicados en el entorno de los **3,34 EUR**, con una resistencia y cotización lateral descrita por analistas técnicos (*Traders Union*).
-* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) fijado por el consenso de analistas (con una muestra de 20 opiniones) es de **3,71 EUR**, lo que representa un potencial de revalorización alcista moderado (*consensus upside*) del **4,28%**, con un rango que va desde los **2,30 EUR** (mínimo) hasta los **4,50 EUR** (máximo).
+### 2. Fundamentos Financieros y Valoración
+* **Capitalización y Valor de Mercado:** La capitalización bursátil alcanza los **16.651,6 millones de EUR**.
+* **Métricas de Valoración:**
+  * PER histórico (*trailing PE*): 14,24x.
+  * PER estimado (*forward PE*): 10,67x, con un beneficio por acción estimado (*forward EPS*) de 0,33 EUR.
+  * Precio sobre Valor en Libros (*Price-to-Book*): 1,39x (sobre un valor contable por acción de 2,56 EUR).
+  * Rentabilidad por dividendo (*Dividend Yield*): 1,97% (dividendo anual por acción de 0,07 EUR, con un *payout ratio* del 28,51%).
+* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en **3,71 EUR** (con un rango entre un mínimo de 2,30 EUR y un máximo de 4,50 EUR, basado en 20 opiniones de analistas). Esto ofrece un potencial alcista (*consensus upside*) moderado del **4,28%** desde los precios actuales.
+* **Valoración Relativa:** De acuerdo con la métrica de PER relativo intermedio frente a sus pares del sector (`SAN.MC`, `BKT.MC`, `BBVA.MC`, `CABK.MC`, `UNI.MC`), la ratio de valoración se sitúa en 1,05x con una mediana de PER adelantado del sector de 10,11x, lo que indica que `SAB.MC` cotiza en línea con la media de la banca diversificada española.
 
 ---
 
-### 4. Resumen y Conclusión (Datos faltantes y advertencias)
-* **Datos Faltantes:** No se dispone en este informe de proyecciones detalladas de morosidad (NPLs) para el ejercicio completo 2027 ni de la estimación exacta del impacto regulatorio del BCE sobre los requerimientos de capital CET1 más allá de lo reportado en los estados contables históricos.
-* **Justificación de la recomendación:** Dado que la cotización actual (3,56 EUR) se encuentra muy próxima al precio objetivo de consenso (3,71 EUR) y el valor exhibe una consolidación técnica lateral con resistencia vendedora a corto plazo, la recomendación se establece en **HOLD**.
+### 3. Contexto Macroeconómico y Noticias Recientes
+* **Entorno Bursátil y Sectorial:** Las bolsas europeas y el selectivo español han mostrado un tono de recuperación a finales de noviembre de 2026, impulsadas fuertemente por los sectores bancario y tecnológico. El índice Ibex 35 cerró la semana previa cerca de los 19.386 puntos, con avances generalizados.
+* **Inflación y Datos Económicos en España:** El IPC de noviembre de 2026 en España ha retrocedido hasta el **4,1%**, marcando la pauta de la agenda financiera junto con las cifras de desempleo y vivienda, así como los datos de empleo en Estados Unidos.
+* **Remuneración al Accionista:** `SAB.MC` destaca en las noticias recientes (Rankia, Demócrata) por formar parte del grupo de cotizadas que repartirá dividendos de cara a la campaña navideña, manteniendo el atractivo para inversores orientados a rentas.
+* **Fuentes y URLs de Referencia:** 
+  * Datos de cotización y fundamentales: [Yahoo Finance - SAB.MC](https://finance.yahoo.com/quote/SAB.MC/) y [Financials](https://finance.yahoo.com/quote/SAB.MC/financials/).
+  * Noticias de mercado y corporativas: [Bolsamania](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lSzI0SnlzMzF1TG1zOWxxNnhqaUJ6MUJySzhTaE92eVMtQngxaHBzdmk1RERva3V4Rm9jUzlfWHNrRkFBWWIyUjFQbkt4NjVJR0tFcFY5MUZDVmd1NHBCMGVqNUx2bEoz?oc=5) y [Rankia](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLTRpdE5IYTBXMEhVQ1ltQlB0clpjV3J3ekJYajVGdk9RdDdiQ3lfZG9faWZPVEtkdVYzTmZxNFZvUnhoT3pUODlZX1NVRTZmNUgzUjBrSENMOXBoalZlQnlCMktSRDFEejBQOHNmYTFIRGZPbDYtalplQ3c5a3YyQ2kzYzB4UVhlRnAyd3dHTkwyWnNtZ0U4eEZpQUVzWDBfNm9INDBPZ0xYcDdUZ205U2w2X1M?oc=5).
 
-| Aspecto Clave | Indicador / Métrica | Detalle / Valor Actual |
+---
+
+### 4. Datos Faltantes y Limitaciones
+* No se dispone de un desglose detallado en tiempo real de los flujos de caja operativos completos más recientes para el ejercicio en curso más allá de los estados financieros históricos estandarizados provistos (ej. FCF negativo en 2024-2025 debido a la naturaleza de los flujos de balance y operativas bancarias, donde el EBITDA y el FCF tradicional industrial no aplican de forma estándar).
+* No se han aplicado reglas de deuda industrial a entidades financieras, conforme a las directrices metodológicas.
+
+---
+
+### Resumen de Datos Clave
+
+| Concepto / Métrica | Valor para `SAB.MC` | Referencia / Observación |
 | :--- | :--- | :--- |
-| **Identidad y Ticker** | Banco de Sabadell (`SAB.MC`) | Sector Financiero / Bancos Diversificados (MCE) |
-| **Precio de Cotización** | Cierre (27/11/2026) | 3,561 EUR (+2,24%) |
-| **Valoración (PER)** | Forward P / E / Trailing P / E | 10,67 / 14,24 |
-| **Precio Objetivo** | Consenso de analistas (20 opiniones) | 3,71 EUR (Upside: +4,28%) |
-| **Rentabilidad por Dividendo** | Dividend Yield | ~1,97% |
-| **Entorno Macroeconómico** | IPC España (noviembre 2026) / Ibex 35 | 4,1% / 19.386 puntos |
-| **Estado Técnico** | RSI(14) / SMA200 | 48,20 (Neutral) / 3,19 EUR |
+| **Precio de Cierre** | 3,56 EUR | Cotización a 27 de noviembre de 2026 |
+| **Capitalización Bursátil** | 16.651,6 millones EUR | Datos fundamentales actualizados |
+| **PER Estimado (Forward PE)** | 10,67x | Beneficio estimado por acción: 0,33 EUR |
+| **Precio / Valor en Libros** | 1,39x | Valor contable por acción: 2,56 EUR |
+| **Rentabilidad por Dividendo** | 1,97% | Dividendo por acción: 0,07 EUR |
+| **Precio Objetivo de Consensus** | 3,71 EUR | Media de 20 analistas |
+| **Potencial de Consensus (Upside)** | +4,28% | Margen frente al precio actual |
+| **RSI (14)** | 48,

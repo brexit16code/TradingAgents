@@ -1,72 +1,51 @@
-**Ticker:** CABK.MC  
-**Company Name:** CaixaBank, S.A.  
-**Exchange:** MCE (Madrid)  
-**Sector / Industry:** Financial Services / Banks - Regional  
-**Date of Analysis:** 2026-11-28  
+**Rating**: REVIEW
 
----
+**FINAL TRANSACTION PROPOSAL:** HOLD
 
-### **1. Resumen Ejecutivo y Perfil de la Compañía**
-CaixaBank, S.A. (`CABK.MC`) es uno de los principales grupos financieros y bancarios de España, con presencia destacada en banca minorista, seguros y gestión de activos. Con una capitalización bursátil de aproximadamente **79.920 millones de euros**, cotiza en la Bolsa de Madrid y forma parte del selectivo ibérico ^IBEX. 
+***
 
-En las últimas sesiones de noviembre de 2026, la acción se ha visto afectada por eventos regulatorios y macroeconómicos, concretamente la prórroga del impuesto a la banca en España, que provocó descensos puntuales en la cotización a finales de mes (como la caída del 4,2% registrada el 26 de noviembre de 2026, según fuentes de *Rankia*), en un contexto donde el mercado valora su atractivo perfil de dividendo (rentabilidad por dividendo estimada superior al 4,5%).
+### Informe Fundamental Integral: CaixaBank, S.A. (`CABK.MC`)
 
----
+#### 1. Perfil de la Compañía y Contexto de Negocio
+* **Identidad:** CaixaBank, S.A. (`CABK.MC`), cotizada en la Bolsa de Madrid (MCE) y componente del índice de referencia `^IBEX`.
+* **Clasificación Sectorial:** Servicios Financieros / Banca Regional.
+* **Modelo de Negocio:** Entidad bancaria líder en el mercado español con una fuerte presencia en banca minorista, seguros y servicios financieros complementarios.
+* **Capitalización de Mercado:** ~79.916 millones de EUR (según la instantánea de datos con fecha 29 de noviembre de 2026).
 
-### **2. Análisis Financiero Fundamental**
+#### 2. Análisis de Estados Financieros y Evolución Histórica
+Los datos extraídos de los estados financieros facilitados muestran una sólida evolución de los ingresos y de los beneficios netos a lo largo de los últimos ejercicios fiscales:
 
-Los datos financieros y de valoración clave extraídos para `CABK.MC` muestran los siguientes parámetros:
+* **Cuenta de Resultados (Ingresos Totales y Beneficio Neto):**
+  * *Año 2023:* Total de ingresos de 15.874 millones de EUR; Beneficio neto de 4.816 millones de EUR.
+  * *Año 2024:* Total de ingresos de 16.951 millones de EUR; Beneficio neto de 5.787 millones de EUR.
+  * *Año 2025:* Total de ingresos de 16.762 millones de EUR; Beneficio neto de 5.891 millones de EUR.
+  * *Tendencia:* Se observa un crecimiento consistente en la rentabilidad neta, consolidando beneficios por encima de los 5.700 millones de EUR en el bienio 2024-2025.
 
-* **Precio de Cotización (al 27/11/2026):** 11,52 €
-* **Beneficio por Acción (EPS TTM):** 0,92 €
-* **PER Trailing (Trailing P/E):** 12,52x
-* **PER Forward (Forward P/E):** 10,62x (con un EPS forward estimado de 1,085 €)
-* **Precio / Valor en Libros (P/B):** ~2,01x (con un valor contable por acción de 5,72 €)
-* **Rentabilidad por Dividendo (Dividend Yield):** ~4,51% (Dividendo anual de 0,52 €, con un ratio de pago o *payout ratio* de aprox. 56,8%)
-* **Rentabilidad sobre el Patrimonio (ROE):** 16,52%
-* **Márgenes de Beneficio:** Márgenes de beneficio neto muy sólidos, situados en el **40,56%**.
-* **Crecimiento:** Crecimiento interanual de ingresos del 7,7% y crecimiento de beneficios del 23,3%.
+* **Balance de Situación:**
+  * *Activos Totales:* Pasaron de 607.167 millones de EUR en 2023 a 631.003 millones de EUR en 2024, alcanzando los 664.040 millones de EUR al cierre de 2025.
+  * *Patrimonio Neto (Stockholders Equity):* 36.307 millones de EUR (2023), 36.831 millones de EUR (2024) y 38.510 millones de EUR (2025).
+  * *Deuda Total:* 54.576 millones de EUR (2023), 54.419 millones de EUR (2024) y 49.488 millones de EUR (2025), mostrando una senda de desapalancamiento en el último ejercicio.
 
-#### **Estados Financieros Recientes (Historial)**
-* **Cuenta de Resultados (Ingresos Totales y Net Income):**
-  * Año 2025: Net Income de **5.891 millones de euros**. (Ingresos totales no disponibles en el reporte resumido de 2025).
-  * Año 2024: Total Revenue de **16.951 millones de euros** y Net Income de **5.787 millones de euros**.
-  * Año 2023: Net Income de **4.816 millones de euros**.
-* **Balance de Situación (Activos, Deuda y Patrimonio):**
-  * *2025:* Activos Totales de 664.040 M€; Deuda Total de 49.488 M€; Fondos Propios (*Stockholders Equity*) de 38.510 M€ gele.
-  * *2024:* Activos Totales de 631.003 M€; Deuda Total de 54.419 M€; Fondos Propios de 36.831 M€.
-  * *2023:* Activos Totales de 607.167 M€; Deuda Total de 54.576 M€; Fondos Propios de 36.307 M€.
 * **Flujos de Caja (Cash Flow):**
-  * *2025:* Flujo de caja operativo de 4.410 M€; CAPEX de -971 M€; FCF de 3.439 M€.
-  * *2024:* Flujo de caja operativo de 16.846 M€; CAPEX de -755 M€; FCF de 16.091 M€.
-  * *2023:* Flujo de caja operativo de 15.744 M€; CAPEX de -801 M€; FCF de 14.943 M€.
+  * *Flujo de Caja Operativo:* 15.744 millones de EUR (2023), 16.846 millones de EUR (2024) y 4.410 millones de EUR (2025).
+  * *Flujo de Caja Libre (Free Cash Flow):* 14.943 millones de EUR (2023), 16.091 millones de EUR (2024) y 3.439 millones de EUR (2025).
 
-*(Nota metodológica: De acuerdo con las directrices institucionales, no se aplican reglas de deuda industrial/EBITDA a entidades bancarias dada la naturaleza de su pasivo y apalancamiento financiero típico).*
+#### 3. Métricas Financieras Clave y Valoración
+* **Valoración Bursátil:** 
+  * PER histórico (*trailing PE*): 12,52x.
+  * PER estimado (*forward PE*): 10,62x.
+  * Ratio Precio/Valor en Libros (*Price to Book*): ~2,01x.
+  * Valor en libros por acción: 5,723 EUR.
+* **Rentabilidad y Dividendos:**
+  * Rentabilidad sobre el Capital (*Return on Equity* - ROE): 16,52%.
+  * Márgenes de beneficio neto: 40,56%.
+  * Rentabilidad por dividendo (*Dividend Yield*): ~4,51% (con un dividendo de 0,52 EUR por acción y un *payout ratio* de 56,8%).
+* **Consenso de Analistas:**
+  * Precio objetivo medio (*target mean price*): 13,30 EUR (con un rango entre un mínimo de 6,80 EUR y un máximo de 15,30 EUR basado en 21 opiniones de analistas).
+  * Potencial alcista de consenso (*consensus upside*): ~15,49% respecto al precio de cierre de 11,52 EUR a fecha 27 de noviembre de 2026.
 
----
-
-### **3. Análisis Técnico y de Mercado**
-* **Precio actual:** 11,52 €
-* **Medias Móviles:** SMA20 en 11,78 €, SMA50 en 11,83 € y SMA200 en 11,53 €. El valor cotiza ligeramente por debajo de sus medias de corto y medio plazo, testeando la media de 200 sesiones.
-* **RSI (14):** 46,77 (zona neutral, sin sobreventa ni sobrecompra clara).
-* **MACD:** -0,11 (señal en -0,05), indicando un sesgo de consolidación a corto plazo.
-* **Volatilidad (31,5%) y Drawdown:** Máxima corrección desde máximos recientes de -13,42%.
-* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) de los 21 analistas que cubren el valor se sitúa en **13,30 €** (con un rango entre un mínimo de 6,80 € y un máximo de 15,30 €), lo que representa un potencial alcista de consenso (*consensus upside*) del **15,49%**.
-
----
-
-### **4. Noticias y Contexto Reciente (Noviembre de 2026)**
-* **Impuesto a la banca:** A finales de noviembre de 2026, la prórroga oficial del impuesto extraordinario a la banca en España generó volatilidad e incertidumbre normativa, provocando caídas sectoriales puntuales (como el retroceso del 4,2% en `CABK.MC` reportado por *Rankia* el 26 de noviembre).
-* **Política de dividendos y valoraciones:** Analistas y plataformas como *Rankia* y *Yahoo Finance* debaten si el atractivo dividendo del 4,5% compensa las valoraciones relativas más exigentes de la entidad frente a otros competidores del sector financiero español.
-
----
-
-### **5. Datos Faltantes / Limitaciones**
-* No se dispone de desglose completo de partidas analíticas de ingresos operativos (*Total Revenue*) para el cierre del ejercicio 2025 dentro de los datos suministrados.
-* Las transacciones de información privilegiada (*insider transactions*) no se encuentran detalladas en la instantánea actual.
-
----
-
-### **6. Conclusiones y Perspectivas para Traders**
-* **Argumentos a favor (Supporting Evidence):** Sólida rentabilidad sobre el capital (ROE del 16,5%), márgenes netos elevados (40,5%), crecimiento continuado del beneficio neto en los últimos tres ejercicios y un atractivo dividendo superior al 4,5%. El potencial de subida hasta el precio objetivo de consenso supera el 15%.
-* **Argumentos en contra (Contrary Evidence):** Riesgo regulatorio e impositivo persistente en España (prórroga del impuesto a la banca), cotización actual por debajo de sus medias móviles de 20 y 50 sesiones, y múltiplos de valoración superiores a la mediana de sus pares comparables del sector (*peer median forward PE* de 10,11x
+#### 4. Entorno de Noticias y Eventos Recientes (Noviembre de 2026)
+Durante la última semana de noviembre de 2026, la actualidad de `CABK.MC` ha estado marcada por hitos clave de índole regulatoria y estratégica:
+* **Impuesto a la Banca:** El valor experimentó una caída del 4,2% el 26 de noviembre de 2026 coincidiendo con la prórroga del impuesto extraordinario a la banca en España (según artículos publicados por *Rankia*, URL: `https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDE5X0RxZktWS05JeTkxblBLYThNRC1uZTg1OVJoWkJLNExEUjBCd2prMm1zcWRJZ2R4Mm5FS1FGQjgxdXoyQ0tEMmtuajNKbUlDbExHSURuUGdtVE0tMFJ1V3dfbjZIWE40UzNfZE1Hbms0S0NYT3pDY2ZhbUFTZEdkQ1FtOWphNEZHaGdMNA?oc=5`).
+* **Plan Estratégico a Largo Plazo:** La entidad ha comunicado perspectivas financieras ambiciosas apuntando a alcanzar beneficios de el orden de 8.000 millones de euros hacia 2028, lo que permitiría elevar sustancialmente su retribución al accionista (según *Finanzas.com*, URL: `https://news.google.com/rss/articles/CBMiogFBVV95cUxQQl92clRzNWh5Y19hWjdKTUhnVjRGMDkwa0NuSklLa2NEcWE1dTF4eHF6ZGJZcHpKWWVUTDMyS29fVUY1UkFXU3BMb05mM2V0cDBSYWJjUVNFTk1GRUNRUGlRUE9CVjlVZDJONnFSY195aWFudlAwOHZST3owV2tKbmNhVk1fdmd5SVVuck1lOFNwSnZOWnJHclZxMzFOMWcteVHSAacBQVVfeXFMT3I2WExIdjROV0lUTC1HbHpyVWRlYXh2WHMtQm5PekpLU0NFcmIzS2dzRzc3MmxvUUhQd0dTSV9DdUU1NE9jMkQtX3NsUWVDN3lXUzRrY1R6VXVnUlAtek1lbVc3WG5BbHV1enQtLVUtQlFuQWk2NFJ6ZFRYZ21UelUtN3p1R2JwLVctMmlCWm41U2FSQzdTRkNHZFA2OTZhNm4wR1lsaW8?oc=5`).
+* **Datos Macroeconómicos:** El contexto general europeo se ha visto influido por la bajada de la inflación en España (IPC de noviembre de 2026 al 4,1%) y un rebote generalizado de los mercados bursátiles y del sector bancario tras correcciones punt

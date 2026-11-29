@@ -1,36 +1,59 @@
-### Informe de Análisis: Banco Santander, S.A. (SAN.MC)
+**Rating**: HOLD
 
-**Fecha de reporte:** 28 de noviembre de 2026
+**FINAL TRANSACTION PROPOSAL:**
+- **Hypothetical Allocation**: 0.0% (Review / Hold stance)
+- **Action**: No execution (Read-only analysis per instruction)
+- **Instrument**: `SAN.MC` (Banco Santander, S.A.)
+- **Valuation / Target Price**: Analyst consensus mean target price is €13.70 (with a range of €11.30 to €15.05 across 21 analyst opinions), representing a consensus upside of approximately 25.7% from the current close of €10.90. The forward P/E is 8.75x, and trailing P/E is 11.98x. The relative P/E ratio vs. peers is 0.87 (peer median forward P/E is 10.11x).
 
-#### Resumen Ejecutivo
-Banco Santander (SAN.MC) muestra un comportamiento reciente positivo en el mercado, con un cierre de 10,90 EUR el 27 de noviembre de 2026, lo que representa una subida del 4,43% en la sesión. El valor se beneficia de un entorno de optimismo en las bolsas europeas y el sector bancario, a pesar de las preocupaciones macroeconómicas persistentes en la Eurozona.
+---
 
-#### Análisis Fundamental
-*   **Valoración:** La acción cotiza a un ratio Precio/Valor Contable (P/B) de 1,39x. El PER forward (2026/2027) de 8,75x se sitúa por debajo del PER trailing de 12,25x, lo que sugiere una expectativa de crecimiento de beneficios por parte del consenso de analistas (forward EPS de 1,245 EUR frente a los 0,89 EUR actuales).
-*   **Desempeño financiero:** Los ingresos anuales a 31/12/2025 alcanzaron los 60.023 millones de EUR, con un beneficio neto de 14.101 millones de EUR. No obstante, destaca una cifra negativa en el flujo de caja operativo (-14.835 millones de EUR en 2025), lo que requiere cautela en la interpretación de la calidad del flujo de caja en el sector bancario.
-*   **Consenso:** Los analistas mantienen una visión alcista con un precio objetivo promedio de 13,70 EUR, lo que implica un potencial de revalorización del 25,7% respecto al precio actual.
+### Informe de Investigación y Análisis de Mercado para `SAN.MC` (Banco Santander, S.A.)
 
-#### Análisis Técnico
-*   **Indicadores:** El RSI de 14 días se encuentra en 50,48, indicando un territorio neutral. El MACD (-0,23) se sitúa por debajo de su línea de señal (-0,25), sugiriendo una posible estabilización o fase de consolidación tras la subida reciente.
-*   **Momentum:** El valor ha superado resistencias recientes, impulsado por el optimismo del IBEX 35, que se acerca a los 19.400 puntos. La cotización se encuentra por encima de su media móvil de 20 días (10,72 EUR), pero aún por debajo de la media de 50 días (11,37 EUR) y la de 200 días (11,15 EUR), lo que marca niveles clave a observar.
+#### 1. Resumen Ejecutivo y Estado Actual del Valor
+`SAN.MC` cotiza a **€10.90** al cierre del 27 de noviembre de 2026. La acción ha mostrado un comportamiento reciente positivo, rebotando un **4.43%** en la última sesión y acumulando una subida de **3.71%** en los últimos 21 días (un mes bursátil). Sin embargo, a 63 sesiones muestra una corrección del **-12.32%**, situándose por debajo de su media móvil de 50 sesiones (**€11.37**) y de 200 sesiones (**€11.45**), pero por encima de su media móvil de 20 sesiones (**€10.72**). El RSI de 14 días se encuentra en terreno neutral (50.48).
 
-#### Contexto Macroeconómico
-El entorno europeo muestra señales mixtas: el IPC de noviembre de 2026 bajó al 4,1%, según informes de Rankia. Aunque los mercados bursátiles han rebotado, existen preocupaciones sobre el estancamiento económico en países clave como Francia. La estrategia del banco, centrada en renovar direcciones territoriales para impulsar el negocio de empresas y la gestión activa de deuda (amortización de bonos en Santander UK), sugiere un esfuerzo por optimizar su estructura de capital.
+#### 2. Fundamentales y Valoración
+* **Capitalización Bursátil**: €157.050 millones.
+* **Múltiplos de Valoración**: 
+  * *Trailing P/E*: 11.98x
+  * *Forward P/E*: 8.75x
+  * *Price-to-Book (P/B)*: 1.39x (con un valor en libros por acción de €7.87).
+* **Rentabilidad y Dividendos**:
+  * *ROE*: 13.06%
+  * *Margen de Beneficio*: 32.58%
+  * *Dividend Yield*: 2.29% - 2.33% (con un dividendo por acción de €0.25 y ratio de payout de 25.42%).
+* **Estados Financieros**: Los ingresos totales alcanzaron los €60.023 millones en el ejercicio 2025 (frente a €60.305 millones en 2024), con un beneficio neto de €14.101 millones (superior a los €12.574 millones de 2024). Los activos totales ascendieron a €1.867 billones al cierre de 2025.
 
-#### Riesgos y Datos Faltantes
-*   **Riesgos:** La volatilidad anualizada es del 34,84%, lo que refleja un entorno de riesgo elevado. La dependencia de los tipos de interés es crítica para el margen de intermediación bancaria.
-*   **Datos faltantes:** No se dispone del EBITDA ni del Free Cash Flow ajustado de forma estandarizada para banca (los datos de flujo de caja libre negativos son altamente inusuales en este sector y podrían requerir una conciliación con la contabilidad bancaria regulatoria). Se carece de detalles sobre el impacto exacto del cambio en las previsiones de tipos de interés del BCE para 2027.
+#### 3. Contexto Macroeconómico y Noticias Recientes (Semana al 29 de noviembre de 2026)
+* **Mercados y Acciones**: Las bolsas europeas han cerrado con fuertes subidas impulsadas por el sector bancario y tecnológico. `SAN.MC` ha perforado resistencias técnicas al alza recientemente (según informes de MarketScreener del 27 de noviembre de 2026), impulsando al IBEX 35 cerca de los 19.400 puntos.
+* **Noticias Corporativas**: Santander UK Group ha anunciado la amortización de sus bonos con vencimiento en 2028. Además, el banco ha renovado siete direcciones territoriales para dinamizar su negocio de empresas en España.
+* **Macroeconomía en España**: El IPC de noviembre de 2026 en España se ha situado en el 4.1% (según datos publicados por Rankia el 27 de noviembre de 2026). La agenda financiera de la semana también contempla la atención sobre el paro y la vivienda en España, junto con los datos de empleo en EE.UU.
 
-| Indicador | Valor / Detalle |
-| :--- | :--- |
-| **Precio Cierre (27/11/26)** | 10,90 EUR |
-| **Consenso Precio Objetivo** | 13,70 EUR |
-| **Upside Potencial** | +25,70% |
-| **Ratio P/B** | 1,39x |
-| **Rentabilidad Dividendos** | 2,29% |
-| **RSI (14)** | 50,48 (Neutral) |
-| **Tendencia Reciente** | Alcista (impulsado por sector bancario) |
+#### 4. Evidencia Contraria y de Apoyo
+* **Factores de Apoyo**: 
+  * Sólido beneficio neto en 2025 (€14.101 millones) y márgenes de beneficio elevados (>32%).
+  * Valoración atractiva por múltiplo de beneficios adelantado (Forward P/E de 8.75x, descuento frente a la mediana de peers de 10.11x).
+  * Consenso de analistas alcista con un precio objetivo medio de €13.70 (potencial de subida superior al 25%).
+* **Factores Contrarios / Riesgos**:
+  * Flujos de caja operativos negativos reportados en los estados financieros recientes de cierre de año (ej. -€14.835 millones en 2025), típicos de ajustes de capital de trabajo y partidas operativas en grandes conglomerados bancarios consolidados, pero que requieren cautela analítica.
+  * Presión inflacionaria persistente en España (IPC en 4.1% en noviembre de 2026) que podría influir en los tipos de interés y el coste de financiación.
+  * La acción cotiza por debajo de sus medias móviles de 50 y 200 días, reflejando cierta fatiga estructural a mediano plazo a pesar del rebote semanal.
 
-**Rating**: REVIEW
+#### 5. Datos Faltantes
+* No se dispone de estimaciones detalladas desagregadas de morosidad (NPL) en tiempo real para el trimestre en curso fuera de las métricas anuales cerradas.
+* No se cuenta con flujos de caja libres normalizados operativos estándar para banca (dado que las métricas estándar de FCF industrial no aplican directamente a entidades financieras).
 
-FINAL TRANSACTION PROPOSAL: No trade execution or recommendation provided. This report is for research purposes only. Analysis based on data retrieved 2026-11-28.
+---
+
+### Resumen Estructurado (Tabla Clave)
+
+| Categoría | Métrica / Indicador | Valor / Dato Actual | Observaciones |
+| :--- | :--- | :--- | :--- |
+| **Precio y Técnica** | Cierre `SAN.MC` | €10.90 (27/11/2026) | Rebote semanal del 4.43%, RSI en 50.48 (neutral). |
+| **Medias Móviles** | SMA 20 / SMA 50 / SMA 200 | €10.72 / €11.37 / €11.45 | Cotiza sobre SMA20, pero por debajo de SMA50 y SMA200. |
+| **Valoración** | Forward P/E / Trailing P/E | 8.75x / 11.98x | Descuento frente a la mediana de peers (10.11x). |
+| **Consenso** | Precio Objetivo Medio | €13.70 (Upside: ~25.7%) | Basado en 21 opiniones de analistas (Min: €11.30, Max: €15.05). |
+| **Fundamentales** | Beneficio Neto (2025) | €14.101 millones | Crecimiento frente a los €12.574 millones de 2024. |
+| **Dividendos** | Dividend Yield / Payout | 2.29% / 25.42% | Dividendo por acción de €0.25. |
+| **Macro** | IPC España (Nov 2026) | 4.1% | Inflación relevante para el entorno de tipos y banca doméstica. |

@@ -1,11 +1,11 @@
-**Action**: Hold
+**Action**: Sell
 
-**Reasoning**: A pesar del rebote técnico reciente de la sesión y el potencial de revalorización del consenso del 17,87% hacia 23,33 EUR, la cotización de ANE.MC permanece por debajo de sus medias móviles de 50 y 200 sesiones, con un MACD negativo y un apalancamiento elevado (deuda neta sobre EBITDA de 5,06x). La persistencia de flujos de caja libres negativos y un PER adelantado exigente de 29,45x aconsejan mantener posiciones neutrales y evitar nuevas compras hasta que se consolide una ruptura por encima de 21,25 EUR y se reduzcan los riesgos financieros.
+**Reasoning**: A pesar del reciente rebote técnico del 4,05% hasta los 19,79 EUR, la tesis fundamental y técnica de ANE.MC sigue estando presionada por un apalancamiento elevado con una ratio de deuda neta sobre EBITDA de 5,06x, flujos de caja libre negativos y una valoración exigente con un forward PE de 29,45x. Siguiendo el plan de inversión bajista (Underweight), resulta prudente ejecutar ventas escalonadas para reducir la exposición y mitigar el riesgo de la tendencia de medio plazo por debajo de las medias móviles.
 
-**Entry Price**: not provided
+**Entry Price**: 19.79
 
-**Stop Loss**: 17.0
+**Stop Loss**: 21.25
 
-**Position Sizing**: Mantener exposición neutral existente
+**Position Sizing**: Reducir la posición un 50% por debajo de la asignación estándar de la cartera
 
-FINAL TRANSACTION PROPOSAL: **HOLD**
+FINAL TRANSACTION PROPOSAL: **SELL**

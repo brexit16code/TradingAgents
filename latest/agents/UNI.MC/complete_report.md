@@ -1,203 +1,284 @@
 # Trading Analysis Report: UNI.MC
 
-- Analysis date: 2026-11-28
+- Analysis date: 2026-11-29
 - Rating: Hold
-- Generated: 2026-11-28 21:51:24
-- TradingAgents 0.7.1: google, deep gemini-3.1-flash-lite, quick gemini-3.1-flash-lite
+- Generated: 2026-11-29 22:00:58
+- TradingAgents 0.7.1: google, deep gemini-3.5-flash-lite, quick gemini-3.5-flash-lite
 - Analysts: market, news, fundamentals; research debate rounds 1, risk debate rounds 1
 - Data vendors: core_stock_apis yfinance, technical_indicators yfinance, fundamental_data yfinance, news_data yfinance, macro_data fred, prediction_markets polymarket, get_news ibex_sample, get_global_news ibex_sample
 
 ## I. Analyst Team Reports
 
 ### Market Analyst
-### Análisis Técnico y Fundamental: Unicaja Banco, S.A. (`UNI.MC`)
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: Neutral posture/HOLD, monitoring technical consolidation near the 50-day and 20-day simple moving averages while observing regional banking valuation dynamics.
 
-**Fecha de análisis:** 28 de noviembre de 2026
+---
 
-#### 1. Panorama Técnico
-El análisis de `UNI.MC` muestra una estructura de mercado en fase de consolidación. Con un precio de cierre de **3,286 EUR** (al 27/11/2026), el valor cotiza actualmente muy cerca tanto de su media móvil de 20 sesiones (**3,326 EUR**) como de la de 50 sesiones (**3,326 EUR**). Este estrechamiento refleja una falta de dirección clara a corto y medio plazo.
+### Informe de Análisis Financiero y Técnico: Unicaja Banco, S.A. (`UNI.MC`)
 
-*   **Tendencia:** A largo plazo, el valor se mantiene alcista, cotizando por encima de la media de 200 sesiones (**3,023 EUR**), lo que sugiere que la tendencia estructural sigue intacta.
-*   **Momentum:** El indicador RSI (14) en **48,93** indica un estado neutral, sin signos de sobrecompra o sobreventa. La línea MACD se encuentra en **-0,0203**, por debajo de su línea de señal (**-0,0044**), lo que refleja una presión vendedora débil pero persistente en el momentum reciente.
-*   **Volatilidad:** Con una volatilidad del **25,96%**, el activo muestra una calma relativa tras haber registrado una caída desde máximos del periodo reciente del **-9,37%**.
+#### 1. Resumen de Identidad y Contexto de Mercado
+* **Instrumento:** `UNI.MC` (Unicaja Banco, S.A.)
+* **Sede / Bolsa:** Madrid (Bolsas y Mercados Españoles - MCE)
+* **Sector / Industria:** Servicios Financieros / Banca Regional
+* **Moneda de Denominación:** EUR
+* **Fecha de Análisis / Referencia:** 29 de noviembre de 2026 (con datos de cotización de cierre a 27 de noviembre de 2026).
 
-#### 2. Fundamentos y Valoración
-Unicaja presenta métricas que sugieren una valoración moderada dentro del sector financiero regional:
-*   **Valoración:** El PER forward de **11,45x** es superior a la mediana del sector (10,11x), lo que indica que `UNI.MC` cotiza con una prima respecto a sus pares. El ratio Precio/Valor Contable (**1,33x**) refleja una valoración razonable respecto a su valor en libros (**2,465 EUR**).
-*   **Rentabilidad y Dividendos:** Con una rentabilidad por dividendo del **5,81%** y un payout ratio del **72,87%**, el banco destaca como un activo generador de ingresos para el accionista, factor clave en un entorno de tipos de interés en proceso de ajuste en la Eurozona (según Bankinter, 26/11/2026).
-*   **Crecimiento:** Los ingresos han mostrado una tendencia positiva (2.097M EUR en 2025 vs 1.977M EUR en 2023), aunque el flujo de caja operativo ha experimentado volatilidad, pasando de un terreno positivo en 2023 a uno negativo en 2025 (-1.420M EUR), lo cual es un punto de atención para los inversores.
+---
 
-#### 3. Contexto de Mercado
-El sector bancario español se ha visto impulsado recientemente, como lo refleja la subida del Ibex 35 y los titulares positivos sobre la actividad comercial y digital de Unicaja (Traders Union, 27/11/2026). Existe una divergencia interesante entre el consenso de analistas (Precio objetivo medio: **3,274 EUR**) y la cotización actual, lo que sugiere que el mercado podría haber descontado ya gran parte de las expectativas actuales.
+#### 2. Análisis Fundamental y Valoración
+Basándonos en la información financiera y de valoración provista en el snapshot:
+* **Capitalización Bursátil:** 8.443.613.696 EUR (aprox. 8.44 mil millones de euros).
+* **PER (Trailing):** 12.64x | **PER Forward:** 11.45x.
+* **Beneficio por Acción (EPS):** 0.26 EUR (Trailing) / 0.287 EUR (Forward).
+* **Precio / Valor en Libros (Price-to-Book):** 1.33x (con un valor en libros por acción de 2.465 EUR y una cotización de 3.286 EUR).
+* **Dividend Yield:** Rentabilidad por dividendo estimada en torno al **5.78% - 5.81%**, con un dividendo por acción de 0.19 EUR y un *payout ratio* del 72.87%.
+* **Desempeño Financiero Reciente:**
+  * Cierre del ejercicio 2025: Ingresos Totales de 2.097 millones de EUR y Beneficio Neto de 632.36 millones de EUR (superior a los 573.33 millones de EUR de 2024 y 266.70 millones de EUR de 2023).
+  * Rentabilidad sobre recursos propios (ROE): ~10.12%.
+  * Márgenes de beneficio neto elevados: 32.80%.
+* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) se sitúa en **3.274 EUR** (con un rango bajo de 3.0 EUR y alto de 3.9 EUR) basado en 18 opiniones de analistas, lo que arroja una variación frente al precio actual casi plana o ligeramente negativa (**-0.35%** de upside consensuado respecto a los 3.286 EUR).
 
-#### Consideraciones finales
-La falta de catalizadores fuertes inmediatos y el cruce negativo del MACD sugieren cautela. El soporte psicológico inmediato se sitúa en la zona de los **3,02 EUR** (media de 200 sesiones). El inversor debe vigilar la capacidad del banco para mantener su margen de intereses en un entorno macroeconómico donde el IPC ha bajado al **4,1%** (Rankia, 27/11/2026), lo que influye directamente en las expectativas de política monetaria.
+---
 
-**Rating**: Hold
+#### 3. Análisis Técnico
+* **Precio de Cierre (27 de noviembre de 2026):** 3.286 EUR.
+* **Variación reciente:** Rentabilidad a 21 sesiones de +3.79% y a 252 sesiones de +34.79%. En las últimas 511 sesiones analizadas, muestra un cambio positivo del 2.18% en el último tramo reseñado.
+* **Medias Móviles:**
+  * **SMA 20:** 3.326 EUR
+  * **SMA 50:** 3.326 EUR
+  * **SMA 200:** 3.023 EUR
+  * *Observación:* El precio actual (3.286 EUR) cotiza ligeramente por debajo de sus medias móviles de corto y medio plazo (SMA 20 y SMA 50), pero mantiene una estructura alcista de largo plazo al encontrarse holgadamente por encima de la SMA 200 (3.023 EUR).
+* **Osciladores e Indicadores de Momento:**
+  * **RSI (14):** 48.93, reflejando una postura neutral (ni sobrecomprado ni sobrevendido), situada justo en la línea media del indicador.
+  * **MACD:** -0.0203 con la línea de señal (*macd_signal*) en -0.0044, mostrando un sesgo ligeramente bajista en el corto plazo dentro del histograma.
+* **Volatilidad y Drawdown:**
+  * Volatilidad anualizada: 25.97%.
+  * *Drawdown* actual respecto a máximos recientes: -9.38%.
 
-FINAL TRANSACTION PROPOSAL: No trade execution. Reassess if price stabilizes significantly above the 50-SMA (3.326 EUR) or retests the 200-SMA support (3.023 EUR).
+---
 
-| Indicador | Valor / Estado | Interpretación |
-| :--- | :--- | :--- |
-| Precio Actual | 3,286 EUR | Neutral / Consolidación |
-| SMA 50 | 3,326 EUR | Resistencia dinámica inmediata |
-| SMA 200 | 3,023 EUR | Soporte estructural a largo plazo |
-| RSI (14) | 48,93 | Zona neutra |
-| MACD | -0,0203 | Momentum bajista débil |
-| Div. Yield | 5,81% | Atractivo para ingresos |
-| P/B Ratio | 1,33x | Valoración estándar de sector |
-| Consenso Target | 3,274 EUR | Ligero infravalorado vs precio actual |
+#### 4. Evidencia de Noticias y Contexto Macroeconómico
+* **Noticias corporativas recientes:** 
+  * El 27 de noviembre de 2026, *Traders Union* informaba que las acciones de Unicaja Banco subieron más de un 4% impulsadas por un repunte en la actividad de contratación digital y resultados operativos alentadores.
+  * Informes de plataformas como *Rankia* (23 de noviembre de 2026) debaten el atractivo de la inversión en la entidad dentro del panorama de la banca regional española.
+* **Contexto macroeconómico:** 
+  * Las bolsas europeas y el IBEX 35 han mostrado rebotes técnicos importantes a finales de noviembre de 2026 (el IBEX 35 cerró en torno a los 19.386 puntos el 27 de noviembre, impulsado por el sector financiero y tecnológico). 
+  * La inflación en España se moderó al 4.1% en noviembre de 2026, marcando la agenda junto con los datos de empleo de EE.UU. y la evolución de los tipos de interés.
 
-*Nota: La información proporcionada se basa en datos suministrados a fecha 28/11/2026. Los datos de flujo de caja y rentabilidad provienen de los estados financieros reportados a finales de 2025.*
+---
+
+#### 5. Datos Faltantes y Limitaciones
+* No se dispone de flujos de caja operativos o libres normalizados consistentes para los últimos periodos reportados en los estados financieros automatizados (registrando cifras negativas debido a particularidades contables o flujos de inversión/financiación propios de entidades bancarias, donde métricas industriales como EBITDA o FCF clásico no aplican de forma estándar).
+* No se cuenta con un desglose pormenorizado de la cartera de crédito morosa (*NPL ratio*) más allá de los ratios generales de capital y solvencia incluidos en los balances consolidados.
+
+---
+
+#### 6. Tabla Resumen de Puntos Clave
+
+| Categoría | Métrica / Indicador | Valor / Condición Actual | Implicación para el Inversionista |
+| :--- | :--- | :--- | :--- |
+| **Valoración** | Precio de Cierre | 3.286 EUR (al 27/11/2026) | Cotización actual frente al objetivo de consenso. |
+| **Valoración** | PER Forward / Trailing | 11.45x / 12.64x | Valoración razonable dentro del sector de banca regional europea. |
+| **Rentabilidad** | Dividend Yield | ~5.78% (0.19 EUR por acción) | Atractivo flujo por dividendo para carteras de retorno por renta. |
+| **Tendencia** | SMA 20 / SMA 50 / SMA 200 | 3.326 EUR / 3.326 EUR / 3.023 EUR | Consolidación a corto plazo bajo medias de 20/50 sesiones; soporte estructural largo plazo en SMA 200. |
+| **Momento** | RSI (14) | 48.93 | Zona completamente neutral, sin señales extremas de sobrecompra o sobreventa. |
+| **Momento** | MACD | -0.0203 (Señal: -0.0044) | Leve presión bajista de corto plazo en el indicador de divergencia. |
+| **Consenso** | Precio Objetivo Medio | 3.274 EUR (18 analistas) | Potencial de re
 
 ### News Analyst
-Este informe analiza la situación financiera y bursátil de **Unicaja Banco, S.A. (`UNI.MC`)** basándose en la evidencia proporcionada a fecha de 28 de noviembre de 2026.
+**Rating**: HOLD  
 
-### Análisis Fundamental y de Mercado de `UNI.MC`
+### Informe de Análisis de `UNI.MC` (Unicaja Banco, S.A.)
 
-**Resumen Operativo:**
-`UNI.MC` cotiza actualmente a 3,286 EUR, experimentando una tendencia positiva reciente con un incremento del 2,18% en la última sesión. La acción ha mostrado una recuperación notable con un retorno del 34,79% en los últimos 252 días, superando su media móvil de 200 días (3,02 EUR), lo que indica una estructura de tendencia alcista a largo plazo, a pesar de una ligera corrección en el corto plazo (retorno de 63 días de -5,63%).
+#### 1. Contexto Macroeconómico y de Mercado
+El entorno macroeconómico europeo y español de finales de noviembre de 2026 muestra un tono de recuperación en las bolsas europeas impulsado fuertemente por el sector bancario y tecnológico. Entre los datos recientes publicados en España destaca la bajada de la inflación (IPC de noviembre de 2026 hasta el 4,1%), mientras que las agendas financieras debaten sobre el empleo en EE. UU., el paro y los desafíos del sector inmobiliario en España. Las bolsas europeas han prolongado los rebotes semanales, con expectativas positivas de gestoras como Ostrum AM que vislumbran subidas adicionales del 10% en Europa para 2027 a pesar de un nuevo régimen de riesgos.
 
-**Métricas Clave:**
-*   **Valoración:** Con un Forward PE de 11,45 y un ratio Precio/Valor Contable (P/B) de 1,33, la entidad presenta una valoración razonable en comparación con sus pares (mediana del sector de 10,11).
-*   **Rentabilidad y Dividendos:** Ofrece una rentabilidad por dividendo del 5,81%, lo que la posiciona como un activo atractivo para inversores orientados a ingresos. Sin embargo, su ratio de distribución de beneficios (*payout ratio*) es elevado (72,87%), lo que requiere un seguimiento estricto para asegurar la sostenibilidad del dividendo.
-*   **Contexto Macro:** Los datos recientes (27/11/2026) señalan una caída del IPC en España al 4,1%, en un entorno donde las bolsas europeas han mostrado resiliencia y fuertes subidas, impulsadas por el sector bancario y tecnológico.
+#### 2. Fundamentos y Estado Financiero de `UNI.MC`
+Con base en los datos de la instantánea y estados financieros facilitados:
+* **Capitalización de mercado**: 8.443.613.696 EUR.
+* **Valor en Bolsa**: Cotiza a 3,286 EUR (cierre al 2026-11-27), con una subida reciente impulsada por la contratación digital y resultados operativos alentadores.
+* **Valoraciones**: 
+  * PER histórico (*trailing PE*): 12,64x.
+  * PER estimado (*forward PE*): 11,45x.
+  * Ratio Precio/Valor en Libros (*Price to Book*): 1,33x (con un valor en libros por acción de 2,465 EUR).
+  * Rentabilidad por dividendo (*dividend yield*): ~5,78% a 5,81%, con un *payout ratio* de 72,87% y un dividendo de 0,19 EUR.
+* **Cuentas (ejercicio 2025)**:
+  * Ingresos Totales (*Total Revenue*): 2.097.189.000 EUR (frente a 2.128.430.000 EUR en 2024).
+  * Beneficio Neto (*Net Income*): 632.356.000 EUR (experimentando una mejora notable frente a los 573.334.000 EUR de 2024 y 266.703.000 EUR de 2023).
+  * Balance: Activos totales por 98.427.639.000 EUR, Deuda total de 4.113.521.000 EUR y Patrimonio neto (*Stockholders Equity*) de 7.073.410.000 EUR al cierre de 2025.
+  * Flujos de caja: Se observa un flujo de caja operativo negativo en 2025 (-1.420.553.000 EUR) y un FCF negativo (-1.529.603.000 EUR), elemento típico de variaciones en partidas de balance bancarias que requiere seguimiento detallado.
 
-### Perspectiva Estratégica
-La subida reciente de `UNI.MC` (+4% reportado por *Traders Union* el 27/11/2026) se atribuye a un repunte en la actividad de contratación digital y resultados operativos sólidos. No obstante, los analistas mantienen un precio objetivo medio de 3,27 EUR, lo que implica que, al precio actual de 3,286 EUR, la acción cotiza ligeramente por encima de la media de consenso, sugiriendo una valoración justa o una consolidación de corto plazo.
+#### 3. Análisis Técnico y Consenso de Analistas
+* **Técnico**: El precio se sitúa en 3,286 EUR, muy cerca de sus medias móviles de 20 y 50 sesiones (ambas en torno a 3,326 EUR), y por encima de la media de 200 sesiones (3,023 EUR). El RSI de 14 períodos se encuentra neutral en 48,93. La rentabilidad a 252 días muestra un sólido +34,79%.
+* **Consenso**: El precio objetivo medio de los analistas (*targetMeanPrice*) se sitúa en 3,27444 EUR, con un rango de entre 3,0 EUR (mínimo) y 3,9 EUR (máximo) basado en 18 opiniones de analistas. Esto arroja una rentabilidad potencial implícita (*consensus_upside_pct*) prácticamente plana (-0,35%).
 
-**Evidencia de soporte y riesgos:**
-*   **A favor:** Sólida rentabilidad por dividendo, tendencia de precio por encima de la media de 200 días y buenos indicadores de margen operativo (márgenes de beneficio del 32,8%).
-*   **En contra:** Ratio de *payout* exigente y un rendimiento relativo a 63 días que muestra una presión vendedora en los meses recientes (-3,42 pp frente al mercado).
+#### 4. Evidencia y Fuentes Consultadas
+* **Noticias de la compañía**: 
+  * *Traders Union* (2026-11-27): "Las acciones de Unicaja Banco suben más de un 4% gracias al repunte de la actividad de contratación digital y a unos resultados operativos alentadores" ([URL en proveedores RSS](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMElrS1RSWTQ0dGFiSmdmUTN3WkFIY3ZvMVZLZHAtX1dvQk1ua1BTWnV4OTNBMW1NeWZGQ3VHUnlkalc0c1QzYWJzSEhjOXcwYzh0ak5JM1dYcHFfQTVRODJiT3YzUWNhZTlRSERYam91bUpQVlFwRzgyUUotRE1mY1hFb2ltTGR1bjNuMnVqck9LeFpXWkE?oc=5)).
+  * *Rankia* (2026-11-23): Análisis sobre si merece la pena invertir en las acciones de Unicaja ([URL en proveedores RSS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVVXdlVmWXFkWTRFenBjT1VJX3BZSlZaSklkOW1Cb2VYakp5NXFOc3ZqSlozQk9iUGxnMUppcTJWdUtkaXFLc25nSl9CVzJyaGJ0NnBjSFl2V0RDSE1pN0Noa0NfQUlhSWI1SFpYRUdGZmczTFc0bHF2LVZfTnlfczRvX3AwLWlzYVFyZnhUY2c5dlB3TlR4cl9ybWlvc0FuLVdyTDFROVl5Zw?oc=5)).
+* **Datos macroeconómicos contextuales**: Artículos de prensa generalista financiera fechados entre el 26 y el 29 de noviembre de 2026 sobre el comportamiento de las bolsas europeas y la inflación en España.
 
-### Datos faltantes
-No se dispone de datos de flujo de caja libre (*free cash flow*) operativos normalizados ni proyecciones detalladas de crecimiento de beneficios a largo plazo, lo que limita una valoración intrínseca más profunda.
+#### 5. Datos Faltantes y Asuntos a Vigilar
+* Datos de EBITDA o flujos operativos tradicionales no aplican de forma estándar al tratarse de una entidad financiera (*bank*). No se dispone de un desglose pormenorizado en tiempo real del coste de riesgo trimestral más allá de la instantánea anual consolidada de 2025.
 
-| Indicador | Valor / Estado | Comentario |
+---
+
+| Concepto Clave | Valor / Métrica | Implicación para el Inversor |
 | :--- | :--- | :--- |
-| **Precio (`UNI.MC`)** | 3,286 EUR | Tendencia alcista anual sólida. |
-| **Dividend Yield** | 5,81% | Atractivo, pero requiere vigilancia de *payout*. |
-| **Forward PE** | 11,45 | Ligeramente por encima de la mediana del sector. |
-| **Tendencia técnica** | Alcista (>SMA200) | La acción cotiza por encima de su media a largo plazo. |
-| **Consenso Analista** | 3,27 EUR | El mercado ve poco potencial alcista inmediato. |
+| **Precio de Cotización** | 3,286 EUR (al 27/11/2026) | Consolidando niveles técnicos sobre la media móvil de 200 sesiones (3,02 EUR). |
+| **PER Estimado (2026)** | 11,45x | Valoración intermedia en línea con la mediana del sector de Cajas/Bancos Regionales. |
+| **Rentabilidad por Dividendo** | ~5,78% | Atractivo flujo de rentabilidad vía dividendo (payout del 72,87%). |
+| **Consenso de Analistas** | Precio objetivo medio: 3,274 EUR | Upside limitado (-0.35%) frente al precio actual, sugiriendo prudencia a corto plazo. |
+| **Beneficio Neto (2025)** | 632,35 M EUR | Mejora sostenida de la rentabilidad frente a ejercicios anteriores. |
 
-**Rating**: HOLD
-FINAL TRANSACTION PROPOSAL: Mantener posiciones actuales considerando el cumplimiento del precio objetivo del consenso; la rentabilidad por dividendo justifica la retención, pero la entrada en nuevos niveles técnicos requiere una corrección hacia la media de 50 días (3,32 EUR).
+FINAL TRANSACTION PROPOSAL: HOLD
 
 ### Fundamentals Analyst
-Informe fundamental sobre Unicaja Banco, S.A. (UNI.MC)
+**Rating**: REVIEW
 
-**Resumen Ejecutivo**
-Unicaja Banco (UNI.MC) es una entidad financiera de carácter regional que cotiza en el mercado continuo español (MCE). Con una capitalización de mercado de 8.444 millones de euros, el banco ha mostrado una resiliencia notable en el último año, registrando una rentabilidad del 34,79% en los últimos 252 sesiones. A fecha de 27 de noviembre de 2026, la acción cerró en 3,286 EUR.
+**FINAL TRANSACTION PROPOSAL**: HOLD
 
-**Análisis Financiero**
-*   **Rentabilidad y Valoración:** Unicaja presenta un PER forward de 11,45x, lo cual, al compararse con el PER forward mediano de sus pares (10,11x), sugiere una valoración con una prima del 13,2% (ratio 1,13). Su rentabilidad por dividendo es atractiva, situándose en el 5,81%, con un payout ratio del 72,87%.
-*   **Balance y Solidez:** El valor contable por acción es de 2,465 EUR, lo que implica un ratio Precio/Valor Contable (P/B) de 1,33x. El banco ha mantenido una base de activos estable, con 98.427 millones de euros al cierre de 2025. La deuda total se sitúa en 4.113 millones, moderándose respecto a ejercicios anteriores.
-*   **Desempeño Operativo:** Según los datos de 2025, el beneficio neto fue de 632,3 millones de euros frente a los 573,3 millones de 2024, lo que demuestra una tendencia de crecimiento positivo en la rentabilidad neta. La rentabilidad sobre recursos propios (ROE) es del 10,11%.
+---
 
-**Contexto del Mercado y Noticias**
-El sentimiento reciente del mercado hacia UNI.MC es optimista. El 27 de noviembre de 2026, *Traders Union* reportó subidas superiores al 4% impulsadas por la digitalización y resultados operativos sólidos. Asimismo, el sector bancario español en su conjunto ha recibido un impulso positivo, reflejado en el repunte del IBEX 35 (19.386 puntos al cierre del 27/11/2026), a pesar de la moderación de la inflación (IPC al 4,1% en noviembre).
+### Resumen del Perfil y Datos Fundamentales de UNI.MC
 
-**Perspectivas y Riesgos**
-*   **Soportes y Resistencias:** La acción cotiza actualmente por debajo de su media móvil de 20 y 50 días (ambas en 3,32 EUR), lo que indica una fase de consolidación técnica. El RSI de 14 días en 48,93 sugiere una zona neutral.
-*   **Consenso de analistas:** El precio objetivo medio es de 3,27 EUR, lo que implica una ligera infravaloración respecto al precio actual de mercado. Los analistas fijan un rango entre 3,00 EUR y 3,90 EUR.
-*   **Información faltante:** No se dispone de datos detallados sobre el flujo de caja operativo actualizado a finales de 2026 ni detalles específicos sobre transacciones de *insiders* en el último mes en el conjunto de datos proporcionado.
+**Unicaja Banco, S.A. (`UNI.MC`)** cotiza en la Bolsa de Madrid (MCE) dentro del sector de servicios financieros, enfocado específicamente en la banca regional en España. A fecha de análisis (29 de noviembre de 2026), la entidad presenta un precio de cierre de **3,286 EUR** (según sesión bursátil del 27 de noviembre de 2026), mostrando una capitalización de mercado aproximada de **8.444 millones de EUR**.
 
-**Insights para Traders**
-El título muestra un buen momentum anual, pero se encuentra operando cerca de su media de 50 días, lo que podría indicar una resistencia técnica de corto plazo. La estrategia debe considerar que el mercado ya descuenta gran parte de la mejora operativa, dado que el precio actual está ligeramente por encima de la media del consenso de analistas (3,27 EUR).
+#### Indicadores Clave de Valoración y Rentabilidad
+- **PER (Trailing):** 12,64x
+- **PER (Forward):** 11,45x
+- **BPA Histórico (Trailing EPS):** 0,26 EUR
+- **BPA Estimado (Forward EPS):** 0,287 EUR
+- **Precio sobre Valor en Libros (Price to Book):** 1,33x (con un valor en libros por acción de 2,465 EUR)
+- **Rentabilidad por Dividendo (Dividend Yield):** 5,78% - 5,81%, respaldado por un dividendo por acción de 0,19 EUR y un *payout ratio* de aproximadamente 72,87%.
+- **Rentabilidad sobre el Patrimonio (ROE):** 10,12%
+- **Márgenes de Beneficio (Profit Margins):** 32,80%
+- **Crecimiento de Ingresos (Revenue Growth):** 6,8%
 
-**Rating**: Neutral
+#### Consenso de Analistas y Precios Objetivo
+- **Número de opiniones de analistas:** 18
+- **Precio Objetivo Medio (Target Mean Price):** 3,2744 EUR
+- **Precio Objetivo Bajo:** 3,00 EUR
+- **Precio Objetivo Alto:** 3,90 EUR
+- **Potencial de Valoración (Consensus Upside):** -0,35% (prácticamente cotizando en línea con el valor de consenso medio actual).
 
-| Indicador | Valor |
-| :--- | :--- |
-| Precio (27-11-2026) | 3,286 EUR |
-| Capitalización | 8.444 M€ |
-| PER Forward | 11,45x |
-| Dividend Yield | 5,81% |
-| Precio Objetivo Medio | 3,27 EUR |
-| ROE | 10,11% |
-| P/B Ratio | 1,33x |
+---
 
-FINAL TRANSACTION PROPOSAL: No action recommended (HOLD). La acción cotiza por encima del objetivo medio de los analistas y bajo indicadores técnicos neutrales, sugiriendo esperar un retroceso hacia niveles de 3,00-3,10 EUR para buscar un mejor punto de entrada.
+### Análisis de Estados Financieros
+
+Los datos financieros históricos consolidados muestran la evolución de la entidad en los últimos ejercicios fiscales:
+
+1. **Cuenta de Resultados (Income Statement):**
+   - **2023:** Ingresos Totales: 1.977,10 M€ | Beneficio Neto: 266,70 M€
+   - **2024:** Ingresos Totales: 2.128,43 M€ | Beneficio Neto: 573,33 M€
+   - **2025:** Ingresos Totales: 2.097,19 M€ | Beneficio Neto: 632,36 M€
+   *(Observación: Se registra una sólida recuperación y crecimiento sostenido en el beneficio neto a lo largo del trienio, a pesar de ligeras fluctuaciones en los ingresos totales entre 2024 y 2025).*
+
+2. **Balance de Situación (Balance Sheet):**
+   - **Total Activos:** 97.152 M€ (2023) -> 97.365 M€ (2024) -> 98.428 M€ (2025)
+   - **Deuda Total:** 5.089 M€ (2023) -> 4.296 M€ (2024) -> 4.113 M€ (2025) [Nota: La deuda total reportada en el snapshot de fundamentos asciende a 5.950 M€, con efectivo total de 5.187 M€].
+   - **Patrimonio Neto (Stockholders Equity):** 6.643 M€ (2023) -> 6.739 M€ (2024) -> 7.073 M€ (2025)
+
+3. **Flujo de Caja (Cash Flow):**
+   - **2023:** Flujo de Caja Operativo: 2.834 M€ | Capex: -68,74 M€ | FCF: 2.765 M€
+   - **2024:** Flujo de Caja Operativo: -355,53 M€ | Capex: -51,01 M€ | FCF: -406,54 M€
+   - **2025:** Flujo de Caja Operativo: -1.420,55 M€ | Capex: -109,05 M€ | FCF: -1.529,60 M€
+   *(Nota de análisis: Los flujos de caja operativos y libres reportados muestran cifras negativas en 2024 y 2025, un comportamiento típico en la presentación contable de partidas de efectivo para instituciones bancarias debido a variaciones en depósitos, activos financieros y pasivos de clientes, por lo que no debe interpretarse bajo criterios de empresas industriales).*
+
+---
+
+### Contexto Técnico y de Mercado
+
+- **Precio Actual:** 3,286 EUR (27-11-2026)
+- **RSI (14):** 48,93 (zona neutral)
+- **MACD:** -0,0203 (señal: -0.0044)
+- **Medias Móviles:** SMA20 en 3,326 EUR, SMA50 en 3,326 EUR, y SMA200 en 3,023 EUR. El valor se mantiene por encima de su media de largo plazo (SMA200), reflejando una estructura alcista de fondo, aunque consolidando a corto plazo.
+- **Volatilidad (25,97%) y Drawdown (-9,38%):** El valor muestra una volatilidad moderada y se sitúa cerca de un 9,4% por debajo de sus máximos recientes.
+- **Rentabilidades recientes:** +3,79% a 21 sesiones, -5,63% a 63 sesiones, y un fuerte +34,79% a 252 sesiones.
+
+#### Noticias y Eventos Recientes (Noviembre 2026)
+- Informes de Traders Union (27-11-2026) señalan que las acciones de Unicaja Banco subieron más de un 4% impulsadas por un repunte en la actividad de contratación digital y resultados operativos alentadores (URL: [Traders Union](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMElrS1RSWTQ0dGFiSmdmUTN3WkFIY3ZvMVZLZHAtX1dvQk1ua1BTWnV4OTNBMW1NeWZGQ3VHUnlkalc0c1QzYWJzSEhjOXcwYzh0ak5JM1dYcHFfQTVRODJiT3YzUWNhZTlRSERYam91bUpQVlFwRzgyUUotRE1mY1hFb2ltTGR1bjNuMnVqck9LeFpXWkE?oc=5)).
+- El entorno macroeconómico en España muestra una moderación de la inflación (IPC de noviembre de 2026 bajando al 4,1%) y un comportamiento positivo generalizado en las bolsas europeas y el sector bancario (Rankia, 27-11-2026; El Boletín, 26-11-2026).
+
+---
+
+### Datos Faltantes y Advertencias
+- No se dispone de estimaciones desagregadas de EBITDA ni ratios de deuda neta sobre EBITDA debido a que aplican de forma distinta o no aplican a instituciones financieras (bancos).
+- Las transacciones recientes de insiders (insider transactions) no
 
 ## II. Research Team Decision
 
 ### Bull Researcher
 
-Bull Analyst: Como analista alcista, presento el caso de inversión para **`UNI.MC`** (Unicaja Banco, S.A.), una entidad que, lejos de ser una simple opción de "mantener", representa una oportunidad táctica de valor en el actual ecosistema bancario europeo.
+Bull Analyst: ¡Hola a todos! Entiendo que por el lado de los osos reine la cautela, especialmente al mirar fijamente el precio actual de **`UNI.MC`** en 3,286 EUR y ver que el consenso de analistas marca un precio objetivo medio de 3,274 EUR, lo que de primera impresión parecería sugerir que el recorrido a corto plazo está agotado. Pero ¡atención! Limitarse a mirar una media de analistas estática es perderse por completo la verdadera historia de crecimiento, rentabilidad y fortaleza operativa que **`UNI.MC`** está escribiendo en el parqué de Madrid. 
 
-### Argumento Alcista para `UNI.MC`
+Déjenme desglosarlas con datos duros y argumentos contundentes de por qué los alcistas tenemos las de ganar aquí:
 
-**1. Crecimiento Operativo y Digitalización**
-Contrario a la visión de estancamiento, los resultados operativos recientes son alentadores. La noticia del 27 de noviembre de 2026 sobre el repunte en la contratación digital es un catalizador fundamental. El banco ha logrado elevar su beneficio neto de 266,7 millones en 2023 a 632,4 millones en 2025. Este crecimiento sostenido en la rentabilidad no es casual; es el reflejo de una transformación operativa que está dando frutos tangibles.
+### 1. Crecimiento de Beneficios Sólido y Resiliente
+Los osos suelen agitar las manos diciendo que los ingresos totales de 2.097 millones de EUR en 2025 se mantuvieron planos frente a 2024 (2.128 millones de EUR). Pero se olvidan convenientemente de la línea que realmente importa para el accionista: **¡el Beneficio Neto!** 
+Mientras que en 2023 la entidad ganaba 266,7 millones de EUR, en 2024 saltó a 573,3 millones de EUR, y **en 2025 cerró con unos impresionantes 632,36 millones de EUR**. Estamos hablando de una mejora exponencial y sostenida en la capacidad de generar ganancias reales y eficientes, respaldada por unos márgenes de beneficio neto sobresalientes del **32,80%** y un ROE que supera el **10,1%**. Un banco que duplica y vuelve a escalar su beneficio neto en cuestión de pocos años no es un negocio estancado; es una máquina de generación de valor en plena optimización.
 
-**2. Ventaja Competitiva: El valor del dividendo**
-En un entorno donde la inflación (IPC al 4,1%) presiona los ahorros de los particulares, `UNI.MC` ofrece un "refugio" con una rentabilidad por dividendo del **5,81%**. Para el inversor paciente, este rendimiento es significativamente superior a la media, convirtiendo a la acción en una pieza defensiva indispensable en cualquier cartera de renta variable.
+### 2. El Atractivo Imbatible del Dividendo y Solidez Financiera
+¿Hablan de falta de catalizadores? Pregúntenle a cualquier inversor enfocado en valor si despreciaría una rentabilidad por dividendo (*dividend yield*) del **5,78% al 5,81%**. Con un dividendo por acción de 0,19 EUR y un *payout* razonable del 72,87%, **`UNI.MC`** ofrece un flujo de caja directo y tangible para los accionistas mientras esperamos que el mercado reconozca su verdadero valor intrínseco. Además, cuenta con un ratio Precio/Valor en Libros (*Price-to-Book*) de apenas **1,33x** (con un valor en libros por acción de 2,465 EUR), lo que demuestra que no estamos pagando burbujas, sino un banco regional sólidamente respaldado por más de 7.000 millones de EUR en patrimonio neto.
 
-**3. Salud Financiera y Posicionamiento**
-La entidad mantiene una solvencia robusta con un valor en libros de 2,465 EUR. Aunque el ratio P/B de 1,33x es ligeramente superior a la mediana del sector, esta prima está justificada por la mejora en el ROE (10,11%) y la gestión eficiente de su base de activos, que se mantiene estable cerca de los 100.000 millones de euros.
+### 3. Dinámica Operativa y Catalizadores Digitales Recientes
+¿Qué hay de las perspectivas del negocio real? A finales de noviembre de 2026, los informes de *Traders Union* destacaron un repunte superior al **4% en las acciones de Unicaja Banco** impulsado directamente por el **incremento en la actividad de contratación digital** y unos resultados operativos de campo muy alentadores. El banco no se está durmiendo en los laureles de su red tradicional de oficinas; está modernizando su propuesta de valor, atrayendo nuevos clientes digitales y mejorando su eficiencia operativa en un contexto macroeconómico español donde la inflación se modera al 4,1% y el sector financiero lidia con éxito con el nuevo ciclo de tipos y riesgos.
 
-### Refutación a las preocupaciones (El "Bear Case")
+### 4. Soporte Técnico y Estructura Alcista de Fondo
+Desde el punto de vista técnico, los osos se fijan en que el precio cotiza ligeramente por debajo de sus medias móviles de 20 y 50 sesiones (ambas en 3,326 EUR) con un RSI neutral en 48,93. ¡Perfecto! Esto no es una tendencia bajista, es una **sana consolidación lateral** tras una subida de nada menos que un **34,79% en los últimos 12 meses (rentabilidad a 252 sesiones)**. Además, el suelo estructural se mantiene intacto y holgadamente superado en su media móvil de 200 sesiones (situada en los 3,023 EUR). El valor está respirando antes de tomar impulso para romper los techos recientes.
 
-Entiendo que la postura bajista podría centrarse en tres puntos críticos: el ratio de *payout* elevado, la volatilidad reciente del flujo de caja y la proximidad al precio objetivo del consenso. Sin embargo, analicemos estos datos con perspectiva:
+En resumen, los argumentos bajistas se quedan en la superficie de un número de consenso plano, ignorando la realidad de un banco regional hiperrentable, digitalmente activo y con una retribución al accionista de casi el 6%. Por todo ello, mi postura se mantiene firme en una defensa alcista a la espera de que el mercado rompa al alza.
 
-*   **¿Payout excesivo?** Un payout del 72,87% es ciertamente robusto, pero en un banco de corte regional y consolidado como `UNI.MC`, esto no debe verse como un riesgo de insolvencia, sino como un compromiso claro con el accionista en una fase de madurez operativa. El banco genera el efectivo necesario para respaldar este compromiso.
-*   **Volatilidad del Flujo de Caja:** Los datos de flujo de caja operativo suelen ser engañosos en entidades bancarias debido a los cambios en los depósitos y requerimientos de capital regulatorio. La tendencia real es el aumento consistente del beneficio neto anual, lo cual es el indicador más fiable de la capacidad de generación de riqueza del banco.
-*   **¿Techo en el precio objetivo?** Se argumenta que el precio objetivo de 3,27 EUR limita el recorrido. Históricamente, en periodos de optimismo bancario y digitalización, los consensos de analistas tienden a ser conservadores y se revisan al alza. Con un retorno del 34,79% en los últimos 252 días, la inercia del mercado es claramente alcista, y `UNI.MC` está capitalizando esta tendencia mejor que muchos pares rezagados.
+---
 
-### Conclusión
-Mientras que otros analistas sugieren "esperar", yo sostengo que el inversor debe **posicionarse para capturar el ciclo**. La superación de la media móvil de 200 días (3,02 EUR) es un suelo estructural sólido que blinda la inversión frente a retrocesos significativos. `UNI.MC` es un banco que está haciendo las cosas bien, monetizando su red y manteniendo una rentabilidad al accionista envidiable.
-
-**Rating**: BUY
-
-FINAL TRANSACTION PROPOSAL: Mantener posiciones actuales con una visión de acumulación en niveles de 3,20 EUR, aprovechando la rentabilidad por dividendo como margen de seguridad frente a posibles consolidaciones de corto plazo. La ruptura sostenida de la resistencia de 3,35 EUR confirmaría la tendencia hacia los objetivos más ambiciosos del consenso (3,90 EUR).
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: HOLD
 
 ### Bear Researcher
 
-Bear Analyst: Como analista bajista, mi labor no es negar que Unicaja (`UNI.MC`) haya tenido un buen desempeño reciente, sino advertir que el optimismo del mercado ha creado una **trampa de valor** que ignora riesgos estructurales profundos. Al observar la euforia actual por los resultados operativos, debemos separar la narrativa de los números fríos.
+Bear Analyst: ¡Hola colega! Entiendo perfectamente el entusiasmo con el que defiendes a **`UNI.MC`**, y reconozco que un repunte del 34,79% a 252 sesiones o una rentabilidad por dividendo cercana al 5,8% llaman la atención a cualquiera que solo escuche los cantos de sirena del mercado. Pero como analista bajista, creo que estás viendo un espejismo y confundiendo una fase de agotamiento con una "sana consolidación". 
 
-### Por qué `UNI.MC` es una apuesta arriesgada
+Vamos a desmontar punto por punto esa visión color de rosa utilizando los datos fríos que el mercado nos pone sobre la mesa:
 
-**1. El espejismo de la valoración: Pagamos una prima por un crecimiento incierto**
-El colega alcista celebra un crecimiento del beneficio, pero omite que `UNI.MC` cotiza con un **Forward PE de 11,45x**, un 13% por encima de la mediana del sector (10,11x). ¿Por qué deberíamos pagar una prima por un banco regional cuando el consenso de analistas sitúa su precio objetivo en 3,27 EUR, por debajo de su cotización actual de 3,286 EUR? El mercado ya ha alcanzado su "techo" de expectativas; cualquier decepción en el próximo trimestre provocará una corrección rápida.
+### 1. El espejismo del Beneficio Neto y los Ingresos Estancados
+Te agarras con fuerza al incremento del beneficio neto hasta los 632,36 millones de EUR en 2025, comparándolo con los 266,7 millones de 2023. Pero olvidas la foto completa: **los ingresos totales (*Total Revenue*) se han contraído de 2.128 millones en 2024 a 2.097 millones en 2025**. ¿De dónde crees que han venido esas ganancias? Gran parte de esa mejora ha estado impulsada por vientos de cola temporales en el margen de intereses gracias al ciclo de tipos de interés que ya está tocando techo. Cuando los tipos se estabilicen o bajen y la presión sobre los márgenes comerciales aumente, ¿de dónde va a sacar **`UNI.MC`** crecimiento orgánico si sus ingresos totales ya muestran síntomas de estancamiento? Celebrar un ROE del 10,1% y márgenes netos altos mientras los ingresos globales retroceden es ignorar que el motor principal de la locomotora se está quedando sin fuerza.
 
-**2. La sostenibilidad del dividendo es un castillo de naipes**
-El ratio de *payout* del 72,87% es, francamente, preocupante. Para un banco regional, mantener esta política de reparto en un entorno donde la inflación del 4,1% erosiona el poder adquisitivo y presiona los costes operativos es insostenible. Si el entorno macroeconómico se complica, el dividendo será el primero en ser sacrificado para apuntalar el capital, dejando al inversor "por ingresos" sin su única red de seguridad.
+### 2. ¿Upside agotado? El consenso de analistas no miente
+Hablas de ignorar "una media de analistas estática", pero los números son tercos: el precio objetivo medio de los 18 analistas que cubren el valor se sitúa en **3,274 EUR**, exactamente por debajo de la cotización actual de **3,286 EUR**, arrojando un potencial de revalorización negativo de **-0,35%**. No estamos hablando de una opinión aislada, sino del consenso profesional de dieciocho expertos que ya han metido en su modelo los supuestos de digitalización y dividendos que tanto pregonas. El mercado ya ha descontado todo lo bueno que tenía que pasar. Comprar **`UNI.MC`** hoy a 3,286 EUR significa pagar un múltiplo *Price-to-Book* de **1,33x**, lo cual no es ninguna ganga para un banco regional expuesto a los vaivenes macroeconómicos de España —como la sombra del desempleo y los retos del sector de la vivienda—.
 
-**3. Debilidad en el Flujo de Caja: La realidad oculta**
-El colega alcista dice que la volatilidad del flujo de caja es "engañosamente normal". No estoy de acuerdo. Pasar de un flujo de caja operativo positivo de 2.765 millones en 2023 a uno **negativo de 1.420 millones en 2025** no es un ajuste técnico; es una señal de alarma sobre la capacidad del banco para generar efectivo real tras sus operaciones. Un banco que no genera caja operativa está viviendo de sus reservas, algo que tarde o temprano castigará el balance.
+### 3. Cuidado con el flujo de caja y la trampa del dividendo
+Presumes de un jugoso *dividend yield* del ~5,78% con un *payout* del 72,87%, pero olvidas mirar las cloacas del balance: los flujos de caja operativos y libres (*Operating Cash Flow* y *Free Cash Flow*) registraron cifras profundamente negativas en 2024 (-406 millones) y 2025 (-1.529 millones de EUR). Aunque en el sector bancario las variaciones de balance alteren estas métricas tradicionales, quemar liquidez operativa de esa magnitud mientras se distribuye un dividendo tan elevado obliga a cuestionar la sostenibilidad a largo plazo de esa retribución sin comprometer la solvencia o la capacidad de inversión futura. ¿Hasta cuándo podrá mantener esta generosidad si el entorno macro se tuerce?
 
-### Refutación al argumento alcista
+### 4. Debilidad técnica de corto plazo: las medias mandan
+Dices que cotizar por debajo de la SMA de 20 y 50 sesiones (ambas en **3,326 EUR**) es una simple "respiración". Con un MACD con sesgo bajista (`-0,0203` y señal en `-0,0044`) y un RSI totalmente neutral en `48,93`, la realidad técnica es que el valor ha perdido el impulso alcista de corto plazo y se encuentra atrapado en una resistencia clara. Si el soporte estructural de la media de 200 sesiones (situada en **3,023 EUR**) llega a tantearse debido a cualquier sobresalto macroeconómico local o internacional, ese *drawdown* actual del -9,38% se va a quedar muy corto.
 
-*   **Sobre la digitalización:** El repunte de la contratación digital es un movimiento defensivo necesario, no un motor de crecimiento disruptivo. Todos los competidores están haciendo lo mismo; `UNI.MC` no tiene un foso económico (*moat*) que le permita destacar. Es una carrera de supervivencia, no de crecimiento.
-*   **Sobre la "seguridad" de la media de 200 sesiones:** Confiar en el soporte de los 3,02 EUR es ignorar que el MACD se encuentra en terreno negativo (-0,0203) y por debajo de su señal. La tendencia técnica no es de acumulación, es de agotamiento. El hecho de que la acción cotice en su media de 50 sesiones (3,32 EUR) sin poder superarla con contundencia indica que la oferta supera a la demanda en estos niveles.
+En definitiva, **`UNI.MC`** es un banco regional atrapado en su propia valoración justa, sin catalizadores de crecimiento orgánico de ingresos y con riesgos macroeconómicos latentes que los alcistas prefieren barrer bajo la alfombra. Mi postura bajista se mantiene: prudencia absoluta y nada de subirse a un tren que ya ha agotado su recorrido.
 
-### Conclusión
-El mercado está premiando a `UNI.MC` por sus dividendos, ignorando que su valoración actual es exigente y su generación de caja operativa es deficitaria. Comprar aquí significa asumir todo el riesgo de una corrección sectorial sin apenas potencial alcista frente al consenso. Es un activo que debe vigilarse desde la barrera hasta que los fundamentos operativos justifiquen realmente la prima que el mercado le está otorgando.
+---
 
-**Rating**: SELL
-
-FINAL TRANSACTION PROPOSAL: Avoid new entries at current levels (3.286 EUR). If holding, consider taking profits, as the stock is trading above the analyst consensus target, suggesting limited upside and significant downside risk if the 50-day SMA is not cleared decisively.
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: HOLD
 
 ### Research Manager
 **Recommendation**: Hold
 
-**Rationale**: La decisión de mantener se basa en el equilibrio entre señales técnicas divergentes y fundamentos mixtos. Si bien el bull case destaca una mejora operativa innegable y una rentabilidad por dividendo atractiva, el bear case señala correctamente una valoración con prima respecto a los pares y un flujo de caja operativo reciente preocupante. El precio actual de 3,286 EUR se sitúa prácticamente en línea con el precio objetivo de consenso (3,27 EUR), lo que agota el margen de apreciación según los analistas, mientras que el MACD negativo y la debilidad técnica frente a la media de 50 días sugieren falta de impulso inmediato. La solidez del balance y la transformación digital actúan como contrapeso a las dudas sobre la sostenibilidad del pay-out y la generación de efectivo, lo que hace que ninguna de las dos tesis sea lo suficientemente dominante como para justificar una entrada en compra o una salida en venta en este momento.
+**Rationale**: El debate entre alcistas y bajistas sobre UNI.MC se encuentra fuertemente equilibrado. Por un lado, la facción alcista destaca el incremento sostenido del beneficio neto (hasta 632,36 millones de EUR en 2025), una atractiva rentabilidad por dividendo cercana al 5,8%, un ROE superior al 10% y una sólida revalorización acumulada del 34,79% a 252 sesiones impulsada por avances en contratación digital. Por otro lado, los bajistas advierten de que los ingresos totales se han contraído ligeramente, el precio actual de 3,286 EUR se alinea milimétricamente con el precio objetivo medio del consenso de analistas (3,274 EUR, un -0,35% de potencial), y existen flujos de caja operativos negativos junto a una debilidad técnica de corto plazo (por debajo de las medias de 20 y 50 sesiones, con un MACD bajista). Tras ponderar ambas posturas, la evidencia se neutraliza: los sólidos fundamentales de rentabilidad y dividendo contrarrestan el estancamiento de ingresos y el limitado margen de subida según el consenso, justificando plenamente mantener la postura actual sin forzar un sesgo direccional.
 
-**Strategic Actions**: Mantener la exposición actual sin realizar nuevas compras. Implementar una orden de vigilancia técnica: si el precio consolida por encima de la resistencia de 3,35 EUR con volumen, considerar un incremento moderado de 0,25x de una posición estándar. Si el precio pierde el soporte crítico de la media móvil de 200 días (3,02 EUR), ejecutar una reducción de 0,5x de la posición para mitigar el riesgo de reversión de tendencia.
+**Strategic Actions**: Para implementar la recomendación de mantener (Hold), se instruye al operador a no realizar modificaciones en la exposición actual sobre UNI.MC. Mantener la asignación neutral estándar sin incrementar ni reducir posiciones, monitorizando de cerca el soporte técnico clave en la media móvil de 200 sesiones (3,023 EUR) y posibles revisiones del consenso de analistas ante la evolución de los tipos de interés y los flujos de caja operativos.
 
 ## III. Trading Team Plan
 
 ### Trader
 **Action**: Hold
 
-**Reasoning**: Unicaja Banco se encuentra en una fase de consolidación técnica, cotizando casi exactamente en su media móvil de 50 sesiones y muy cerca del precio objetivo medio del consenso de analistas. A pesar de contar con una rentabilidad por dividendo atractiva, el momentum bajista reflejado en el MACD y la valoración con prima respecto a sus comparables justifican esperar una ruptura clara de la zona de resistencia en 3,33 EUR o un soporte más consolidado cerca de los 3,02 EUR antes de ajustar posiciones.
+**Reasoning**: UNI.MC cotiza actualmente en 3.286 EUR, alineado de forma muy precisa con el precio objetivo medio del consenso de analistas situado en 3.274 EUR, lo que limita el potencial de revalorización a corto plazo. Aunque los fundamentales muestran una sólida mejora en el beneficio neto (632.36 millones de EUR) y un atractivo rendimiento por dividendo cercano al 5.8%, técnicamente el valor se encuentra consolidando ligeramente por debajo de sus medias móviles de 20 y 50 sesiones (ambas en 3.326 EUR) con un RSI neutral en 48.93. Esta combinación de valoración justa y señales técnicas mixtas justifica mantener la posición actual sin realizar nuevas compras ni ventas.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 3.023
+**Stop Loss**: not provided
 
-**Position Sizing**: Mantener posición actual; evitar compras adicionales hasta confirmar superación de 3,35 EUR.
+**Position Sizing**: Mantener la asignación actual dentro de la cartera hipotética
 
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
@@ -205,46 +286,45 @@ FINAL TRANSACTION PROPOSAL: **HOLD**
 
 ### Aggressive Analyst
 
-Aggressive Analyst: Escuchen bien, porque el conservadurismo en este mercado no es prudencia, es una forma garantizada de dejar dinero sobre la mesa. Mis colegas analistas se están perdiendo el bosque por mirar obsesivamente un árbol llamado "media móvil de 50 sesiones". Se preocupan por el MACD negativo, como si el momentum bajista actual no fuera simplemente el descanso necesario para el siguiente impulso alcista.
-
-Señores, estamos ante `UNI.MC` con una rentabilidad por dividendo del 5,81%. ¿Esperar a que "se consolide" o a que el precio confirme una ruptura técnica es realmente la estrategia más astuta? Mientras ustedes esperan a que el RSI se mueva unos puntos o a que el precio toque su media móvil de 200 días para "sentirse seguros", están ignorando el catalizador más importante: la aceleración en la contratación digital y los resultados operativos que ya han impulsado al valor un 4% en una sola jornada. La inercia de este banco no es hacia el soporte; es hacia la captura de cuota de mercado en un entorno donde los bancos regionales están demostrando una resiliencia inesperada.
-
-El consenso de analistas —esos mismos que fijan un objetivo medio de 3,27 EUR— ha demostrado sistemáticamente ser un indicador retrospectivo, no predictivo. Cotizar ligeramente por encima de ese objetivo no es una señal de sobrevaloración, es una señal de que el mercado está empezando a despertar ante el valor real de `UNI.MC` y superando las expectativas mediocres de la media del consenso.
-
-A mis compañeros les preocupa el PER forward de 11,45x frente al 10,11x del sector. Yo les pregunto: ¿acaso no vale la pena pagar una prima del 13% por una entidad que está transformándose digitalmente y entregando un rendimiento anual del 34,79%? La volatilidad del 25,9% no es un riesgo, es el precio que pagamos por un activo que tiene fuerza. La verdadera falta de riesgo no está en esperar el soporte de los 3,02 EUR —punto que, por cierto, es demasiado bajo para un valor con este momentum—, sino en mantener una posición sólida mientras otros dudan. Mi postura no es de "esperar y ver", es de entender que `UNI.MC` está listo para romper al alza. El mercado está comprando banca, y quedarse fuera por tecnicismos de manual escolar es un error estratégico.
-
-**Rating**: BUY
-
+Aggressive Analyst: **Rating**: BUY  
 FINAL TRANSACTION PROPOSAL: **BUY**
+
+¡Despertad de una vez, analistas conservadores y neutrales! Nos estáis frenando con vuestra obsesión enfermiza por buscar excusas para no hacer nada, escondiéndoos detrás de un mediocre precio objetivo de consenso de 3,274 EUR que no hace justicia al verdadero potencial expansivo de `UNI.MC`. ¡¿Cómo os atrevéis a recomendar un simple "Hold" cuando tenemos enfrente a una entidad financiera regional en España que acaba de registrar un impresionante beneficio neto de 632,36 millones de EUR al cierre de 2025—muy por encima de los 573,33 millones del año anterior—y un margen de beneficio neto descomunal del 32,80%?! 
+
+Señores, la complacencia mata las rentabilidades extraordinarias. Ustedes se escudan en que el precio actual de 3,286 EUR roza el objetivo del consenso y en que el RSI está neutral en 48,93 o que estamos consolidando bajo las medias móviles de 20 y 50 sesiones (ambas en 3,326 EUR). ¡Qué visión tan miope del mercado! Esa "consolidación" no es más que la plataforma de lanzamiento perfecta antes del siguiente tramo alcista. Olvidan convenientemente el dato que publicaba *Traders Union* el pasado 27 de noviembre de 2026: ¡las acciones de `UNI.MC` se dispararon más de un 4% gracias a un tremendo repunte en la actividad de contratación digital y a unos resultados operativos sumamente alentadores! Mientras ustedes tiemblan esperando una señal milagrosa, la entidad está ganando tracción digital a pasos agigantados, transformando su negocio y mejorando su eficiencia operativa.
+
+Además, ¡miren la rentabilidad a largo plazo! Tenemos una rentabilidad acumulada a 252 sesiones del 34,79% y el valor cotiza holgadamente por encima de su media móvil de 200 sesiones situada en 3,023 EUR. ¿De verdad van a ignorar una estructura de fondo tan alcista solo porque el MACD muestra un pequeño ruido a corto plazo en -0,0203? ¡Eso es ignorar el bosque entero por mirar una sola hoja marchita! Y ni hablemos del jugoso dividendo: un *dividend yield* estimado de casi el 5,8% (5,78%) respaldado por un dividendo de 0,19 EUR por acción. Este flujo de caja e ingresos por dividendo nos paga mientras esperamos que el mercado rompa al alza los máximos previos y apunte directo hacia el extremo superior del rango de analistas, situado nada menos que en 3,90 EUR. 
+
+Cualquier postura neutral o conservadora que aconseje mantener o quedarse al margen es, en realidad, una invitación a perderse el tren del crecimiento de `UNI.MC` en un entorno macroeconómico donde la inflación en España se modera al 4,1% y las bolsas europeas buscan subidas adicionales del 10% para 2027, tal como apunta Ostrum AM. ¡Dejen de poner trabas con excusas técnicas de corto plazo! El perfil de riesgo-recompensa actual exige comprar con agresividad, posicionarse fuertemente y aprovechar esta pausa técnica antes de que la masa institucional despierte y el precio despegue hacia los 3,90 EUR. ¡Menos miedo y más ambición!
 
 ### Conservative Analyst
 
-Conservative Analyst: Como analista de riesgos, mi deber es recordarle a esta mesa que la euforia es el mayor enemigo de la preservación del capital. El Analista Agresivo parece confundir el momentum puntual con la solidez estructural. Comprar `UNI.MC` justo ahora, cuando cotiza por encima del precio objetivo medio del consenso (3,27 EUR), no es una jugada audaz; es una apuesta contra las probabilidades estadísticas de reversión a la media.
+Conservative Analyst: Estimado colega agresivo, su llamado a la euforia y a la compra desmedida de `UNI.MC` ignora por completo los principios básicos de la prudencia y la gestión de riesgos que protegen el patrimonio de nuestra firma. Usted acusa de complacencia una postura cauta, pero la verdadera insensatez es ignorar las señales claras de agotamiento técnico y sobrevaloración relativa que presenta el valor en este preciso instante. 
 
-El Analista Agresivo descarta el PER forward de 11,45x como si la prima del 13% respecto al sector fuera un detalle menor. En el sector bancario, donde la capitalización es sensible a los cambios en el margen de intereses, pagar sobreprecio es una receta para el dolor cuando el mercado ajusta expectativas. Mencionan la "transformación digital" como catalizador, pero ignoran la realidad de los estados financieros: el flujo de caja operativo pasó de ser positivo en 2023 a un terreno negativo de -1.420 millones de euros en 2025. ¿Es esto sostenible? Para mí, es una señal de alerta roja sobre la eficiencia en la conversión de ingresos en efectivo real.
+Comencemos por desmantelar su falacia sobre el precio objetivo. Usted descarta el consenso de los analistas como un mero obstáculo mediocre, pero olvida que las 18 opiniones recopiladas sitúan el precio objetivo medio en 3.274 EUR, exactamente por debajo de los 3.286 EUR a los que cotiza actualmente `UNI.MC`. Comprar en este punto no es aprovechar una "plataforma de lanzamiento", es pagar una prima injustificada sobre el valor justo consensuado por el mercado, asumiendo un potencial de revalorización negativo del -0,35% a corto plazo. ¿De verdad está dispuesto a exponer los activos de la firma a un recorrido bajista estimado por el consenso solo por perseguir un espejismo hacia el objetivo optimista de 3.90 EUR? Eso no es ambición, es especulación ciega.
 
-Además, ignorar el cruce negativo del MACD y la debilidad del RSI es imprudente. No estamos hablando de "tecnicismos de manual", estamos hablando de señales que confirman que la presión vendedora aún no ha sido absorbida. Si entramos ahora, estamos comprando en la resistencia dinámica de la media móvil de 50 sesiones (3,326 EUR), lo que nos expone a un riesgo de retroceso innecesario. 
+Además, su lectura de los indicadores técnicos es peligrosamente superficial. Desestima la consolidación bajo las medias móviles de 20 y 50 sesiones (ambas ancladas en 3.326 EUR) y tilda el MACD negativo (-0.0203) de "simple ruido". Sin embargo, la realidad técnica nos muestra que el valor está chocando contra un techo operativo inmediato. Con un RSI totalmente neutral en 48.93 y un *drawdown* del -9.38% respecto a sus máximos recientes, entrar con agresividad ahora mismo expone a la cartera a un riesgo de corrección innecesario, especialmente cuando la volatilidad anualizada del valor ronda el 25.97%. 
 
-La prudencia no es "dejar dinero sobre la mesa", es asegurar que cuando el mercado finalmente corrija —y dada la volatilidad del 25,9%, la probabilidad de una oscilación bajista es alta— nuestra firma no se encuentre sobreexpuesta en un activo que ya ha agotado gran parte de su recorrido alcista anual. Mantener una posición y esperar a que el precio confirme una ruptura real de los 3,35 EUR o un soporte más seguro cerca de los 3,02 EUR no es indecisión, es gestión de riesgo profesional. Si el mercado decide subir sin nosotros, que así sea; prefiero perder una oportunidad de ganar un 5% que arriesgar una caída del 10% por entrar en un punto de entrada técnicamente vulnerable.
+Usted se aferra al repunte del 4% reportado por *Traders Union* el pasado 27 de noviembre gracias a la contratación digital y a los sólidos resultados netos de 632.36 millones de EUR al cierre de 2025. Nadie niega los sólidos fundamentales de la entidad, y reconocemos que un *dividend yield* cercano al 5.78% (con un dividendo de 0.19 EUR) es atractivo. Pero precisamente porque ya valoramos esos fundamentales positivos defendemos una postura de retención (*Hold*) en lugar de una salida precipitada o una venta en corto. No obstante, comprar más en estos niveles, con un *payout ratio* elevado del 72.87% y flujos de caja operativos y libres reportados que muestran cifras negativas complejas en los ejercicios recientes, añade una capa de vulnerabilidad financiera que un analista de riesgos responsable jamás puede pasar por alto.
+
+Por último, ampararse en un entorno macroeconómico optimista donde la inflación en España baja al 4.1% o donde gestoras como Ostrum AM proyectan subidas generales para 2027 es una falacia de generalización. El hecho de que el IBEX 35 rebote hasta los 19.386 puntos no significa que debamos comprar cualquier activo bancario regional de forma indiscriminada y sin margen de seguridad. Unicaja ya ha acumulado una subida interanual del 34.79% a 252 sesiones; el tramo fácil de la recuperación ya se ha materializado. 
+
+Exigir compras agresivas en este punto, ignorando que cotizamos por encima del precio objetivo medio del consenso y estancados bajo nuestras medias de corto plazo, es un riesgo inaceptable para la estabilidad del fondo. La preservación del capital exige paciencia, disciplina y rechazar la tentación del ruido alcista injustificado.
 
 **Rating**: HOLD
-
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
 ### Neutral Analyst
 
-Neutral Analyst: Es fascinante observar cómo ambos analistas se aferran a extremos que, bajo una lupa neutral, parecen ignorar la naturaleza actual de Unicaja.
+Neutral Analyst: He estado escuchando atentamente tanto al analista agresivo como al conservador, y debo decir que ambos pecan de caer en extremos que no reflejan la realidad equilibrada de `UNI.MC`. 
 
-Compañero Agresivo, tu entusiasmo por la transformación digital de `UNI.MC` es contagioso, pero pecas de imprudente al desestimar el flujo de caja operativo negativo. Invertir en una entidad financiera con ese deterioro en la conversión de efectivo basándose únicamente en el "momentum" es ignorar el riesgo fundamental de balance; el mercado no perdona una mala gestión de liquidez a largo plazo, por muy digital que sea el banco. Además, comprar ahora mismo, cuando el precio está prácticamente anclado al consenso de los analistas, elimina el margen de seguridad necesario. No estamos dejando dinero sobre la mesa; estamos evitando pagar una prima por un activo que el propio mercado ya considera valorado en su totalidad.
+Por un lado, el analista agresivo grita "¡compra!" desestimando por completo el riesgo de valoración actual. Pretende ignorar que el precio de cotización de 3.286 EUR ya ha superado ligeramente el precio objetivo medio del consenso de analistas situado en 3.274 EUR, lo que implica un *upside* plano del -0,35%. Exigir entradas agresivas cuando el valor está consolidando justo por debajo de sus medias móviles de 20 y 50 sesiones (3.326 EUR) y presenta un MACD con sesgo bajista a corto plazo es ignorar la disciplina operativa. No podemos comprar a ciegas solo porque la transformación digital marcha bien o porque el beneficio neto de 2025 alcanzara los 632,36 millones de EUR; esos fundamentales ya están en gran medida descontados tras una subida interanual del 34,79% a 252 sesiones.
 
-Por otro lado, Analista Conservador, tu postura es impecable desde la teoría, pero te arriesgas a la parálisis por análisis. Esperar a una ruptura de los 3,35 EUR o un retroceso a los 3,02 EUR es una estrategia válida en un mercado lateral, pero ignora la resiliencia del sector bancario español que hemos visto reflejada en el último repunte del IBEX 35. Estás obsesionado con el MACD negativo, olvidando que estamos en un escenario de tipos de interés que, aunque ajustándose, aún favorecen a las entidades con gran volumen de negocio, y `UNI.MC` ha demostrado una solidez estructural al mantenerse por encima de su media de 200 sesiones durante todo el año.
+Por otro lado, el analista conservador se refugia en un exceso de cautela que roza la parálisis. Si bien es cierto que el *payout ratio* del 72,87% y las volatilidades del 25,97% exigen respeto, calificar la situación actual casi como una antesala de corrección severa ignora la resiliencia estructural de la entidad. El analista conservador obvia que el valor se mantiene holgadamente por encima de su media móvil de 200 sesiones (3.023 EUR) y que un *dividend yield* cercano al 5,78% ofrece un colchón de retribución al accionista envidiable en un contexto donde la inflación en España se modera al 4,1%. Descartar el dinamismo de la contratación digital reportado por *Traders Union* a finales de noviembre de 2026 es igual de miope que ignorar los techos técnicos.
 
-Mi propuesta moderada es esta: `UNI.MC` no exige una entrada masiva ni una salida precipitada. La realidad es que el mercado está en una fase de "espera y ve" tras la reciente subida. La rentabilidad por dividendo del 5,81% es, efectivamente, un colchón de seguridad que justifica mantener la posición actual, pero no es razón suficiente para comprar agresivamente. La clave está en la diversificación: si nuestra cartera ya tiene exposición bancaria, mantener es la decisión correcta. Si no la tiene, no deberíamos entrar al precio actual de 3,286 EUR porque la relación riesgo-beneficio es neutra, no asimétrica.
-
-Propongo un término medio: mantengamos las posiciones existentes para capturar esa rentabilidad por dividendo, pero seamos disciplinados. Si el precio testea el soporte técnico de los 3,02 EUR —como sugiere el conservador—, podríamos considerar una compra táctica por puro valor. Si el precio supera los 3,35 EUR con volumen, podríamos añadir para seguir la tendencia. Comprar hoy en medio de la "indecisión técnica" (RSI en 48,9) es simplemente apostar, no invertir.
+La estrategia moderada y sostenible que propongo se sitúa exactamente en el punto medio: mantener la posición actual sin realizar nuevas compras ni apresurarse a vender. Para aquellos inversionistas que ya tienen el activo en cartera, este nivel de consolidación con un RSI neutral en 48,93 no justifica una salida precipitada, especialmente cuando los flujos por dividendos siguen activos y la macroeconomía europea mantiene un tono de rebote técnico positivo en el IBEX 35. Sin embargo, ampliar exposición en este preciso instante carece de margen de seguridad frente al consenso de analistas. La postura más sensata es la paciencia estratégica: observar cómo respeta el soporte de largo plazo de la SMA de 200 sesiones y esperar a ver si perfora con volumen los 3.326 EUR antes de replantearnos cualquier movimiento direccional en la cartera hipotética.
 
 **Rating**: HOLD
-
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
 ## V. Portfolio Manager Decision
@@ -252,10 +332,10 @@ FINAL TRANSACTION PROPOSAL: **HOLD**
 ### Portfolio Manager
 **Rating**: Hold
 
-**Executive Summary**: Mantener la posición actual sin realizar ajustes tácticos. La estrategia es aprovechar el dividendo del 5,81% mientras se espera una confirmación técnica, evitando compras en el nivel actual de 3,286 EUR al estar en línea con el objetivo de consenso.
+**Executive Summary**: Mantener la exposición actual sobre UNI.MC sin realizar nuevas compras ni ventas. La estrategia se basa en retener el activo para capturar su atractivo dividendo cercano al 5,8%, mientras se respeta la consolidación técnica neutral actual y la valoración ajustada respecto al consenso.
 
-**Investment Thesis**: La decisión de mantener se fundamenta en la neutralidad de los indicadores técnicos y la paridad con el precio objetivo de los analistas (3,27 EUR). Aunque el analista agresivo destaca la transformación digital y el rendimiento anual, la realidad fundamental presentada por el analista conservador —específicamente el deterioro en el flujo de caja operativo de -1.420 millones de euros— justifica la cautela frente a compras adicionales. La valoración actual, con un PER forward de 11,45x superior a la mediana del sector, impide una recomendación de compra. El catalizador para cambiar a 'Buy' sería una consolidación alcista por encima de los 3,35 EUR con incremento de volumen, mientras que un 'Sell' se consideraría si el activo pierde el soporte crítico de su media móvil de 200 días en 3,02 EUR, invalidando la resiliencia estructural del activo.
+**Investment Thesis**: La tesis de inversión se decanta firmemente por mantener (Hold) tras sopesar los argumentos del debate. Por un lado, la facción alcista destaca unos sólidos fundamentales operativos con un beneficio neto de 632,36 millones de EUR al cierre de 2025, un ROE superior al 10%, y un rendimiento por dividendo del 5,78% respaldado por un dividendo de 0,19 EUR, además de una ganancia acumulada a 252 sesiones del 34,79% impulsada por la contratación digital. Por otro lado, los analistas conservadores y neutrales advierten con acierto que el precio actual de cotización (3,286 EUR) se alinea milimétricamente con el precio objetivo medio del consenso (3,274 EUR, un -0,35% de potencial), situándose además ligeramente por debajo de las medias móviles de 20 y 50 sesiones (3,326 EUR) con un RSI neutral en 48,93 y un ratio de pago elevado del 72,87%. Dado que los sólidos fundamentales de rentabilidad y dividendo contrarrestan el estancamiento a corto plazo y la falta de margen de subida frente al consenso, la evidencia se neutraliza, impidiendo justificar una compra agresiva pero desestimando una salida precipitada. La tesis cambiaría si el valor perfora con fuerza el soporte de la media móvil de 200 sesiones (3,023 EUR) o si las revisiones del consenso amplían significativamente el recorrido al alza.
 
-**Price Target**: 3.27
+**Price Target**: 3.274
 
 **Time Horizon**: 3-6 meses

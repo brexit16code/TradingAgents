@@ -1,64 +1,63 @@
-**Rating**: REVIEW
-
-FINAL TRANSACTION PROPOSAL: **Hold**
+**Laboratorios Farmaceuticos Rovi, S.A. (`ROVI.MC`)** - Informe Fundamental Integral (Noviembre 2026)
 
 ---
 
-### Informe Fundamental Integral: Laboratorios Farmaceuticos Rovi, S.A. (`ROVI.MC`)
-
-#### 1. Perfil de la Compañía y Negocio
-* **Nombre de la Compañía:** Laboratorios Farmaceuticos Rovi, S.A. (`ROVI.MC`)
-* **Bolsa / Divisa:** MCE / EUR
-* **Clasificación Sectorial:** Healthcare / Drug Manufacturers - Specialty & Generic
-* **Identidad Resuelta:** Empresa farmacéutica especializada en investigación, desarrollo, fabricación y comercialización de especialidades farmacéuticas y productos biológicos. Cotiza en la bolsa española (Madrid) y forma parte del índice de referencia bursátil español (`^IBEX`).
-
-#### 2. Análisis de Estados Financieros y Fundamentales
-Basado en los datos financieros y de balance provistos en el snapshot institucional:
-
-* **Capitalización de Mercado y Valoración:**
-  * Capitalización bursátil: ~3.253 millones de EUR (`3.252.702.720 EUR`).
-  * PER Histórico (*Trailing P/E*): 15,82x.
-  * PER Adelantado (*Forward P/E*): 19,24x.
-  * Precio/Valor en Libros (*Price-to-Book*): 4,17x.
-  * Valor de Empresa / EBITDA (*EV/EBITDA*): 16,87x.
-* **Evolución Histórica de Ingresos y Beneficios (Cuentas de Resultados):**
-  * **Ejercicio 2025:** Total de Ingresos de 743,48 millones de EUR; EBITDA de 216,20 millones de EUR; Beneficio Neto de 140,44 millones de EUR.
-  * **Ejercicio 2024:** Total de Ingresos de 763,75 millones de EUR; EBITDA de 207,69 millones de EUR; Beneficio Neto de 136,88 millones de EUR.
-  * **Ejercicio 2023:** Total de Ingresos de 829,51 millones de EUR; EBITDA de 245,41 millones de EUR; Beneficio Neto de 170,34 millones de EUR.
-  * *Observación analítica:* Se aprecia una normalización o contracción moderada en los ingresos desde los picos alcanzados en el ejercicio 2023 (asociados en parte al negocio extraordinario de vacunas e impacto post-pandemia), estabilizándose el beneficio neto alrededor de los 130-140 millones de EUR en los últimos dos años (2024-2025).
-* **Solvencia y Estructura de Balance:**
-  * Activos Totales (2025): 955,69 millones de EUR.
-  * Deuda Total (2025): 121,72 millones de EUR (frente a 100,95 millones de EUR reflejados en métricas operativas recientes).
-  * Efectivo y equivalentes (*Total Cash*): 70,92 millones de EUR.
-  * Deuda Neta / EBITDA: 0,15x, lo que refleja una excelente salud financiera con un apalancamiento mínimo y una sólida capacidad de cobertura.
-* **Flujos de Caja:**
-  * Flujo de Caja Operativo (*Operating Cash Flow* 2025): 187,08 millones de EUR (196,72 millones de EUR en la instantánea global reciente).
-  * Gastos de Capital (*Capex* 2025): -67,81 millones de EUR.
-  * Flujo de Caja Libre (*Free Cash Flow* 2025): 119,27 millones de EUR (aprox. 97,15 millones de EUR según datos globales agregados).
-* **Dividendos y Retorno al Accionista:**
-  * Rentabilidad por dividendo (*Dividend Yield*): 1,51% (Tasa de dividendo: 0,96 EUR por acción).
-  * Ratio de Payout (*Payout Ratio*): 25,83%, demostrando una política de retribución sostenible y conservadora que prioriza la reinversión interna o el mantenimiento de caja.
-  * Rentabilidad sobre el Capital (*Return on Equity - ROE*): 28,71%, un indicador sobresaliente de eficiencia en la generación de valor para los accionistas.
-
-#### 3. Indicadores Técnicos y Consenso de Analistas
-* **Precio de Cierre (27/11/2026):** 63,60 EUR.
-* **Medias Móviles:** SMA20 en 66,66 EUR, SMA50 en 62,13 EUR, SMA200 en 64,74 EUR. El precio actual se sitúa ligeramente por debajo de la media de 20 sesiones pero por encima de la de 50 sesiones, reflejando consolidación a medio plazo.
-* **Osciladores:** RSI(14) en 45,44 (zona neutra, sin sobrecompra ni sobreventa). MACD en 0,53 con señal en 1,34.
-* **Volatilidad y Drawdown:** Volatilidad del 27,36%; *Drawdown* máximo reciente de -24,36%.
-* **Consenso de Analistas:** 
-  * Precio objetivo medio (*Target Mean Price*): 74,78 EUR.
-  * Precio objetivo mínimo: 67,00 EUR / Precio objetivo máximo: 89,00 EUR.
-  * Número de analistas cubriendo el valor: 9.
-  * Potencial alcista de consenso (*Consensus Upside*): ~17,58%.
-
-#### 4. Contexto Macroeconómico Reciente (Semana del 27 de noviembre de 2026)
-* Las bolsas europeas y el índice español (`^IBEX`) han mostrado un comportamiento alcista generalizado (el Ibex 35 cerró recientemente en 19.386 puntos, repuntando con fuerza en las últimas sesiones). 
-* La inflación en la eurozona muestra dinámicas de moderación (IPC de noviembre en España al 4,1%), mientras los inversores descuentan las perspectivas de tipos de interés de cara al horizonte 2026-2027 mantenidas por el Banco Central Europeo y entidades financieras de referencia como Bankinter.
-* *Nota sobre cobertura de noticias:* La muestra de titulares de noticias financieras específicas recopilada para `ROVI.MC` no cubre la compañía en los últimos siete días de forma directa, por lo que la valoración fundamental se apoya estrictamente en los estados financieros auditados y los registros cuantitativos provistos.
-
-#### 5. Conclusión y Recomendación para Traders
-Laboratorios Farmaceuticos Rovi, S.A. (`ROVI.MC`) presenta fundamentales muy sólidos: un ROE excelente (28,71%), neta posición de caja/deuda casi nula (Deuda Neta/EBITDA de 0,15x) y una generación de flujo de caja libre positiva recurrente. Cotiza a un PER moderado de ~15,8x frente a un consenso de analistas que sitúa el precio objetivo medio en 74,78 EUR, lo que implica un potencial alcista de doble dígito (~17,6%). No obstante, dado el tono neutro de los indicadores de momento a corto plazo (RSI en 45 y cruce bajista del MACD frente a su señal) y la ausencia de catalizadores específicos de noticias corporativas recientes en la última semana, se recomienda mantener una postura de observación prudente (**REVIEW / Hold**), esperando una ruptura confirmada de la media de 20 sesiones (66,66 EUR) o una aproximación a soportes técnicos clave para entradas tácticas.
+### 1. Perfil de la Empresa y Datos Básicos
+* **Ticker:** `ROVI.MC`
+* **Nombre:** Laboratorios Farmaceuticos Rovi, S.A.
+* **Clasificación de Negocio:** Healthcare / Drug Manufacturers - Specialty & Generic
+* **Bolsa / Divisa:** MCE (Bolsa de Madrid) / EUR
+* **Precio de Cierre (2026-11-27):** 63.60 EUR
+* **Capitalización de Mercado:** ~3.253 millones de EUR
+* **Valor de Empresa (EV):** Derivado de una capitalización de 3.253M EUR, deuda total de ~100.9M EUR / 121.7M EUR (según período de balance) y efectivo de ~70.9M EUR.
 
 ---
 
-### Resumen Estructurado (Puntos
+### 2. Análisis Financiero y Historial de Resultados
+Basado en los estados financieros oficiales provistos en la instantánea de datos:
+
+* **Evolución de Ingresos (Total Revenue):**
+  * **2023:** 829.509.000 EUR
+  * **2024:** 763.749.000 EUR
+  * **2025:** 743.483.000 EUR
+  * *Comentario:* Se observa una contracción moderada pero continua en la cifra de ingresos netos anuales desde el ejercicio 2023 hasta el cierre de 2025, lo cual refleja la normalización tras los años extraordinarios asociados a vacunas y contratos de fabricación a terceros (por ejemplo, con Moderna). No obstante, el crecimiento interanual reportado en métricas recientes (`revenueGrowth`: 0.264) muestra signos de estabilización o recuperación parcial en los últimos trimestres analizados.
+
+* **Evolución de Beneficios y EBITDA:**
+  * **EBITDA:** 245.406.000 EUR (2023) $\rightarrow$ 207.693.000 EUR (2024) $\rightarrow$ 216.201.000 EUR (2025). El EBITDA muestra una sólida recuperación en 2025 respecto al año anterior, estabilizándose por encima de los 216 millones de euros.
+  * **Net Income (Beneficio Neto):** 170.335.000 EUR (2023) $\rightarrow$ 136.881.000 EUR (2024) $\rightarrow$ 140.442.000 EUR (2025). El beneficio neto refleja una excelente capacidad de conversión de ingresos en beneficios, manteniendo márgenes de beneficio neto elevados (`profitMargins`: ~24.8%).
+
+* **Flujos de Caja (Cash Flow):**
+  * **Operating Cash Flow:** 113.247.000 EUR (2023) $\rightarrow$ 138.278.000 EUR (2024) $\rightarrow$ 187.078.000 EUR (2025). Fuerte tendencia alcista en la generación de caja operativa.
+  * **Capex:** -55.187.000 EUR (2023) $\rightarrow$ -62.219.000 EUR (2024) $\rightarrow$ -67.813.000 EUR (2025).
+  * **Free Cash Flow (FCF):** 58.060.000 EUR (2023) $\rightarrow$ 76.059.000 EUR (2024) $\rightarrow$ 119.265.000 EUR (2025). La duplicación casi exacta del flujo de caja libre entre 2023 y 2025 subraya una disciplina de capital eficiente y menores requerimientos relativos de inversión frente al efectivo generado.
+
+* **Balance y Solvencia:**
+  * **Deuda Total:** ~121.724.000 EUR (cierre 2025), con un total de caja de 70.916.000 EUR (ratio Deuda Neta/EBITDA muy bajo, en torno a 0.15x). Esto demuestra un balance extremadamente saneado y con bajísimo riesgo financiero.
+  * **Patrimonio Neto (Stockholders Equity):** 539.387.000 EUR (2023) $\rightarrow$ 572.028.000 EUR (2024) $\rightarrow$ 664.415.000 EUR (2025), evidenciando un fortalecimiento patrimonial constante vía retención de beneficios.
+  * **Return on Equity (ROE):** 28.71%, lo que indica una alta eficiencia en la utilización del capital de los accionistas.
+
+---
+
+### 3. Valoración, Múltiplos y Consenso de Analistas
+* **PER (Trailing):** 15.59x
+* **PER (Forward):** 19.31x
+* **Precio / Valor en Libros (P/B):** 4.17x
+* **EV / EBITDA:** 16.87x
+* **Dividendo:** Rentabilidad por dividendo (`dividendYield`) del 1.51%, con un *payout ratio* conservador del 25.83%, dejando amplio margen para reinversión o retribución futura al accionista.
+* **Consenso de Analistas (Target Price):** 
+  * Precio Objetivo Medio: **74.78 EUR** (basado en 9 opiniones de analistas).
+  * Rango de Precios Objetivo: Mínimo 67.00 EUR / Máximo 89.00 EUR.
+  * Upside del Consenso: **+17.58%** respecto al precio actual de 63.60 EUR.
+
+---
+
+### 4. Análisis Técnico y Contexto de Mercado
+* **Precio actual:** 63.60 EUR (2026-11-27).
+* **Medias Móviles:** SMA20 en 66.66 EUR, SMA50 en 62.13 EUR, SMA200 en 64.74 EUR. El precio cotiza ligeramente por debajo de su media de 200 sesiones, pero por encima de la de 50 sesiones, mostrando un comportamiento lateral-alcista a corto plazo (retorno a 21 días de +3.33% y a 63 días de +6.00%).
+* **Indicadores Técnicos:** RSI(14) en 45.44 (zona neutral, sin sobreventa ni sobrecompra). MACD en 0.53 con señal en 1.34. Volatilidad del 27.36% y un *drawdown* máximo reciente del -24.36%.
+* **Contexto macroeconómico relevante (Noviembre 2026):** Las bolsas europeas y el IBEX 35 muestran un tono general de rebote e impulso positivo (con cierres recientes destacados en el selectivo español y expectativas de subidas en renta variable europea para 2027), a pesar de preocupaciones puntuales sobre la inflación en España (IPC de noviembre en el 4.1%) y el paro.
+
+---
+
+### 5. Información Faltante y Advertencias
+* **Datos Faltantes:** No se dispone de transacciones recientes de iniciados (*insider transactions*) en la instantánea analizada. La muestra de noticias específicas de la compañía en los últimos 7 días está vacía, limitándose el análisis de noticias

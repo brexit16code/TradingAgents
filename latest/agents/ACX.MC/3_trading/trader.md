@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: La estructura técnica de ACX.MC es claramente bajista al cotizar por debajo de todas sus medias móviles clave (SMA20, SMA50 y SMA200), lo que sugiere falta de momentum alcista. Aunque el Forward PE de 9.57x y la reciente entrada de capital por parte de Arconas ofrecen un atractivo fundamental y estratégico, el flujo de caja libre negativo y el deterioro de los soportes técnicos justifican la prudencia. Mantener la posición permite aprovechar una posible reversión a largo plazo sin exponer el capital a la tendencia bajista actual.
+**Reasoning**: Acerinox, S.A. (ACX.MC) se encuentra actualmente cotizando por debajo de sus medias móviles clave de 50 y 200 sesiones (16.30 EUR y 15.44 EUR respectivamente) en un nivel de 14.88 EUR, evidenciando una debilidad técnica a corto plazo y un momento bajista confirmado por el indicador MACD. Aunque el consenso de analistas muestra un objetivo de precio medio en 20.08 EUR y un forward P/E atractivo de 9.57x, las presiones recientes con la pérdida de soportes y el elevado ratio de apalancamiento exigen cautela y recomiendan no incrementar exposición en este momento.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 14.0
+**Stop Loss**: not provided
 
-**Position Sizing**: Mantener posición actual, no añadir
+**Position Sizing**: Mantener la asignación neutral existente
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

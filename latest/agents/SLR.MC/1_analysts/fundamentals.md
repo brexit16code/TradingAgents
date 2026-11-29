@@ -1,30 +1,57 @@
-Este informe presenta un análisis fundamental de **Solaria Energía y Medio Ambiente, S.A. (SLR.MC)** basado en los datos proporcionados al 28 de noviembre de 2026.
+**Informe Fundamental Integral de Solaria Energía y Medio Ambiente, S.A. (`SLR.MC`)**
 
-### Perfil y Visión General
-Solaria es una compañía española líder en el sector de servicios públicos renovables. Actualmente, la empresa se encuentra en una fase de ajuste estratégico, evidenciado por la ralentización de sus inversiones en grandes parques solares para centrarse en soluciones de almacenamiento (baterías), buscando una mayor rentabilidad operativa según reportes recientes (*Merca2.es*, 28/11/2026).
+---
 
-### Análisis Financiero
-*   **Desempeño reciente:** En 2025, la empresa generó unos ingresos de 197,4 millones de EUR, con un EBITDA de 266,7 millones y un beneficio neto de 137,4 millones, mostrando una recuperación frente a 2024.
-*   **Valoración:** SLR.MC cotiza a un PER (Price-to-Earnings) de aproximadamente 7,97x, significativamente más bajo que la mediana de sus comparables del sector (17,7x), lo que indica una valoración relativa atractiva o un descuento por riesgo percibido. La relación Precio/Valor en Libros se sitúa en 1,71.
-*   **Estructura de Capital:** La compañía presenta una carga de deuda significativa, con una deuda total de 1.547 millones de EUR y un ratio Deuda Neta/EBITDA de 4,42x. Aunque el retorno sobre el capital (ROE) es sólido (18,9%), la presión bajista sobre el capital supera el 10%, lo que añade volatilidad a la acción.
-*   **Flujos de Caja:** Existe una presión relevante en el flujo de caja libre (-260,1 millones de EUR en 2025) debido a un elevado gasto de capital (CapEx), coherente con su fase de desarrollo.
+### 1. Perfil de la Compañía y Negocio
+* **Identidad Resuelta:** Solaria Energía y Medio Ambiente, S.A. (`SLR.MC`), cotizada en el mercado español (Bolsas y Mercados Españoles - MCE) y perteneciente al sector de *Utilities* (Energías Renovables).
+* **Descripción de Negocio:** Solaria es un productor independiente de energía renovable especializado en la tecnología fotovoltaica. La empresa desarrolla, construye y opera plantas solares, enfocando su estrategia en la transición energética europea.
+* **Capitalización Bursátil:** ~1.878 millones de EUR (`marketCap`: 1.877.933.952 EUR).
+* **Moneda de referencia y financiera:** EUR.
 
-### Perspectiva de Mercado y Riesgos
-*   **Sentimiento:** A pesar de la presión bajista, la acción ha mostrado rebotes recientes (26-27 de noviembre de 2026) apoyada por recomendaciones positivas de analistas (*Bankinter*, 26/11/2026). El consenso de mercado sitúa el precio objetivo medio en 21,42 EUR, lo que implica un potencial alcista superior al 50%.
-*   **Datos faltantes:** No se dispone de datos detallados sobre las transacciones de *insider trading* más recientes ni el desglose pormenorizado del *operating cashflow* para el periodo intermedio de 2026.
+---
 
-### Resumen de Puntos Clave
+### 2. Análisis de los Estados Financieros Históricos
+Los datos extraídos de los estados financieros anuales muestran la evolución reciente de la compañía (cifras en EUR):
 
-| Métrica | Valor / Situación |
-| :--- | :--- |
-| **Precio Actual** | 14,265 EUR |
-| **Capitalización Bursátil** | 1.877,93 M EUR |
-| **PER (Trailing)** | 7,97x |
-| **Deuda Neta/EBITDA** | 4,42x |
-| **Consenso Upside** | +50,19% |
-| **Tendencia técnica** | Bajista a medio plazo (SMA 200 > precio) |
-| **Estrategia Corporativa** | Rotación hacia baterías vs parques solares |
+* **Cuenta de Resultados (*Income Statement*):**
+  * **2025:** Ingresos Totales de 197.443.000 EUR, EBITDA de 266.732.000 EUR y un Beneficio Neto (*Net Income*) de 137.390.000 EUR.
+  * **2024:** Ingresos Totales de 176.906.000 EUR, EBITDA de 201.895.000 EUR y un Beneficio Neto de 88.614.000 EUR.
+  * **2023:** Ingresos Totales de 191.322.000 EUR, EBITDA de 201.316.000 EUR y un Beneficio Neto de 107.514.000 EUR.
+  * *Evolución:* Se observa una clara recuperación y crecimiento en el ejercicio 2025 tanto en ingresos como en márgenes de beneficios y EBITDA en comparación con 2023 y 2024.
 
-**Rating**: REVIEW
+* **Balance de Situación (*Balance Sheet*):**
+  * **2025:** Total Activos de 2.443.464.000 EUR, Deuda Total de 1.508.758.000 EUR y Patrimonio Neto (*Stockholders Equity*) de 704.207.000 EUR.
+  * **2024:** Total Activos de 1.968.642.000 EUR, Deuda Total de 1.147.432.000 EUR y Patrimonio Neto de 613.886.000 EUR.
+  * **2023:** Total Activos de 1.648.922.000 EUR, Deuda Total de 1.060.051.000 EUR y Patrimonio Neto de 522.918.000 EUR.
+  * *Evolución:* La base de activos y el endeudamiento total han aumentado de manera constante, impulsados por la intensa actividad de despliegue de capital y expansión de la infraestructura renovable.
 
-FINAL TRANSACTION PROPOSAL: Mantener una postura de vigilancia; el descuento en valoración (PER) es atractivo pero la elevada carga de deuda y la presión bajista ( >10% del capital) justifican una calificación de revisión a la espera de ver resultados concretos en la nueva estrategia de almacenamiento.
+* **Flujo de Caja (*Cash Flow*):**
+  * **2025:** Flujo de Caja Operativo (*Operating Cash Flow*) de 138.164.000 EUR, Gasto de Capital (*Capital Expenditure*) de -398.262.000 EUR, resultando en un Flujo de Caja Libre (*Free Cash Flow*) negativo de -260.098.000 EUR.
+  * **2024:** Flujo de Caja Operativo de 115.319.000 EUR, CapEx de -187.385.000 EUR y FCF de -72.066.000 EUR.
+  * **2023:** Flujo de Caja Operativo de 98.082.000 EUR, CapEx de -328.608.000 EUR y FCF de -230.526.000 EUR.
+  * *Evolución:* El flujo de caja operativo muestra una trayectoria ascendente constante, pero el fuerte esfuerzo inversor en CapEx genera flujos de caja libres negativos recurrentes, característicos de utilities en fase de crecimiento intensivo.
+
+---
+
+### 3. Métricas Financieras y de Valoración Actuales
+* **Precio de cierre (2026-11-27):** 14,265 EUR (`SLR.MC`).
+* **PER histórico (*Trailing P/E*):** 7,97x.
+* **PER estimado (*Forward P/E*):** 8,16x (en comparación con la mediana del sector en peers de 17,69x, mostrando un descuento importante por PER relativo de 0,46).
+* **Ratio Precio/Valor en Libros (*Price to Book*):** 1,71x (con un valor en libros por acción de 8,319 EUR).
+* **EV/EBITDA:** 10,28x.
+* **Deuda Neta / EBITDA:** 4,42x (`net_debt_ebitda`: 4.41). Deuda total actual de ~1.547 millones de EUR frente a una caja de ~126,8 millones de EUR y un EBITDA de ~321,4 millones de EUR.
+* **Rentabilidad por Dividendos:** 0,0% (la compañía no distribuye dividendo actualmente, reinvirtiendo el capital).
+* **Consenso de Analistas (Precio Objetivo):** Media de 21,425 EUR (Mínimo: 13,0 EUR, Máximo: 28,0 EUR, con 16 opiniones de analistas analizadas y un potencial alcista de consenso (*consensus_upside_pct*) del 50,19%).
+
+---
+
+### 4. Contexto de Mercado y Noticias Recientes (Fin de semana del 26-29 de noviembre de 2026)
+* **Resultados y Desempeño Reciente:** A finales de noviembre de 2026, Solaria presentó sus sólidos resultados correspondientes a los primeros nueve meses del año, lo que impulsó las acciones de la compañía cerca de un 3,5% ante un buen desempeño operativo (Fuente: *Traders Union*, 26 de noviembre de 2026).
+* **Valoración de Casas de Análisis:** Renta 4 actualizó su cobertura sobre `SLR.MC` recortando ligeramente su precio objetivo a 18,20 EUR, pero mejorando su recomendación hacia los inversores debido al atractivo potencial alcista actual de la acción (Fuentes: *Bolsamania*, 26 de noviembre de 2026).
+* **Entorno Macroeconómico Bursátil:** Las bolsas europeas y españolas han mostrado un comportamiento de rebote generalizado a finales de noviembre de 2026 (con el IBEX 35 cerrando en torno a los 19.386 puntos), con un IPC en España moderándose al 4,1% en noviembre de 2026.
+
+---
+
+### 5. Análisis Técnico Resumido
+* **Medias Móviles:** SMA20 en 15,11 EUR, SMA50 en 15,48 EUR y SMA200 en 19,36 EUR. La cotización actual (14,265 EUR) se encuentra por debajo de todas las principales medias móviles, reflejando una tendencia bajista a medio y largo plazo.
+* **Indicadores Técnicos:** RSI de 14 sesiones en 44,47 (zona neutral sin sobreventa extrema), MACD en -0,5

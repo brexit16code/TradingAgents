@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: Unicaja Banco se encuentra en una fase de consolidación técnica, cotizando casi exactamente en su media móvil de 50 sesiones y muy cerca del precio objetivo medio del consenso de analistas. A pesar de contar con una rentabilidad por dividendo atractiva, el momentum bajista reflejado en el MACD y la valoración con prima respecto a sus comparables justifican esperar una ruptura clara de la zona de resistencia en 3,33 EUR o un soporte más consolidado cerca de los 3,02 EUR antes de ajustar posiciones.
+**Reasoning**: UNI.MC cotiza actualmente en 3.286 EUR, alineado de forma muy precisa con el precio objetivo medio del consenso de analistas situado en 3.274 EUR, lo que limita el potencial de revalorización a corto plazo. Aunque los fundamentales muestran una sólida mejora en el beneficio neto (632.36 millones de EUR) y un atractivo rendimiento por dividendo cercano al 5.8%, técnicamente el valor se encuentra consolidando ligeramente por debajo de sus medias móviles de 20 y 50 sesiones (ambas en 3.326 EUR) con un RSI neutral en 48.93. Esta combinación de valoración justa y señales técnicas mixtas justifica mantener la posición actual sin realizar nuevas compras ni ventas.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 3.023
+**Stop Loss**: not provided
 
-**Position Sizing**: Mantener posición actual; evitar compras adicionales hasta confirmar superación de 3,35 EUR.
+**Position Sizing**: Mantener la asignación actual dentro de la cartera hipotética
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

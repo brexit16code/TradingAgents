@@ -1,69 +1,73 @@
 **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: HOLD
+FINAL TRANSACTION PROPOSAL: Neutral posture with a focus on risk management and monitoring network-driven asset catalysts.
 
-Análisis detallado y matizado de la evolución y situación técnica y fundamental de **IBE.MC** (Iberdrola, S.A.), negociada en el mercado MCE (Bolsas y Mercados Españoles) en Euros (EUR), bajo la referencia del índice sectorial y de referencia ^IBEX, con fecha de corte al 28 de noviembre de 2026.
+### Informe de Análisis Financiero y Técnico para `IBE.MC` (Iberdrola, S.A.)
+
+#### 1. Resumen Ejecutivo e Identidad Resuelta
+- **Ticker exacto**: `IBE.MC`
+- **Compañía**: Iberdrola, S.A.
+- **Clasificación sectorial**: Utilities / Utilities - Diversified
+- **Bolsa**: MCE (Madrid) en EUR
+- **Fecha de análisis**: 29 de noviembre de 2026 (tomando como referencia los datos de mercado disponibles a cierre del 27 de noviembre de 2026).
+
+Iberdrola se encuentra en una fase de consolidación alcista respaldada por su apuesta estratégica en redes eléctricas (respaldada recientemente por la confirmación de rating de S&P con perspectiva estable y la aprobación final para adquirir la participación mayoritaria en la finlandesa Caruna), aunque cotiza con valoraciones exigentes y un PER proyectado que refleja altas expectativas de crecimiento a mediano plazo.
+
+#### 2. Análisis Técnico y de Indicadores Seleccionados
+Con base en los datos técnicos y las directrices de selección de indicadores no redundantes, se destacan las siguientes métricas del activo a fecha de cierre del 27 de noviembre de 2026:
+- **Precio de cierre**: 23,21 EUR
+- **RSI (14)**: 63,69 (zona neutral-alta, acercándose al umbral de sobrecompra pero sin mostrar divergencias bajistas extremas inmediatas).
+- **MACD**: 0,304 y **Señal MACD**: 0,361 (el MACD se sitúa ligeramente por debajo de su línea de señal, indicando un momento de pausa o leve consolidación tras el rally reciente).
+- **Medias Móviles**: 
+  - SMA 20: 22,86 EUR
+  - SMA 50: 21,86 EUR
+  - SMA 200: 20,40 EUR
+  - *Contexto de tendencia*: El precio se mantiene claramente por encima de todas las medias móviles principales (SMA 20, SMA 50 y SMA 200), lo que confirma una estructura de tendencia alcista a medio y largo plazo bien establecida.
+- **Volatilidad**: 14,87% (volatilidad moderada típica del sector utilities diversificado).
+- **Drawdown**: -2,07% respecto a máximos recientes, mostrando una robustez notable frente a correcciones amplias de mercado.
+
+*Indicadores seleccionados recomendados bajo criterios de no redundancia:*
+1. `close_50_sma` y `close_200_sma` (para confirmación de tendencia primaria y media).
+2. `macd` y `macds` (para evaluar la fuerza del impulso y cruces de convergencia/divergencia).
+3. `rsi` (para control de condiciones de sobrecompra/sobreventa).
+4. `boll`, `boll_ub`, `boll_lb` (para delimitar bandas de volatilidad y posibles rupturas de rango).
+5. `atr` (para dimensionar la gestión del riesgo y stops).
+
+#### 3. Análisis Fundamental y Financiero
+- **Capitalización de mercado**: ~154.071 millones de EUR.
+- **Valoraciones**: 
+  - PER histórico (Trailing PE): 31,36x
+  - PER estimado (Forward PE): 20,84x
+  - Precio/Valor en Libros (Price to Book): ~3,00x
+  - EV/EBITDA: 15,18x
+- **Resultados Financieros (Cierre anual 2025)**:
+  - Ingresos Totales: 44.076 millones de EUR (frente a 42.988 millones en 2024).
+  - EBITDA: 16.763 millones de EUR (crecimiento frente a los 15.192 millones de 2024).
+  - Beneficio Neto: 6.285 millones de EUR (superior a los 5.612 millones de 2024).
+- **Deuda y Solvencia**:
+  - Deuda Total: ~63.837 millones de EUR (con una deuda neta/EBITDA de 3,95x).
+  - Efectivo total: ~6.634 millones de EUR.
+- **Dividendos**:
+  - Rentabilidad por dividendo (*Dividend Yield*): ~2,93% (con un dividendo ordinario de 0,68 EUR por acción y un ratio de pago *payout* de aprox. 87%).
+- **Consenso de Analistas**:
+  - Precio objetivo medio (*Target Mean Price*): 21,69 EUR (con un rango entre 18,00 EUR y 26,00 EUR basados en 24 opiniones de analistas). Esto arroja un potencial implícito frente al precio actual de 23,21 EUR de aproximadamente -6,55%, sugiriendo que la cotización actual se encuentra ligeramente por encima del consenso medio de analistas debido a las recientes subidas bursátiles.
+
+#### 4. Evidencia de Noticias y Contexto Macroeconómico
+- **Noticias clave**:
+  - *S&P* confirmó el rating de Iberdrola con perspectiva estable, avalando su estrategia centrada en redes de transporte y distribución (26 de noviembre de 2026).
+  - Iberdrola obtuvo la aprobación final para adquirir la participación mayoritaria en la compañía finlandesa *Caruna* (26 de noviembre de 2026).
+  - Recientemente se han cancelado proyectos menores colaterales, como el de amoníaco verde en Portugal por 427 millones de euros, redirigiendo capital hacia negocios regulados nucleares y redes.
+  - La compañía ha alcanzado en capitalización bursátil a otros gigantes del Ibex (como Banco Santander), impulsada por el optimismo en bolsas europeas y el rebote generalizado de noviembre de 2026, a pesar de datos macroeconómicos europeos mixtos y una inflación en España situada en el 4,1% en noviembre de 2026.
+
+#### 5. Datos Faltantes y Limitaciones
+- No se dispone de un desglose detallado en tiempo real del flujo de caja operativo u operativo libre (*Free Cash Flow*) exacto para el ejercicio corriente de 2026 en los extractos simplificados, limitándose los datos a los cierres auditados de 2025. Las valoraciones por múltiplos (*Forward PE*) se basan en estimaciones de consenso externo.
 
 ---
 
-### 1. Resumen Ejecutivo y Contexto de Mercado
-A fecha de 28 de noviembre de 2026, **IBE.MC** cotiza a un precio de cierre de **23,21 EUR** (según sesión del 27 de noviembre de 2026), registrando una capitalización bursátil masiva de aproximadamente **154.071 millones de euros**. La compañía se encuentra en un entorno de mercado alcista moderado a corto y medio plazo, impulsada recientemente por noticias corporativas estratégicas (como la aprobación final para adquirir la participación mayoritaria en la finlandesa Caruna y la confirmación del *rating* con perspectiva "estable" por parte de S&P avalando su apuesta por redes). 
-
-No obstante, el consenso de analistas sitúa el precio objetivo medio en **21,69 EUR** (con un rango entre 18,00 EUR y 26,00 EUR), lo que implica una ganancia esperada de **-6,55%** respecto al precio actual de mercado, sugiriendo cautela a pesar del buen momento técnico de corto plazo.
-
----
-
-### 2. Análisis Técnico e Indicadores de Momento
-Los datos técnicos suministrados muestran un comportamiento sólido y sostenido:
-- **Precio y Medias Móviles**: El precio actual (23,21 EUR) se sitúa holgadamente por encima de su SMA20 (22,86 EUR), SMA50 (21,86 EUR) y SMA200 (20,40 EUR), confirmando una tendencia alcista primaria y secundaria plenamente consolidada.
-- **RSI (14)**: Se sitúa en **63,69**, reflejando un tono alcista claro y acercándose a la zona de sobrecompra (70), pero sin haber entrado aún en niveles extremos de alerta.
-- **MACD**: Se encuentra en **0,304**, mientras que su línea de señal (*macd_signal*) registra **0,362**. La proximidad y leve cruce negativo entre ambas líneas sugieren una fase de pausa o consolidación tras las subidas recientes (retorno a 21 sesiones de +5,02% y retorno a 252 sesiones del +32,68%).
-- **Volatilidad y Drawdown**: La volatilidad anualizada se sitúa en el **14,87%**, con un *drawdown* contenido de solo **-2,07%**, evidenciando la naturaleza defensiva pero rentable del título dentro del sector de Utilities diversificadas.
-
----
-
-### 3. Fundamentos y Valoración
-- **Métricas de Valoración**: 
-  - *Trailing P/E*: 31,36x
-  - *Forward P/E*: 20,84x
-  - *Price-to-Book*: 3,00x
-  - *EV/EBITDA*: 15,18x
-  - *Ratio PER relativo intermedio*: 1,18 frente a la mediana de los pares (*ANE.MC*, *ENG.MC*, *ELE.MC*, *IBE.MC*, *NTGY.MC*, *RED.MC*, *SLR.MC*), cuyo PER forward mediano es de 17,71x. Esto indica que **IBE.MC** cotiza con una prima moderada frente a sus comparables sectoriales.
-- **Estructura Financiera y Dividendos**:
-  - Ingresos totales (año fiscal 2025): 44.076 millones de EUR (frente a 42.988 millones en 2024).
-  - EBITDA (2025): 16.763 millones de EUR.
-  - Deuda Total: 63.837 millones de EUR, con un efectivo total de 6.634 millones de EUR (Deuda Neta / EBITDA de aproximadamente **3,95x**).
-  - Rentabilidad por dividendo (*Dividend Yield*): **2,93%** (dividendo anual de 0,68 EUR), con un *payout ratio* del 87,06%.
-- **Evidencia Reciente y Noticias**:
-  - S&P ha confirmado el rating de la compañía con perspectiva estable (*Yahoo*, 26-11-2026).
-  - Obtención de la aprobación final para adquirir Caruna en Finlandia (*Yahoo*, 26-11-2026).
-  - Perspectivas optimistas de entidades como Deutsche Bank estimando beneficios ambiciosos de cara a 2030 (*Finanzas.com*, 25-11-2026).
-
----
-
-### 4. Datos Faltantes y Limitaciones
-No se dispone de flujos de caja operativos (*Operating Cashflow*) ni flujos de caja libre (*Free Cashflow*) actualizados en los campos de resumen directo de la API para el último periodo exacto de la instantánea de mercado, aunque constan en los estados financieros anuales de 2025 (Operating Cash Flow de 11.635 millones de EUR y CapEx de -8.318 millones de EUR). Tampoco se suministra una cartera de inversión propia, por lo que toda recomendación de asignación de activos es estrictamente hipotética.
-
----
-
-### 5. Selección de Indicadores Recomendados (Framework de Trading)
-Para el seguimiento operativo de este valor en condiciones de tendencia moderada con sesgo de consolidación, se seleccionan los siguientes 7 indicadores clave:
-1. `close_50_sma` (Identificación de tendencia a medio término y soporte dinámico).
-2. `close_200_sma` (Confirmación de tendencia macro y a largo plazo).
-3. `close_10_ema` (Captura de cambios rápidos de impulso a corto plazo).
-4. `macd` (Cálculo del momento mediante diferencias de medias exponenciales).
-5. `macds` (Línea de señal para cruces operativos).
-6. `rsi` (Medición de condiciones de sobrecompra/sobreventa en 70/30).
-7. `atr` (Medición de la volatilidad actual para la correcta gestión del riesgo y colocación de *stop-loss*).
-
----
-
-### 6. Tabla Resumen de Puntos Clave
+### Tabla Resumen de Puntos Clave
 
 | Categoría | Métrica / Indicador | Valor / Estado | Implicación Analítica |
 | :--- | :--- | :--- | :--- |
-| **Precio y Cotización** | Cierre de Sesión (`IBE.MC`) | 23,21 EUR (27/11/2026) | Tendencia alcista reciente; cotiza cerca de máximos anuales. |
-| **Valor de Mercado** | Capitalización Bursátil | ~154.071 Millones EUR | Gran corporación global dentro del sector Utilities - Diversified. |
-| **Valoración** | Forward P/E vs Peers | 20,84x (Ratio 1,18) | Prima moderada frente a la mediana de comparables (17,71x). |
-| **Consenso Analistas** | Target Mean Price | 21,69 EUR | Upside consenso de **-6,55%** (precaución por valoración). |
-| **Técnico (Momento)** | RSI (14) | 63,69 | Zona alcista de fuerza moderada, sin sobrecompra extrema. |
-| **Técnico (Tendencia)** | SMA20 / SMA50 / SMA200 | Superadas al alza | Est
+| **Precio y Tendencia** | Precio de Cierre (`IBE.MC`) | 23,21 EUR (al 27/11/2026) | Por encima de SMA 20 (22,86), SMA 50 (21,86) y SMA 200 (20,40). Estructura alcista sólida. |
+| **Momento** | RSI (14) / MACD | RSI: 63,69 / MACD: 0,304 | Impulso positivo moderado; sin señales de sobreventa, pero el MACD muestra leve pausa frente a su señal (0,361). |
+| **Valoración** | Forward PE / Trailing PE | Forward PE: 20,84x / Trailing: 31,36x | Valoración exigente pero justificada por la estabilidad de flujos en redes reguladas. |
+| **Consenso** | Target Mean Price | 21

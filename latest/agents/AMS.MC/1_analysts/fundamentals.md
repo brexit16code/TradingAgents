@@ -1,84 +1,80 @@
-**Rating**: REVIEW
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: REVIEW  
 
-**FINAL TRANSACTION PROPOSAL**: HOLD
+# Informe Fundamental de Inversión: Amadeus IT Group, S.A. (`AMS.MC`)
 
----
-
-### Informe Fundamental Integral: Amadeus IT Group, S.A. (`AMS.MC`)
-
-#### 1. Perfil de la Compañía y Negocio
-* **Ticker:** `AMS.MC` (MCE, Madrid)
-* **Nombre:** Amadeus IT Group, S.A.
-* **Sector:** Tecnología / Servicios de Tecnologías de la Información (Technology / Information Technology Services)
-* **Moneda de cotización y financiera:** EUR
-* **Capitalización de mercado:** 26.358.691.840 EUR (~26.360 millones de EUR)
-* **Resumen de Negocio:** Amadeus es un proveedor líder tecnológico global para la industria del viaje y el turismo, operando plataformas de distribución y soluciones de TI para aerolíneas, hoteles, agencias de viajes y proveedores de servicios de transporte.
+**Fecha del informe:** 29 de noviembre de 2026  
+**Ticker analizado:** `AMS.MC` (Bolsa de Madrid, EUR)  
+**Índice de referencia:** `^IBEX`  
+**Sector / Industria:** Tecnología / Servicios de Tecnologías de la Información  
 
 ---
 
-#### 2. Análisis Técnico y Situación de Mercado (Cierre al 27/11/2026)
-* **Precio de Cierre:** 62,76 EUR (+1,39% en la sesión del 27/11/2026).
-* **Indicadores Técnicos:**
-  * **RSI (14):** 65,98 (zona alcista sin llegar a sobrecompra extrema).
-  * **MACD:** 1,259 (por debajo de su línea de señal 1,396, sugiriendo un ligero impulso de consolidación a corto plazo).
-  * **Medias Móviles:** SMA20 en 60,99 EUR, SMA50 en 56,90 EUR y SMA200 en 53,05 EUR. El precio actual cotiza cómodamente por encima de todas las medias móviles principales, confirmando una tendencia alcista primaria clara.
-  * **Rentabilidades recientes:** Retorno a 21 sesiones del +9,72% y a 63 sesiones del +11,87%. Supera al índice de referencia (`^IBEX`) con un diferencial positivo de +14,08 puntos porcentuales en 63 sesiones.
-  * **Volatilidad anualizada:** 25,03%.
-  * **Distancia al máximo reciente:** Drawdown de -1,09%.
+## 1. Perfil de la Compañía y Resumen de Datos Clave
+
+Amadeus IT Group, S.A. (`AMS.MC`) es un proveedor tecnológico de referencia mundial para la industria del turismo y los viajes. Su modelo de negocio se divide principalmente en dos áreas: la distribución (conectando agencias de viajes con proveedores) y las soluciones tecnológicas para aerolíneas y otros proveedores (gestión de reservas, inventarios y control de salidas).
+
+A fecha de 27 de noviembre de 2026, la cotización de cierre se sitúa en **62,76 EUR**, reflejando una recuperación reciente que se alinea con el tono positivo general de los mercados europeos y tecnológicos durante esa semana (*Merca2.es*, 27/11/2026).
+
+### Métricas Financieras y de Valoración Principales
+- **Capitalización de Mercado:** ~26.358,69 millones de EUR
+- **Precio / Beneficio (Trailing P/E):** 20,18x
+- **Precio / Beneficio Previsto (Forward P/E):** 16,04x
+- **Beneficio por Acción (Trailing EPS):** 3,11 EUR | **Forward EPS:** 3,91 EUR
+- **Precio / Valor en Libros (Price to Book):** 5,29x
+- **Valor de la Empresa / EBITDA (EV/EBITDA):** 11,54x
+- **Crecimiento de Ingresos (Revenue Growth):** 6,4%
+- **Crecimiento de Beneficios (Earnings Growth):** 9,8%
+- **Rentabilidad sobre Recursos Propios (ROE):** 26,44%
+- **Márgenes de Beneficio (Profit Margins):** 19,86%
+- **Deuda Total:** 3.500,40 millones de EUR | **Caja Total:** 913,10 millones de EUR
+- **Deuda Neta / EBITDA:** ~1,03x
+- **Dividendo por Acción y Yield:** 1,54 EUR / **2,45%** (Ratio de pago / Payout: 49,52%)
+- **Precio Objetivo de Consenso (Analistas):** 71,47 EUR (Mínimo: 53,00 EUR, Máximo: 82,00 EUR, con 23 opiniones de analistas). El potencial alcista de consenso (*consensus upside*) es del **13,88%**.
 
 ---
 
-#### 3. Análisis Financiero y Fundamental (Estados Financieros)
-Los datos financieros extraídos de los informes anuales muestran la siguiente evolución (cifras en EUR):
+## 2. Análisis Financiero (Estados Financieros)
 
-* **Evolución de Ingresos (Total Revenue):**
-  * Ejercicio 2023: 5.441.200.000 EUR
-  * Ejercicio 2024: 6.141.700.000 EUR
-  * Ejercicio 2025: 6.517.000.000 EUR
-  *(Crecimiento interanual reportado en ingresos del ~6,4%).*
+Los datos financieros históricos e internos de Amadeus (`AMS.MC`) muestran una sólida trayectoria de recuperación y expansión posterior a los impactos históricos del sector turístico, consolidando márgenes y flujos de caja operativos muy saludables.
 
-* **Evolución del EBITDA:**
-  * Ejercicio 2023: 2.134.200.000 EUR
-  * Ejercicio 2024: 2.353.200.000 EUR
-  * Ejercicio 2025: 2.534.700.000 EUR
-  *(El EBITDA actual consolidado se sitúa en 2.508.800.000 EUR con un ratio EV/EBITDA de 11,54x).*
+### Cuenta de Resultados (Income Statement)
+- **Ingresos Totales:** 
+  - 2023: 5.441,2 millones de EUR
+  - 2024: 6.141,7 millones de EUR
+  - 2025: 6.517,0 millones de EUR
+- **EBITDA:** 
+  - 2023: 2.134,2 millones de EUR
+  - 2024: 2.353,2 millones de EUR
+  - 2025: 2.534,7 millones de EUR
+- **Beneficio Neto (Net Income):** 
+  - 2023: 1.117,6 millones de EUR
+  - 2024: 1.253,0 millones de EUR
+  - 2025: 1.335,7 millones de EUR
 
-* **Evolución del Beneficio Neto (Net Income):**
-  * Ejercicio 2023: 1.117.600.000 EUR
-  * Ejercicio 2024: 1.253.000.000 EUR
-  * Ejercicio 2025: 1.335.700.000 EUR
-  *(Crecimiento de beneficios reportado del ~9,8%).*
+*Interpretación:* Se observa un crecimiento sostenido de doble dígito o cercano a este tanto en ingresos como en beneficios netos a lo largo de los ejercicios 2023-2025, evidenciando un apalancamiento operativo eficiente y una sólida demanda continua en los servicios de tecnología para viajes.
 
-* **Balance General y Endeudamiento:**
-  * **Total Activos (2025):** 11.470.900.000 EUR (frente a 11.784.300.000 EUR en 2024).
-  * **Deuda Total:** 3.500.400.128 EUR (Deuda en balance 2025: 3.223.600.000 EUR).
-  * **Efectivo Total (Total Cash):** 913.100.032 EUR.
-  * **Ratio de Deuda Neta / EBITDA:** ~1,03x, lo que refleja una estructura de capital prudente y un riesgo de apalancamiento bajo.
-  * **Patrimonio Neto (Stockholders Equity):** 4.853.700.000 EUR en 2025 (4.583.400.000 EUR en 2023).
+### Balance de Situación (Balance Sheet)
+- **Activos Totales:** 10.795,4 millones de EUR (2023) → 11.784,3 millones de EUR (2024) → 11.470,9 millones de EUR (2025).
+- **Deuda Total:** 3.308,5 millones de EUR (2023) → 3.375,7 millones de EUR (2024) → 3.223,6 millones de EUR (2025). La cifra reportada de deuda total más reciente asciende a 3.500,4 millones de EUR.
+- **Patrimonio Neto (Stockholders Equity):** 4.483,4 millones de EUR (2023) → 5.063,6 millones de EUR (2024) → 4.853,7 millones de EUR (2025).
 
-* **Flujo de Caja:**
-  * **Flujo de Caja Operativo (2025):** 2.200.900.000 EUR (2.211.200.000 EUR TTM).
-  * **Gasto de Capital (CapEx 2025):** -814.600.000 EUR.
-  * **Flujo de Caja Libre (Free Cash Flow 2025):** 1.386.300.000 EUR (1.106.249.984 EUR TTM).
+*Interpretación:* La estructura de capital se mantiene equilibrada. Con una ratio de Deuda Neta a EBITDA de 1,03x, la compañía no muestra tensiones financieras preocupantes y cuenta con un perfil de solvencia adecuado respaldado por una sólida base de activos.
 
-* **Métricas de Valoración y Rentabilidad:**
-  * **PER Traling (Trailing P/E):** 20,18x.
-  * **PER Forward (Forward P/E):** 16,05x (con un BPA estimado de 3,91 EUR frente al actual de 3,11 EUR).
-  * **Precio / Valor en Libros (P/B):** 5,29x.
-  * **Rentabilidad sobre el Patrimonio (ROE):** 26,44%.
-  * **Márgenes de Beneficio:** Margen neto operativo del 19,86%.
-  * **Dividendos:** Tasa de dividendo de 1,54 EUR por acción, lo que representa una rentabilidad por dividendo (*dividend yield*) del 2,45%, con un ratio de pago (*payout*) del 49,52%.
+### Flujo de Caja (Cash Flow)
+- **Flujo de Caja Operativo:** 1.794,9 millones de EUR (2023) → 2.146,0 millones de EUR (2024) → 2.200,9 millones de EUR (2025).
+- **Gastos de Capital (CapEx):** -600,5 millones de EUR (2023) → -788,1 millones de EUR (2024) → -814,6 millones de EUR (2025).
+- **Flujo de Caja Libre (Free Cash Flow):** 1.194,4 millones de EUR (2023) → 1.357,9 millones de EUR (2024) → 1.386,3 millones de EUR (2025).
+
+*Interpretación:* La capacidad de generación de efectivo libre es robusta y creciente, superando los 1.380 millones de euros en el último ejercicio completo disponible, lo que sustenta holgadamente su política de retribución al accionista mediante dividendos (dividend yield del 2,45%) y la inversión en innovación tecnológica.
 
 ---
 
-#### 4. Consenso de Analistas y Contexto de Mercado
-* **Precio Objetivo Medio del Consenso:** 71,47 EUR.
-* **Rango de Objetivos:** Mínimo de 53,00 EUR y Máximo de 82,00 EUR.
-* **Número de Opiniones de Analistas:** 23.
-* **Potencial de Subida (*Consensus Upside*):** +13,88% respecto al precio actual de 62,76 EUR.
-* **Contexto macroeconómico reciente (Noviembre de 2026):** Los mercados europeos muestran resiliencia y tono alcista con rebotes en el IBEX 35 (que cerró en 19.386 puntos el 27/11/2026 impulsado por banca y tecnología). Las perspectivas de tipos de interés en la Eurozona para 2026-2027 y la evolución de la inflación (IPC de noviembre al 4,1% en España según fuentes de Rankia) marcan el trasfondo macroeconómico.
+## 3. Análisis Técnico y Contexto de Mercado
 
----
-
-#### 5. Evidencia Contradictoria y Datos Faltantes
-* **Evidencia de apoyo:** Sólida generación de caja libre (superior a 1.300 millones de EUR), crecimiento constante de ingresos y EBITDA a lo largo del
+- **Precio de cierre actual:** 62,76 EUR (con fecha 27/11/2026).
+- **Indicadores Técnicos:**
+  - **RSI (14):** 65,98 (zona alcista moderada, sin sobrecompra extrema).
+  - **MACD:** 1,26 (por encima de su línea de señal 1,40; tendencia positiva a corto plazo).
+  - **Medias móviles:** El precio cotiza cómodamente por encima de su SMA20 (60,99 EUR), SMA50 (56,90 EUR) y SMA200 (53,05 EUR), confirmando una tendencia alcista estructural y de medio plazo.
+  - **Rentabilidades recientes:** +9,72% a 21 sesiones y +11,87% a 63 sesiones, superando al índice de referencia (`^IBEX`)

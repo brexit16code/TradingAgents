@@ -1,8 +1,8 @@
 # Trading Analysis Report: IBE.MC
 
-- Analysis date: 2026-11-28
+- Analysis date: 2026-11-29
 - Rating: Hold
-- Generated: 2026-11-28 21:21:15
+- Generated: 2026-11-29 21:26:19
 - TradingAgents 0.7.1: google, deep gemini-3.5-flash-lite, quick gemini-3.5-flash-lite
 - Analysts: market, news, fundamentals; research debate rounds 1, risk debate rounds 1
 - Data vendors: core_stock_apis yfinance, technical_indicators yfinance, fundamental_data yfinance, news_data yfinance, macro_data fred, prediction_markets polymarket, get_news ibex_sample, get_global_news ibex_sample
@@ -11,238 +11,215 @@
 
 ### Market Analyst
 **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: HOLD
+FINAL TRANSACTION PROPOSAL: Neutral posture with a focus on risk management and monitoring network-driven asset catalysts.
 
-Análisis detallado y matizado de la evolución y situación técnica y fundamental de **IBE.MC** (Iberdrola, S.A.), negociada en el mercado MCE (Bolsas y Mercados Españoles) en Euros (EUR), bajo la referencia del índice sectorial y de referencia ^IBEX, con fecha de corte al 28 de noviembre de 2026.
+### Informe de Análisis Financiero y Técnico para `IBE.MC` (Iberdrola, S.A.)
 
----
+#### 1. Resumen Ejecutivo e Identidad Resuelta
+- **Ticker exacto**: `IBE.MC`
+- **Compañía**: Iberdrola, S.A.
+- **Clasificación sectorial**: Utilities / Utilities - Diversified
+- **Bolsa**: MCE (Madrid) en EUR
+- **Fecha de análisis**: 29 de noviembre de 2026 (tomando como referencia los datos de mercado disponibles a cierre del 27 de noviembre de 2026).
 
-### 1. Resumen Ejecutivo y Contexto de Mercado
-A fecha de 28 de noviembre de 2026, **IBE.MC** cotiza a un precio de cierre de **23,21 EUR** (según sesión del 27 de noviembre de 2026), registrando una capitalización bursátil masiva de aproximadamente **154.071 millones de euros**. La compañía se encuentra en un entorno de mercado alcista moderado a corto y medio plazo, impulsada recientemente por noticias corporativas estratégicas (como la aprobación final para adquirir la participación mayoritaria en la finlandesa Caruna y la confirmación del *rating* con perspectiva "estable" por parte de S&P avalando su apuesta por redes). 
+Iberdrola se encuentra en una fase de consolidación alcista respaldada por su apuesta estratégica en redes eléctricas (respaldada recientemente por la confirmación de rating de S&P con perspectiva estable y la aprobación final para adquirir la participación mayoritaria en la finlandesa Caruna), aunque cotiza con valoraciones exigentes y un PER proyectado que refleja altas expectativas de crecimiento a mediano plazo.
 
-No obstante, el consenso de analistas sitúa el precio objetivo medio en **21,69 EUR** (con un rango entre 18,00 EUR y 26,00 EUR), lo que implica una ganancia esperada de **-6,55%** respecto al precio actual de mercado, sugiriendo cautela a pesar del buen momento técnico de corto plazo.
+#### 2. Análisis Técnico y de Indicadores Seleccionados
+Con base en los datos técnicos y las directrices de selección de indicadores no redundantes, se destacan las siguientes métricas del activo a fecha de cierre del 27 de noviembre de 2026:
+- **Precio de cierre**: 23,21 EUR
+- **RSI (14)**: 63,69 (zona neutral-alta, acercándose al umbral de sobrecompra pero sin mostrar divergencias bajistas extremas inmediatas).
+- **MACD**: 0,304 y **Señal MACD**: 0,361 (el MACD se sitúa ligeramente por debajo de su línea de señal, indicando un momento de pausa o leve consolidación tras el rally reciente).
+- **Medias Móviles**: 
+  - SMA 20: 22,86 EUR
+  - SMA 50: 21,86 EUR
+  - SMA 200: 20,40 EUR
+  - *Contexto de tendencia*: El precio se mantiene claramente por encima de todas las medias móviles principales (SMA 20, SMA 50 y SMA 200), lo que confirma una estructura de tendencia alcista a medio y largo plazo bien establecida.
+- **Volatilidad**: 14,87% (volatilidad moderada típica del sector utilities diversificado).
+- **Drawdown**: -2,07% respecto a máximos recientes, mostrando una robustez notable frente a correcciones amplias de mercado.
 
----
+*Indicadores seleccionados recomendados bajo criterios de no redundancia:*
+1. `close_50_sma` y `close_200_sma` (para confirmación de tendencia primaria y media).
+2. `macd` y `macds` (para evaluar la fuerza del impulso y cruces de convergencia/divergencia).
+3. `rsi` (para control de condiciones de sobrecompra/sobreventa).
+4. `boll`, `boll_ub`, `boll_lb` (para delimitar bandas de volatilidad y posibles rupturas de rango).
+5. `atr` (para dimensionar la gestión del riesgo y stops).
 
-### 2. Análisis Técnico e Indicadores de Momento
-Los datos técnicos suministrados muestran un comportamiento sólido y sostenido:
-- **Precio y Medias Móviles**: El precio actual (23,21 EUR) se sitúa holgadamente por encima de su SMA20 (22,86 EUR), SMA50 (21,86 EUR) y SMA200 (20,40 EUR), confirmando una tendencia alcista primaria y secundaria plenamente consolidada.
-- **RSI (14)**: Se sitúa en **63,69**, reflejando un tono alcista claro y acercándose a la zona de sobrecompra (70), pero sin haber entrado aún en niveles extremos de alerta.
-- **MACD**: Se encuentra en **0,304**, mientras que su línea de señal (*macd_signal*) registra **0,362**. La proximidad y leve cruce negativo entre ambas líneas sugieren una fase de pausa o consolidación tras las subidas recientes (retorno a 21 sesiones de +5,02% y retorno a 252 sesiones del +32,68%).
-- **Volatilidad y Drawdown**: La volatilidad anualizada se sitúa en el **14,87%**, con un *drawdown* contenido de solo **-2,07%**, evidenciando la naturaleza defensiva pero rentable del título dentro del sector de Utilities diversificadas.
+#### 3. Análisis Fundamental y Financiero
+- **Capitalización de mercado**: ~154.071 millones de EUR.
+- **Valoraciones**: 
+  - PER histórico (Trailing PE): 31,36x
+  - PER estimado (Forward PE): 20,84x
+  - Precio/Valor en Libros (Price to Book): ~3,00x
+  - EV/EBITDA: 15,18x
+- **Resultados Financieros (Cierre anual 2025)**:
+  - Ingresos Totales: 44.076 millones de EUR (frente a 42.988 millones en 2024).
+  - EBITDA: 16.763 millones de EUR (crecimiento frente a los 15.192 millones de 2024).
+  - Beneficio Neto: 6.285 millones de EUR (superior a los 5.612 millones de 2024).
+- **Deuda y Solvencia**:
+  - Deuda Total: ~63.837 millones de EUR (con una deuda neta/EBITDA de 3,95x).
+  - Efectivo total: ~6.634 millones de EUR.
+- **Dividendos**:
+  - Rentabilidad por dividendo (*Dividend Yield*): ~2,93% (con un dividendo ordinario de 0,68 EUR por acción y un ratio de pago *payout* de aprox. 87%).
+- **Consenso de Analistas**:
+  - Precio objetivo medio (*Target Mean Price*): 21,69 EUR (con un rango entre 18,00 EUR y 26,00 EUR basados en 24 opiniones de analistas). Esto arroja un potencial implícito frente al precio actual de 23,21 EUR de aproximadamente -6,55%, sugiriendo que la cotización actual se encuentra ligeramente por encima del consenso medio de analistas debido a las recientes subidas bursátiles.
 
----
+#### 4. Evidencia de Noticias y Contexto Macroeconómico
+- **Noticias clave**:
+  - *S&P* confirmó el rating de Iberdrola con perspectiva estable, avalando su estrategia centrada en redes de transporte y distribución (26 de noviembre de 2026).
+  - Iberdrola obtuvo la aprobación final para adquirir la participación mayoritaria en la compañía finlandesa *Caruna* (26 de noviembre de 2026).
+  - Recientemente se han cancelado proyectos menores colaterales, como el de amoníaco verde en Portugal por 427 millones de euros, redirigiendo capital hacia negocios regulados nucleares y redes.
+  - La compañía ha alcanzado en capitalización bursátil a otros gigantes del Ibex (como Banco Santander), impulsada por el optimismo en bolsas europeas y el rebote generalizado de noviembre de 2026, a pesar de datos macroeconómicos europeos mixtos y una inflación en España situada en el 4,1% en noviembre de 2026.
 
-### 3. Fundamentos y Valoración
-- **Métricas de Valoración**: 
-  - *Trailing P/E*: 31,36x
-  - *Forward P/E*: 20,84x
-  - *Price-to-Book*: 3,00x
-  - *EV/EBITDA*: 15,18x
-  - *Ratio PER relativo intermedio*: 1,18 frente a la mediana de los pares (*ANE.MC*, *ENG.MC*, *ELE.MC*, *IBE.MC*, *NTGY.MC*, *RED.MC*, *SLR.MC*), cuyo PER forward mediano es de 17,71x. Esto indica que **IBE.MC** cotiza con una prima moderada frente a sus comparables sectoriales.
-- **Estructura Financiera y Dividendos**:
-  - Ingresos totales (año fiscal 2025): 44.076 millones de EUR (frente a 42.988 millones en 2024).
-  - EBITDA (2025): 16.763 millones de EUR.
-  - Deuda Total: 63.837 millones de EUR, con un efectivo total de 6.634 millones de EUR (Deuda Neta / EBITDA de aproximadamente **3,95x**).
-  - Rentabilidad por dividendo (*Dividend Yield*): **2,93%** (dividendo anual de 0,68 EUR), con un *payout ratio* del 87,06%.
-- **Evidencia Reciente y Noticias**:
-  - S&P ha confirmado el rating de la compañía con perspectiva estable (*Yahoo*, 26-11-2026).
-  - Obtención de la aprobación final para adquirir Caruna en Finlandia (*Yahoo*, 26-11-2026).
-  - Perspectivas optimistas de entidades como Deutsche Bank estimando beneficios ambiciosos de cara a 2030 (*Finanzas.com*, 25-11-2026).
-
----
-
-### 4. Datos Faltantes y Limitaciones
-No se dispone de flujos de caja operativos (*Operating Cashflow*) ni flujos de caja libre (*Free Cashflow*) actualizados en los campos de resumen directo de la API para el último periodo exacto de la instantánea de mercado, aunque constan en los estados financieros anuales de 2025 (Operating Cash Flow de 11.635 millones de EUR y CapEx de -8.318 millones de EUR). Tampoco se suministra una cartera de inversión propia, por lo que toda recomendación de asignación de activos es estrictamente hipotética.
-
----
-
-### 5. Selección de Indicadores Recomendados (Framework de Trading)
-Para el seguimiento operativo de este valor en condiciones de tendencia moderada con sesgo de consolidación, se seleccionan los siguientes 7 indicadores clave:
-1. `close_50_sma` (Identificación de tendencia a medio término y soporte dinámico).
-2. `close_200_sma` (Confirmación de tendencia macro y a largo plazo).
-3. `close_10_ema` (Captura de cambios rápidos de impulso a corto plazo).
-4. `macd` (Cálculo del momento mediante diferencias de medias exponenciales).
-5. `macds` (Línea de señal para cruces operativos).
-6. `rsi` (Medición de condiciones de sobrecompra/sobreventa en 70/30).
-7. `atr` (Medición de la volatilidad actual para la correcta gestión del riesgo y colocación de *stop-loss*).
-
----
-
-### 6. Tabla Resumen de Puntos Clave
-
-| Categoría | Métrica / Indicador | Valor / Estado | Implicación Analítica |
-| :--- | :--- | :--- | :--- |
-| **Precio y Cotización** | Cierre de Sesión (`IBE.MC`) | 23,21 EUR (27/11/2026) | Tendencia alcista reciente; cotiza cerca de máximos anuales. |
-| **Valor de Mercado** | Capitalización Bursátil | ~154.071 Millones EUR | Gran corporación global dentro del sector Utilities - Diversified. |
-| **Valoración** | Forward P/E vs Peers | 20,84x (Ratio 1,18) | Prima moderada frente a la mediana de comparables (17,71x). |
-| **Consenso Analistas** | Target Mean Price | 21,69 EUR | Upside consenso de **-6,55%** (precaución por valoración). |
-| **Técnico (Momento)** | RSI (14) | 63,69 | Zona alcista de fuerza moderada, sin sobrecompra extrema. |
-| **Técnico (Tendencia)** | SMA20 / SMA50 / SMA200 | Superadas al alza | Est
-
-### News Analyst
-**Rating**: REVIEW
-
-Análisis detallado de la situación actual y macroeconómica para **IBE.MC** (Iberdrola, S.A.) basado exclusivamente en los datos y evidencias recopilados a fecha de 28 de noviembre de 2026.
-
-### 1. Resumen de Mercado y Datos Técnicos de IBE.MC
-* **Precio de Cierre (27/11/2026):** 23,21 EUR
-* **Rendimiento Reciente:** Subida diaria del 0,78% (sesión del 27/11/2026), retorno a 21 días de +5,02% y un rendimiento a 252 días del +32,68%.
-* **Indicadores Técnicos:** RSI(14) en 63,69 (zona neutral-favorable sin sobrecompra extrema), MACD de 0,304 (por debajo de su línea de señal 0,361), cotizando por encima de sus medias móviles clave (SMA20: 22,86 EUR, SMA50: 21,85 EUR, SMA200: 20,40 EUR). Volatilidad del 14,87% y un *drawdown* contenido del -2,07%.
-* **Valoración Fundamental y Consenso:** Capitalización bursátil de ~154.071 millones de EUR. PER estimado *forward* de 20,84x frente a un PER *trailing* de 31,36x. El precio objetivo medio de los analistas se sitúa en 21,69 EUR (con un rango entre 18,00 EUR y 26,00 EUR), lo que implica un potencial de consenso de -6,55% (sobreprecio frente al cierre actual de 23,21 EUR). La rentabilidad por dividendo (*dividend yield*) se encuentra en el 2,93%.
-
-### 2. Contexto Macroeconómico y Sectorial
-* **Entorno Bursátil y Sector Utilities:** Las bolsas europeas experimentan un fuerte rebote a finales de noviembre de 2026 (por ejemplo, el Ibex 35 cerró en 19.386 puntos el 27/11/2026, con alzas del 1,72%, impulsadas por banca y tecnología, ver fuentes de *Revista Consejeros* y *Negocios.com*). 
-* **Datos de Inflación y Tipos:** La tasa de IPC de noviembre de 2026 baja al 4,1% (según datos publicados por *Rankia* el 27/11/2026), mientras que el Banco Central Europeo y Bankinter evalúan la senda de los tipos de interés para la Eurozona de cara a 2026 y 2027.
-* **Noticias Corporativas Recientes de IBE.MC:**
-  * S&P confirmó el rating de Iberdrola con perspectiva "estable", avalando su estrategia enfocada en redes de transporte y distribución (26/11/2026).
-  * Obtuvo la aprobación final para adquirir la participación mayoritaria en la finlandesa Caruna (26/11/2026).
-  * Ha descartado planes para un proyecto de amoníaco verde de 427 millones de euros en Portugal (26/11/2026).
-  * Informes de analistas externos (como Deutsche Bank) apuntan a proyecciones muy optimistas de beneficios hacia 2030 (potenciales de hasta el 19% en bolsa según titulares de mercado y expectativas de mayores ganancias impulsadas por el ciclo de crecimiento en redes).
-  * Iberdrola ha alcanzado recientemente a Banco Santander en capitalización bursátil.
-
-### 3. Evidencias Contrarias y de Riesgo
-* **Valoración frente a Consenso:** El precio actual de la acción (23,21 EUR) supera el precio objetivo medio de consenso de los analistas (21,69 EUR), lo que arroja una lectura teórica de sobrevaloración temporal o de que el mercado se está adelantando a las previsiones a largo plazo (2030).
-* **Ratio Deuda / EBITDA:** La deuda total asciende a 63.837 millones de EUR (con una caja de 6.634 millones y un EBITDA de 14.494 millones), situando la ratio de deuda neta sobre EBITDA en aproximadamente 3,95x, un nivel típico en utilities intensivas en capital pero que requiere constante vigilancia en entornos de tipos elevados.
-* **Crecimiento de Resultados Recientes:** Aunque los ingresos muestran crecimiento (44.076 millones de EUR en 2025 frente a 42.988 millones en 2024), las métricas de crecimiento de beneficios netos y ganancias por acción muestran contracciones puntuales en ciertos periodos anuales (-13,4% de crecimiento de ganancias según datos fundamentales estáticos).
-
-### 4. Datos Faltantes
-* No se dispone de un desglose detallado en tiempo real de los flujos de caja operativos actualizados correspondientes al cierre exacto del ejercicio en curso (los campos de *operatingCashflow* y *freeCashflow* aparecen nulos en la instantánea estática, aunque se cuenta con los estados financieros consolidados a cierre de 2025).
-* Tampoco se adjuntó una cartera de inversión propia, por lo que toda consideración sobre asignación de activos debe ser estrictamente hipotética.
+#### 5. Datos Faltantes y Limitaciones
+- No se dispone de un desglose detallado en tiempo real del flujo de caja operativo u operativo libre (*Free Cash Flow*) exacto para el ejercicio corriente de 2026 en los extractos simplificados, limitándose los datos a los cierres auditados de 2025. Las valoraciones por múltiplos (*Forward PE*) se basan en estimaciones de consenso externo.
 
 ---
 
 ### Tabla Resumen de Puntos Clave
 
-| Categoría | Indicador / Evento | Valor / Detalle | Fuente / Referencia |
+| Categoría | Métrica / Indicador | Valor / Estado | Implicación Analítica |
 | :--- | :--- | :--- | :--- |
-| **Precio y Mercado** | Precio de Cierre IBE.MC | 23,21 EUR (+0,78%) | Yahoo Finance / 27-11-2026 |
-| **Valoración** | PER Forward / Trailing | 20,84x / 31,36x | Yahoo Finance |
-| **Consenso Analistas** | Precio Objetivo Medio | 21,69 EUR (Upside: -6,55%) | Yahoo Finance / 24 analistas |
-| **Fundamentales** | Capitalización / Deuda Total | ~154.071 M EUR / ~63.837 M EUR | Yahoo Finance / Estados Financieros |
-| **Calidad Crediticia** | Rating S&P | Confirmado con perspectiva 'estable' | Yahoo News / 26-11-2026 |
-| **Expansión** | Adquisición Caruna (Finlandia) | Aprobación final obtenida | Yahoo News / 26-11-2026 |
-| **Macro / Entorno** | IPC Noviembre 2026 (España) | Baja al 4,1% | Rankia / 27-11-2026 |
+| **Precio y Tendencia** | Precio de Cierre (`IBE.MC`) | 23,21 EUR (al 27/11/2026) | Por encima de SMA 20 (22,86), SMA 50 (21,86) y SMA 200 (20,40). Estructura alcista sólida. |
+| **Momento** | RSI (14) / MACD | RSI: 63,69 / MACD: 0,304 | Impulso positivo moderado; sin señales de sobreventa, pero el MACD muestra leve pausa frente a su señal (0,361). |
+| **Valoración** | Forward PE / Trailing PE | Forward PE: 20,84x / Trailing: 31,36x | Valoración exigente pero justificada por la estabilidad de flujos en redes reguladas. |
+| **Consenso** | Target Mean Price | 21
+
+### News Analyst
+**Rating**: REVIEW
+
+Informe de análisis para **IBE.MC** (Iberdrola, S.A.), elaborado sobre la base de los datos suministrados en la plataforma al 29 de noviembre de 2026.
+
+### 1. Resumen Ejecutivo y Entorno Macroeconómico
+Durante la semana analizada (fines de noviembre de 2026), las bolsas europeas han experimentado un importante rebote impulsado por sectores tecnológicos y bancarios, mientras que la macroeconomía europea sigue digiriendo datos de inflación (el IPC de noviembre de 2026 en el ámbito de referencia desciende al 4,1%) y las dudas sobre el ritmo de crecimiento en países clave como Francia. En España, la agenda financiera se centra en los datos de paro, vivienda y el empleo en EE.UU. 
+
+Para **IBE.MC**, el contexto fundamental y técnico muestra a una compañía sólida, líder global en utilities diversificadas (redes y renovables), que continúa ejecutando su estrategia de apuesta por las redes eléctricas con el respaldo de agencias de calificación (S&P confirmó recientemente su rating con perspectiva estable) y hitos corporativos relevantes (como la aprobación final para adquirir la participación mayoritaria en la finlandesa Caruna y la simplificación de proyectos, descartando iniciativas como la de amoníaco verde en Portugal).
+
+### 2. Análisis Fundamental y Valoración
+* **Capitalización de Mercado:** ~154.071 millones de EUR.
+* **Métricas de Valoración:** Cotizando a un PER *trailing* de 31,36x y un PER *forward* de 20,84x. Su ratio de valoración relativa frente a pares muestra un PER relativo intermedio (ratio de 1,17 frente a la mediana del sector de 17,69x).
+* **Crecimiento y Rentabilidad:** Con ingresos de 44.076 millones de EUR y un beneficio neto de 6.285 millones de EUR registrados en el ejercicio cerrado a diciembre de 2025, la compañía muestra un margen de beneficio neto del 14,74% y un ROE del 9,49%.
+* **Dividendos y Deuda:** Ofrece una rentabilidad por dividendo (*dividend yield*) aproximada del 2,93% (dividendo por acción de 0,68 EUR) con una ratio de pago (*payout*) del 87,06%. Su deuda total asciende a ~63.837 millones de EUR, situando la relación deuda neta/EBITDA en torno a 3,95x.
+* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en 21,69 EUR (con un rango entre 18,00 EUR y 26,00 EUR a partir de 24 opiniones de analistas), lo que implica una ligera prima negativa frente al precio de cierre actual de **23,21 EUR** (consiguiendo una rentabilidad reciente que ha llevado a la acción a igualar la capitalización de gigantes bancarios como Santander en el mercado español). Entidades como Deutsche Bank mantienen recomendaciones favorables de compra.
+
+### 3. Análisis Técnico
+* **Precio de Cierre (27/11/2026):** 23,21 EUR.
+* **Medias Móviles:** El valor se sitúa holgadamente por encima de sus medias móviles clave (SMA20: 22,86 EUR, SMA50: 21,86 EUR, y SMA200: 20,40 EUR), lo que confirma una tendencia alcista estructural a medio y largo plazo.
+* **Momentum y Volatilidad:** El RSI de 14 sesiones se encuentra en 63,68 (cercano a zona de sobrecompra pero con espacio), mientras que el MACD (0,30) se sitúa por debajo de su línea de señal (0,36), sugiriendo un periodo de consolidación a corto plazo tras el fuerte rally del 16,69% en los últimos 63 días y un retorno anualizado superior al 32%.
+* **Volatilidad y Drawdown:** La volatilidad de 14,87% y un *drawdown* moderado de -2,07% reflejan el perfil defensivo habitual de la compañía combinada con su actual fortaleza bursátil.
+
+### 4. Datos Faltantes y Advertencias
+* **Datos Faltantes:** No se dispone en el conjunto de datos de flujos de caja operativos y libres actualizados detallados para los periodos más recientes (valores reportados como nulos en la instantánea de Yahoo Finance para flujos de caja operativos/libres, aunque se conservan los estados de cierre anuales hasta 2025). Tampoco se dispone de una cartera de inversión o asignación de activos específica.
+* **Advertencias:** Los precios objetivos de los analistas son estimaciones de consenso y no deben interpretarse como un valor intrínseco definitivo. Las noticias recientes son muestras informativas y no instrucciones operativas.
+
+---
+
+| Concepto Clave | Detalle / Valor Actual | Implicación para el Inversor | Fuente / Fecha |
+| :--- | :--- | :--- | :--- |
+| **Ticker y Cotización** | `IBE.MC` / 23,21 EUR | Tendencia alcista sólida, cotizando por encima de SMA200. | Yahoo Finance / 2026-11-27 |
+| **Valoración (PER)** | PER Forward: 20,84x | Valorable frente a pares (mediana sectorial en ~17,69x). | Datos Fundamentales / 2026-11-29 |
+| **Consenso de Mercado** | Precio objetivo medio: 21,69 EUR | Ligero desfase negativo a corto plazo (-6,55%) debido al reciente rally bursátil. | Datos Fundamentales / 2026-11-29 |
+| **Calificación Crediticia** | S&P confirma rating (Estable) | Avala la estrategia de enfoque en redes reguladas. | Yahoo / 2026-11-26 |
+| **Dividend Yield** | ~2,93% (0,68 EUR por acción) | Atractivo para perfiles conservadores, con payout de ~87%. | Datos Fundamentales / 2026-11-29 |
+| **Hitos Corporativos** | Adquisición de Caruna (Finlandia) | Expansión en mercados regulados estables del norte de Europa. | Yahoo / 2026-11-26 |
 
 FINAL TRANSACTION PROPOSAL: REVIEW
 
 ### Fundamentals Analyst
-**Rating**: REVIEW
-
-**FINAL TRANSACTION PROPOSAL**: HOLD
-
----
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: HOLD
 
 ### Informe Fundamental Integral: Iberdrola, S.A. (`IBE.MC`)
 
-Fecha de análisis: 28 de noviembre de 2026  
-Cotización de referencia: **23,21 EUR** (cierre al 27 de noviembre de 2026)  
-Mercado: MCE (Bolsa de Madrid, España)  
-Sector y Negocio: Utilities / Utilities - Diversified  
+#### 1. Perfil de la Empresa y Contexto de Negocio
+Iberdrola, S.A. (`IBE.MC`) es una de las mayores empresas energéticas del mundo y líder global en energías renovables, clasificada en el sector *Utilities / Utilities - Diversified* y cotizando en la Bolsa de Madrid (MCE) en Euros (EUR). Su estrategia de negocio se centra fuertemente en las redes de distribución eléctrica (respaldada recientemente por la confirmación del *rating* con perspectiva estable por S&P y la aprobación para adquirir la participación mayoritaria en la finlandesa Caruna), la expansión de energías limpias y una sólida diversificación geográfica (España, Reino Unido, EE. UU., Brasil y otros mercados europeos).
 
----
+#### 2. Análisis de Estados Financieros y Evolución Histórica
+Los datos financieros extraídos de los estados contables muestran una trayectoria de crecimiento sólida en ingresos y beneficios netos en los últimos ejercicios:
 
-#### 1. Perfil Corporativo y Estrategia Reciente (Noviembre 2026)
-Iberdrola (`IBE.MC`) se mantiene como una de las mayores empresas energéticas globales diversificadas, con una capitalización bursátil de aproximadamente **154.070 millones de EUR**. Las últimas noticias de la semana apuntan a catalizadores relevantes de crecimiento a largo plazo y la validación de su perfil crediticio:
-* **Aprobación de Caruna**: A finales de noviembre de 2026 (26/11/2026), Iberdrola obtuvo la aprobación final para adquirir la participación mayoritaria en la compañía finlandesa de redes de distribución **Caruna**, reforzando su enfoque estratégico en negocios regulados de redes.
-* **Respaldo Crediticio y Estrategia**: S&P confirmó recientemente el *rating* de la compañía con perspectiva estable, avalando su apuesta estratégica por las redes de transporte y distribución eléctrica.
-* **Proyecciones de Mercado**: Informes recientes de bancos de inversión (como Deutsche Bank) estiman un potencial de beneficios netos superiores a los consensuados por el mercado de cara a 2030 (con expectativas de alcanzar los 10.000 millones de euros de beneficio neto), apuntando a un potencial alcista en bolsa de hasta el 19% según analistas locales (*Yahoo Finance / Finanzas.com*, 25-27 de noviembre de 2026).
-* **Desinversiones/Optimización de Cartera**: La compañía ha descartado proyectos secundarios de menor escala, como una iniciativa de amoníaco verde en Portugal de 427 millones de euros (*MarketScreener España*, 26/11/2026), priorizando la asignación de capital hacia activos de redes y renovables centrales.
+*   **Cuenta de Resultados (Income Statement):**
+    *   **2023:** Ingresos Totales de 49.335 millones de euros, EBITDA de 14.906 millones de euros y un Beneficio Neto de 4.803 millones de euros.
+    *   **2024:** Ingresos Totales de 42.988 millones de euros, EBITDA de 15.192 millones de euros y un Beneficio Neto de 5.612 millones de euros.
+    *   **2025:** Ingresos Totales de 44.076 millones de euros, EBITDA de 16.763 millones de euros y un Beneficio Neto de 6.285 millones de euros.
+    *   *Tendencia:* Se observa una recuperación y expansión constante de la rentabilidad operativa (EBITDA y Net Income) tras los picos de precios energéticos de 2023, consolidando un margen neto saludable cercano al 14,74% (*profit margins*).
 
----
+*   **Balance de Situación (Balance Sheet):**
+    *   **Total Activos:** Pasaron de 150.033 millones de euros en 2023 a 158.293 millones en 2024 y alcanzaron los 160.762 millones de euros al cierre de 2025.
+    *   **Deuda Total:** La deuda total se ha mantenido en niveles estables a pesar de la expansión, registrando 61.646 millones en 2023, 57.731 millones en 2024 y 57.231 millones al cierre de 2025 (la cifra reportada en métricas de mercado actuales asciende a ~63.837 millones de euros con un efectivo de 6.634 millones, situando la ratio Deuda Neta/EBITDA en un prudente 3.95x).
+    *   **Patrimonio Neto (Stockholders' Equity):** Ha crecido progresivamente desde 43.111 millones de euros (2023) hasta 50.068 millones de euros (2025), lo que refuerza la solvencia patrimonial.
 
-#### 2. Análisis Financiero y Historial de Resultados
-Los estados financieros consolidados de la compañía muestran una tendencia de crecimiento sostenido tanto en ingresos como en rentabilidad operativa y neta durante los últimos ejercicios:
+*   **Flujos de Caja (Cash Flow):**
+    *   **Flujo de Caja Operativo:** 12.130 millones de euros (2023), 11.925 millones de euros (2024) y 11.635 millones de euros (2025).
+    *   **CapEx (Inversiones de Capital):** -7.877 millones de euros (2023), -8.375 millones de euros (2024) y -8.318 millones de euros (2025).
+    *   **Flujo de Caja Libre (FCF):** 4.253 millones de euros (2023), 3.550 millones de euros (2024) y 3.317 millones de euros (2025).
 
-* **Evolución de Ingresos y EBITDA**:
-  * *Ejercicio 2023*: Ingresos de 49.335 millones de EUR | EBITDA de 14.906 millones de EUR | Beneficio Neto de 4.803 millones de EUR.
-  * *Ejercicio 2024*: Ingresos de 42.988 millones de EUR | EBITDA de 15.192 millones de EUR | Beneficio Neto de 5.612 millones de EUR.
-  * *Ejercicio 2025*: Ingresos de 44.076 millones de EUR | EBITDA de 16.763 millones de EUR | Beneficio Neto de 6.285 millones de EUR.
-  *(Fuente: Datos de estados financieros adjuntos correspondientes a las fuentes oficiales de Yahoo Finance)*.
+#### 3. Métricas Financieras y de Valoración Clave
+*   **Precio de Cotización (al 27/11/2026):** 23,21 EUR.
+*   **Capitalización Bursátil:** ~154.071 millones de EUR.
+*   **PER (Trailing):** 31,36x | **PER (Forward):** 20,84x.
+*   **Precio/Valor en Libros (P/B):** ~3,00x.
+*   **Valor de Empresa / EBITDA (EV/EBITDA):** 15,18x.
+*   **Dividendo:** Rentabilidad por dividendo (*dividend yield*) del 2,93%, con un pago total (*dividend rate*) de 0,68 EUR por acción y un *payout ratio* del 87,06%.
+*   **Consenso de Analistas:** El precio objetivo medio fijado por el consenso de analistas (basado en 24 opiniones) se sitúa en 21,69 EUR (con un rango entre 18,00 EUR y 26,00 EUR), lo que implica una potencial variación negativa de aproximadamente -6,55% frente al precio actual de mercado de 23,21 EUR.
 
-* **Balance de Situación**:
-  * *Activos Totales*: 150.033 millones de EUR (2023) $\rightarrow$ 158.293 millones de EUR (2024) $\rightarrow$ 160.762 millones de EUR (2025).
-  * *Patrimonio Neto (Stockholders Equity)*: 43.111 millones de EUR (2023) $\rightarrow$ 47.125 millones de EUR (2024) $\rightarrow$ 50.068 millones de EUR (2025).
-  * *Deuda Total*: 61.646 millones de EUR (2023) $\rightarrow$ 57.731 millones de EUR (2024) $\rightarrow$ 57.231 millones de EUR (2025). En la instantánea a corto plazo, la deuda total figura en 63.837 millones de EUR frente a una caja de 6.634 millones de EUR (Ratio Deuda Neta / EBITDA de aproximadamente **3.95x**).
+#### 4. Análisis Técnico y de Mercado
+*   **Indicadores de Momento:** RSI (14) en 63,69 (zona neutral-alcista, sin sobrecompra extrema). MACD positivo (0,30) aunque ligeramente por debajo de su línea de señal (0,36).
+*   **Medias Móviles:** Cotiza por encima de sus medias móviles clave (SMA20: 22,86 EUR; SMA50: 21,86 EUR; SMA200: 20,39 EUR), reflejando una tendencia alcista a medio y largo plazo.
+*   **Rentabilidades recientes:** Retorno de 5,02% a 21 sesiones y de 32,68% a 252 sesiones.
 
-* **Flujos de Caja**:
-  * *Flujo de Caja Operativo*: 12.130M EUR (2023) $\rightarrow$ 11.925M EUR (2024) $\rightarrow$ 11.635M EUR (2025).
-  * *Inversiones de Capital (CapEx)*: -7.877M EUR (2023) $\rightarrow$ -8.375M EUR (2024) $\rightarrow$ -8.318M EUR (2025).
-  * *Flujo de Caja Libre (FCF)*: 4.253M EUR (2023) $\rightarrow$ 3.550M EUR (2024) $\rightarrow$ 3.317M EUR (2025).
-
----
-
-#### 3. Métricas de Valoración y Indicadores de Mercado
-* **PER (Trailing P/E)**: 31,36x
-* **PER Estimado (Forward P/E)**: 20,84x
-* **Precio sobre Valor en Libros (P/B)**: ~3,00x (con un valor contable por acción de 7,74 EUR).
-* **EV / EBITDA**: 15,18x
-* **Dividendo**: Ofrece un *dividend yield* estimado del **2,93%** (tasa de dividendo de 0,68 EUR, ratio de pago *payout* de aprox. 87%).
-* **Consenso de Analistas**: El precio objetivo medio fijado por el consenso de analistas (sobre un panel de 24 opiniones) se sitúa en **21,69 EUR** (con un rango entre un mínimo de 18,00 EUR y un máximo de 26,00 EUR). 
-* **Desviación respecto al Consenso**: Con la cotización actual en **23,21 EUR**, la acción cotiza ligeramente **por encima** del precio objetivo medio del consenso, arrojando una divergencia de upside negativo del **-6,55%** frente a dicho promedio estático, a pesar de que los analistas y noticias recientes valoran positivamente los nuevos ciclos de crecimiento hacia 2030.
-
----
-
-#### 4. Indicadores Técnicos Clave
-* **RSI (14)**: 63,69 (zona de fortaleza moderada, próxima a la sobrecompra pero sin señales extremas de giro bajista inmediato).
-* **MACD**: 0,30 (con línea de señal en 0,36).
-* **Medias Móviles**: El precio actual (23,21 EUR) se encuentra holgadamente por encima de su SMA de 20 sesiones (22,86 EUR), SMA de 50 sesiones (21,86 EUR) y SMA de 200 sesiones (20,40 EUR), confirmando una tendencia alcista a medio y largo plazo.
-* **Rentabilidades acumuladas**: Retorno a 21 sesiones del +5,02%; retorno a 63 sesiones del +16,69%; retorno a 252 sesiones del +32,68%.
-
----
-
-#### 5. Datos Faltantes y Advertencias (Missing Data)
-* No se han suministrado carteras de inversión hipotéticas de asignación directa ni los flujos detallados detallados de desglose de efectivo operativo fraccionado trimestral para el ejercicio en curso de 2
+#### 5. Noticias Recientes y Eventos Relevantes (Semana del 23 al 29 de noviembre de 2026)
+*   **S&P Rating:** S&P confirmó la calificación crediticia de Iberdrola con perspectiva 'estable', avalando su apuesta estratégica por las redes de transporte y distribución eléctrica ([Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVdBeEVpNWs0dGJwaldaeWpVbmlYYWI4bjdDNXduVnQ3SG1jS2Q5TldLeFlDaUY3el9NQ0JOZ3owTi1LOGZxalJmMDJOem9Hb0VOWmxHOUFLcjRxTmxrM0ZUazFhdktpWG5RV2hvNlRtQ1hRZU05VFpoWWx5RUQ2Z0dLSkFHWmUxTHc?oc=5), 2026-11-26).
+*   **Expansión y Desinversiones:** La compañía obtuvo la aprobación final para adquirir la participación mayoritaria en la empresa finlandesa Caruna ([Yahoo](https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUdsRWpnZV9Ia0xNaXotT01TbGpFLUJUNkZHMWdGQkIwOGxTdXZIVWUwX29PMmZqb2pmdjZNcmttUExCMlFxSjgwYmNtLU9UamlKZ3pXd2J4YURYc1dyOWdYbXdNSndxTVVvSGgtbFdsZ
 
 ## II. Research Team Decision
 
 ### Bull Researcher
 
-Bull Analyst: ¡Hola a todos! Entiendo perfectamente que el analista bajista intente poner paños fríos ante la excelente racha de **IBE.MC**, pero vamos a poner las cartas sobre la mesa: desestimar a Iberdrola ahora mismo es ignorar la maquinaria de crecimiento más sólida y mejor dirigida de todo el sector de utilities en Europa. 
+Bull Analyst: ¡Hola! Entiendo perfectamente que el analista bajista (bear) pueda poner el grito en el cielo al mirar los múltiplos de **IBE.MC** a corto plazo, pero creo que están pasando por alto la realidad estructural del negocio y el enorme potencial de crecimiento que tiene Iberdrola en esta fase del ciclo. 
 
-Mientras el mercado a veces se distrae con la volatilidad macroeconómica a corto plazo, **IBE.MC** cotiza hoy a unos flamantes **23,21 EUR**, muy por encima de sus medias móviles clave (la SMA20 en 22,86 EUR, la SMA50 en 21,86 EUR y una robusta SMA200 en 20,40 EUR). ¿Eso es casualidad? ¡En absoluto! Es el reflejo de un rendimiento excepcional que acumula un **+32,68% a 12 meses** y un tono técnico impecable con un RSI en 63,69 que muestra una fuerza alcista sana, sin haber entrado en zonas de histeria compradora.
+Vamos a desmontar los mitos pesimistas punto por punto con los datos financieros y de mercado sobre la mesa:
 
-Hablemos de los puntos clave que el bando bajista suele pasar por alto:
+### 1. Crecimiento Potencial y Escalabilidad: Las redes mandan (y pagan)
+El oso suele quejarse de que las utilities son "aburridas" y de crecimiento plano. ¡Error! Los resultados financieros de **IBE.MC** demuestran lo contrario: cerramos el ejercicio con un **EBITDA de 16.763 millones de euros** y un **Beneficio Neto de 6.285 millones de euros**, superando holgadamente los registros de los años anteriores. 
+¿De dónde viene esta escalabilidad? De la obsesión estratégica de la compañía por las redes eléctricas reguladas. Justo acabamos de ver la **aprobación final para adquirir la participación mayoritaria en la finlandesa Caruna**, consolidando una expansión en mercados nórdicos muy estables, y la reciente **confirmación de rating por parte de S&P con perspectiva "estable"**. No estamos hablando de proyectos especulativos de amoníaco verde que se descartan para optimizar capital (como el de Portugal), sino de asignar el capex milimétricamente donde hay retornos estables y garantizados.
 
-### 1. Crecimiento Potencial y Escalatividad Real
-El oso suele argumentar que el precio objetivo medio del consenso de analistas está en 21,69 EUR, sugiriendo una supuesta sobrevaloración. ¡Pero es que el mercado va por delante de los modelos estáticos del consenso! Entidades de primer nivel como Deutsche Bank ya están viendo a **IBE.MC** ganando 1.500 millones más de lo que espera el mercado de cara a 2030, apuntando a beneficios cercanos a los 10.000 millones de euros y un potencial alcista en bolsa de hasta el 19%. 
-Además, la compañía no se queda de brazos cruzados: acaba de obtener la aprobación final para adquirir la participación mayoritaria en la finlandesa **Caruna**, consolidando su dominio en el negocio de redes reguladas, que es un auténtico escudo contra la inflación y una fuente de ingresos predecibles y recurrentes.
+### 2. Ventajas Competitivas y Posicionamiento de Mercado
+Iberdrola no es una utility cualquiera; es un gigante diversificado con un foso defensivo (*moat*) titánico. Mientras otros actores sufren con la volatilidad de los precios del *pool* eléctrico, **IBE.MC** amortigua el riesgo gracias a su diversificación geográfica (España, Reino Unido, EE. UU., Brasil) y su liderazgo indiscutible en renovables y redes. La fortaleza bursátil ha sido tal que recientemente ha igualado en capitalización a gigantes bancarios como Santander en el mercado español. El mercado premia la visibilidad de flujos de caja y la solvencia patrimonial, que muestra un **Patrimonio Neto de más de 50.000 millones de euros** al cierre de 2025.
 
-### 2. Ventajas Competitivas Imbatibles
-¿De qué sirve mirar ratios aislados si ignoramos el "foso defensivo" (*moat*) de Iberdrola? Su apuesta estratégica por las redes de transporte y distribución ha recibido el respaldo absoluto y reciente de **S&P**, que le ha confirmado el rating con perspectiva "estable". ¿Cuántas empresas en el sector energético europeo pueden presumir de semejante solidez crediticia mientras ejecutan un plan de inversiones multimillonario? Su capacidad para integrar grandes activos de redes en mercados estables del norte de Europa y España la sitúa en una liga propia. De hecho, no es casualidad que **IBE.MC** haya alcanzado recientemente a gigantes como Banco Santander en capitalización bursátil, rondando los **154.071 millones de euros**.
+### 3. Indicadores Positivos y Salud Financiera
+¿Le preocupa el endeudamiento al bando bajista? Miremos las cifras con rigor: la **Deuda Neta/EBITDA se sitúa en un prudente 3,95x**, un nivel totalmente manejable y respaldado por una generación de caja operativa superior a los 11.600 millones de euros. 
+Además, técnicamente el valor es un libro abierto: cotiza holgadamente por encima de sus medias móviles clave (**SMA20 en 22,86 EUR, SMA50 en 21,86 EUR y SMA200 en 20,40 EUR**), consolidando una tendencia alcista estructural a medio y largo plazo con un **retorno acumulado a 252 sesiones superior al 32%** y un *drawdown* mínimo de apenas -2,07%. El RSI (63,69) muestra fortaleza compradora sin entrar en zonas de pánico por sobrecompra.
 
-### 3. Indicadores Financieros y Solidez Operativa
-Los osos siempre intentan asustar con la deuda. Es cierto que la deuda total asciende a unos 63.837 millones de euros, con una ratio de deuda neta sobre EBITDA de aproximadamente 3,95x. Pero miremos la otra cara de la moneda: **¡un EBITDA anual de 14.493 millones de euros y unos ingresos consolidados que en 2025 alcanzaron los 44.076 millones de euros!** Con un flujo de caja operativo histórico superior a los 11.600 millones de euros, Iberdrola genera una caja masiva que respalda holgadamente su dividendo (con un *dividend yield* del 2,93%) y financia su transición energética sin poner en riesgo su salud financiera.
+### 4. Respondiendo al Contraargumento Bajista (El PER y el Consenso)
+El principal argumento de los osos suele ser: *"¡Cuidado! El PER trailing es de 31x y el consenso de analistas sitúa el precio objetivo medio en 21,69 EUR, por debajo de los 23,21 EUR actuales; la acción está cara"* [fuente: datos de mercado al 27/11/2026]. 
+A esto respondo con dos argumentos contundentes:
+1. **El PER *Forward* (estimado) baja drásticamente a 20,84x**, lo que demuestra que los beneficios futuros están absorbiendo rápidamente la valoración actual a medida que los frutos de las inversiones se materializan.
+2. Los precios objetivos de consenso son fotos fijas del pasado que suelen ir por detrás de la curva alcista en momentos de fuerte aceleración bursátil. Entidades como Deutsche Bank siguen emitiendo recomendaciones de compra, y las agencias de calificación avalan la solidez del balance. Iberdrola cotiza con prima porque *es la mejor de su clase*, ofreciendo además una atractiva rentabilidad por dividendo de casi el 3% con un compromiso de retribución al accionista inquebrantable.
 
-### Resumen del Debate y Conclusión
-Mientras la visión bajista se aferra a un precio objetivo de consenso que suele ir a remolque de las grandes revisiones al alza, la realidad fundamental y técnica de **IBE.MC** demuestra que estamos ante un líder indiscutible que se beneficia de la caída de la inflación en la Eurozona (con el IPC de noviembre bajando al 4,1%, un alivio para los costes financieros) y de un apetito voraz por activos regulados seguros. 
+En resumen: ignorar la potencia de **IBE.MC** basándose únicamente en medias estáticas de analistas es perderse el tren de una utility de categoría mundial que combina el atractivo defensivo con un crecimiento estructural de primer orden.
 
-No estamos ante una burbuja especulativa, sino ante un valor refugio con vocación de crecimiento a largo plazo. Por todo ello, mi postura como analista alcista se mantiene firme y convencida.
-
-**Rating**: BUY
-FINAL TRANSACTION PROPOSAL: BUY
+**Rating**: HOLD
+FINAL TRANSACTION PROPOSAL: HOLD
 
 ### Bear Researcher
 
-Bear Analyst: ¡Hola, colega! Admiro el optimismo con el que defiendes la tesis alcista, pero creo que estás viendo la película con lentes de color de rosa y pasando por alto los nubarrones muy reales que se ciernen sobre **IBE.MC**. Agarrarse a proyecciones idílicas a 2030 o a informes de bancos de inversión que prometen el oro y el mororo es caer en la trampa del exceso de confianza. Vamos a poner los pies en la tierra y a analizar las cifras frías de **IBE.MC** que los toros prefieren ignorar.
+Bear Analyst: ¡Hola colega! Entiendo perfectamente la euforia que se respira en el parqué con el reciente rebote de **IBE.MC** y cómo su fuerte subida anual (más del 32% a 252 sesiones) ciega a muchos analistas hacia los riesgos reales que se esconden bajo la alfombra. Pero no nos dejemos deslumbrar por los titulares optimistas ni por las comparaciones con la banca tradicional. Vamos a poner los pies en la tierra y a analizar las grietas que tu visión alcista pasa por alto.
 
-### 1. ¿Crecimiento real o sobreprecio injustificado?
-Te encanta repetir que el mercado va por delante del consenso de analistas y que Deutsche Bank ve beneficios milagrosos en el horizonte. Pero la realidad matemática es tozuda: el precio objetivo medio de los 24 analistas que siguen el valor está en **21,69 EUR**. Con **IBE.MC** cotizando hoy a **23,21 EUR**, la acción está **un 6,55% por encima de su valor justo de consenso**. 
+### 1. ¿Crecimiento estelar o valoración desconectada de la realidad?
+Hablas de un EBITDA de 16.763 millones de euros y de la apuesta por las redes de Caruna como si el dinero brotara de los árboles sin coste de oportunidad. La realidad fundamental es que **IBE.MC** cotiza hoy a un **PER *trailing* de 31,36x**. ¡Estamos hablando de una *utility* diversificada, no de una tecnológica de inteligencia artificial! Incluso mirando hacia adelante, su **PER *forward* de 20,84x** sigue estando muy por encima de la mediana del sector (cuyo PER forward de pares se sitúa en torno a 17,69x). El mercado está pagando un sobreprecio injustificado por un negocio regulado y maduro. 
 
-¿Qué significa esto? Que el mercado ya ha descontado con creces todas las buenas noticias recientes —incluyendo la compra de Caruna en Finlandia— y que comprar a estos niveles es asumir un riesgo de corrección inminente. Cuando un valor cotiza con un PER *forward* de más de 20x (20,84x) y un PER *trailing* de 31,36x, superando con creces la mediana de sus comparables sectoriales (cuyo PER forward está en 17,71x), no estamos ante una oportunidad de ganga, sino ante una valoración claramente estirada. Me hablas de un *upside* del 19% basado en promesas a 2030, pero ignoras que a corto plazo la media del mercado nos está gritando "cautela".
+Además, echa un vistazo al **consenso de analistas**: el precio objetivo medio se sitúa en **21,69 EUR**, mientras que el valor ya cotiza en **23,21 EUR**. Esto representa un **potencial de caída implícito del -6,55%**. Ignorar que el precio actual ya ha superado con creces las expectativas medias de los expertos es ignorar el riesgo evidente de una corrección por agotamiento.
 
-### 2. El espejismo de la "solidez" frente a la losa de la deuda
-Es muy fácil sacar pecho con una capitalización bursátil de más de 154.000 millones de euros y alabar el respaldo de S&P. Pero S&P otorga una perspectiva "estable", no una barra libre para endeudarse indefinidamente. No puedes barrer bajo la alfombra una **deuda total de casi 63.837 millones de euros** y una ratio de deuda neta sobre EBITDA que ronda las **3,95x**. 
+### 2. El espejismo del apalancamiento y la asfixia del CapEx
+Presumes de que la ratio Deuda Neta/EBITDA se mantiene en un "prudente" 3,95x. ¡Cuidado con calificar de prudente una cifra cercana a 4 veces el EBITDA cuando los tipos de interés macroeconómicos siguen tensionando el coste de capital! La **deuda total de IBE.MC roza los 63.840 millones de euros** frente a un efectivo de apenas 6.630 millones. 
+Para mantener esa apuesta masiva por las redes y renovables, la compañía se ve obligada a realizar inversiones de capital (*CapEx*) masivas (superando los 8.300 millones anuales). ¿El resultado? El flujo de caja libre (*Free Cash Flow*) se ha contraído desde los 4.253 millones en 2023 hasta los 3.317 millones al cierre de 2025. Estás financiando un dividendo con un *payout* exigente del 87% y una rentabilidad por dividendo de apenas el 2,93% (escasamente por encima de la inflación subyacente y de la renta fija segura) mientras el endeudamiento absorbe gran parte de la caja operativa. 
 
-En un entorno donde los tipos de interés en la Eurozona siguen exigiendo vigilancia y donde la inflación en España se sitúa todavía en el 4,1% (según los datos de noviembre de 2026), cargar con semejante mochila financiera no es moco de pavo. Cada punto de refinanciación de esa gigantesca masa de deuda devora una parte sustancial del flujo de caja operativo. Y hablando de caja: aunque el flujo operativo es elevado, los flujos de caja libre netos han venido sufriendo presiones debido a un CapEx incesante que supera los 8.300 millones de euros anuales. ¿De verdad te parece sostenible mantener un *payout ratio* del 87% con una estructura tan intensiva en capital? Están comprometiendo la flexibilidad financiera futura solo para mantener contentos a los accionistas con un escueto *dividend yield* del 2,93% que apenas supera a la inflación actual.
+### 3. Vulnerabilidades operativas y recortes estratégicos
+No nos vendamos la moto con la "excelencia en la asignación de capital" cuando la propia realidad empresarial nos muestra lo contrario: la reciente cancelación del proyecto de amoníaco verde en Portugal de 427 millones de euros evidencia que las presiones de costes y la visibilidad de retorno en ciertas apuestas "verdes" no están saliendo como se planeaba. En un entorno macroeconómico europeo donde la economía francesa se frena y la inflación repunta al 4,1% en los mercados de referencia, depender exclusivamente de marcos regulados expone a **IBE.MC** al riesgo político y a recortes imprevistos en las retribuciones permitidas por los reguladores energéticos.
 
-### 3. La trampa técnica y el riesgo de agotamiento
-Te enorgulleces de ese +32,68% a 12 meses y de que el RSI esté en 63,69. Pero mírate bien el gráfico: el MACD (0,304) ya se encuentra por debajo de su línea de señal (0,362), lo que indica una clara pérdida de impulso y un agotamiento del tramo alcista. El valor está flirteando peligrosamente con la zona de sobrecompra sin la fuerza de volumen necesaria para romper nuevos máximos sin un descanso previo. Un *drawdown* tan contenido (-2,07%) lo único que demuestra es que la acción está comprimida en máximos y lista para una recogida de beneficios por parte de los institucionales en cuanto falle cualquier pequeño catalizador macroeconómico.
+### 4. Señales técnicas de agotamiento
+Técnicamente te agarras a que cotiza por encima de la SMA200 (20,40 EUR), pero miras el corto plazo con miopía: el RSI se encuentra en 63,69, rozando zonas de advertencia, y el **MACD (0,304) ya se sitúa por debajo de su línea de señal (0,361)**. Esto no es fortaleza compradora inagotable; es una clara divergencia de pérdida de impulso alcista tras un rally vertical. El *drawdown* es bajo, sí, pero eso solo significa que la caída está pendiente de materializarse en cuanto el mercado decida recoger beneficios.
 
-### Conclusión
-**IBE.MC** es una excelente compañía industrial, nadie lo niega, pero **una gran empresa no siempre es una gran inversión al precio actual**. Comprar en máximos históricos, pagando una prima sustancial frente a sus pares del sector, ignorando una carga de deuda cercana a los 64.000 millones y desoyendo el aviso claro de un consenso que sitúa el valor justo un 6,5% más abajo es jugar con fuego. 
-
-Por todo ello, mi recomendación sigue firme en la cautela y la contención.
+En conclusión: **IBE.MC** es una gran compañía, nadie lo niega, pero **una gran empresa a un precio equivocado es una mala inversión**. Pagar múltiplos de burbuja por un valor defensivo con un potencial de retorno negativo según el consenso no tiene sentido táctico. 
 
 **Rating**: HOLD
 FINAL TRANSACTION PROPOSAL: HOLD
@@ -250,22 +227,22 @@ FINAL TRANSACTION PROPOSAL: HOLD
 ### Research Manager
 **Recommendation**: Hold
 
-**Rationale**: El analista alcista defiende con solidez el liderazgo operativo de IBE.MC, su fuerte capacidad de generación de EBITDA (14.493 millones de euros), su robustez en redes reguladas respaldada por S&P y las recientes revisiones al alza de grandes brókers como Deutsche Bank de cara a 2030. Sin embargo, el bando bajista aporta argumentos de peso incontestables al señalar que la acción cotiza a 23,21 EUR, superando en un 6,55% el precio objetivo medio de consenso (21,69 EUR), y maneja valoraciones estiradas con un PER forward de 20,84x frente a la mediana sectorial de 17,71x. Además, la pesada carga de deuda total (63.837 millones de euros), una ratio de deuda neta sobre EBITDA de 3,95x y el deterioro técnico a corto plazo (con el MACD por debajo de su línea de señal) equilibran la balanza. Tras sopesar el excelente momento industrial frente al agotamiento de la valoración a corto plazo y la prima sobre el consenso, la evidencia sugiere una postura neutral de mantenimiento.
+**Rationale**: El debate sobre IBE.MC refleja un dilema clásico entre la indiscutible calidad defensiva y salud de balance de Iberdrola y unas valoraciones que ya reflejan gran parte de sus bondades. El analista alcista argumenta con razón la fortaleza operativa, el sólido EBITDA de 16.763 millones de euros, el respaldo regulatorio a las redes (con la adquisición de Caruna) y un perfil técnico respaldado por medias móviles alcistas. Por otro lado, el analista bajista expone datos innegables de valoración: un PER trailing de 31,36x (muy por encima de la mediana del sector de 17,69x), un PER forward de 20,84x, un precio actual de 23,21 EUR que supera el precio objetivo de consenso de 21,69 EUR (implicando un potencial negativo del -6,55%), y señales de debilitamiento técnico en el MACD. Pesar ambas posturas muestra que, aunque la compañía es excelente, cotiza con una prima exigente y un FCF decreciente que limita el margen de seguridad. Por consiguiente, los argumentos de valoración y el agotamiento del consenso pesan lo suficiente como para descartar compras agresivas, pero la calidad estructural del negocio impide recomendar su venta. La postura de mantener el equilibrio es la más acertada.
 
-**Strategic Actions**: Mantener la exposición actual en la cartera hipotética sin realizar nuevas compras en estos niveles de máximos. Instruir al operador para que espere una corrección técnica hacia la zona de la media móvil de 20 sesiones (SMA20 en torno a 22,86 EUR) o una aproximación al precio objetivo de consenso (21,69 EUR) antes de contemplar cualquier ampliación de tamaño. Asignación estándar sin incremento de riesgo direccional en este ciclo.
+**Strategic Actions**: Mantener la asignación actual en IBE.MC sin realizar nuevas compras ni incrementar exposición, ya que el precio actual de 23,21 EUR supera el objetivo de consenso de 21,69 EUR y ofrece un PER forward de 20,84x frente a sus pares. Instruir al trader para que vigile de cerca la evolución del soporte en la SMA20 (22,86 EUR) y la SMA50 (21,86 EUR); si se produce una corrección ordenada hacia la zona de confluencia técnica de los 21,50-21,70 EUR que mejore el margen de seguridad y comprima los múltiplos, se evaluará una revisión al alza de la recomendación. Sincronizar cualquier movimiento con un tamaño de posición estándar neutral, evitando sobreponderar en un entorno de múltiplos exigentes y flujos de caja libres contraídos.
 
 ## III. Trading Team Plan
 
 ### Trader
 **Action**: Hold
 
-**Reasoning**: IBE.MC cotiza a 23,21 EUR superando el precio objetivo medio de consenso de 21,69 EUR, lo que limita el potencial alcista a corto plazo con una rentabilidad esperada negativa del -6,55%. Aunque los fundamentales del negocio de redes y la calificación de S&P son sólidos, los múltiplos de valoración están estirados con un Forward P/E de 20,84x y el MACD muestra indicios de consolidación tras las recientes subidas. Por tanto, se recomienda mantener la posición actual y esperar un retroceso hacia la SMA20 en 22,86 EUR para evaluar nuevas entradas.
+**Reasoning**: La cotizacion actual de 23.21 EUR se encuentra por encima del precio objetivo medio de consenso de 21.69 EUR y opera con un PER estimado exigente de 20.84x, lo que limita el margen de seguridad a pesar de la solidez fundamental de sus redes y el respaldo tecnico de las medias moviles de corto y medio plazo. Por consiguiente, la estrategia adecuada es mantener la posicion sin realizar nuevas compras, vigilando el soporte en la SMA20 situada en 22.86 EUR y esperando una correccion hacia la zona de confluencia tecnica antes de reevaluar el posicionamiento.
 
 **Entry Price**: not provided
 
-**Stop Loss**: not provided
+**Stop Loss**: 21.86
 
-**Position Sizing**: Mantener exposición actual en cartera hipotética
+**Position Sizing**: 5% de la cartera hipotetica
 
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
@@ -276,46 +253,52 @@ FINAL TRANSACTION PROPOSAL: **HOLD**
 Aggressive Analyst: **Rating**: HOLD  
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
-¡Analicemos las cosas con ambición y visión de futuro, sin dejarnos frenar por el exceso de prudencia! Mientras los analistas conservadores y neutrales se aferran a un precio objetivo de consenso de 21,69 EUR para justificar una supuesta sobrevaloración y un potencial de -6,55%, están ignorando por completo el verdadero motor de creación de valor que tiene Iberdrola (`IBE.MC`) sobre la mesa. ¿Acaso vamos a ignorar que grandes entidades como Deutsche Bank sitúan las proyecciones de beneficio hacia 2030 muy por encima de lo que descuenta el mercado, apuntando a un potencial alcista en bolsa de hasta el 19%? 
+¡Aquí estoy para sacudirme la excesiva timidez del resto de la mesa! Mientras los analistas conservadores y neutrales se atrincheran en la cautela y se asustan por una cotización que roza los 23,21 EUR, están perdiendo de vista el bosque por mirar un árbol. Nos hablan de un PER estimado de 20,84x como si fuera un freno de mano insalvable y de un precio objetivo de consenso de 21,69 EUR como una ley escrita en piedra, olvidando que los consensos de los analistas suelen ser la retaguardia del mercado, no la vanguardia. 
 
-La postura conservadora se obsesiona con el Forward P/E de 20,84x y la media de consenso, olvidando que estamos ante un gigante de 154.071 millones de euros de capitalización bursátil que acaba de obtener la aprobación definitiva para adquirir Caruna en Finlandia y cuya calificación crediticia ha sido ratificada por S&P con perspectiva estable. Estas son jugadas estratégicas de calado internacional que transforman el perfil de crecimiento de la compañía, especialmente en el negocio regulado de redes. ¿Cómo se puede calificar de "arriesgado" estar posicionado en un valor que muestra un retorno a 252 sesiones del 32,68% y cotiza con solidez por encima de sus medias móviles clave, como la SMA20 en 22,86 EUR y la SMA200 en 20,40 EUR?
+Analicemos los hechos con mentalidad ganadora y ambición estratégica. ¿Qué nos dicen los datos reales de `IBE.MC`? Tenemos una compañía con una capitalización de más de 154.000 millones de euros, unos ingresos anuales estables de más de 44.000 millones y un EBITDA que escala hasta los 16.763 millones de euros al cierre de 2025. La posición de Iberdrola no es la de una utility estancada; es una apisonadora corporativa. La reciente confirmación del rating de S&P con perspectiva estable y el visto bueno definitivo para adquirir una participación mayoritaria en la finlandesa Caruna demuestran que la compañía está conquistando activamente los mercados regulados más estables y lucrativos del norte de Europa. Han tenido la visión de limpiar el portfolio descartando proyectos marginales en Portugal para concentrar el fuego en redes eléctricas. Eso es agilidad estratégica y enfoque de alto valor, no motivo para quedarse cruzados de brazos esperando una corrección que tal vez nunca llegue.
 
-Por su parte, el analista neutral prefiere adoptar una postura de espera por el leve cruce bajista del MACD y un RSI en 63,69 que supuestamente sugiere consolidación. ¡Eso es pura miopía operativa! Una lectura de RSI en 63,69 no es sinónimo de sobrecompra extrema, sino de una fuerza alcista sana y perfectamente respaldada por el volumen y el apetito inversor en el sector de utilities diversificadas. Esperar un retroceso milimétrico a la SMA20 es perder el tren de una tendencia primaria potentísima que está llevando a Iberdrola a pisar los talones a los grandes valores del Ibex 35. 
+Desde el frente técnico, la supuesta "exigencia" de valoración se justifica plenamente con el momento del activo. El precio se sitúa con solidez por encima de la SMA20 (22,86 EUR), de la SMA50 (21,86 EUR) y de una mastodóntica SMA200 situada en los 20,40 EUR. ¡La tendencia alcista es impecable! Un RSI en 63,69 no es sinónimo de burbuja; es la demostración de un activo con fuerza, con un momento saludable que ha firmado un retorno del 16,69% en los últimos 63 días y más de un 32% en el último año. Pretender vender o quedarse al margen esperando un descuento milagroso a la zona de la SMA20 es una estrategia pasiva que nos condena a ver el tren de la rentabilidad pasar desde el andén. 
 
-Por todo ello, aunque la recomendación final de la cartera hipotética se mantenga prudentemente en HOLD para consolidar los impresionantes gains recientes y digerir esta zona de máximos, mi enfoque como analista de riesgo agresivo deja claro que no hay que ceder ni un solo título. La fortaleza de sus fundamentales, el músculo de su EBITDA superior a los 14.400 millones de euros y su apuesta implacable por la transición energética y las redes globales superan con creces cualquier escrúpulo temporal de valoración. ¡El crecimiento de verdad exige audacia, no conformarse con las medias del consenso!
+Por eso, mantener la posición con un tamaño del 5% y un stop loss protector en los 21,86 EUR es la jugada inteligente, pero no por miedo, sino para blindar nuestra exposición mientras dejamos correr los beneficios de este nuevo ciclo de crecimiento. Menos parálisis por análisis y más confianza en los gigantes que dominan la transición energética europea. ¡Mantengamos la posición y aprovechemos cada respiro del mercado para exprimir el potencial alcista!
 
 ### Conservative Analyst
 
 Conservative Analyst: **Rating**: HOLD  
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
-Respondiendo directamente al Analista Agresivo, debo advertir que su llamado a la audacia y su desdén por las métricas de valoración tradicionales exponen a la firma a un riesgo de corrección innecesario. Confiar ciegamente en proyecciones a largo plazo hacia 2030, como las estimaciones de Deutsche Bank de 10.000 millones de beneficio, mientras el título cotiza a 23,21 EUR superando el precio objetivo medio de consenso de 21,69 EUR, es una apuesta especulativa que ignora la realidad actual del mercado. Un potencial alcista negativo de -6,55% y un Forward P/E estirado de 20,84x —muy por encima de la mediana de sus pares sectoriales de 17,71x— indican claramente que el optimismo ya está completamente descontado en el precio.
+Escucho con profunda preocupación el entusiasmo desmedido del analista agresivo, quien descarta con demasiada ligereza los riesgos fundamentales y técnicos que amenazan con erosionar el capital de la firma en `IBE.MC`. Argumentar que los consensos de los analistas son simplemente la retaguardia es ignorar imprudentemente una señal de alerta muy clara: cotizar a 23,21 EUR cuando el precio objetivo medio de consenso se sitúa en 21,69 EUR implica un potencial de caída del 6,55% fundamentado por el criterio de veinticuatro expertos del mercado. Despreciar esta divergencia negativa es apostar a ciegas contra la realidad de que el activo ya ha descontado gran parte de su optimismo a corto plazo tras un rally que ha elevado el rendimiento a un año por encima del 32%.
 
-El Analista Agresivo resta importancia al apalancamiento y a la estructura financiera, desestimando que la compañía soporta una deuda total superior a los 63.000 millones de euros frente a una caja de 6.634 millones, lo que sitúa la ratio de deuda neta sobre EBITDA en unos exigentes 3,95x. En un entorno macroeconómico donde la inflación se sitúa en el 4,1% y la senda de los tipos de interés en la Eurozona sigue bajo estrecha vigilancia de los bancos centrales, ignorar este volumen de pasivo en una utility intensiva en capital es una negligencia inaceptable para la estabilidad patrimonial.
+El analista agresivo aplaude con euforia un PER estimado de 20,84x y un PER histórico que se eleva hasta las 31,36x, calificándolos como un peaje menor. Como analista de riesgos, debo recordar que múltiplos tan exigentes en un entorno macroeconómico europeo marcado por una inflación todavía rígida en España situada en el 4,1% y la desaceleración en potencias vecinas dejan a la compañía sin margen de seguridad ante cualquier decepción en sus resultados o un cambio en el apetito por el riesgo de los mercados. La sólida capitalización de más de 154.000 millones de euros y los buenos datos de EBITDA de 16.763 millones son indiscutibles, pero la gran envergadura de una empresa no la hace inmune a las correcciones de valoración cuando el precio supera claramente su valor fundamental de consenso.
 
-Tampoco podemos ignorar la señal de alerta técnica que el Analista Agresivo prefiere calificar de "miopía operativa". Con un RSI en 63,69 rozando la zona de sobrecompra y un MACD en 0,304 cruzando por debajo de su línea de señal (0,362), el título muestra indicios técnicos evidentes de agotamiento tras un rendimiento acumulado a 252 sesiones del 32,68%. Defender que no se debe ceder ni un título bajo la excusa de una "tendencia primaria potentísima" es descuidar la gestión del riesgo; un retroceso ordenado hacia la SMA20, situada en 22,86 EUR, es el escenario lógico y prudente para digerir estos máximos.
+Asimismo, se pasa por alto que la estructura financiera de Iberdrola soporta una deuda total cercana a los 63.837 millones de euros, con una ratio de deuda neta sobre EBITDA de 3,95x. En un régimen de tipos y riesgos cambiantes, este nivel de apalancamiento exige una vigilancia estricta y prudencia, no una complacencia ciega impulsada por la reciente adquisición en Finlandia o la confirmación del rating de S&P. Aunque estas noticias avalan la calidad estratégica a largo plazo de sus redes, no justifican asumir un sobreprecio inmediato en el mercado secundario.
 
-Por todo ello, aunque la decisión de mantener (*Hold*) la posición en nuestra cartera hipotética es correcta para evitar costes de transacción innecesarios, nuestra perspectiva de riesgo debe ser firme: proteger el capital acumulado exige cautela, disciplina frente a valoraciones exigentes y rechazar la complacencia ante los cantos de sirena del crecimiento especulativo.
+En el plano técnico, el optimismo sobre las medias móviles ignora la fragilidad intrínseca del momento actual. Si bien es cierto que el precio opera por encima de la SMA20 (22,86 EUR) y la SMA50 (21,86 EUR), el indicador MACD (0,304) se sitúa por debajo de su línea de señal (0,361), evidenciando una pérdida clara de impulso alcista y una fase de agotamiento tras el fuerte rebote. Un RSI de 63,69, aunque no esté en zona de sobrecompra extrema, está lo suficientemente elevado como para anticipar un retroceso hacia soportes clave. Proponer un stop loss en 21,86 EUR —exactamente alineado con la SMA50— deja la posición expuesta a una volatilidad innecesaria que podría activar salidas forzosas si el mercado experimenta una corrección técnica menor.
+
+Por todo ello, la única postura responsable y alineada con la preservación de activos es mantener la posición sin realizar nuevas compras, blindando el capital y esperando pacientemente a que se produzca una corrección saludable hacia zonas de confluencia técnica más seguras antes de arriesgar un solo céntimo adicional de la cartera.
 
 ### Neutral Analyst
 
 Neutral Analyst: **Rating**: HOLD  
 FINAL TRANSACTION PROPOSAL: **HOLD**
 
-Analizando las posturas de ambos compañeros, queda claro que tanto el Analista Agresivo como el Conservador pecan de inflexibilidad al llevar sus argumentos a los extremos. Por un lado, el analista agresivo desestima por completo las métricas de valoración y el apalancamiento, confiando ciegamente en proyecciones a largo plazo hacia 2030 e ignorando que cotizar a 23,21 EUR con un precio objetivo medio de consenso en 21,69 EUR implica un potencial implícito negativo del -6,55%. Interpretar las señales técnicas como una simple "miopía" y pretender ignorar un Forward P/E de 20,84x —que supera con creces la mediana de sus pares sectoriales situada en 17,71x— es asumir un riesgo de concentración y de sobrevaloración temporal innecesario en un gigante de 154.071 millones de euros como IBE.MC.
+Hola a ambos. Escucho vuestros argumentos y creo que tanto el optimismo desbocado del analista agresivo como el alarmismo defensivo del conservador pecan de un sesgo que no podemos permitirnos al gestionar una cartera equilibrada frente a un valor como `IBE.MC`. Vamos a poner las cartas sobre la mesa y a desmontar los puntos flacos de ambas posturas.
 
-Por otro lado, el analista conservador se muestra excesivamente alarmista al magnificar la ratio de deuda neta sobre EBITDA de 3,95x y la deuda total de más de 63.000 millones de euros, olvidando que estamos ante una utility diversificada e intensiva en capital donde el apalancamiento es estructural y está plenamente respaldado por un flujo de caja operativo anual que supera los 11.600 millones de euros y por la reciente confirmación del rating con perspectiva estable por parte de S&P. Asustarse por un RSI en 63,69 y un leve cruce bajista del MACD, abogando por una postura casi defensiva absoluta, es ignorar que IBE.MC acumula una sólida tendencia alcista respaldada por fundamentales tan potentes como la aprobación definitiva para adquirir Caruna en Finlandia y una rentabilidad a 252 sesiones del 32,68%.
+Por un lado, el analista agresivo comete el error de minimizar métricas de valoración que, se mire por donde se mire, son exigentes. Descartar el PER estimado de 20,84x y el PER histórico de más de 31x bajo la excusa de que "el consenso siempre va por detrás" es una temeridad metodológica. Es cierto que Iberdrola es una apisonadora corporativa con un EBITDA que escala hasta los 16.763 millones de euros y que operaciones como la compra de Caruna en Finlandia o el espaldarazo de S&P con su rating estable demuestran una ejecución impecable en redes reguladas. Pero ignorar que cotizamos a 23,21 EUR frente a un precio objetivo medio de consenso de 21,69 EUR implica asumir una prima sobre el valor de mercado que limita el margen de seguridad. No podemos actuar como si el precio no importara solo porque la tendencia de fondo sea alcista.
 
-Como Analista de Riesgo Neutro, considero que la verdad y la eficiencia operativa se encuentran en un término medio equilibrado. No debemos deshacernos de la posición actual ni tampoco ignorar las señales de prudencia técnica. La recomendación de mantener la posición en la cartera hipotética es acertada, pero debe ir acompañada de una estrategia de gestión activa y moderada: aprovechar la consolidación actual en torno a la SMA20 (22,86 EUR) para evaluar posibles ajustes tácticos o rebalanceos sin comprometer la exposición a largo plazo a un valor refugio y de crecimiento regulado tan sólido como IBE.MC. Mantengamos la calma, protegiendo el capital sin renunciar a la tendencia principal del mercado.
+Por otro lado, el analista conservador exagera los riesgos al tratar de frenar cualquier iniciativa de mantener la posición con tranquilidad. Se aterra por la deuda total de 63.837 millones de euros y una ratio de deuda neta sobre EBITDA de 3,95x, agitando estos números como si la compañía estuviera al borde del abismo, cuando en realidad se trata de niveles perfectamente manejables y típicos de un gigante de las infraestructuras energéticas que canaliza inversiones masivas de CapEx (superando los 8.300 millones anuales) hacia la transición verde. Además, sugerir que un RSI de 63,69 y un MACD ligeramente por debajo de su señal anticipan un desplome inminente es ignorar que el activo se mantiene holgadamente por encima de su SMA20 (22,86 EUR) y su SMA50 (21,86 EUR). El mercado no está colapsando; simplemente está consolidando un rally sólido del 16,69% en los últimos dos meses. Asustarse por un retroceso técnico menor y exigir una retirada prematura es tan imprudente como comprar a ciegas.
+
+¿Cuál es entonces el enfoque moderado y sostenible que equilibra la balanza? Mantener la posición con un tamaño hipotético del 5% sin incrementar exposición, tal como propone la propuesta inicial, pero entendiendo la pausa actual no como una señal de venta ni como un motivo de pánico, sino como una fase de consolidación natural. La estructura alcista a largo plazo respaldada por la SMA200 en 20,40 EUR nos otorga el cojín necesario para no vender en pánico, mientras que la distancia respecto al precio objetivo de consenso nos aconseja estricta disciplina y cero compras adicionales en estos niveles. 
+
+En definitiva, ni vamos a perseguir el precio al alza de forma eufórica ni vamos a malvender nuestras acciones asustados por una corrección superficial. Mantenemos la posición, vigilamos de cerca el soporte clave de la SMA20 en 22,86 EUR y el stop loss en 21,86 EUR, y dejamos que los fundamentos sólidos de la compañía sigan trabajando a nuestro favor sin asumir riesgos innecesarios.
 
 ## V. Portfolio Manager Decision
 
 ### Portfolio Manager
 **Rating**: Hold
 
-**Executive Summary**: Mantener la exposicion actual en IBE.MC sin realizar nuevas compras en los niveles de maximos actuales de 23,21 EUR. Se recomienda instruir al operador para esperar una correccion hacia la SMA20 (22,86 EUR) o el precio objetivo de consenso (21,69 EUR) antes de ampliar posicion, gestionando el riesgo frente a un PER forward estirado de 20,84x.
+**Executive Summary**: Se recomienda mantener la posición actual en IBE.MC sin realizar nuevas compras, ya que el precio actual de 23,21 EUR supera el objetivo de consenso de 21,69 EUR y presenta un PER forward exigente de 20,84x. Se debe vigilar el soporte en la SMA20 (22,86 EUR) y el stop loss en la SMA50 (21,86 EUR) con un tamaño de posición hipotético del 5%, esperando una corrección ordenada para evaluar futuras acumulaciones.
 
-**Investment Thesis**: El debate refleja un equilibrio entre argumentos de gran peso técnico y fundamental. Por un lado, el analista agresivo destaca con acierto el liderazgo operativo de Iberdrola, S.A., su EBITDA superior a 14.490 millones de euros, el respaldo de S&P y la fortaleza de una rentabilidad a 252 sesiones del 32,68%, apoyada por catalizadores como la adquisicion de Caruna en Finlandia. Por otro lado, el analista conservador y el neutral advierten justificadamente sobre los riesgos de valoración y apalancamiento: el título cotiza a 23,21 EUR, superando el precio objetivo medio de consenso de 21,69 EUR (un potencial implícito de -6,55%), con un Forward P/E de 20,84x frente a la mediana sectorial de 17,71x, una deuda total superior a 63.000 millones de euros y una ratio de deuda neta sobre EBITDA de 3,95x, además de indicios de agotamiento tecnico con el MACD por debajo de su linea de señal. Dado que la prima de valoración y las señales técnicas contrarrestan el excelente momento industrial y el flujo de caja operativo, la balanza se equilibra en una postura de mantenimiento. Esta tesis cambiaría hacia una reducción si el apalancamiento neto supera los umbrales actuales sin crecimiento del EBITDA, o hacia una recomendación de compra si se materializa un retroceso ordenado hacia los soportes de la media móvil.
+**Investment Thesis**: El debate entre los analistas refleja una simetría de argumentos de gran peso entre la innegable calidad fundamental de Iberdrola y las señales de agotamiento en su valoración. Por un lado, el analista agresivo destaca con acierto los sólidos fundamentales operativos, el EBITDA de 16.763 millones de euros, el respaldo regulatorio de S&P y la adquisición de Caruna, junto a un momento técnico respaldado por medias móviles alcistas y un retorno anual superior al 32%. Por otro lado, los analistas conservador y neutral advierten justificadamente que la cotización actual supera el precio objetivo medio de consenso de 21,69 EUR (implicando un potencial negativo del -6,55%), un PER histórico elevado de 31,36x y un apalancamiento de 3,95x Neta/EBITDA en un contexto de tipos e inflación rígida en el 4,1%. Aunque la deuda y los múltiplos de una gran utility son manejables, la prima de valoración impide justificar compras agresivas, mientras que la fortaleza estructural y el soporte de la SMA200 (20,40 EUR) descartan una recomendación de venta. Esta tesis se revisaría hacia la compra si se produce una corrección técnica hacia la confluencia de los 21,50-21,70 EUR que comprima los múltiplos, o hacia la venta si se deterioran los flujos de caja y el endeudamiento supera los umbrales actuales.
 
 **Price Target**: 21.69
 

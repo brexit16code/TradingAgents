@@ -1,42 +1,36 @@
 **Rating**: REVIEW
 
-**FINAL TRANSACTION PROPOSAL**: HOLD
+**ANÁLISIS DE MERCADO Y MACROECONOMÍA - CORPORACIÓN ACCIONA ENERGÍAS RENOVABLES, S.A. (ANE.MC)**
 
----
+### 1. Contexto Macroeconómico y Sectorial
+Durante la semana analizada (finales de noviembre de 2026), los mercados financieros europeos han experimentado un fuerte rebote técnico impulsado por los sectores de banca y tecnología, cerrando con subidas destacadas en los principales índices (como el IBEX 35, que se situó en los 19.386 puntos el 27 de noviembre de 2026). A nivel macroeconómico en España, el IPC de noviembre de 2026 se situó en el 4,1%, según datos de Rankia, mientras que la agenda financiera semanal ha estado marcada por las cifras de desempleo y vivienda en España y el empleo en EE. UU., en un entorno donde firmas como Ostrum AM proyectan subidas adicionales en las bolsas europeas de cara a 2027 a pesar de un nuevo régimen de riesgos (según publicaciones del 27 de noviembre de 2026).
 
-### Informe de Análisis y Estado Macro-Económico para `ANE.MC` (Corporación Acciona Energías Renovables, S.A.)
+### 2. Análisis Fundamental y Técnico de **ANE.MC**
+Corporación Acciona Energías Renovables, S.A. (**ANE.MC**) cotiza en la bolsa de Madrid (MCE) dentro del sector de Utilities y subsector de energías renovables, con una capitalización bursátil de aproximadamente 6.423 millones de EUR. 
 
-#### 1. Contexto Macroeconómico y de Mercado
-Durante la última semana de noviembre de 2026, los mercados bursátiles europeos han experimentado un fuerte rebote impulsados por sectores como la banca y la tecnología, a pesar de señales de desaceleración en economías clave como la francesa (según titulares recopilados entre el 26 y 27 de noviembre de 2026). Las expectativas sobre la evolución de los tipos de interés en la Eurozona para 2026 y 2027 siguen marcando la pauta para los activos intensivos en capital y deuda, como son las utilities de energías renovables. Asimismo, la inflación en España se situó en el 4,1% en noviembre de 2026.
+* **Situación Técnica**: 
+  - Precio de cierre (27/11/2026): **19,79 EUR**, registrando un rebote reciente del 4,05% en las últimas sesiones, tras sufrir correcciones notables.
+  - Indicadores: RSI de 14 días en 44,46 (neutral), MACD negativo (-0,68) con señal en -0,54, y una volatilidad anualizada del 37,55%. El título se mantiene por debajo de sus medias móviles de 20, 50 y 200 sesiones (SMA20: 20,56 EUR; SMA50: 21,25 EUR; SMA200: 21,74 EUR), acumulando un descenso en el tramo de 63 días del -7,44% y un *drawdown* del -18,79%.
+  
+* **Fundamentales y Cuentas**:
+  - Cuenta de resultados (cierre 2025): Ingresos totales de 2.925 millones de EUR (frente a 3.048 millones en 2024 y 3.547 millones en 2023), con un EBITDA de 1.484 millones de EUR y un beneficio neto de 655 millones de EUR.
+  - Valoraciones: PER histórico (*trailing PE*) de 34,72x y PER estimado (*forward PE*) de 29,45x. El ratio EV/EBITDA se sitúa en 12,04x. Respecto al sector, presenta un PER relativo superior (ratio de 1,66 frente a la mediana de peers en 17,69x).
+  - Deuda y Solvencia: Deuda total de 5.411 millones de EUR (con una deuda neta/EBITDA estimada en torno a 5,06x). El ratio Precio/Valor en Libros (*Price-to-Book*) es de 1,04x, con un valor contable por acción de 19,1 EUR.
+  - Retorno al Accionista: Rentabilidad por dividendo (*dividend yield*) atractiva del 15,16% basada en un dividendo anualizado de 3,00 EUR por acción (aunque el *payout ratio* efectivo y la sostenibilidad de este rendimiento deben evaluarse con prudencia frente a la generación de caja).
+  - Flujo de Caja: El flujo de caja libre (*free cash flow*) sigue siendo negativo (-408,7 millones de EUR en métricas recientes; -596 millones de EUR al cierre fiscal de 2025), lastrado por un fuerte volumen de inversiones de capital (*CapEx* de -979 millones de EUR en 2025).
 
-#### 2. Análisis Fundamental y Situación Financiera de `ANE.MC`
-Basándonos en la información financiera más reciente disponible para `ANE.MC`:
-* **Valoración y Precio**: La acción cotiza a **19,79 EUR** (cierre al 27 de noviembre de 2026), acumulando una rentabilidad a 12 meses de -6,0% y un descenso de aproximadamente -18,79% desde sus máximos recientes (drawdown).
-* **Múltiplos de Valoración**: 
-  * *Trailing P/E*: 35,98x
-  * *Forward P/E*: 29,45x
-  * *EV/EBITDA*: 12,04x
-  * *Price-to-Book*: 1,04x (con un valor contable por acción de 19,1 EUR).
-* **Rentabilidad y Dividendos**: Presenta una rentabilidad por dividendo (*dividend yield*) declarada del 15,16% (con un *dividend rate* de 0,03 y *payout ratio* del 5,27%). *Nota metodológica*: La discrepancia en las métricas de dividendo y rentabilidad requiere cautela analítica adicional debido a posibles ajustes de capital o políticas de retribución extraordinarias registradas en los datos de origen.
-* **Deuda y Flujo de Caja**: La compañía mantiene una deuda total de 5.410,99 millones de EUR (frente a 5.164 millones al cierre de 2025) y una caja de 495 millones de EUR, situando la ratio de deuda neta sobre EBITDA en torno a **5,06x**. El flujo de caja libre (*free cash flow*) continúa siendo negativo (-408,7 millones de EUR en términos de base de datos reciente, y -596 millones al cierre de 2025), reflejando un elevado esfuerzo inversor en CapEx.
-* **Consenso de Analistas**: El precio objetivo medio de los analistas se sitúa en **23,33 EUR** (con un rango entre 17,00 EUR y 28,30 EUR basado en 19 opiniones), lo que implica un potencial de revalorización (*consensus upside*) del **17,87%**.
+* **Consenso de Analistas**:
+  - Precio objetivo medio de consenso: **23,33 EUR**, con un rango que va desde un mínimo de 17,00 EUR hasta un máximo de 28,30 EUR (basado en 19 opiniones de analistas). Esto implica un potencial alcista de consenso (*consensus upside*) del 17,87% frente al precio actual de 19,79 EUR.
 
-#### 3. Evidencia Contraria y de Apoyo
-* **Evidencia de Apoyo (Bullish)**: El título muestra indicios técnicos de estabilización tras fuertes caídas recientes (con un RSI de 44,46 y un volumen de contratación activo que sugiere interés comprador en la zona de soporte actual). Cotiza muy cerca de su valor en libros (P/B de 1,04) y el consenso de analistas otorga un potencial de doble dígito al alza.
-* **Evidencia Contraria (Bearish)**: Los flujos de caja libres negativos recurrentes y una ratio de deuda neta/EBITDA superior a 5x exponen a la compañía a la volatilidad de los tipos de interés y a los precios mayoristas de la electricidad (*pool*). Además, el PER adelantado de ~29,4x es superior a la mediana del sector de *utilities* de referencia (indicado en los datos de valoración relativa como PER relativo superior).
+### 3. Evidencia y Fuentes de Apoyo
+* Citas de cotización y fundamentales: Yahoo Finance (`ANE.MC`), recuperado el 29 de noviembre de 2026.
+* Noticias y titulares macroeconómicos y sectoriales:
+  - *Acciona Energía renace de sus fuertes caídas ¿oportunidad de compra?* (Yahoo, 27/11/2026) - URL: [Yahoo News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNck1tYXlwTHlkNDhLNmFmN2QxYUFWbjZBRVUtMUVOWWF6RDQ3blIzQmd2SlpfQkVCTTY2ME5nejJUUWs2ajdkWG5Ncm4xTWFjZ2QxNkxYMUhsSlBxOG9wbUc0SWRHYzM3U1BnZWlpQXRPemtLbWQzcmRYS2luY21uWGhtOW5mVWNQeHo0bzRQdnJKY1Y2bVAwOEVHY1hVa0R6blE?oc=5)
+  - *Acciones de Acciona Energía: Análisis fundamental y recomendaciones* (Bankinter, 26/11/2026) - URL: [Bankinter](https://news.google.com/rss/articles/CBMifEFVX3lxTE5SdmNDbmpSc0Z2dVpLU1hHN3dkNjk2akpWN1lqSnNvZGFKZnhhNTNWT19HSTRvaGw4THNSYUJoTm9DUy10ZVJKcWd0Vmk1VVhWbHgwSU1TcGlzbkx2RVUydk1sdy0zWjFvUTJhR18ydTFacTEzQ2tiUmh2MDE?oc=5)
+  - *IPC noviembre 2026 baja al 4,1%: ¿cuánto pierden tus ahorros?* (Rankia, 27/11/2026) - URL: [Rankia](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0EzUzJRbjZTS3lLQWladlBEcHo5UmpQaUV1YnkxRU94UjVFVU5XRFFSWklXNHhHODJ4aVQwNUViTTlLeTdVWVlEbTdCN1kzUmZWaEN5VEJxTy02akhlT041M2dycnRsZWpuUmljSDU0cHBGV3NacGZPZWROWm5HNkZKZ1NZdFZvb2NOSTNNT3o3Zw?oc=5)
 
-#### 4. Datos Faltantes
-* No se dispone de las actas detalladas de la última junta de accionistas ni del desglose pormenorizado por geografías de la generación eólica/fotovoltaica para el trimestre en curso.
+### 4. Datos Faltantes
+* No se dispone de las actas detalladas de la última junta de accionistas ni del desglose pormenorizado por geografías de la capacidad instalada exacta en tiempo real para el cierre de noviembre de 2026 más allá de las estimaciones estándar de los estados financieros suministrados.
 
----
-
-### Resumen de Puntos Clave
-
-| Categoría | Métrica / Indicador | Valor / Detalle | Implicación para el Inversor |
-| :--- | :--- | :--- | :--- |
-| **Precio y Mercado** | Cotización Actual (`ANE.MC`) | 19,79 EUR (al 27/11/2026) | Rebote reciente del 4,05% tras un ciclo bajista. |
-| **Valoración** | Forward P / E | 29,45x | Valuación exigente en comparación con la mediana de sus pares (17,71x). |
-| **Deuda y Solvencia** | Deuda Neta / EBITDA | ~5,06x | Nivel de apalancamiento elevado, sensible a costes de financiación. |
-| **Flujo de Caja** | Free Cash Flow | Negativo (-408M a -596M EUR) | Continuidad de intensas inversiones en capacidad renovable. |
-| **Consenso** | Target Mean Price | 23,33 EUR (19 analistas) | Potencial alcista estimado del 17,87% hacia el precio objetivo medio. |
-| **Macroentorno** | Inflación España / Tipos | IPC nov. 2026 al 4,1% | Entorno de tipos y coste de vida que condiciona los márgenes sectoriales. |
+| Concepto / Métrica | Valor Actual / Estimado (`ANE.MC`) | Observaciones Clave |
+| :--- |

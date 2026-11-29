@@ -1,66 +1,44 @@
-**Rating**: REVIEW
-
-**FINAL TRANSACTION PROPOSAL**: HOLD
-
----
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: HOLD
 
 ### Informe Fundamental Integral: Iberdrola, S.A. (`IBE.MC`)
 
-Fecha de análisis: 28 de noviembre de 2026  
-Cotización de referencia: **23,21 EUR** (cierre al 27 de noviembre de 2026)  
-Mercado: MCE (Bolsa de Madrid, España)  
-Sector y Negocio: Utilities / Utilities - Diversified  
+#### 1. Perfil de la Empresa y Contexto de Negocio
+Iberdrola, S.A. (`IBE.MC`) es una de las mayores empresas energéticas del mundo y líder global en energías renovables, clasificada en el sector *Utilities / Utilities - Diversified* y cotizando en la Bolsa de Madrid (MCE) en Euros (EUR). Su estrategia de negocio se centra fuertemente en las redes de distribución eléctrica (respaldada recientemente por la confirmación del *rating* con perspectiva estable por S&P y la aprobación para adquirir la participación mayoritaria en la finlandesa Caruna), la expansión de energías limpias y una sólida diversificación geográfica (España, Reino Unido, EE. UU., Brasil y otros mercados europeos).
 
----
+#### 2. Análisis de Estados Financieros y Evolución Histórica
+Los datos financieros extraídos de los estados contables muestran una trayectoria de crecimiento sólida en ingresos y beneficios netos en los últimos ejercicios:
 
-#### 1. Perfil Corporativo y Estrategia Reciente (Noviembre 2026)
-Iberdrola (`IBE.MC`) se mantiene como una de las mayores empresas energéticas globales diversificadas, con una capitalización bursátil de aproximadamente **154.070 millones de EUR**. Las últimas noticias de la semana apuntan a catalizadores relevantes de crecimiento a largo plazo y la validación de su perfil crediticio:
-* **Aprobación de Caruna**: A finales de noviembre de 2026 (26/11/2026), Iberdrola obtuvo la aprobación final para adquirir la participación mayoritaria en la compañía finlandesa de redes de distribución **Caruna**, reforzando su enfoque estratégico en negocios regulados de redes.
-* **Respaldo Crediticio y Estrategia**: S&P confirmó recientemente el *rating* de la compañía con perspectiva estable, avalando su apuesta estratégica por las redes de transporte y distribución eléctrica.
-* **Proyecciones de Mercado**: Informes recientes de bancos de inversión (como Deutsche Bank) estiman un potencial de beneficios netos superiores a los consensuados por el mercado de cara a 2030 (con expectativas de alcanzar los 10.000 millones de euros de beneficio neto), apuntando a un potencial alcista en bolsa de hasta el 19% según analistas locales (*Yahoo Finance / Finanzas.com*, 25-27 de noviembre de 2026).
-* **Desinversiones/Optimización de Cartera**: La compañía ha descartado proyectos secundarios de menor escala, como una iniciativa de amoníaco verde en Portugal de 427 millones de euros (*MarketScreener España*, 26/11/2026), priorizando la asignación de capital hacia activos de redes y renovables centrales.
+*   **Cuenta de Resultados (Income Statement):**
+    *   **2023:** Ingresos Totales de 49.335 millones de euros, EBITDA de 14.906 millones de euros y un Beneficio Neto de 4.803 millones de euros.
+    *   **2024:** Ingresos Totales de 42.988 millones de euros, EBITDA de 15.192 millones de euros y un Beneficio Neto de 5.612 millones de euros.
+    *   **2025:** Ingresos Totales de 44.076 millones de euros, EBITDA de 16.763 millones de euros y un Beneficio Neto de 6.285 millones de euros.
+    *   *Tendencia:* Se observa una recuperación y expansión constante de la rentabilidad operativa (EBITDA y Net Income) tras los picos de precios energéticos de 2023, consolidando un margen neto saludable cercano al 14,74% (*profit margins*).
 
----
+*   **Balance de Situación (Balance Sheet):**
+    *   **Total Activos:** Pasaron de 150.033 millones de euros en 2023 a 158.293 millones en 2024 y alcanzaron los 160.762 millones de euros al cierre de 2025.
+    *   **Deuda Total:** La deuda total se ha mantenido en niveles estables a pesar de la expansión, registrando 61.646 millones en 2023, 57.731 millones en 2024 y 57.231 millones al cierre de 2025 (la cifra reportada en métricas de mercado actuales asciende a ~63.837 millones de euros con un efectivo de 6.634 millones, situando la ratio Deuda Neta/EBITDA en un prudente 3.95x).
+    *   **Patrimonio Neto (Stockholders' Equity):** Ha crecido progresivamente desde 43.111 millones de euros (2023) hasta 50.068 millones de euros (2025), lo que refuerza la solvencia patrimonial.
 
-#### 2. Análisis Financiero y Historial de Resultados
-Los estados financieros consolidados de la compañía muestran una tendencia de crecimiento sostenido tanto en ingresos como en rentabilidad operativa y neta durante los últimos ejercicios:
+*   **Flujos de Caja (Cash Flow):**
+    *   **Flujo de Caja Operativo:** 12.130 millones de euros (2023), 11.925 millones de euros (2024) y 11.635 millones de euros (2025).
+    *   **CapEx (Inversiones de Capital):** -7.877 millones de euros (2023), -8.375 millones de euros (2024) y -8.318 millones de euros (2025).
+    *   **Flujo de Caja Libre (FCF):** 4.253 millones de euros (2023), 3.550 millones de euros (2024) y 3.317 millones de euros (2025).
 
-* **Evolución de Ingresos y EBITDA**:
-  * *Ejercicio 2023*: Ingresos de 49.335 millones de EUR | EBITDA de 14.906 millones de EUR | Beneficio Neto de 4.803 millones de EUR.
-  * *Ejercicio 2024*: Ingresos de 42.988 millones de EUR | EBITDA de 15.192 millones de EUR | Beneficio Neto de 5.612 millones de EUR.
-  * *Ejercicio 2025*: Ingresos de 44.076 millones de EUR | EBITDA de 16.763 millones de EUR | Beneficio Neto de 6.285 millones de EUR.
-  *(Fuente: Datos de estados financieros adjuntos correspondientes a las fuentes oficiales de Yahoo Finance)*.
+#### 3. Métricas Financieras y de Valoración Clave
+*   **Precio de Cotización (al 27/11/2026):** 23,21 EUR.
+*   **Capitalización Bursátil:** ~154.071 millones de EUR.
+*   **PER (Trailing):** 31,36x | **PER (Forward):** 20,84x.
+*   **Precio/Valor en Libros (P/B):** ~3,00x.
+*   **Valor de Empresa / EBITDA (EV/EBITDA):** 15,18x.
+*   **Dividendo:** Rentabilidad por dividendo (*dividend yield*) del 2,93%, con un pago total (*dividend rate*) de 0,68 EUR por acción y un *payout ratio* del 87,06%.
+*   **Consenso de Analistas:** El precio objetivo medio fijado por el consenso de analistas (basado en 24 opiniones) se sitúa en 21,69 EUR (con un rango entre 18,00 EUR y 26,00 EUR), lo que implica una potencial variación negativa de aproximadamente -6,55% frente al precio actual de mercado de 23,21 EUR.
 
-* **Balance de Situación**:
-  * *Activos Totales*: 150.033 millones de EUR (2023) $\rightarrow$ 158.293 millones de EUR (2024) $\rightarrow$ 160.762 millones de EUR (2025).
-  * *Patrimonio Neto (Stockholders Equity)*: 43.111 millones de EUR (2023) $\rightarrow$ 47.125 millones de EUR (2024) $\rightarrow$ 50.068 millones de EUR (2025).
-  * *Deuda Total*: 61.646 millones de EUR (2023) $\rightarrow$ 57.731 millones de EUR (2024) $\rightarrow$ 57.231 millones de EUR (2025). En la instantánea a corto plazo, la deuda total figura en 63.837 millones de EUR frente a una caja de 6.634 millones de EUR (Ratio Deuda Neta / EBITDA de aproximadamente **3.95x**).
+#### 4. Análisis Técnico y de Mercado
+*   **Indicadores de Momento:** RSI (14) en 63,69 (zona neutral-alcista, sin sobrecompra extrema). MACD positivo (0,30) aunque ligeramente por debajo de su línea de señal (0,36).
+*   **Medias Móviles:** Cotiza por encima de sus medias móviles clave (SMA20: 22,86 EUR; SMA50: 21,86 EUR; SMA200: 20,39 EUR), reflejando una tendencia alcista a medio y largo plazo.
+*   **Rentabilidades recientes:** Retorno de 5,02% a 21 sesiones y de 32,68% a 252 sesiones.
 
-* **Flujos de Caja**:
-  * *Flujo de Caja Operativo*: 12.130M EUR (2023) $\rightarrow$ 11.925M EUR (2024) $\rightarrow$ 11.635M EUR (2025).
-  * *Inversiones de Capital (CapEx)*: -7.877M EUR (2023) $\rightarrow$ -8.375M EUR (2024) $\rightarrow$ -8.318M EUR (2025).
-  * *Flujo de Caja Libre (FCF)*: 4.253M EUR (2023) $\rightarrow$ 3.550M EUR (2024) $\rightarrow$ 3.317M EUR (2025).
-
----
-
-#### 3. Métricas de Valoración y Indicadores de Mercado
-* **PER (Trailing P/E)**: 31,36x
-* **PER Estimado (Forward P/E)**: 20,84x
-* **Precio sobre Valor en Libros (P/B)**: ~3,00x (con un valor contable por acción de 7,74 EUR).
-* **EV / EBITDA**: 15,18x
-* **Dividendo**: Ofrece un *dividend yield* estimado del **2,93%** (tasa de dividendo de 0,68 EUR, ratio de pago *payout* de aprox. 87%).
-* **Consenso de Analistas**: El precio objetivo medio fijado por el consenso de analistas (sobre un panel de 24 opiniones) se sitúa en **21,69 EUR** (con un rango entre un mínimo de 18,00 EUR y un máximo de 26,00 EUR). 
-* **Desviación respecto al Consenso**: Con la cotización actual en **23,21 EUR**, la acción cotiza ligeramente **por encima** del precio objetivo medio del consenso, arrojando una divergencia de upside negativo del **-6,55%** frente a dicho promedio estático, a pesar de que los analistas y noticias recientes valoran positivamente los nuevos ciclos de crecimiento hacia 2030.
-
----
-
-#### 4. Indicadores Técnicos Clave
-* **RSI (14)**: 63,69 (zona de fortaleza moderada, próxima a la sobrecompra pero sin señales extremas de giro bajista inmediato).
-* **MACD**: 0,30 (con línea de señal en 0,36).
-* **Medias Móviles**: El precio actual (23,21 EUR) se encuentra holgadamente por encima de su SMA de 20 sesiones (22,86 EUR), SMA de 50 sesiones (21,86 EUR) y SMA de 200 sesiones (20,40 EUR), confirmando una tendencia alcista a medio y largo plazo.
-* **Rentabilidades acumuladas**: Retorno a 21 sesiones del +5,02%; retorno a 63 sesiones del +16,69%; retorno a 252 sesiones del +32,68%.
-
----
-
-#### 5. Datos Faltantes y Advertencias (Missing Data)
-* No se han suministrado carteras de inversión hipotéticas de asignación directa ni los flujos detallados detallados de desglose de efectivo operativo fraccionado trimestral para el ejercicio en curso de 2
+#### 5. Noticias Recientes y Eventos Relevantes (Semana del 23 al 29 de noviembre de 2026)
+*   **S&P Rating:** S&P confirmó la calificación crediticia de Iberdrola con perspectiva 'estable', avalando su apuesta estratégica por las redes de transporte y distribución eléctrica ([Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVdBeEVpNWs0dGJwaldaeWpVbmlYYWI4bjdDNXduVnQ3SG1jS2Q5TldLeFlDaUY3el9NQ0JOZ3owTi1LOGZxalJmMDJOem9Hb0VOWmxHOUFLcjRxTmxrM0ZUazFhdktpWG5RV2hvNlRtQ1hRZU05VFpoWWx5RUQ2Z0dLSkFHWmUxTHc?oc=5), 2026-11-26).
+*   **Expansión y Desinversiones:** La compañía obtuvo la aprobación final para adquirir la participación mayoritaria en la empresa finlandesa Caruna ([Yahoo](https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUdsRWpnZV9Ia0xNaXotT01TbGpFLUJUNkZHMWdGQkIwOGxTdXZIVWUwX29PMmZqb2pmdjZNcmttUExCMlFxSjgwYmNtLU9UamlKZ3pXd2J4YURYc1dyOWdYbXdNSndxTVVvSGgtbFdsZ

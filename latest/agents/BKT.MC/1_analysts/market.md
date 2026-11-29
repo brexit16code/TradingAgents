@@ -1,59 +1,43 @@
 **Rating**: HOLD  
-
-### Análisis Fundamental y de Mercado para `BKT.MC` (Bankinter, S.A.)
-
-A continuación se presenta un análisis detallado y matizado de la situación de **Bankinter (`BKT.MC`)**, entidad cotizada en la Bolsa de Madrid dentro del sector financiero (Bancos Regionales), con base en los datos de la instantánea verificada a fecha **28 de noviembre de 2026** y la información contextual disponible.
+FINAL TRANSACTION PROPOSAL: Mantener posición actual en BKT.MC dada la valoración contenida, rendimiento por dividendo atractivo y prudencia ante la volatilidad reciente del sector bancario europeo, a la espera de una ruptura técnica de soportes y resistencias clave.
 
 ---
 
-### 1. Contexto de Mercado y Evolución Reciente
-* **Precio de Cierre Actual:** 13,96 EUR (precio de referencia a 27 de noviembre de 2026).
-* **Rentabilidad y Tendencia:** El valor muestra un comportamiento mixto en el corto y medio plazo. Presenta una rentabilidad a 21 sesiones de **-1,17%** y una caída más acusada a 63 sesiones de **-16,00%** (con un rendimiento relativo frente al índice de referencia de -13,98 puntos porcentuales). No obstante, en el horizonte de 252 sesiones registra un ligero avance del **1,90%**. El título se encuentra en un proceso de corrección desde sus máximos recientes, situándose un **-17,66%** por debajo de su máximo de drawdown, operando por debajo de sus medias móviles de 20, 50 y 200 sesiones (SMA20: 14,26 EUR; SMA50: 14,93 EUR; SMA200: 14,80 EUR).
-* **Volatilidad:** La volatilidad anualizada del activo se sitúa en un **28,28%**, lo que denota un perfil de riesgo moderado-alto en el entorno actual de mercado.
+### Informe de Análisis Técnico y Fundamental: Bankinter, S.A. (`BKT.MC`)
 
-### 2. Fundamentos Financieros y Valoración
-* **Capitalización Bursátil:** ~12.550 millones de EUR.
-* **Múltiplos de Valoración:** 
-  * *Trailing P/E:* 10,92x
-  * *Forward P/E:* 9,61x (inferior a la mediana sectorial de pares en la muestra analizada, situada en 10,11x, lo que otorga un ratio relativo de 0,95x, sugiriendo una valoración atractiva o ligeramente descontada frente a sus comparables Ibex).
-  * *Price to Book (P/B):* 1,87x, respaldado por un valor contable (*Book Value*) de 7,45 EUR por acción.
-* **Rentabilidad y Eficiencia:** 
-  * *Return on Equity (ROE):* Sólido, en el **17,64%**, reflejando una alta capacidad de generación de beneficios sobre los recursos propios.
-  * *Margen de Beneficio:* Excepcional margen neto del **41,13%** sobre los ingresos totales.
-  * *Crecimiento:* Crecimiento de ingresos del **5,5%** y crecimiento de beneficios del **10,0%**.
-* **Retorno al Accionista (Dividendos):** 
-  * Bankinter mantiene un atractivo perfil de dividendo con una rentabilidad por dividendo (*Dividend Yield*) estimada entre el **4,42% y el 4,44%** y un *payout ratio* sostenible del **48,64%**. 
-  * Como evento corporativo próximo relevante, destaca el anuncio del pago de un dividendo bruto de **0,34 euros por acción** programado para el **2 de diciembre de 2026** (fuente: *Radio Intereconomía*, 25-11-2026).
-* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en **16,70 EUR** (con un rango que va desde un mínimo de 10,30 EUR hasta un máximo de 22,50 EUR, basado en 22 opiniones de analistas), lo que implica un potencial de revalorización (*consensus upside*) del **19,66%** desde el precio actual de 13,96 EUR.
+#### 1. Contexto de Mercado y Datos Fundamentales
+A fecha de 29 de noviembre de 2026, el valor analizado es **Bankinter, S.A. (`BKT.MC`)**, entidad cotizada en la Bolsa de Madrid (MCE) perteneciente al sector financiero (Bancos Regionales). 
+* **Precio de Cierre (27/11/2026):** 13,96 EUR (`technical.close`)
+* **Capitalización de Mercado:** 12.545.800.192 EUR (`fundamentals.marketCap`)
+* **PER (Trailing):** 10,92 / **PER (Forward):** 9,61 (`fundamentals.trailingPE`, `fundamentals.forwardPE`)
+* **Precio sobre Valor en Libros (P/B):** 1,87 (`fundamentals.priceToBook`)
+* **Rentabilidad por Dividendo (Dividend Yield):** ~4,42% (`fundamentals.dividendYield`), con un *payout ratio* de 48,64% (`fundamentals.payoutRatio`).
+* **Consenso de Analistas (Precio Objetivo Medio):** 16,705 EUR, con un rango entre 10,30 EUR y 22,50 EUR (22 opiniones de analistas, `fundamentals.targetMeanPrice`, `fundamentals.targetLowPrice`, `fundamentals.targetHighPrice`). Esto arroja un potencial alcista de consenso (*consensus upside*) del 19,66%.
 
----
+#### 2. Análisis Financiero y de Resultados
+De acuerdo con los estados financieros suministrados:
+* **Ingresos Totales (Total Revenue):** Evolución positiva ascendiendo desde 2.913,7M EUR en 2023 hasta 3.082,4M EUR en 2024 y 3.128,4M EUR al cierre de 2025 (`statements` de ingresos).
+* **Beneficio Neto (Net Income):** Crecimiento sostenido desde 844,8M EUR (2023) a 952,9M EUR (2024) y 1.089,9M EUR en 2025 (`statements` de ingresos).
+* **Rentabilidad sobre Recursos Propios (ROE):** 17,64% (`fundamentals.returnOnEquity`), lo que refleja una excelente eficiencia operativa y rentabilidad sobre el capital propio en comparación con la media histórica del sector bancario regional.
+* **Flujo de Caja:** Se observa un flujo de caja operativo negativo al cierre de 2025 (-598,8M EUR) y un flujo de caja libre negativo (-766,6M EUR) (`statements` de cashflow), lo cual es común en la dinámica contable y de balance de grandes entidades financieras, donde las variaciones en activos y pasivos de operación difieren de las empresas industriales. *Nota metodológica:* No se aplican reglas de deuda industrial/EBITDA ni PER industrial, dada su clasificación como entidad bancaria.
 
-### 3. Análisis Técnico y Dinámica de Indicadores Seleccionados
-De acuerdo con los parámetros técnicos suministrados en la instantánea de `BKT.MC`:
-* **RSI (14):** Se encuentra en un nivel neutral de **43,33**, lo que indica ausencia de condiciones extremas de sobrecompra o sobreventa, dejando espacio para movimientos en ambas direcciones según el flujo macroeconómico.
-* **MACD:** Mide **-0,315** con una línea de señal (*macd_signal*) de **-0,286**. La posición negativa de la línea MACD por debajo de su señal confirma el sesgo bajista de corto plazo derivado de la reciente corrección de precios.
-* **Medias Móviles (SMA):** El precio cotiza por debajo de la SMA de 50 sesiones (14,93 EUR) y de la SMA de 200 sesiones (14,80 EUR), lo que indica que la tendencia a medio y largo plazo se halla en fase de consolidación o corrección técnica, requiriendo la reconquista de los 14,80-14,95 EUR para invalidar el sesgo lateral-bajista actual.
+#### 3. Análisis Técnico y Dinámica de Precios
+* **Tendencia y Medias Móviles:** El precio de cierre más reciente se sitúa en 13,96 EUR, por debajo de sus principales medias móviles de referencia: la SMA de 20 sesiones (14,26 EUR), la SMA de 50 sesiones (14,93 EUR) y la SMA de 200 sesiones (14,80 EUR). Esto indica una fase correctiva a medio plazo o consolidación lateral bajista.
+* **Osciladores de Momento:** 
+  * **RSI (14):** Se encuentra en 43,33 (`technical.rsi14`), reflejando una zona neutral con ligera inclinación bajista, lejos de condiciones de sobrecompra o sobreventa extrema.
+  * **MACD:** Muestra valores negativos (`technical.macd`: -0,315; `technical.macd_signal`: -0,286), confirmando el sesgo bajista a corto plazo derivado del retroceso desde los máximos previos.
+* **Volatilidad y Drawdown:** La volatilidad anualizada se sitúa en el 28,28% (`technical.volatility_pct`), mientras que el *drawdown* actual alcanza el -17,66% desde los máximos del periodo (`technical.drawdown_pct`).
 
----
+#### 4. Contexto Macroeconómico Reciente (Titulares de Referencia)
+Las bolsas europeas han mostrado un tono de rebote generalizado a finales de noviembre de 2026 (impulsadas por tecnología y banca, con subidas semanales notables en el IBEX 35, que cerró en 19.386 puntos el 27 de noviembre de 2026, +1,72%), a pesar de la preocupación por la inflación en España (IPC de noviembre de 2026 bajando al 4,1%) y las tensiones en torno al empleo en EE. UU. y la vivienda (fuentes: [Rankia](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0EzUzJRbjZTS3lLQWladlBEcHo5UmpQaUV1YnkxRU94UjVFVU5XRFFSWklXNHhHODJ4aVQwNUViTTlLeTdVWVlEbTdCN1kzUmZWaEN5VEJxTy02akhlT041M2dycnRsZWpuUmljSDU0cHBGV3NacGZPZWROWm5HNkZKZ1NZdFZvb2NOSTNNT3o3Zw?oc=5), [Revista Consejeros](https://news.google.com/rss/articles/CBMiswFBVV95cUxPeWVOQ0s2YndkWDZKOVNkc2JxQVpEeTI1anNES3NfRnJmYTlaMHQwT0dEZTlWbFl0VnBwWjRhZnI4T09hdkZfZUV0ZmFRSm5GUFdYZ1A1ZW80TWctZ0NfcEM1c3ZHY3dNYTBRTFc0cmlMUG9ySHVOZXlpdDFpMEZhY1ZsVzhoRzZFUjhPd195OE9FMTdRcXFsMWh3aHdpVy1aU0dxNktISUphTTNpLVU1Z1V5OA?oc=5)).
 
-### 4. Eventos Recientes y Noticias Destacadas
-* **Resultados a Septiembre:** La entidad reportó un beneficio neto de 901 millones de euros hasta septiembre de 2026, evidenciando la resiliencia de su negocio principal (*Rankia*, 26-11-2026).
-* **Entorno Macroeconómico:** Los datos de IPC en España para noviembre de 2026 se moderaron al 4,1%, en un contexto donde las bolsas europeas muestran rebotes generalizados y los inversores vigilan de cerca las perspectivas de tipos de interés del Banco Central Europeo para el cierre de 2026 y 2027 (*Bankinter / Rankia*, 27-11-2026).
-
----
-
-### 5. Datos Faltantes y Advertencias Metodológicas
-* **Datos Faltantes:** No se dispone en el conjunto de datos de los flujos detallados de caja operativo y libre normalizados para los últimos trimestres intermedios consistentes con el estándar industrial no financiero (los flujos de caja reportados en extractos bancarios requieren lectura prudente por la naturaleza del balance financiero). Tampoco se dispone de métricas de EBITDA (dado que no aplica analíticamente a entidades bancarias).
-* **Limitaciones:** Los precios objetivos de los analistas son estimaciones de consenso y no valores intrínsecos garantizados. Las valoraciones bancarias deben interpretarse bajo la óptica de múltiplos patrimoniales (P/B, ROE) en lugar de múltiplos industriales de deuda/EBITDA.
-
----
-
-### Resumen Estructurado (Tabla Clave)
-
-| Componente | Métrica / Dato Clave | Observación Analítica |
-| :--- | :--- | :--- |
-| **Precio Actual (`BKT.MC`)** | 13,96 EUR (al 27/11/2026) | Corrección del -17,66% desde máximos recientes; por debajo de SMA50/SMA200. |
-| **Valoración (P/E)** | Forward P/E: 9,61x | Descuento moderado frente a la mediana de pares sectoriales (10,11x). |
-| **Rentabilidad (ROE)** | 17,64% | Alta eficiencia en la generación de valor sobre el capital propio. |
-| **Dividendo** | ~4,44% (Yield) / Payout: 48,64% | Dividendo de 0,34 EUR brutos exigible el 2 de diciembre de 2026. |
-| **Momentum Técnico** | RSI(14): 43,33
+#### 5. Selección Óptima de Indicadores Complementarios
+Siguiendo los criterios metodológicos de selección de indicadores sin redundancias para supervisar la evolución de `BKT.MC`:
+1. `close_50_sma`: Para identificar la dirección de tendencia a medio plazo y actuar como resistencia dinámica.
+2. `close_200_sma`: Como referencia estructural de largo plazo.
+3. `close_10_ema`: Para capturar giros rápidos de impulso a corto plazo.
+4. `macd`: Para evaluar divergencias y cruces de impulso principal.
+5. `macds`: Como línea de señal para filtrar entradas basadas en el MACD.
+6. `rsi`: Para medir condiciones de sobrecompra/sobreventa en los impulsos de rebote.
+7. `atr`: Para medir la volatilidad actual (`28.28%`) y dimensionar adecuadamente la gestión de riesgo y stops.
+8. `boll`: Banda media de Bollinger (SMA de 20) combinada con bandas de desviación para vigilar potenciales rupturas de rangos de volatilidad.

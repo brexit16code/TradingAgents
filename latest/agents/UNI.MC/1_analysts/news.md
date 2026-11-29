@@ -1,32 +1,46 @@
-Este informe analiza la situación financiera y bursátil de **Unicaja Banco, S.A. (`UNI.MC`)** basándose en la evidencia proporcionada a fecha de 28 de noviembre de 2026.
+**Rating**: HOLD  
 
-### Análisis Fundamental y de Mercado de `UNI.MC`
+### Informe de Análisis de `UNI.MC` (Unicaja Banco, S.A.)
 
-**Resumen Operativo:**
-`UNI.MC` cotiza actualmente a 3,286 EUR, experimentando una tendencia positiva reciente con un incremento del 2,18% en la última sesión. La acción ha mostrado una recuperación notable con un retorno del 34,79% en los últimos 252 días, superando su media móvil de 200 días (3,02 EUR), lo que indica una estructura de tendencia alcista a largo plazo, a pesar de una ligera corrección en el corto plazo (retorno de 63 días de -5,63%).
+#### 1. Contexto Macroeconómico y de Mercado
+El entorno macroeconómico europeo y español de finales de noviembre de 2026 muestra un tono de recuperación en las bolsas europeas impulsado fuertemente por el sector bancario y tecnológico. Entre los datos recientes publicados en España destaca la bajada de la inflación (IPC de noviembre de 2026 hasta el 4,1%), mientras que las agendas financieras debaten sobre el empleo en EE. UU., el paro y los desafíos del sector inmobiliario en España. Las bolsas europeas han prolongado los rebotes semanales, con expectativas positivas de gestoras como Ostrum AM que vislumbran subidas adicionales del 10% en Europa para 2027 a pesar de un nuevo régimen de riesgos.
 
-**Métricas Clave:**
-*   **Valoración:** Con un Forward PE de 11,45 y un ratio Precio/Valor Contable (P/B) de 1,33, la entidad presenta una valoración razonable en comparación con sus pares (mediana del sector de 10,11).
-*   **Rentabilidad y Dividendos:** Ofrece una rentabilidad por dividendo del 5,81%, lo que la posiciona como un activo atractivo para inversores orientados a ingresos. Sin embargo, su ratio de distribución de beneficios (*payout ratio*) es elevado (72,87%), lo que requiere un seguimiento estricto para asegurar la sostenibilidad del dividendo.
-*   **Contexto Macro:** Los datos recientes (27/11/2026) señalan una caída del IPC en España al 4,1%, en un entorno donde las bolsas europeas han mostrado resiliencia y fuertes subidas, impulsadas por el sector bancario y tecnológico.
+#### 2. Fundamentos y Estado Financiero de `UNI.MC`
+Con base en los datos de la instantánea y estados financieros facilitados:
+* **Capitalización de mercado**: 8.443.613.696 EUR.
+* **Valor en Bolsa**: Cotiza a 3,286 EUR (cierre al 2026-11-27), con una subida reciente impulsada por la contratación digital y resultados operativos alentadores.
+* **Valoraciones**: 
+  * PER histórico (*trailing PE*): 12,64x.
+  * PER estimado (*forward PE*): 11,45x.
+  * Ratio Precio/Valor en Libros (*Price to Book*): 1,33x (con un valor en libros por acción de 2,465 EUR).
+  * Rentabilidad por dividendo (*dividend yield*): ~5,78% a 5,81%, con un *payout ratio* de 72,87% y un dividendo de 0,19 EUR.
+* **Cuentas (ejercicio 2025)**:
+  * Ingresos Totales (*Total Revenue*): 2.097.189.000 EUR (frente a 2.128.430.000 EUR en 2024).
+  * Beneficio Neto (*Net Income*): 632.356.000 EUR (experimentando una mejora notable frente a los 573.334.000 EUR de 2024 y 266.703.000 EUR de 2023).
+  * Balance: Activos totales por 98.427.639.000 EUR, Deuda total de 4.113.521.000 EUR y Patrimonio neto (*Stockholders Equity*) de 7.073.410.000 EUR al cierre de 2025.
+  * Flujos de caja: Se observa un flujo de caja operativo negativo en 2025 (-1.420.553.000 EUR) y un FCF negativo (-1.529.603.000 EUR), elemento típico de variaciones en partidas de balance bancarias que requiere seguimiento detallado.
 
-### Perspectiva Estratégica
-La subida reciente de `UNI.MC` (+4% reportado por *Traders Union* el 27/11/2026) se atribuye a un repunte en la actividad de contratación digital y resultados operativos sólidos. No obstante, los analistas mantienen un precio objetivo medio de 3,27 EUR, lo que implica que, al precio actual de 3,286 EUR, la acción cotiza ligeramente por encima de la media de consenso, sugiriendo una valoración justa o una consolidación de corto plazo.
+#### 3. Análisis Técnico y Consenso de Analistas
+* **Técnico**: El precio se sitúa en 3,286 EUR, muy cerca de sus medias móviles de 20 y 50 sesiones (ambas en torno a 3,326 EUR), y por encima de la media de 200 sesiones (3,023 EUR). El RSI de 14 períodos se encuentra neutral en 48,93. La rentabilidad a 252 días muestra un sólido +34,79%.
+* **Consenso**: El precio objetivo medio de los analistas (*targetMeanPrice*) se sitúa en 3,27444 EUR, con un rango de entre 3,0 EUR (mínimo) y 3,9 EUR (máximo) basado en 18 opiniones de analistas. Esto arroja una rentabilidad potencial implícita (*consensus_upside_pct*) prácticamente plana (-0,35%).
 
-**Evidencia de soporte y riesgos:**
-*   **A favor:** Sólida rentabilidad por dividendo, tendencia de precio por encima de la media de 200 días y buenos indicadores de margen operativo (márgenes de beneficio del 32,8%).
-*   **En contra:** Ratio de *payout* exigente y un rendimiento relativo a 63 días que muestra una presión vendedora en los meses recientes (-3,42 pp frente al mercado).
+#### 4. Evidencia y Fuentes Consultadas
+* **Noticias de la compañía**: 
+  * *Traders Union* (2026-11-27): "Las acciones de Unicaja Banco suben más de un 4% gracias al repunte de la actividad de contratación digital y a unos resultados operativos alentadores" ([URL en proveedores RSS](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMElrS1RSWTQ0dGFiSmdmUTN3WkFIY3ZvMVZLZHAtX1dvQk1ua1BTWnV4OTNBMW1NeWZGQ3VHUnlkalc0c1QzYWJzSEhjOXcwYzh0ak5JM1dYcHFfQTVRODJiT3YzUWNhZTlRSERYam91bUpQVlFwRzgyUUotRE1mY1hFb2ltTGR1bjNuMnVqck9LeFpXWkE?oc=5)).
+  * *Rankia* (2026-11-23): Análisis sobre si merece la pena invertir en las acciones de Unicaja ([URL en proveedores RSS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVVXdlVmWXFkWTRFenBjT1VJX3BZSlZaSklkOW1Cb2VYakp5NXFOc3ZqSlozQk9iUGxnMUppcTJWdUtkaXFLc25nSl9CVzJyaGJ0NnBjSFl2V0RDSE1pN0Noa0NfQUlhSWI1SFpYRUdGZmczTFc0bHF2LVZfTnlfczRvX3AwLWlzYVFyZnhUY2c5dlB3TlR4cl9ybWlvc0FuLVdyTDFROVl5Zw?oc=5)).
+* **Datos macroeconómicos contextuales**: Artículos de prensa generalista financiera fechados entre el 26 y el 29 de noviembre de 2026 sobre el comportamiento de las bolsas europeas y la inflación en España.
 
-### Datos faltantes
-No se dispone de datos de flujo de caja libre (*free cash flow*) operativos normalizados ni proyecciones detalladas de crecimiento de beneficios a largo plazo, lo que limita una valoración intrínseca más profunda.
+#### 5. Datos Faltantes y Asuntos a Vigilar
+* Datos de EBITDA o flujos operativos tradicionales no aplican de forma estándar al tratarse de una entidad financiera (*bank*). No se dispone de un desglose pormenorizado en tiempo real del coste de riesgo trimestral más allá de la instantánea anual consolidada de 2025.
 
-| Indicador | Valor / Estado | Comentario |
+---
+
+| Concepto Clave | Valor / Métrica | Implicación para el Inversor |
 | :--- | :--- | :--- |
-| **Precio (`UNI.MC`)** | 3,286 EUR | Tendencia alcista anual sólida. |
-| **Dividend Yield** | 5,81% | Atractivo, pero requiere vigilancia de *payout*. |
-| **Forward PE** | 11,45 | Ligeramente por encima de la mediana del sector. |
-| **Tendencia técnica** | Alcista (>SMA200) | La acción cotiza por encima de su media a largo plazo. |
-| **Consenso Analista** | 3,27 EUR | El mercado ve poco potencial alcista inmediato. |
+| **Precio de Cotización** | 3,286 EUR (al 27/11/2026) | Consolidando niveles técnicos sobre la media móvil de 200 sesiones (3,02 EUR). |
+| **PER Estimado (2026)** | 11,45x | Valoración intermedia en línea con la mediana del sector de Cajas/Bancos Regionales. |
+| **Rentabilidad por Dividendo** | ~5,78% | Atractivo flujo de rentabilidad vía dividendo (payout del 72,87%). |
+| **Consenso de Analistas** | Precio objetivo medio: 3,274 EUR | Upside limitado (-0.35%) frente al precio actual, sugiriendo prudencia a corto plazo. |
+| **Beneficio Neto (2025)** | 632,35 M EUR | Mejora sostenida de la rentabilidad frente a ejercicios anteriores. |
 
-**Rating**: HOLD
-FINAL TRANSACTION PROPOSAL: Mantener posiciones actuales considerando el cumplimiento del precio objetivo del consenso; la rentabilidad por dividendo justifica la retención, pero la entrada en nuevos niveles técnicos requiere una corrección hacia la media de 50 días (3,32 EUR).
+FINAL TRANSACTION PROPOSAL: HOLD

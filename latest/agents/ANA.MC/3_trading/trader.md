@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: El activo muestra una tendencia bajista persistente y una alta volatilidad, lo que desaconseja abrir posiciones nuevas bajo las condiciones técnicas actuales. Aunque el consenso de analistas sugiere un potencial alcista del 20%, el alto apalancamiento (Net Debt/EBITDA de 6,14x) y la incertidumbre corporativa sobre su filial energética actúan como lastres fundamentales. Se recomienda mantener posiciones actuales para evitar vender cerca de niveles de soporte técnico crítico y esperar señales de estabilización en los indicadores de momentum.
+**Reasoning**: Acciona presenta una estructura financiera tensionada con un apalancamiento elevado (Net Debt/EBITDA > 6x) y un payout ratio que pone en entredicho la sostenibilidad del dividendo. A nivel técnico, el valor cotiza bajo sus medias móviles de 50 y 200 periodos, lo que, junto a un RSI de 37.51, sugiere una tendencia bajista vigente que desaconseja nuevas compras a pesar del potencial alcista teórico expresado por el consenso de analistas.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 170.0
+**Stop Loss**: not provided
 
-**Position Sizing**: No incrementar exposición; mantener posición actual limitada a un 3-5% del capital total para mitigar riesgo de volatilidad.
+**Position Sizing**: 0% de asignación adicional; mantener exposición actual sin ampliar hasta observar una consolidación técnica por encima de la media de 200 periodos.
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

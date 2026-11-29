@@ -12,7 +12,7 @@
     "dividends": "Brutos devengados en exfecha; separados del efectivo y sin reinversión."
   },
   "started_at": "2026-11-01T15:07:55.196232+01:00",
-  "updated_at": "2026-11-28T21:51:25.651065+01:00",
+  "updated_at": "2026-11-29T22:01:01.126339+01:00",
   "cursor": "2026-11-27",
   "cash": 26.8,
   "positions": {
@@ -417,6 +417,18 @@
       "requested_at": "2026-11-28T21:51:25.651065+01:00",
       "after": "2026-11-28",
       "source": "paper-history/2026-11-28_325b15af3ca34d7c0c92054c.json",
+      "status": "cancelled",
+      "note": "Una señal posterior sustituye la orden pendiente."
+    },
+    {
+      "id": "cee4f82b5cd406ecce173b82",
+      "ticker": "MRL.MC",
+      "name": "Merlin Properties",
+      "side": "BUY",
+      "rating": "Overweight",
+      "requested_at": "2026-11-29T22:01:01.126339+01:00",
+      "after": "2026-11-29",
+      "source": "paper-history/2026-11-29_d5050dee5ef2418490cfdb7c.json",
       "status": "pending"
     }
   ],
@@ -756,6 +768,14 @@
       "id": "325b15af3ca34d7c0c92054c",
       "observed_at": "2026-11-28T21:51:25.651065+01:00",
       "path": "paper-history/2026-11-28_325b15af3ca34d7c0c92054c.json"
+    },
+    {
+      "report_date": "2026-11-29",
+      "generated_at": "2026-11-29T20:38:03.452153+01:00",
+      "universe_verified": true,
+      "id": "d5050dee5ef2418490cfdb7c",
+      "observed_at": "2026-11-29T22:01:01.126339+01:00",
+      "path": "paper-history/2026-11-29_d5050dee5ef2418490cfdb7c.json"
     }
   ],
   "latest_signals": [
@@ -773,7 +793,7 @@
       "name": "Acerinox",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 14.880000114440918
     },
@@ -782,15 +802,15 @@
       "name": "Aena",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 28.5
     },
     {
       "ticker": "AMS.MC",
       "name": "Amadeus",
-      "rating": "Overweight",
-      "action": "BUY",
+      "rating": "Hold",
+      "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 62.7599983215332
@@ -807,8 +827,8 @@
     {
       "ticker": "ANE.MC",
       "name": "Acciona Energía",
-      "rating": "Hold",
-      "action": "HOLD",
+      "rating": "Underweight",
+      "action": "SELL",
       "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 19.790000915527344
@@ -818,7 +838,7 @@
       "name": "BBVA",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 22.25
     },
@@ -834,8 +854,8 @@
     {
       "ticker": "CABK.MC",
       "name": "CaixaBank",
-      "rating": "Overweight",
-      "action": "BUY",
+      "rating": "Hold",
+      "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 11.520000457763672
@@ -845,7 +865,7 @@
       "name": "Cellnex",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 25.600000381469727
     },
@@ -854,7 +874,7 @@
       "name": "Inmobiliaria Colonial",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 5.085000038146973
     },
@@ -863,14 +883,14 @@
       "name": "Endesa",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 43.7400016784668
     },
     {
       "ticker": "ENG.MC",
       "name": "Enagás",
-      "rating": "Sell",
+      "rating": "Underweight",
       "action": "SELL",
       "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
@@ -881,15 +901,15 @@
       "name": "Fluidra",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 18.790000915527344
     },
     {
       "ticker": "FER.MC",
       "name": "Ferrovial",
-      "rating": "Hold",
-      "action": "HOLD",
+      "rating": "Underweight",
+      "action": "SELL",
       "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 54.880001068115234
@@ -906,9 +926,9 @@
     {
       "ticker": "IAG.MC",
       "name": "IAG",
-      "rating": "Overweight",
-      "action": "BUY",
-      "model": "gemini-3.1-flash-lite",
+      "rating": "Hold",
+      "action": "HOLD",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 5.317999839782715
     },
@@ -926,7 +946,7 @@
       "name": "Indra",
       "rating": "Overweight",
       "action": "BUY",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 57.380001068115234
     },
@@ -942,9 +962,9 @@
     {
       "ticker": "LOG.MC",
       "name": "Logista",
-      "rating": "Hold",
-      "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "rating": "Underweight",
+      "action": "SELL",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 39.060001373291016
     },
@@ -960,9 +980,9 @@
     {
       "ticker": "MRL.MC",
       "name": "Merlin Properties",
-      "rating": "Hold",
-      "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "rating": "Overweight",
+      "action": "BUY",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 11.789999961853027
     },
@@ -971,7 +991,7 @@
       "name": "ArcelorMittal",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 54.41999816894531
     },
@@ -989,7 +1009,7 @@
       "name": "Puig",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 21.020000457763672
     },
@@ -1007,7 +1027,7 @@
       "name": "Repsol",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 27.799999237060547
     },
@@ -1032,9 +1052,9 @@
     {
       "ticker": "SAN.MC",
       "name": "Banco Santander",
-      "rating": "Overweight",
-      "action": "BUY",
-      "model": "gemini-3.1-flash-lite",
+      "rating": "Hold",
+      "action": "HOLD",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 10.902000427246094
     },
@@ -1052,7 +1072,7 @@
       "name": "Solaria",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 14.265000343322754
     },
@@ -1070,7 +1090,7 @@
       "name": "Unicaja",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3.5-flash-lite",
       "price_date": "2026-11-27",
       "close": 3.2860000133514404
     }

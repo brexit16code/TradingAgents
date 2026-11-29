@@ -1,81 +1,62 @@
-**Rating**: HOLD  
-**FINAL TRANSACTION PROPOSAL:** HOLD
+**Rating**: REVIEW
+
+FINAL TRANSACTION PROPOSAL: HOLD
+
+### Informe Fundamental Integral: Enagás, S.A. (`ENG.MC`)
+
+#### 1. Perfil de la Compañía y Contexto de Negocio
+Enagás, S.A. (`ENG.MC`) es el principal gestor técnico del sistema gasista en España y transportista de gas natural, operando dentro del sector de **Utilities** y la subindustria de **Utilities - Regulated Gas**. Su modelo de negocio se basa en infraestructuras reguladas de transporte y almacenamiento de gas, lo que históricamente le ha conferido un perfil defensivo y flujos de caja predecibles. La compañía cotiza en la Bolsa de Madrid (`MCE`) y forma parte del selectivo español `^IBEX`.
+
+#### 2. Análisis de Estados Financieros y Historial Financiero
+Con base en los datos reportados en los estados financieros y métricas fundamentales:
+* **Capitalización de Mercado:** 4.766,06 millones de EUR.
+* **Evolución de Ingresos (Income Statement):** 
+  * 2025: 960,40 millones de EUR (recuperación frente a 2024).
+  * 2024: 905,55 millones de EUR (fuerte caída respecto a periodos anteriores, reflejando ajustes contables o desinversiones).
+  * 2023: 907,57 millones de EUR.
+* **Evolución de Beneficios y EBITDA:**
+  * El EBITDA en 2025 se situó en 762,75 millones de EUR, recuperándose de la anómala lectura de 2024 (80,65 millones de EUR), aunque por debajo de los 810,84 millones de EUR registrados en 2023.
+  * El beneficio neto reportado para 2025 fue de 339,11 millones de EUR, revirtiendo las pérdidas de -299,31 millones de EUR sufridas en 2024 (que incluyeron minusvalías por rotación de activos y deterioros). En 2023 el beneficio neto fue de 342,53 millones de EUR.
+* **Balance General (Balance Sheet):**
+  * Total de activos a cierre de 2025: 6.823,44 millones de EUR (reducción escalonada desde los 8.507,27 millones de EUR en 2023 debido a la optimización de cartera).
+  * Deuda Total: 2.822,89 millones de EUR al cierre de 2025 (y 3.155,80 millones de EUR según la instantánea general más reciente). 
+  * Fondos Propios (Stockholders Equity): 2.301,11 millones de EUR en 2025.
+  * Ratio de Apalancamiento: La deuda neta sobre EBITDA se sitúa en **6.15x**, un nivel elevado que requiere especial monitorización por parte de los inversores.
+* **Flujo de Caja (Cash Flow):**
+  * El flujo de caja operativo en 2025 fue de 212,54 millones de EUR (frente a 454,99 millones de EUR en 2024).
+  * El Flujo de Caja Libre (FCF) reportado para 2025 se redujo a 94,42 millones de EUR (y 192,77 millones de EUR en métricas actualizadas), lo que pone de relieve la estrechez en la cobertura orgánica del dividendo mediante caja libre generada, obligando a una disciplina estricta en el gasto de capital (*Capex*, que fue de 118,12 millones de EUR en 2025).
+
+#### 3. Valoración, Dividendos y Métricas Clave
+* **Múltiplos de Valoración:**
+  * **Trailing P/E:** 13.36x.
+  * **Forward P/E:** 16.13x.
+  * **Precio / Valor en Libros (P/B):** 2.00x.
+  * **EV/EBITDA:** 17.38x.
+* **Dividendos:**
+  * Ofrece una atractiva rentabilidad por dividendo (*Dividend Yield*) del **5,46%** (con un *dividend rate* de 1,00 EUR por acción).
+  * El *Payout Ratio* se sitúa en el **79,96%**, lo que evidencia un esfuerzo importante de retribución al accionista que consume una parte sustancial de las ganancias.
+* **Consenso de Analistas y Precios Objetivo:**
+  * El precio de cotización actual es de **18,31 EUR** (con fecha de precio 2026-11-27).
+  * El precio objetivo medio del consenso (*Target Mean Price*) es de **17,23 EUR**, lo que arroja una rentabilidad potencial implícita negativa o potencial descenso (*consensus upside*) del **-5,90%**.
+  * El rango de analistas oscila entre un objetivo mínimo de 13,00 EUR y un máximo de 19,80 EUR, con una muestra de 19 analistas.
+  * Recientes notas de análisis (como la de Berenberg recogida el 2026-11-24) elevan ligeramente su precio objetivo pero continúan anticipando correcciones o presiones bajistas en bolsa dada su valoración relativa.
+
+#### 4. Aspectos Técnicos Recientes
+* **Cotización y Medias Móviles:** A 18,31 EUR, la acción cotiza por encima de sus medias móviles clave (SMA 20 en 17,88 EUR, SMA 50 en 17,28 EUR y SMA 200 en 16.52 EUR), reflejando un tono alcista a corto y medio plazo (retorno a 252 días del +36,18%).
+* **Indicadores de Momento:** RSI de 14 sesiones en 66,36 (cercano a zona de sobrecompra pero sin rebasarla por completo) y un MACD ligeramente positivo (0,1908).
+* **Volatilidad y Entorno:** Volatilidad anualizada del 14,49%. El contexto macroeconómico reciente de finales de noviembre de 2026 muestra un rebote generalizado de las bolsas europeas y del Ibex 35 impulsado por sectores bancarios y tecnológicos, aunque Enagás mantiene su comportamiento defensivo particular.
+
+#### 5. Datos Faltantes e Incertidumbres
+* No se dispone de un desglose pormenorizado de transacciones de iniciados (*insider transactions*) recientes en la instantánea analizada.
+* Persiste la incertidumbre regulatoria a largo plazo sobre la transición energética y la amortización de los activos de gas natural tradicionales en España y Europa, así como la ejecución exitosa de los nuevos vectores energéticos (hidrógeno verde).
 
 ---
 
-# Informe Fundamental de Inversión: Enagás, S.A. (`ENG.MC`)
+### Resumen Estructurado (Tabla Clave)
 
-Este informe detalla la situación fundamental, financiera y de mercado de **Enagás, S.A. (`ENG.MC`)** con base en los datos disponibles a fecha de 28 de noviembre de 2026.
-
----
-
-### 1. Perfil de la Compañía y Negocio
-* **Identidad y Negocio:** Enagás, S.A. (`ENG.MC`) es una empresa española cotizada en el mercado continuo de Madrid (`MCE`), clasificada en el sector de *Utilities* (Servicios Públicos) y más específicamente en *Utilities - Regulated Gas* (Gas Regulado). Opera como el principal transportista de gas natural en España y Gestor Técnico del Sistema Gasista.
-* **Índice de Referencia:** Benchmark: `^IBEX`.
-* **Moneda de Denominación:** EUR.
-
----
-
-### 2. Análisis Bursátil y Técnico Reciente
-* **Precio de Cierre (27/11/2026):** 18,31 EUR (+1,05% en la sesión).
-* **Rendimientos y Momentum:**
-  * Rentabilidad a 21 sesiones: +3,80%.
-  * Rentabilidad a 63 sesiones: +10,10% (con un rendimiento relativo positivo de +12,31 pp frente al mercado).
-  * Rentabilidad a 252 sesiones (anual): +36,18%.
-* **Indicadores Técnicos:**
-  * RSI (14): 66,36 (zona neutral-alta, aproximándose a sobrecompra pero con tono alcista).
-  * MACD: 0,1908 (ligeramente por debajo de su línea de señal de 0,1985).
-  * Medias Móviles: SMA20 en 17,88 EUR, SMA50 en 17,28 EUR y SMA200 en 16,52 EUR. El precio actual cotiza por encima de todas las medias móviles principales, confirmando una estructura de tendencia alcista a medio y largo plazo.
-  * Volatilidad anualizada: 14,49%.
-  * Drawdown máximo reciente: -0,49%.
-
----
-
-### 3. Análisis Fundamental y Financiero
-* **Capitalización de Mercado:** ~4.766 millones de EUR.
-* **Valoración (Múltiplos):**
-  * **Trailing P/E:** 13,46x.
-  * **Forward P/E:** 16,14x.
-  * **Price to Book (P/B):** 2,00x.
-  * **EV/EBITDA:** 17,38x.
-  * **Valoración Relativa:** Conforme al análisis sectorial de pares (que incluye a `ANE.MC`, `ELE.MC`, `IBE.MC`, `NTGY.MC`, `RED.MC`, `SLR.MC`), el PER forward muestra un ratio de 0,91x respecto a la mediana del grupo (PER mediano de peers: 17,71x), catalogándose como un *PER relativo intermedio*.
-* **Beneficios y Dividendos:**
-  * BPA Trailing (EPS): 1,36 EUR; BPA Forward estimado: 1,13 EUR.
-  * Dividendo por acción (Rate): 1,00 EUR, lo que ofrece una **rentabilidad por dividendo (*dividend yield*) atractiva del 5,46%**.
-  * Ratio de Payout: 79,96%.
-* **Estructura de Balance y Deuda:**
-  * Total de activos (2025): 6.823 millones de EUR (frente a 7.496 millones en 2024 y 8.507 millones en 2023).
-  * Deuda Total (Balance 2025): 2.822,8 millones de EUR (la cifra agregada de deuda total en el snapshot de fundamentos es de 3.155,8 millones frente a un efectivo de 537,3 millones).
-  * Ratio Deuda Neta / EBITDA: 6,15x, lo que evidencia un apalancamiento elevado característico del sector de infraestructuras reguladas intensivas en capital, aunque requiere monitorización continua.
-  * Patrimonio Neto (*Stockholders Equity*): 2.301 millones de EUR (2025).
-* **Cuenta de Resultados (Historial Anual):**
-  * *Ingresos Totales:* 960,4 millones de EUR en 2025 (vs. 905,5 millones en 2024 y 907,5 millones en 2023).
-  * *EBITDA:* 762,8 millones de EUR en 2025 (recuperándose fuertemente tras el bache registrado en 2024 de 80,6 millones, y en línea con los 810,8 millones de 2023).
-  * *Beneficio Neto:* 339,1 millones de EUR en 2025 (recuperándose del resultado negativo de -299,3 millones en 2024 debido a minusvalías/provisiones extraordinarias y volviendo a niveles similares a los 342,5 millones de 2023).
-* **Flujos de Caja (Cash Flow):**
-  * Flujo de caja operativo (2025): 212,5 millones de EUR (455 millones en 2024).
-  * CapEx (2025): -118,1 millones de EUR.
-  * Flujo de caja libre (*Free Cash Flow* 2025): 94,4 millones de EUR (357 millones en 2024).
-
----
-
-### 4. Consenso de Analistas y Noticias Recientes
-* **Consenso de Mercado:**
-  * Número de opiniones de analistas: 19.
-  * Precio objetivo medio (*Target Mean Price*): 17,23 EUR.
-  * Precio objetivo bajo: 13,00 EUR / Precio objetivo alto: 19,80 EUR.
-  * *Consensus Upside:* Dado el precio actual de 18,31 EUR, el potencial de revalorización frente al precio objetivo medio es del **-5,90%**, lo que indica que el mercado cotiza ligeramente por encima de la valoración media de los analistas.
-* **Noticias Recientes y Contexto Macroeconómico:**
-  * *Berenberg (24/11/2026):* "Berenberg eleva ligeramente el precio de Enagás pero sigue esperando caídas en bolsa" (Bolsamania). Esto corrobora la cautela institucional ante valoraciones actuales y el recorrido ajustado frente al consenso.
-  * *Contexto Macro (Noviembre 2026):* IPC en España de noviembre de 2026 baja al 4,1% (Rankia). Los mercados europeos muestran tono de rebote generalizado a finales de noviembre impulsados por sectores tecnológicos y bancarios, mientras las utilities reguladas actúan con dinámicas más defensivas.
-
----
-
-### 5. Datos Faltantes y Limitaciones
-* No se dispone de transacciones de iniciadores (*insider transactions*) específicas en este snapshot.
-* Las estimaciones de crecimiento a largo plazo dependen en gran medida del marco regulatorio de la retribución de redes de gas en España para el próximo periodo normativo.
-
----
-
-### 6. Conclusión y Recomendación para Traders
-Enagás (`ENG.MC`) presenta una sólida recuperación en sus métricas operativas y de beneficios en 2025 tras los saneamientos de 2024, ofreciendo una generosa rentabilidad por divid
+| Concepto Clave | Dato / Métrica | Observaciones / Contexto |
+| :--- | :--- | :--- |
+| **Ticker / Instrumento** | `ENG.MC` (Enagás, S.A.) | Mercado Continuo de Madrid (MCE), sector Utilities. |
+| **Precio de Cierre** | 18,31 EUR | Datos a 2026-11-27. Por encima de SMA200 (16,52 EUR). |
+| **Capitalización Bursátil** | 4.766,06 Millones EUR | Tamaño de mediana capitalización dentro del índice `^IBEX`. |
+| **PER (Trailing / Forward)** | 13.36x / 16.13x | Valorado en línea con múltiplos históricos de servicios regulados. |

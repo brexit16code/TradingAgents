@@ -1,11 +1,11 @@
-**Action**: Buy
+**Action**: Hold
 
-**Reasoning**: A pesar de la fase correctiva técnica y de cotizar por debajo de sus medias móviles de 50 y 200 sesiones, ACS.MC presenta fundamentales muy sólidos respaldados por una fuerte generación de flujo de caja libre, un apalancamiento neto moderado de 1.02x EBITDA y un importante potencial de revalorización de consenso hacia los 128.50 EUR. Los catalizadores estructurales en centros de datos compensan los riesgos de margen y justifican iniciar una acumulación gradual aprovechando el soporte actual.
+**Reasoning**: El activo cotiza a 82.85 EUR, manteniendo una estructura técnica muy deteriorada con un drawdown del -40.12% y por debajo de sus principales medias móviles (SMA 200 en 108.08 EUR), a pesar de contar con sólidos fundamentales y un atractivo potencial de consenso. Con un RSI neutral en 40.74 y el MACD en terreno negativo, no existen indicios técnicos de giro alcista que justifiquen nuevas compras, por lo que la estrategia adecuada es mantener posiciones evaluando el soporte actual sin comprometer capital adicional.
 
-**Entry Price**: 82.85
+**Entry Price**: not provided
 
 **Stop Loss**: 74.5
 
-**Position Sizing**: 5% of portfolio
+**Position Sizing**: Mantener asignación actual sin incrementos marginales
 
-FINAL TRANSACTION PROPOSAL: **BUY**
+FINAL TRANSACTION PROPOSAL: **HOLD**

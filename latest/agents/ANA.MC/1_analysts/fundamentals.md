@@ -1,40 +1,40 @@
-Este informe presenta un análisis fundamental detallado de **Acciona, S.A. (ANA.MC)**, basado en la información financiera y de mercado proporcionada con fecha de corte al 28 de noviembre de 2026.
+### Informe de Análisis Fundamental: Acciona, S.A. (`ANA.MC`)
 
-### Perfil y Visión General
-Acciona, S.A. es un gigante español del sector de **Ingeniería y Construcción**, con un papel significativo en el desarrollo de infraestructuras sostenibles. Actualmente, el mercado muestra un alto grado de atención sobre la compañía, impulsado por rumores y análisis sobre el futuro de su división Acciona Energía (ANE) y su posible exclusión bursátil, lo cual genera incertidumbre y volatilidad (volatilidad del 36,67%).
+**Fecha de análisis:** 29 de noviembre de 2026
+**Sector:** Industriales / Engineering & Construction
 
-### Análisis Financiero
-*   **Rentabilidad y Valoración:** La compañía cotiza a un **PER forward de 16,64**, que, aunque parece atractivo frente al histórico, debe contrastarse con un **PER trailing elevado de 28,29**. La capitalización bursátil es de aproximadamente 9.970 millones de EUR.
-*   **Solidez del Balance:** Se observa un endeudamiento considerable, con una **deuda total de 14.574 millones de EUR** y un ratio **Net Debt/EBITDA de 6,14x**, lo cual es un indicador de riesgo elevado para el apalancamiento financiero de la firma en un entorno de tipos de interés que siguen siendo foco de análisis (según reportes de Bankinter y Rankia del 26-27 de noviembre de 2026).
-*   **Flujo de Caja:** Los estados financieros muestran una recuperación en la generación de caja operativa (2.148 millones en 2025 frente a 1.695 millones en 2023), aunque el **Free Cash Flow** ha sido volátil, cerrando 2025 en 379 millones tras intensas inversiones de capital (Capex de 1.769 millones).
+#### 1. Perfil y Situación Actual
+Acciona, S.A. (`ANA.MC`) es una compañía líder en ingeniería y construcción con un enfoque estratégico en energías renovables e infraestructuras sostenibles. A fecha de 27 de noviembre de 2026, la acción cotiza a 187,30 EUR, mostrando una tendencia a la baja reciente (-9,43% en los últimos 21 días) y situándose por debajo de sus medias móviles de 20, 50 y 200 sesiones, lo que indica un momento técnico bajista o de corrección.
 
-### Situación de Mercado y Noticias
-Las noticias recientes (27 de noviembre de 2026) reflejan una intensa especulación sobre la posible salida de bolsa de Acciona Energía. Esto ha mantenido a los inversores en vilo, observando si la caída de los precios constituye una "oportunidad de compra" o un riesgo estructural. El sentimiento técnico es negativo, con un **RSI de 37,5** (cerca de zona de sobreventa) y el precio operando por debajo de sus medias móviles de 20, 50 y 200 días.
+#### 2. Análisis Financiero
+*   **Resultados:** En 2025, la compañía reportó ingresos de 20.236 millones de EUR con un beneficio neto de 803 millones de EUR, superando significativamente las cifras de 2024 (422 millones de EUR de beneficio neto). A pesar del crecimiento en ingresos, la compañía enfrenta una presión significativa por su nivel de endeudamiento.
+*   **Deuda y Solvencia:** La ratio de **Net Debt/EBITDA es de 6,14x**, un nivel elevado para el sector industrial, lo que sugiere una estructura de capital tensa. La deuda total asciende a 14.574 millones de EUR frente a una caja de 5.824 millones de EUR.
+*   **Flujo de Caja:** Existe una discrepancia notable entre el beneficio contable y el flujo de caja libre. En 2025, el flujo de caja operativo fue sólido (2.148 millones EUR), pero tras inversiones masivas (Capex de 1.769 millones EUR), el flujo de caja libre resultante fue de 379 millones EUR, tras haber tenido valores negativos en 2023 y 2024.
 
-### Insights para Traders
-1.  **Riesgo de Apalancamiento:** El ratio de deuda/EBITDA de >6x es una bandera roja. Cualquier noticia sobre refinanciación o presión crediticia afectará negativamente a la acción.
-2.  **Volatilidad por Eventos:** La incertidumbre sobre la estructura corporativa (Acciona Energía) actúa como el principal catalizador de corto plazo. Se recomienda prudencia hasta que haya una comunicación oficial.
-3.  **Valoración Consenso:** El consenso de mercado sitúa el precio objetivo medio en 224,86 EUR, lo que sugiere un **upside potencial del 20%** respecto a la cotización actual de 187,30 EUR. Sin embargo, la brecha entre el precio mínimo (170 EUR) y máximo (266 EUR) refleja la incertidumbre actual.
+#### 3. Valoración y Expectativas
+*   **Valoración:** Cotiza a un Forward PE de 16,64x, que se sitúa cerca de la media del sector. La valoración actual (P/B de 2,11x) refleja un mercado cauto ante la ejecución de sus proyectos.
+*   **Consenso:** El precio objetivo medio de los analistas es de 224,86 EUR, lo que implica un **upside potencial del 20,05%**. Sin embargo, la volatilidad del 36,6% y el MACD en terreno negativo advierten sobre el riesgo de continuidad en las caídas a corto plazo.
 
-### Datos Faltantes
-*   No se dispone de información sobre transacciones recientes de *insiders* (compras/ventas de directivos), lo cual sería vital para medir la confianza interna en la reestructuración.
-*   Falta desglose detallado del impacto exacto en el balance de una eventual consolidación o escisión de Acciona Energía tras el año fiscal 2025.
+#### 4. Riesgos y Catalizadores
+*   **Riesgos:** La principal preocupación del mercado, reflejada en las noticias recientes (Rankia, 27/11/2026), es la incertidumbre sobre Acciona Energía y los rumores de exclusión de bolsa o falta de compradores, lo cual genera incertidumbre en la estructura corporativa.
+*   **Catalizadores:** La mejora en el beneficio neto en 2025 demuestra una capacidad operativa resiliente. Un posible giro en la política monetaria o una resolución sobre el futuro de su división de energía podrían ser puntos de inflexión positivos.
 
----
+#### 5. Conclusión para Traders
+La acción se encuentra en un soporte crítico desde el punto de vista técnico (drawdown del -32,69%). Fundamentalmente, aunque el upside es atractivo según el consenso, la elevada deuda exige cautela. Se recomienda monitorear cualquier anuncio corporativo sobre Acciona Energía, que es el principal catalizador de volatilidad actual.
 
-### Resumen de Datos Clave (ANA.MC)
+**Rating:** HOLD
+
+FINAL TRANSACTION PROPOSAL: No trade execution suggested. Given the elevated debt and negative technical momentum, a "wait-and-see" approach for stabilization above the 200-day SMA is advised.
 
 | Indicador | Valor / Dato |
 | :--- | :--- |
 | Precio Actual | 187,30 EUR |
-| Market Cap | 9.965 M EUR |
-| Forward P/E | 16,64 |
-| Dividend Yield | 3,07% |
-| Net Debt / EBITDA | 6,14x |
+| Precio Objetivo Medio | 224,86 EUR |
 | Upside Consenso | +20,05% |
-| RSI (14) | 37,51 |
-| Sector | Industrials / Engineering & Construction |
+| Net Debt/EBITDA | 6,14x |
+| Dividend Yield | 3,07% |
+| Payout Ratio | 166,66% |
+| RSI (14 días) | 37,51 (Neutral-Bajo) |
+| SMA 200 | 224,97 EUR |
 
-**Rating**: HOLD (Debido a la alta incertidumbre corporativa y los elevados niveles de endeudamiento a pesar del potencial de revalorización por consenso).
-
-FINAL TRANSACTION PROPOSAL: No action recommended until corporate clarity regarding Acciona Energía is confirmed, monitoring the 170 EUR support level.
+*Nota: La información ha sido extraída de los datos proporcionados con fecha de corte 29 de noviembre de 2026. Se carece de información detallada sobre transacciones de insiders posteriores al último reporte trimestral.*

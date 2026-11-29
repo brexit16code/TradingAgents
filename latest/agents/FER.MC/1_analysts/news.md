@@ -1,53 +1,47 @@
-**Rating**: REVIEW
+**Rating**: HOLD
 
-Informe de Investigación y Análisis Macroeconómico y de Mercado para **FER.MC** (Ferrovial N.V.) con fecha de referencia 28 de noviembre de 2026.
+**Informe de Análisis y Coyuntura Macroeconómica - FER.MC**
 
----
+### 1. Resumen Ejecutivo y Entorno Macroeconómico Global y Local
+El análisis macroeconómico reciente de la semana que finaliza a finales de noviembre de 2026 muestra un entorno de rebote generalizado en los mercados bursátiles europeos y norteamericanos, impulsado fuertemente por los sectores de tecnología y banca. En España, los datos recientes señalan una moderación de la inflación (IPC de noviembre de 2026 situado en el 4,1%), mientras que la agenda financiera semanal se mantiene atenta a los datos de empleo y a la evolución de la vivienda y el paro en el país. 
 
-### 1. Resumen Ejecutivo y Estado Actual del Mercado
-Ferrovial N.V. (**FER.MC**) cotiza a un precio de cierre de **54,88 EUR** (datos al 27 de noviembre de 2026), registrando una rentabilidad a 21 sesiones de **+9,73%** y un rendimiento a 63 sesiones de **+11,35%**, situándose con un rendimiento relativo positivo sobre el índice de referencia (`^IBEX`) de **+13,56 pp**. El valor muestra un RSI de 14 periodos en **62,71** (tendencia moderadamente alcista sin entrar en zona de sobrecompra extrema) y un MACD de **1,48** frente a su línea de señal de **1,78**. 
+Las bolsas europeas han registrado fuertes subidas, y las previsiones de entidades como Ostrum AM apuntan a un optimismo continuado de cara a 2027 a pesar de un nuevo régimen de riesgos globales. En este contexto, la compañía **FER.MC** (Ferrovial N.V.), cotizada en Madrid (MCE) dentro del sector industrial y de ingeniería y construcción, opera con una posición destacada, respaldada por su reciente análisis de resultados por parte de firmas como Bankinter (26 de noviembre de 2026).
 
-El contexto macroeconómico reciente incluye datos de IPC en noviembre de 2026 situándose en el **4,1%** en España (según Rankia, 27-11-2026) y un entorno de expectativas sobre los tipos de interés en la Eurozona para los próximos años (Bankinter, 26-11-2026). Las bolsas europeas han experimentado rebotes recientes, con el Ibex 35 cerrando en 19.386 puntos el 27 de noviembre de 2026 (Revista Consejeros).
+### 2. Análisis Fundamental y Financiero de FER.MC
+Basándose en los estados financieros y métricas proporcionados para **FER.MC**:
+* **Capitalización de Mercado:** 39.402.037.248,00 EUR.
+* **Valoración (PER y Múltiplos):** Presenta un *trailing PE* de 35,18x y un *forward PE* de 47,22x. Su ratio de PER relativo sectorial muestra un posicionamiento superior frente a la mediana de comparables (*peers*: `ANA.MC`, `ACS.MC`, `AENA.MC`, `FER.MC`, `IAG.MC`, `LOG.MC`, `SCYR.MC`) con una ratio de 2,84x sobre la mediana *peer forward PE* (16,64x), lo que indica una valoración exigente sustentada en la calidad y perfil de sus activos concesionales.
+* **Ingresos y Rentabilidad:** Los ingresos totales en el ejercicio 2025 cerraron en 9.627 millones de EUR (frente a 9.148 millones en 2024 y 8.515 millones en 2023). El EBITDA se situó en 1.998 millones de EUR en 2025 (tras un pico extraordinario de 4.539 millones en 2024). El beneficio neto en 2025 fue de 888 millones de EUR.
+* **Solidez y Endeudamiento:** La deuda total se sitúa en 10.657 millones de EUR (con una deuda neta sobre EBITDA de aproximadamente 4,39x), respaldada por un total de caja de 3.864 millones de EUR y un flujo de caja operativo robusto de 1.926 millones de EUR en 2025.
+* **Dividendos:** Ofrece una rentabilidad por dividendo (*dividend yield*) del 3,55%, con un dividendo por acción de 1,95 EUR y un *payout ratio* del 71,24%.
+* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) de los analistas se sitúa en 59,89 EUR (con un rango entre un mínimo de 48,50 EUR y un máximo de 80,00 EUR), lo que representa un potencial alcista (*consensus upside*) del 9,14% frente al precio de cierre actual de 54,88 EUR.
 
-### 2. Fundamentales y Valoración
-* **Capitalización de Mercado**: 39.402.037.248 EUR (~39.400 M EUR).
-* **PER (Trailing)**: 35,18x | **PER (Forward)**: 47,19x.
-* **Precio / Valor en Libros (P/B)**: 6,92x.
-* **Enterprise Value / EBITDA**: 31,04x.
-* **Deuda Total**: 10.657.000.448 EUR (Caja total: 3.864.000.000 EUR; Deuda neta / EBITDA: **4,39x**).
-* **Dividend Yield**: **3,55%** (con un dividendo de 1,95 EUR por acción y payout ratio del 71,24%).
-* **Consenso de Analistas**: Precio objetivo medio de **59,8975 EUR** (objetivo bajo de 48,50 EUR y alto de 80,00 EUR) basado en 20 opiniones de analistas, lo que otorga un potencial de revalorización (*consensus upside*) del **9,14%**.
-
-En términos de valoración relativa frente a sus pares del sector (como `ANA.MC`, `ACS.MC`, `AENA.MC`, `IAG.MC`, `LOG.MC`, `SCYR.MC`), el ratio de PER forward relativo se sitúa en **2,84x** sobre la mediana de sus pares (mediana sectorial de forward PE en 16,64x), lo que indica que **FER.MC** cotiza con una prima de valoración significativa respecto a la media del sector de infraestructuras y construcción en España.
-
-### 3. Evidencia Contraria y de Apoyo (Pros y Contras)
-* **Factores de Apoyo**:
-  * Sólido comportamiento técnico a corto plazo, superando la media móvil de 20 sesiones (SMA20: 53,74 EUR) y de 50 sesiones (SMA50: 48,94 EUR).
-  * Flujo de caja libre positivo y creciente en los últimos ejercicios (Free Cash Flow de 1.739 M EUR reportado al cierre de 2025).
-  * Atractiva rentabilidad por dividendo del **3,55%** respaldada por flujos operativos estables de activos concesionales.
-* **Factores Contrarios / Riesgos**:
-  * Múltiplos de valoración elevados (Forward PE de 47,19x y EV/EBITDA de 31,04x), lo que deja poco margen para decepciones operativas.
-  * Apalancamiento financiero con una ratio de deuda neta sobre EBITDA de **4,39x**.
-  * Crecimiento de los beneficios netos con tasas interanuales negativas recientes (-52% reportado en el último periodo fiscal completo de resultados), a pesar de incrementos estables en la cifra de negocios total (ingresos de 9.627 M EUR en 2025 frente a 9.148 M EUR en 2024).
+### 3. Análisis Técnico
+* **Precio de Cierre (2026-11-27):** 54,88 EUR, reflejando un cambio positivo semanal del 2,20%.
+* **Medias Móviles:** El precio cotiza por encima de su media móvil de 20 sesiones (SMA20: 53,74 EUR) y de 50 sesiones (SMA50: 48,94 EUR), alineado prácticamente con la SMA200 (54,04 EUR), lo que denota una recuperación de medio plazo tras un descenso acumulado reciente (-10,85% de *drawdown* máximo).
+* **Indicadores de Momento:** RSI de 14 sesiones en 62,71 (zona neutral-fuerte sin sobrecompra extrema). El MACD muestra valor de 1,48 frente a su línea de señal de 1,78, indicando una desaceleración temporal del ímpetu alcista tras el reciente rebote. Volatilidad anualizada en el 30,04%.
 
 ### 4. Datos Faltantes y Limitaciones
-* No se dispone de un desglose detallado de las previsiones analíticas individuales para el próximo trimestre ni de los flujos de caja descontados (DCF) detallados más allá del consenso general de analistas y las métricas resumidas de Yahoo Finance.
-* El análisis de cartera se mantiene estrictamente hipotético al no haberse suministrado una cartera previa.
+No se dispone de la totalidad de las transcripciones de las últimas llamadas de resultados del trimestre en curso, ni de desgloses pormenorizados de tráfico por cada activo de autopistas individuales en tiempo real más allá de los estados financieros consolidados proporcionados.
 
----
+FINAL TRANSACTION PROPOSAL:
+```json
+{
+  "ticker": "FER.MC",
+  "action": "HOLD",
+  "confidence": 60,
+  "horizon_months": 12,
+  "target_price": 59.89,
+  "stop_loss": 47.50,
+  "rationale": "FER.MC cotiza a 54,88 EUR con un potencial alcista de consenso del 9,14% hacia los 59,89 EUR. Aunque sus fundamentales y perfil de concesiones son sólidos (con flujos de caja operativos superiores a 1.900 millones de EUR en 2025), sus múltiplos de valoración son exigentes (forward PE de 47,22x y ratio de deuda neta/EBITDA de 4,39x). Técnicamente muestra un rebote saludable sobre las medias de 20 y 50 sesiones, por lo que se recomienda mantener posiciones (HOLD) a la espera de puntos de entrada más atractivos o mayor claridad en la expansión de márgenes."
+}
+```
 
-### Tabla Resumen
-
-| Métrica / Concepto | Valor / Dato | Fuente / Contexto |
+| Concepto Clave | Valor / Dato | Implicación para el Inversor |
 | :--- | :--- | :--- |
-| **Ticker e Identidad** | FER.MC (Ferrovial N.V., Industrials / MCE) | Datos corporativos oficiales |
-| **Precio de Cierre** | 54,88 EUR | Sesión de mercado al 27-11-2026 |
-| **Rentabilidad a 21 Días** | +9,73% | Indicadores técnicos de precio |
-| **RSI (14)** | 62,71 | Indicador de momentum |
-| **Capitalización Bursátil** | 39.402.037.248 EUR | Fundamentales (Yahoo Finance) |
-| **PER Forward** | 47,19x | Fundamentales |
-| **Dividend Yield** | 3,55% | Fundamentales (1,95 EUR tasa) |
-| **Precio Objetivo Consenso** | 59,90 EUR (Upside: +9,14%) | Consenso de 20 analistas |
-| **Ratio Deuda Neta / EBITDA** | 4,39x | Estructura financiera |
-
-FINAL TRANSACTION PROPOSAL: REVIEW
+| **Precio Actual (FER.MC)** | 54,88 EUR (27/11/2026) | Cierre reciente tras rebote bursátil semanal del 2,20%. |
+| **Precio Objetivo Consenso** | 59,89 EUR | Margen de subida potencial estimado del ~9,14% por los analistas. |
+| **Valoración (Forward PE)** | 47,22x | Múltiplo elevado que refleja expectativas de crecimiento y calidad de activos de peaje. |
+| **Salud Financiera** | Deuda Total: 10.657M EUR / Caja: 3.864M EUR | Sólida posición de liquidez con un FCF de 1.739M EUR en 2025. |
+| **Rentabilidad por Dividendo** | 3,55% (1,95 EUR por acción) | Atractivo flujo de rentabilidad para accionistas a largo plazo. |
+| **Indicadores Técnicos** | RSI: 62,71 / SMA20: 53,74 EUR | Momento alcista de corto plazo consolidado por encima de medias clave. |

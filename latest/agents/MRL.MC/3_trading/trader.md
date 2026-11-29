@@ -1,11 +1,11 @@
-**Action**: Hold
+**Action**: Buy
 
-**Reasoning**: El activo presenta una divergencia significativa: muestra una recuperación técnica positiva al consolidarse por encima de las medias móviles de 20 y 50 periodos, y cotiza con un atractivo descuento sobre su valor contable (P/B 0,85). No obstante, la tendencia estructural a largo plazo sigue siendo bajista al situarse por debajo de la SMA200 y persisten riesgos fundamentales relacionados con el coste de la deuda y la incertidumbre operativa en el sector de centros de datos. Por tanto, es prudente esperar a que el precio confirme la ruptura de la resistencia clave de 13,57 EUR antes de incrementar posiciones, manteniendo una postura de cautela frente a la volatilidad actual del sector.
+**Reasoning**: MRL.MC cotiza con un atractivo descuento del 15% respecto a su valor contable de 13,94 EUR y muy por debajo del precio objetivo medio del consenso de 16,86 EUR. A pesar de los riesgos sobre la deuda y la volatilidad a corto plazo, el soporte en las medias móviles de 20 y 50 sesiones y las compras internas del CEO validan una estrategia de acumulación gradual.
 
-**Entry Price**: not provided
+**Entry Price**: 11.79
 
-**Stop Loss**: 11.5
+**Stop Loss**: 10.5
 
-**Position Sizing**: Mantener exposición actual
+**Position Sizing**: 3% of portfolio
 
-FINAL TRANSACTION PROPOSAL: **HOLD**
+FINAL TRANSACTION PROPOSAL: **BUY**

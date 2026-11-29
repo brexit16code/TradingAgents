@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: IBE.MC cotiza a 23,21 EUR superando el precio objetivo medio de consenso de 21,69 EUR, lo que limita el potencial alcista a corto plazo con una rentabilidad esperada negativa del -6,55%. Aunque los fundamentales del negocio de redes y la calificación de S&P son sólidos, los múltiplos de valoración están estirados con un Forward P/E de 20,84x y el MACD muestra indicios de consolidación tras las recientes subidas. Por tanto, se recomienda mantener la posición actual y esperar un retroceso hacia la SMA20 en 22,86 EUR para evaluar nuevas entradas.
+**Reasoning**: La cotizacion actual de 23.21 EUR se encuentra por encima del precio objetivo medio de consenso de 21.69 EUR y opera con un PER estimado exigente de 20.84x, lo que limita el margen de seguridad a pesar de la solidez fundamental de sus redes y el respaldo tecnico de las medias moviles de corto y medio plazo. Por consiguiente, la estrategia adecuada es mantener la posicion sin realizar nuevas compras, vigilando el soporte en la SMA20 situada en 22.86 EUR y esperando una correccion hacia la zona de confluencia tecnica antes de reevaluar el posicionamiento.
 
 **Entry Price**: not provided
 
-**Stop Loss**: not provided
+**Stop Loss**: 21.86
 
-**Position Sizing**: Mantener exposición actual en cartera hipotética
+**Position Sizing**: 5% de la cartera hipotetica
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

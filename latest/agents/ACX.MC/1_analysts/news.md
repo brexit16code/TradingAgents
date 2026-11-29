@@ -1,29 +1,42 @@
-Este informe presenta un análisis sobre **Acerinox, S.A. (ACX.MC)** basado en los datos proporcionados al 28 de noviembre de 2026.
+**Rating**: REVIEW
 
-### Análisis Fundamental y de Mercado
-Acerinox se encuentra en un entorno de alta volatilidad (30,27%) y presión técnica, habiendo perdido soporte en sesiones recientes. A pesar de una corrección, la entrada del inversor Arconas, que ha elevado su participación al 5% consolidándose como el tercer mayor accionista (según *Bolsamania* y *Demócrata*, 27/11/2026), introduce un factor de interés institucional que podría estabilizar la cotización a largo plazo.
+### Informe de Investigación y Análisis de Mercado: Acerinox, S.A. (`ACX.MC`)
 
-*   **Valoración:** Con un PER adelantado de 9,57x frente a un PER histórico de 28,07x, el mercado anticipa una recuperación en los beneficios por acción (Forward EPS 1,55 € vs. Trailing EPS 0,53 €). Sin embargo, la rentabilidad sobre recursos propios (ROE) es baja (4,53%), lo que refleja la complejidad del ciclo actual para el sector del acero.
-*   **Situación Financiera:** La empresa presenta una relación Deuda Neta/EBITDA de 3,15x. El flujo de caja libre es negativo (-155,2 millones de euros en 2025), lo que justifica la cautela de los analistas que sitúan el precio objetivo medio en 20,07 €, ofreciendo un potencial teórico de subida del 34,9%.
+#### 1. Contexto Macroecónomico y Entorno Global (Noviembre 2026)
+Las bolsas europeas y globales han prolongado su tono de recuperación durante la última semana de noviembre de 2026. Según los titulares y datos recopilados en la semana del 24 al 29 de noviembre de 2026:
+- El **Índice de Precios al Consumo (IPC)** en España registró una bajada hasta el **4,1%** en noviembre de 2026 (referencia: *Rankia*, 27 de noviembre de 2026).
+- Los mercados europeos han mostrado fuertes repuntes impulsados por sectores como la banca y la tecnología, a pesar de señales mixtas como el frenazo de la economía francesa (referencias de *el boletin* y *Negocios.com*, 27 de noviembre de 2026).
+- La agenda financiera de la semana se mantiene atenta a los datos de paro y vivienda en España, así como al empleo en Estados Unidos (*el boletin*, 29 de noviembre de 2026).
 
-### Contexto Macroeconómico
-El mercado español (IBEX 35) ha mostrado un rebote significativo (+1,72% al 27/11/2026), impulsado por una mejora general en las bolsas europeas. Un factor determinante es la moderación de la inflación (IPC al 4,1% en noviembre, *Rankia*, 27/11/2026), lo que permite a los inversores especular con mejores condiciones crediticias para 2027, a pesar de los riesgos estructurales en economías clave como la francesa.
+#### 2. Análisis Fundamental y Situación Financiera de Acerinox (`ACX.MC`)
+Acerinox, S.A., clasificada dentro del sector de Materiales Básicos / Industria Siderúrgica (*Steel*) en la bolsa de Madrid (`MCE`), presenta los siguientes datos fundamentales basados en los estados financieros y métricas provistas en el snapshot (corte a 29 de noviembre de 2026):
+- **Precio de Cierre (27/11/2026):** 14,88 €
+- **Capitalización de Mercado:** ~3.707 millones de euros.
+- **Valor en Libros por Acción:** 8,94 € (Ratio Precio/Valor en Libros de **1,66x**).
+- **PER Trailing:** 28,08x; **PER Forward:** 9,57x, reflejando una expectativa de fuerte recuperación en las ganancias por acción (EPS esperado de 1,55 € frente al EPS trailing de 0,53 €).
+- **EBITDA:** 486,7M € (con un *Enterprise Value to EBITDA* de **10,78x**).
+- **Deuda y Solvencia:** Deuda total de ~2.438 millones de euros frente a una caja de 903 millones de euros. El ratio de **Deuda Neta / EBITDA** se sitúa en **3,15x**.
+- **Rentabilidad por Dividendo:** **4,17%** (con un dividendo de 0,62 € por acción y un *payout ratio* elevado del 144,19% sobre los beneficios recientes).
+- **Consenso de Analistas:** El precio objetivo medio (*targetMeanPrice*) se sitúa en **20,08 €**, lo que representa un potencial alcista (*consensus upside*) de aproximadamente un **34,93%** sobre el precio de cierre actual, basado en 13 opiniones de analistas (con un mínimo de 14,1 € y un máximo de 25,5 €).
 
-### Riesgos y Desafíos
-1.  **Técnicos:** La acción cotiza por debajo de sus medias móviles de 20, 50 y 200 días, lo que confirma una tendencia bajista a medio plazo. El RSI de 41,68 no indica sobreventa extrema, sugiriendo que la presión vendedora podría persistir.
-2.  **Operativos:** La debilidad en los márgenes de beneficio (1,96%) y la reciente caída en los niveles de soporte sugieren que el valor está "atenazado por las dudas", tal como reporta *CapitalMadrid* (25/11/2026).
+#### 3. Análisis Técnico y Dinámica de Acciones
+- **Precio Actual:** 14,88 € (con una rentabilidad a 21 sesiones de -12,47% y a 63 sesiones de -16,17%).
+- **Medias Móviles:** El valor cotiza por debajo de su SMA20 (15,26 €), SMA50 (16,30 €) y ligeramente por debajo de la SMA200 (15,44 €), lo que evidencia un periodo de corrección a corto plazo.
+- **RSI (14):** 41,68, situándose en zona neutral-baja, sin sobreventa extrema pero reflejando debilidad reciente.
+- **Soportes y Noticias Recientes:** La compañía ha sufrido pérdidas de soportes clave a finales de noviembre (MarketScreener, 24 de noviembre de 2026). No obstante, en el plano corporativo, destaca que **Arconas ha alcanzado el 5% de participación** en el accionariado de Acerinox, erigiéndose en su tercer máximo accionista (*Bolsamania* y *Demócrata*, 27 de noviembre de 2026).
 
-### Resumen de hallazgos
-| Indicador | Dato | Interpretación |
+#### 4. Evidencia y Datos Faltantes
+- **Datos faltantes:** No se dispone de un desglose detallado en tiempo real de los flujos de caja trimestrales más recientes de 2026 (los estados cubren cierres anuales hasta 2025), ni de proyecciones detalladas de volúmenes de demanda de acero inoxidable por regiones geográficas específicas para el próximo ejercicio. Tampoco se ha suministrado una cartera de inversión hipotética.
+
+---
+
+| Concepto Clave | Valor / Dato Actual (`ACX.MC`) | Comentario Analítico |
 | :--- | :--- | :--- |
-| Precio Cierre | 14,88 € | Tendencia bajista, bajo medias móviles. |
-| Consenso Analistas | 20,07 € | Potencial alcista del 34,9% (subjetivo). |
-| Rentabilidad Dividendo | 4,17% | Atractivo para inversores por valor. |
-| Deuda Neta/EBITDA | 3,15x | Apalancamiento elevado, requiere vigilancia. |
-| Sentimiento | Mixto | Interés institucional (Arconas) vs. debilidad técnica. |
+| **Precio de Cierre** | 14,88 € (27/11/2026) | Cotiza por debajo de sus medias móviles de 20, 50 y 200 periodos. |
+| **PER Forward** | 9,57x | Anticipa una mejora sustancial en los beneficios futuros (EPS de 1,55 €). |
+| **Deuda Neta / EBITDA** | 3,15x | Nivel de apalancamiento moderado-alto típico del sector cíclico del acero. |
+| **Dividendo y Payout** | 4,17% (Yield) / 1,44 (Payout) | Atractiva retribución al accionista, aunque con un payout elevado sobre el beneficio actual. |
+| **Consenso de Analistas** | 20,08 € (Upside: +34,93%) | Potencial alcista considerable según las estimaciones de 13 analistas. |
+| **Movimiento Corporativo** | Arconas alcanza el 5% | La entrada de Arconas como tercer mayor accionista añade interés institucional. |
 
-**Rating**: Neutral
-
-**Missing Data**: No se dispone de datos sectoriales específicos comparativos ("Comparación sectorial no disponible") ni previsiones de crecimiento detalladas de la demanda de acero inoxidable por mercado geográfico para 2027.
-
-FINAL TRANSACTION PROPOSAL: No trade recommendation; the asset is currently in a bearish technical trend despite fundamental long-term potential indicated by analyst price targets and new institutional shareholder activity.
+FINAL TRANSACTION PROPOSAL: REVIEW

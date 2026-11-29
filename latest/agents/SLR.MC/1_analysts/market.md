@@ -1,29 +1,54 @@
-El análisis de **Solaria Energía y Medio Ambiente, S.A. (SLR.MC)**, basado en los datos al 28 de noviembre de 2026, refleja una situación técnica de debilidad estructural a pesar de un reciente rebote bursátil.
+**Rating**: REVIEW
 
-### Análisis Técnico
-SLR.MC cotiza a 14,265 EUR, manteniéndose significativamente por debajo de sus medias móviles clave: SMA20 (15,11 EUR), SMA50 (15,47 EUR) y la SMA200 (19,35 EUR). Esta alineación bajista (cruce de la muerte a largo plazo) confirma una tendencia negativa consolidada, con un *drawdown* del -44,6%.
-*   **Momentum:** El RSI(14) en 44,47 indica una zona neutral, sugiriendo que la presión vendedora ha cedido ligeramente tras el rebote, pero sin mostrar una fuerza compradora clara que rompa la tendencia bajista. El MACD (-0,51) se mantiene por debajo de su señal (-0,37), lo que invalida, por el momento, una señal de compra técnica robusta.
-*   **Volatilidad:** La volatilidad del 57,5% es elevada, lo que implica un riesgo alto y oscilaciones de precio significativas.
+**FINAL TRANSACTION PROPOSAL**: HOLD
 
-### Análisis Fundamental
-El valor destaca por una valoración atractiva bajo ratios tradicionales (PER *trailing* de 7,97x), cotizando con un descuento relevante frente a la mediana del sector (Ratio 0,46). Sin embargo, esto refleja la desconfianza del mercado ante su alto apalancamiento:
-*   **Solvencia:** La deuda neta/EBITDA se sitúa en 4,42x, un nivel que requiere vigilancia estricta. El FCF (Free Cash Flow) fue negativo en 2025 (-260 M€), debido a un intenso CAPEX (398 M€), lo que explica la reciente noticia de que Solaria está frenando inversiones para priorizar el efectivo y girar hacia el almacenamiento en baterías (*Merca2.es*, 28/11/2026).
-*   **Contexto:** Existe una presión bajista significativa, con posiciones cortas superiores al 10% del capital (*El Economista*, 26/11/2026), lo que suele generar volatilidad adicional y actúa como un lastre técnico.
+---
 
-### Síntesis y Perspectiva
-Aunque las recomendaciones de analistas otorgan un potencial de subida del 50% (precio objetivo medio de 21,42 EUR), la realidad operativa enfrenta el desafío de la caída del 3,9% en ingresos reportada. La estrategia de la empresa está en fase de transición hacia las baterías, lo cual es fundamentalmente prudente, pero técnicamente el valor sigue bajo presión.
+### Análisis Técnico y Fundamental de Solaria Energía y Medio Ambiente, S.A. (`SLR.MC`)
 
-**Rating**: HOLD
+#### 1. Contexto de Mercado y Estado Actual
+A fecha de 29 de noviembre de 2026, las acciones de Solaria Energía y Medio Ambiente, S.A. (`SLR.MC`) cotizan a un precio de cierre de **14,265 EUR** (según la última sesión registrada el 27 de noviembre de 2026). El valor se encuentra experimentando una corrección significativa de medio y largo plazo, acumulando un descenso de **-44,60%** desde sus máximos recientes (drawdown) y un retorno a 252 sesiones de **-15,14%**. 
 
-| Indicador / Métrica | Valor / Estado | Interpretación |
+Las noticias recientes del sector y de la propia compañía reflejan un escenario dinámico: por un lado, Solaria presentó resultados sólidos en su periodo de nueve meses e informes recientes que mejoran su recomendación de inversión a pesar de recortes puntuales en precio objetivo (como el realizado por Renta 4 a 18,20 EUR, frente a un precio objetivo medio de consenso en **21,425 EUR**, lo que deja un potencial alcista de consenso de **50,19%**).
+
+#### 2. Indicadores Técnicos Clave Seleccionados
+Para evaluar la estructura de mercado de `SLR.MC` sin redundancias y abarcando tendencia, momentum, volatilidad y volumen, se seleccionan los siguientes 8 indicadores del marco analítico autorizado:
+
+1. **`close_50_sma`**: (SMA de 50 periodos, situada en **15,477 EUR**). Actúa como referencia de tendencia a medio plazo. Al encontrarse la cotización (14,265 EUR) por debajo de esta media, confirma la presión bajista de los últimos meses.
+2. **`close_200_sma`**: (SMA de 200 periodos, situada en **19,357 EUR**). Referencia estructural a largo plazo que denota una tendencia macro bajista para el valor en este ciclo.
+3. **`close_10_ema`**: (EMA de 10 periodos). Captura las reacciones a corto plazo y rebotes técnicos inmediatos frente a la volatilidad reciente.
+4. **`macd`**: (Valor de **-0,518** con señal `macds` en **-0,378** y histograma `macdh`). Refleja la debilidad del impulso bajista actual, situándose por debajo de cero, aunque vigilando posibles cruces de recuperación de corto alcance.
+5. **`rsi`**: (RSI de 14 periodos en **44,47**). Zona neutral-bajista, ligeramente alejada de condiciones de extrema sobreventa (<30) o sobrecompra (>70), lo que indica espacio para movimientos direccionales en función del flujo de noticias.
+6. **`boll_ub` / `boll_lb`** (Bandas de Bollinger superior e inferior): Útiles para medir la volatilidad histórica de la acción (volatilidad anualizada del **57,50%**), delimitando los canales de oscilación en un entorno de alta oscilación de precios.
+7. **`atr`**: Mide el rango verdadero promedio, vital para dimensionar el riesgo y establecer niveles de *stop-loss* adaptados al perfil de alta volatilidad del valor.
+8. **`vwma`**: Media móvil ponderada por volumen, que ayuda a contrastar si los movimientos de rebote (como la subida reciente del 1,31% a 3,5% recogida en sesiones de finales de noviembre) cuentan con respaldo efectivo de negociación institucional.
+
+#### 3. Análisis Fundamental y Financiero
+Desde una perspectiva fundamental, Solaria (`SLR.MC`) presenta métricas atractivas en términos de valoración relativa:
+* **Capitalización de Mercado**: ~1.878 millones de EUR.
+* **PER (Trailing)**: 7,97x / **Forward PE**: 8,16x, lo que representa un descuento sustancial frente a la mediana del sector de utilities en España (`peer_median_forward_pe` de **17,69x**, con un ratio relativo de **0,46x**).
+* **Ingresos y Beneficios**: Los estados financieros muestran ingresos totales en el ejercicio 2025 de **197,44 millones de EUR** y un beneficio neto de **137,39 millones de EUR** (EBITDA de **266,73 millones de EUR**). 
+* **Estructura de Capital**: Deuda total de **1.547 millones de EUR** frente a un efectivo de **126,8 millones de EUR**, arrojando una ratio de deuda neta sobre EBITDA de **4,42x**. El retorno sobre el patrimonio neto (`returnOnEquity`) se sitúa en un sólido **18,94%**, con unos márgenes de beneficio netos elevados del **47,25%**.
+* **Flujos de Caja**: El flujo de caja libre (`Free Cash Flow`) de 2025 fue negativo en **-260,1 millones de EUR** debido al intenso esfuerzo inversor en CapEx (**-398,26 millones de EUR** en 2025) destinado a la expansión de capacidad renovable.
+
+#### 4. Evidencia Externa y Noticias Recientes
+* **Bolsamania / Renta 4 (26 de noviembre de 2026)**: Renta 4 recortó ligeramente el precio objetivo a 18,20 euros pero mejoró su recomendación por el atractivo potencial alcista fundamentado en los sólidos resultados operativos y de nueve meses de la compañía.
+* **Traders Union (26 y 27 de noviembre de 2026)**: Destaca repuntes cercanos al 3,5% motivados por un buen desempeño operativo y la persistencia de interés comprador tras la presentación de estados financieros intermedios.
+
+#### 5. Datos Faltantes e Incertidumbres
+* Falta desglose detallado diario de los flujos de caja operativos actualizados al cierre del Q3/Q4 2026 más allá de las cifras anuales auditadas de cierre de ejercicio 2025 y los agregados de consenso.
+* La evolución regulatoria y los precios del mercado eléctrico a medio plazo siguen constituyendo factores de riesgo exógenos clave para el valor.
+
+---
+
+### Tabla Resumen de Indicadores y Métricas Clave
+
+| Categoría / Indicador | Valor / Métrica | Interpretación Analítica para `SLR.MC` |
 | :--- | :--- | :--- |
-| Precio Actual | 14,265 EUR | Por debajo de todas las SMA principales |
-| RSI (14) | 44,47 | Zona neutral, sin sobreventa extrema |
-| Volatilidad | 57,49% | Riesgo elevado |
-| PER (Forward) | 8,16x | Valoración barata frente al sector |
-| Net Debt/EBITDA | 4,42x | Apalancamiento elevado |
-| Tendencia (63 sesiones) | -15,84% | Bajista |
-
-**Observaciones:** Falta información detallada sobre el *guidance* específico a largo plazo del plan de baterías mencionado en la prensa. Los resultados de 2025 son sólidos (margen neto 47%), pero la quema de caja por inversiones es la principal preocupación del mercado.
-
-FINAL TRANSACTION PROPOSAL: Neutral stance; avoid adding exposure until the price recovers the 200-day moving average (19,35 EUR) and reduces the aggressive short-selling pressure (current >10%).
+| **Precio de Cierre** | 14,265 EUR (27-Nov-2026) | Cotización actual tras rebote semanal; un 44,6% por debajo de máximos. |
+| **Tendencia (`close_50_sma`)** | 15,477 EUR | Resistencia dinámica intermedia; precio por debajo denota presión correctiva. |
+| **Tendencia (`close_200_sma`)** | 19,357 EUR | Techo estructural de largo plazo; confirma tendencia macro bajista actual. |
+| **Momentum (`rsi`)** | 44,47 | Zona neutral, sin señales extremas de sobrecompra o sobreventa inmediata. |
+| **MACD (`macd` / `macds`)** | -0,518 / -0,378 | Impulso bajista atenuándose, pendiente de confirmación de cruce alcista. |
+| **Volatilidad (`volatility_pct`)** | 57,49% | Alta volatilidad histórica, exige gestión estricta del riesgo y stops amplios. |
+| **Valoración (`forwardPE`)** | 8,16x | Atractiva frente a la mediana de peers (17,69x), reflejando descuento sectorial. |

@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: El valor presenta argumentos encontrados: un sólido flujo de caja libre de 1.103 millones de euros y un atractivo dividendo del 4,76% respaldan la tesis alcista de los analistas, pero la contracción del beneficio neto hasta los 85,79 millones de euros y un apalancamiento elevado con una deuda neta sobre EBITDA de 5,41x frenan una recomendación de compra. Técnicamente, la cotización se encuentra rebotando por encima de la SMA20 y SMA50 pero aún por debajo de la SMA200 (4,361 EUR), lo que refleja una tendencia de largo plazo indecisa. Se recomienda mantener a la espera de una ruptura clara de la resistencia o una reducción del apalancamiento.
+**Reasoning**: El valor cotiza en 4.20 EUR, consolidando en un rango neutral entre la media móvil de 50 sesiones (4.06 EUR) y la de 200 sesiones (4.36 EUR). Aunque la fuerte generación de caja libre y el dividendo del 4.76% respaldan a los alcistas, el apalancamiento elevado y el beneficio neto decreciente frenan una recomendación de compra, justificando mantener una postura neutral.
 
 **Entry Price**: not provided
 
-**Stop Loss**: not provided
+**Stop Loss**: 3.95
 
-**Position Sizing**: Mantener peso neutral actual en cartera
+**Position Sizing**: 0% de asignación incremental sobre el tamaño de posición estándar
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

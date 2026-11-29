@@ -1,38 +1,46 @@
-Análisis detallado de **CLNX.MC** (Cellnex Telecom, S.A.) con fecha de corte al 28 de noviembre de 2026.
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: Mantener posición actual (HOLD) con enfoque de vigilancia en soporte técnico y evolución del flujo de caja.
 
-### Panorama General
-Cellnex Telecom presenta un perfil técnico neutral y una situación financiera caracterizada por una elevada carga de deuda, típica del sector de infraestructura de torres de telecomunicaciones, pero con una generación de flujo de caja que empieza a mostrar signos de estabilización tras periodos de inversión intensiva.
+---
 
-### Análisis Técnico
-El precio de cierre del 27 de noviembre de 2026 fue de **25,60 EUR**.
-*   **Tendencia:** El activo cotiza actualmente por debajo de su media móvil de 200 sesiones (26,82 EUR), lo que sugiere una tendencia bajista a largo plazo. Sin embargo, se mantiene por encima de la media móvil de 50 sesiones (25,08 EUR), indicando una recuperación técnica a medio plazo.
-*   **Momento:** El RSI (14) en 49,54 indica una zona de equilibrio, sin señales claras de sobrecompra o sobreventa. El indicador MACD (-0,04) se encuentra por debajo de su línea de señal (0,07), lo que sugiere una presión vendedora leve en el corto plazo.
-*   **Volatilidad:** La volatilidad reportada del 27,53% y el *drawdown* del -19,98% reflejan un activo que mantiene un riesgo significativo, coherente con las condiciones macroeconómicas actuales.
+### Informe Técnico y Fundamental de Cellnex Telecom, S.A. (`CLNX.MC`)
 
-### Análisis Fundamental
-*   **Solvencia y Deuda:** La ratio de *net_debt_ebitda* se sitúa en 7,95x, una cifra elevada que requiere un seguimiento constante por parte de los inversores. La deuda total de 22.126 millones de EUR frente a una capitalización de mercado de 16.780 millones de EUR subraya la alta dependencia del apalancamiento.
-*   **Rentabilidad:** Los resultados muestran una pérdida neta de 360,77 millones de EUR en el ejercicio 2025. No obstante, el flujo de caja libre (*free cash flow*) volvió a territorio positivo en 2025 (525,82 millones de EUR), lo que constituye un factor fundamental positivo para la sostenibilidad del dividendo.
-*   **Valoración:** Con un precio/valor contable de 1,29x, la acción cotiza cerca de su valor en libros, lo que podría sugerir un suelo teórico, aunque la ausencia de beneficios netos positivos limita la utilidad de métricas como el PER.
+#### 1. Contexto de Mercado y Estado Actual
+El valor analizado es **Cellnex Telecom, S.A.** (`CLNX.MC`), cotizado en Bolsas y Mercados Españoles (MCE) en Euros (EUR), bajo la clasificación de sector *Real Estate* / *Real Estate Services*. A fecha de 29 de noviembre de 2026 (tomando como referencia el último cierre de sesión del 27 de noviembre de 2026), el precio de la acción se sitúa en **25,60 EUR**, registrando una variación del +0,39% en la sesión.
 
-### Consideraciones Estratégicas
-*   **Factores a favor:** El consenso de analistas mantiene un precio objetivo medio de 34,17 EUR, lo que implica una potencial revalorización del 33,5% desde los niveles actuales. La mejora en el flujo de caja libre es el motor fundamental más relevante.
-*   **Factores en contra:** La presión de la deuda y los tipos de interés (mencionados en las noticias de Bankinter sobre la Eurozona) siguen siendo un viento en contra para compañías con este nivel de apalancamiento.
-*   **Datos faltantes:** No se dispone de las previsiones de tipos de interés exactas para el cierre de 2027 ni de un desglose detallado de los vencimientos de deuda a corto plazo.
+El contexto macroeconómico reciente muestra un tono de rebote en las bolsas europeas durante la última semana de noviembre de 2026 (impulsado por sectores de tecnología y banca, con el Ibex 35 rebotando hacia la zona de los 19.386 puntos, según fuentes de *Revista Consejeros* y *Merca2.es* del 27 de noviembre de 2026). No obstante, los inversores siguen monitorizando de cerca el IPC en España (situado en el 4,1% en noviembre de 2026, según *Rankia*) y la evolución de los tipos de interés y la vivienda.
 
-### Resumen de indicadores técnicos clave
+#### 2. Análisis Técnico e Indicadores Seleccionados
+De acuerdo con la metodología solicitada y los datos técnicos verificados para `CLNX.MC`, se evalúan los siguientes indicadores complementarios y sin redundancias:
 
-| Indicador | Valor | Interpretación |
+1. **`close_50_sma` (SMA 50)**: Se sitúa en **25,08 EUR**, lo que sitúa el precio actual (25,60 EUR) ligeramente por encima de la media móvil de medio plazo, indicando una estabilidad relativa en el corto/medio plazo.
+2. **`close_200_sma` (SMA 200)**: Se encuentra en **26,83 EUR**. Al estar el precio de cotización por debajo de esta media de largo plazo, se confirma que la tendencia estructural de fondo mantiene un sesgo de cautela o mercado lateral-bajista a largo plazo.
+3. **`rsi` (RSI de 14 periodos)**: Registra un valor de **49,54**, lo que denota una total neutralidad en el impulso a corto plazo, sin señales de sobrecompra ni de sobreventa.
+4. **`macd` / `macds` (MACD y Línea de Señal)**: El MACD se sitúa en **-0,0435** frente a su línea de señal en **0,0790**. Esta configuración refleja una ligera presión bajista o cruce desfavorable en el momentum a corto plazo, aconsejando prudencia.
+5. **`atr` (Average True Range / Volatilidad)**: La volatilidad porcentual de 511 sesiones se sitúa en **27,54%**, con un *drawdown* actual del **-19,98%** respecto a máximos recientes. Esto exige una gestión estricta del riesgo y dimensionamiento de posiciones mediante stop-loss basados en rangos de volatilidad.
+6. **`boll_ub` / `boll_lb` (Bandas de Bollinger Superior e Inferior)**: Tomando como referencia la SMA de 20 sesiones (`sma20` = **26,02 EUR**), el precio oscila en la parte media-baja de las bandas, lo que descarta rupturas inminentes de rango extremo, sugiriendo consolidación lateral.
+
+*Nota sobre divergencias*: Cabe señalar que las métricas internas muestran consistencia con los datos de cierre proporcionados para la fecha del 27/11/2026.
+
+#### 3. Análisis Fundamental y Financiero
+Los estados financieros y métricas fundamentales de `CLNX.MC` reflejan las siguientes magnitudes clave:
+* **Capitalización de Mercado**: 16.780.753.920 EUR.
+* **Ingresos (2025)**: 4.102.257.000 EUR (frente a 4.070.205.000 EUR en 2024 y 3.804.076.000 EUR en 2023), mostrando una tendencia positiva en la cifra de negocio (crecimiento interanual de ingresos del 30,1%).
+* **EBITDA (2025)**: 2.988.078.000 EUR (comparado con 2.723.866.000 EUR en 2024).
+* **Beneficio Neto (2025)**: -360.776.000 EUR (pérdidas netas mayores que los -28.043.000 EUR de 2024), lo que explica un *trailing EPS* negativo (-0,48 EUR).
+* **Deuda y Solvencia**: Deuda total de aproximadamente 21.889.472.000 EUR (según balance 2025) / 22.126.999.552 EUR (datos actuales), con una ratio de *net debt to EBITDA* elevada situada en **7,96x**. El total de efectivo asciende a 1.503.000.064 EUR.
+* **Flujo de Caja**: El ejercicio 2025 cerró con un flujo de caja operativo de 2.286.046.000 EUR, Capex de -1.760.224.000 EUR y un *Free Cash Flow* positivo de **525.822.000 EUR** (notable mejora frente a los -126.003.000 EUR de 2023 y 276.237.000 EUR de 2024).
+* **Dividendo**: Ofrece una rentabilidad por dividendo (*dividend yield*) estimada en el **2,93%** (con un *dividend rate* de 0,75 EUR por acción y un *payout ratio* del 16,04%).
+* **Consenso de Analistas**: El precio objetivo medio (*targetMeanPrice*) se sitúa en **34,18 EUR**, con un rango que va desde un mínimo de 21,00 EUR hasta un máximo de 45,80 EUR (opiniones de 23 analistas). Esto implica un potencial alcista de consenso (*consensus upside*) del **33,51%** sobre el precio actual de 25,60 EUR.
+
+#### 4. Evidencia, Fuentes y Datos Faltantes
+* **Fuentes consultadas**: Yahoo Finance (`CLNX.MC` quote y financials), Bolsamania (`https://news.google.com/rss/articles/...`), Investing.com España, Merca2.es, Rankia, Revista Consejeros y Negocios.com con fecha de referencia de noticias del 26 al 29 de noviembre de 2026.
+* **Datos faltantes**: No se dispone de estimaciones formales desagregadas de flujo de caja libre operativo futuro más allá de los cierres oficiales de 2025, ni se han suministrado carteras de inversión particulares para simulaciones de asignación de activos.
+
+---
+
+### Tabla Resumen de Indicadores y Métricas Clave (`CLNX.MC`)
+
+| Categoría / Métrica | Valor / Nivel Actual | Interpretación Operativa |
 | :--- | :--- | :--- |
-| Precio Cierre | 25,60 EUR | Soporte clave cerca de 25,00 EUR (SMA 50) |
-| RSI (14) | 49,54 | Neutral |
-| SMA 50 | 25,08 EUR | Tendencia media-plazo recuperándose |
-| SMA 200 | 26,82 EUR | Resistencia mayor a largo plazo |
-| Dividend Yield | 2,93% | Atractivo para perfil de ingresos moderado |
-| Consenso Upside | 33,51% | Perspectiva alcista de analistas |
-
-**Rating**: Neutral
-FINAL TRANSACTION PROPOSAL: Hold
-
-*Fuente de datos: [Yahoo Finance - CLNX.MC](https://finance.yahoo.com/quote/CLNX.MC/)*
-*Fecha del informe: 28 de noviembre de 2026.*
-*Aviso legal: Este informe es puramente informativo y no constituye una recomendación de inversión. Las decisiones financieras deben basarse en un análisis exhaustivo y profesional.*
+| **Precio de Cierre** | 25,60 EUR (27/11/2026) | Cotización actual en M

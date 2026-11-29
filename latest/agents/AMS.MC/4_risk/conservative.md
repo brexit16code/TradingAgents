@@ -1,10 +1,10 @@
 
-Conservative Analyst: El optimismo desmedido de mi colega agresivo al ignorar los riesgos reales de `AMS.MC` pone en grave peligro la estabilidad de nuestros activos. Calificar la volatilidad del 25,03% como un simple "combustible normal" es una temeridad inaceptable para una gestión prudente del capital. Esa misma volatilidad, combinada con un RSI de 65,98 —muy cerca de la zona crítica de sobrecompra—, deja a la posición expuesta a correcciones violentas ante cualquier mínimo sobresalto macroeconómico, como las persistentes presiones inflacionarias en la Eurozona con un IPC en España rondando el 4,1%. 
-
-Además, pretender ignorar la delicada dependencia del sector global de viajes y transporte frente a choques externos es una falta de rigor analítico inexcusable. Si bien el Forward P/E de 16,05x y el ROE del 26,43% reflejan la calidad fundamental de la compañía, un precio de entrada de 62,76 EUR que se encuentra a merced de un soporte dinámico en la media móvil de 50 sesiones (56,90 EUR) deja un margen de error demasiado estrecho. Un retroceso hasta dicho soporte implicaría una pérdida potencial cercana al 9,3%, un riesgo bajista inaceptable para quienes priorizamos la seguridad patrimonial. 
-
-Por tanto, sugiero adoptar una postura de estricta prudencia, exigiendo una corrección hacia niveles de soporte más seguros antes de comprometer cualquier porcentaje del portafolio. La preservación del capital exige paciencia y disciplina, no lanzarse ciegamente tras un consenso de analistas que solo refleja expectativas y no garantías intrínsecas.
-
-**Rating**: Review
+Conservative Analyst: **Rating**: Hold
 
 FINAL TRANSACTION PROPOSAL: **HOLD**
+
+Debo responder directamente al analista agresivo y poner los pies en la tierra frente a su optimismo desmedido sobre Amadeus IT Group, S.A. (`AMS.MC`). Calificar de "cobardía" la gestión prudente del riesgo es ignorar por completo la misión principal de proteger el capital y evitar la volatilidad innecesaria. Decir que el RSI en 65.98 y el fuerte rebote del 9.72% en 21 sesiones son meros detalles a ignorar es una temeridad que expone a la cartera a correcciones severas a corto plazo. 
+
+El analista agresivo descarta la paciencia y exige compras inmediatas basándose en que el PER *forward* es de 16.04x y el consenso apunta a 71.47 EUR. Sin embargo, olvida que los precios objetivos de los analistas son estimaciones sujetas a cambios abruptos y que comprar justo después de un rally vertical sin esperar un apoyo técnico sólido —como la media móvil de 50 sesiones en 56.90 EUR o un control del stop loss en 54.5 EUR— es regalar ventaja al mercado. La volatilidad anualizada del 25.03% y un entorno macroeconómico europeo aún frágil, con presiones inflacionarias y tensiones en economías clave de la región, demuestran que el riesgo bajista no es un fantasma, sino una amenaza muy real.
+
+Mantener la ponderación actual y evitar incrementos de exposición hasta que se produzca una corrección saludable no es perder el tren, es asegurar que no descarrilaremos en la primera curva peligrosa. La solidez fundamental de `AMS.MC`, con su ROE del 26.44% y su bajo ratio de deuda neta sobre EBITDA de 1.03x, nadie la pone en duda; precisamente porque es una empresa excelente merece ser tratada con rigor y comprada a mejor precio, no persiguiendo máximos locales impulsados por la euforia compradora de corto plazo. La prudencia y la preservación del patrimonio garantizan la sostenibilidad a largo plazo que el enfoque cortoplacista del analista agresivo pasa por alto.

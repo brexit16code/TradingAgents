@@ -1,58 +1,77 @@
-**Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Do not execute any trade; this report is for research and informational purposes only.
+**Rating**: REVIEW
+
+**FINAL TRANSACTION PROPOSAL**: HOLD
 
 ---
 
-### **Informe Fundamental de Industria de Diseño Textil, S.A. (`ITX.MC`)**
+### Informe Fundamental Integral: Industria de Diseño Textil, S.A. (`ITX.MC`)
 
-#### **1. Perfil de la Empresa y Contexto de Mercado**
-* **Nombre de la Compañía:** Industria de Diseño Textil, S.A. (Inditex) (`ITX.MC`)
-* **Sector / Industria:** Consumer Cyclical / Apparel Retail
-* **Bolsa / Divisa:** MCE (Madrid) / EUR
-* **Precio de Cierre (27 de noviembre de 2026):** 58,64 EUR
-* **Capitalización de Mercado:** ~182.664 millones de EUR
-* **Contexto Reciente:** Las acciones de `ITX.MC` cotizan con un comportamiento técnico sólido, situándose por encima de sus medias móviles de 50 y 200 sesiones (SMA50 en 55,84 EUR y SMA200 en 53,78 EUR, respectivamente). De acuerdo con las noticias del mercado de finales de noviembre de 2026, la compañía se encuentra en cuenta atrás para la presentación de sus próximos resultados programada para el **2 de diciembre de 2026**, con analistas e instituciones como Bernstein destacando un potencial alcista y respaldando valoraciones elevadas que sitúan su capitalización objetivo cerca de los 220.000 millones de euros (noticias del 25-27 de noviembre de 2026).
+Fecha del análisis: 29 de noviembre de 2026  
+Identidad de la empresa: Industria de Diseño Textil, S.A. (Inditex)  
+Clasificación de negocio: Consumo Ciclíco / Retail de Indumentaria (Apparel Retail)  
+Bolsa de cotización y divisa: Bolsas y Mercados Españoles (MCE), EUR. Índice de referencia: `^IBEX`.
 
 ---
 
-#### **2. Análisis Financiero y Historial de Resultados**
-Basado en los estados financieros y datos fundamentales proporcionados:
+### 1. Perfil de la Empresa y Contexto de Mercado
 
-* **Evolución de Ingresos (Total Revenue):**
-  * Ejercicio cerrado a enero de 2024: 35.947 millones de EUR
-  * Ejercicio cerrado a enero de 2025: 38.632 millones de EUR
-  * Ejercicio cerrado a enero de 2026: 39.864 millones de EUR
-  * *Análisis:* Muestra una tendencia de crecimiento constante y sólida en la cifra de negocios, respaldada por un crecimiento interanual de los ingresos del 9,1% reportado en los indicadores fundamentales.
+Inditex (`ITX.MC`), propietaria de marcas globales como Zara, Pull&Bear, Massimo Dutti, Bershka, Stradivarius y Oysho, se consolida como uno de los minoristas de moda rápida más grandes del mundo. Su modelo de negocio se basa en la flexibilidad de la cadena de suministro, la alta rotación de inventarios y una estrategia omnicanal integrada (tienda física y online). 
 
-* **Beneficio Neto (Net Income):**
-  * Ejercicio cerrado a enero de 2024: 5.381 millones de EUR
-  * Ejercicio cerrado a enero de 2025: 5.866 millones de EUR
-  * Ejercicio cerrado a enero de 2026: 6.220 millones de EUR
-  * *Análisis:* La capacidad de conversión de ingresos en beneficios es robusta, con márgenes de beneficio neto elevados (Profit Margins del 15,53%).
-
-* **EBITDA y Generación de Caja:**
-  * EBITDA en el último ejercicio fiscal (enero 2026): 11.545 millones de EUR (con una estimación general de 9.771 millones en métricas consolidadas recientes).
-  * **Flujo de Caja Libre (Free Cash Flow):** Se mantiene muy saludable, situándose en 6.520 millones de EUR a enero de 2026 (y 6.487 millones según métricas consolidadas), sustentado por un fuerte flujo de caja operativo de más de 9.200 a 10.400 millones de EUR.
-  * **Posición de Liquidez y Endeudamiento:** La empresa cuenta con una sólida posición de caja neta. Presenta una deuda total de aproximadamente 6.095 millones de EUR frente a un colchón de efectivo superior a los 10.398 millones de EUR. Esto arroja una ratio de Deuda Neta/EBITDA negativa (~-0.43x), reflejando un balance sumamente saneado.
+A finales de noviembre de 2026, el foco principal de los mercados y analistas se encuentra en la cuenta atrás para la presentación de los próximos resultados financieros de la compañía (previstos para el 2 de diciembre de 2026), donde se espera que los beneficios netos rozen los 5.000 millones de euros en el periodo correspondiente, respaldados por valoraciones optimistas de casas de análisis como Bernstein, que sitúan el valor bursátil objetivo de la compañía en el entorno de los 220.000 millones de euros (*Economía Digital*, 25 de noviembre de 2026).
 
 ---
 
-#### **3. Valoración y Métricas Clave**
-* **Múltiplos de Valoración:**
-  * **Trailing P/E:** 28,47x
-  * **Forward P/E:** 24,80x
-  * **Precio / Valor en Libros (P/B):** 10,23x
-  * **EV/EBITDA:** 18,26x
-* **Rentabilidad y Retorno:**
-  * **ROE (Return on Equity):** 36,82%, lo que demuestra una alta eficiencia en la asignación de capital y generación de valor para los accionistas.
-* **Política de Dividendos:**
-  * **Dividend Yield:** 1,11% (con un dividendo por acción de 0,65 EUR y un Payout Ratio aproximado del 56,69%).
-* **Consenso de Analistas:**
-  * **Precio Objetivo Medio (Target Mean Price):** 61,36 EUR (con un rango que va desde un mínimo de 41,50 EUR hasta un máximo de 70,00 EUR basado en 24 opiniones de analistas).
-  * **Upside Consenso:** 4,63% respecto al precio actual de 58,64 EUR, situándose el título cerca de su resistencia a corto plazo a la espera de los catalizadores de resultados de diciembre de 2026.
+### 2. Análisis Financiero y Fundamentales
+
+A partir de los datos financieros más recientes recopilados (con cierre de ejercicio fiscal en enero de 2026), `ITX.MC` presenta una salud financiera excepcionalmente sólida, destacando por su robusta posición de caja neta y sus elevados márgenes de rentabilidad:
+
+*   **Capitalización de Mercado:** 182.664.134.656 EUR (aprox. 182.66.000 millones de EUR).
+*   **Valoraciones y Múltiplos:**
+    *   **Trailing P/E (PER histórico):** 28.47x
+    *   **Forward P/E (PER estimado):** 24.78x
+    *   **Precio sobre Valor en Libros (Price to Book):** 10.23x
+    *   **EV/EBITDA:** 18.26x
+*   **Beneficios por Acción (EPS):** 
+    *   Trailing EPS: 2,06 EUR
+    *   Forward EPS: 2,37 EUR
+*   **Crecimiento:**
+    *   Crecimiento de Ingresos (Revenue Growth): 9,1%
+    *   Crecimiento de Ganancias (Earnings Growth): 8,0%
+*   **Rentabilidad y Márgenes:**
+    *   Rentabilidad sobre el Patrimonio (ROE): 36,82%
+    *   Márgenes de Beneficio (Profit Margins): 15,53%
+*   **Solvencia y Posición de Liquidez:**
+    *   Deuda Total: 6.198.000.128 EUR
+    *   Caja Total y Equivalentes: 10.398.999.552 EUR
+    *   Ratio Deuda Neta / EBITDA: -0.43x (Posición de caja neta neta positiva; la compañía posee más efectivo que deuda total).
+*   **Flujo de Caja:**
+    *   Flujo de Caja Operativo (Operating Cashflow): 10.439.000.064 EUR
+    *   Flujo de Caja Libre (Free Cashflow): 6.487.897.600 EUR
+*   **Política de Dividendos:**
+    *   Rentabilidad por dividendo (Dividend Yield): 1,11% (Tasa de dividendo de 0,65 EUR por acción, con un ratio de pago o *payout ratio* del 56,69%).
 
 ---
 
-#### **4. Evidencia y Fuentes de Noticias (Semana del 25-27 de noviembre de 2026)**
-* *Revista Mercado (27/11/2026):* "Inditex, dueña de Zara, rozaría los 5.000 millones de beneficio: presenta resultados el 2 de diciembre." [Enlace](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZTdnWmJiZndGN3dwT2VweVZxNVRiTVc4V3BYQ2VsOEIyMktqWVhUai1xTTBjc3FfZjFuTUhfM0FOd3VKa3ZRVVlreU15RlFhNFZTXzZFQk9WMHh3R0VfREpLUnQwZnNjbGo0ekFPMkJpc0FvTGFTYjlwNXJZdGNhYmdndGFaSDVJQVh5d2JLUWM?oc=5)
-* *Estrategias de Inversión (26/11/2026):* "Inditex: Cuenta atrás para sus resultados y potencial de hasta el 18% en Bolsa." [Enlace](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVZaQkpXQnNsMHo4eVJBU1lDTlA3TV8xLTk4ekZJYnZlRHpBN2h0WktNWW1HX25QX0ctdlpoaURqUFRXTjhBMktVU0ctZG92UHpNSU4wS0RHYTRSNldlRjU1bHJfcTE1OTlaMUFlZHZJT1pUQnZJSmVOVEJzY25qOENOeUZCY09NZHN0TTNuZ3gzWl9vVEhJamdWSFhOcWszTUViV1NxQkQ2dWVYeWdobGd5U054Q1QxSnVtYzJCSGs3eXZheDRrdndKbUhNZ9IBpwFBVV95cUxQLXVPNjBkRTF0RUdQNW1IcVVURHBYUGN4RkNwRGl3QlNXcW9RRHFEOTZNLV9ZazJqZGFtaWp3dzM3RlF3NENmZGI5dklnbFhrWm9TMWx5eXhIV0JZNkF4SVpLQThZMTFyUmh
+### 3. Estados Financieros Históricos (Últimos 3 Ejercicios Fiscales)
+
+#### **Cuenta de Resultados (Income Statement)** *(Cifras en EUR)*
+*   **Ejercicio a 2026-01-31:** Total Revenue: 39.864.000.000 | Net Income: 6.220.000.000 | EBITDA: 11.545.000.000
+*   **Ejercicio a 2025-01-31:** Total Revenue: 38.632.000.000 | Net Income: 5.866.000.000 | EBITDA: 10.946.000.000
+*   **Ejercicio a 2024-01-31:** Total Revenue: 35.947.000.000 | Net Income: 5.381.000.000 | EBITDA: 10.038.000.000
+
+#### **Balance de Situación (Balance Sheet)** *(Cifras en EUR)*
+*   **Ejercicio a 2026-01-31:** Total Assets: 35.638.000.000 | Total Debt: 6.095.000.000 | Stockholders Equity: 20.395.000.000
+*   **Ejercicio a 2025-01-31:** Total Assets: 34.714.000.000 | Total Debt: 5.909.000.000 | Stockholders Equity: 19.676.000.000
+*   **Ejercicio a 2024-01-31:** Total Assets: 32.735.000.000 | Total Debt: 5.739.000.000 | Stockholders Equity: 18.642.000.000
+
+#### **Flujo de Caja (Cash Flow)** *(Cifras en EUR)*
+*   **Ejercicio a 2026-01-31:** Operating Cash Flow: 9.232.000.000 | Capital Expenditure: -2.712.000.000 | Free Cash Flow: 6.520.000.000
+*   **Ejercicio a 2025-01-31:** Operating Cash Flow: 9.288.000.000 | Capital Expenditure: -2.672.000.000 | Free Cash Flow: 6.616.000.000
+*   **Ejercicio a 2024-01-31:** Operating Cash Flow: 8.667.000.000 | Capital Expenditure: -1.872.000.000 | Free Cash Flow: 6.795.000.000
+
+---
+
+### 4. Análisis Técnico Breve
+
+Con fecha de precio del 27 de noviembre de 2026, la acción cotiza a **58,64 EUR**.
+*   **Medias Móviles:** SMA20 en 58,91 EUR, SMA50 en 55,84 EUR y SMA200 en 53,78 EUR. El precio se sitúa cómodamente por encima

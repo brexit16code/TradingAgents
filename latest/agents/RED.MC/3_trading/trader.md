@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: Redeia Corporacion S.A. muestra un perfil defensivo robusto apoyado en su dividendo del 4.69% y una clara tendencia alcista de largo plazo sobre sus medias moviles, pero el precio actual de 17.05 EUR supera el objetivo de consenso de 16.44 EUR y presenta un RSI en sobrecompra extrema de 79.82. Adicionalmente, los riesgos de un flujo de caja libre negativo y una relacion de deuda neta sobre EBITDA cercana a 4.96x desaconsejan ampliar exposicion en este momento, justificando mantener la posicion actual.
+**Reasoning**: Redeia (RED.MC) cotiza actualmente a 17.05 EUR mostrando una fuerte inercia técnica por encima de sus medias móviles y un atractivo dividendo del 4.69%, pero presenta un RSI(14) en 79.82 que advierte de sobrecompra a corto plazo, además de cotizar ligeramente por encima del precio objetivo medio del consenso de 16.44 EUR. Ante el equilibrio entre su perfil defensivo regulado y los retos derivados de un flujo de caja libre negativo y una elevada ratio de deuda neta sobre EBITDA de 4.96x, se recomienda mantener la posición actual evitando nuevas entradas hasta que se produzca una consolidación técnica saludable.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 16.06
+**Stop Loss**: not provided
 
-**Position Sizing**: Mantener exposicion existente; evitar nuevas compras hasta correccion.
+**Position Sizing**: Mantener ponderación neutral estándar
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

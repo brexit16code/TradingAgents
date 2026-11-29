@@ -1,61 +1,57 @@
-**Rating**: REVIEW
+**REDEIA CORPORACIÓN, S.A. (`RED.MC`) - INFORME DE ANÁLISIS FUNDAMENTAL Y TÉCNICO**
 
-**FINAL TRANSACTION PROPOSAL:** HOLD
+### 1. Perfil de la Compañía y Resumen de Negocio
+Redeia Corporación, S.A. (`RED.MC`), conocida históricamente y en el mercado operativo como Red Eléctrica, es la empresa matriz de un grupo empresarial enfocado en el sector de **Utilities (Servicios Públicos)**, específicamente en la categoría de **Utilities - Regulated Electric**. Su actividad principal gira en torno al transporte de energía eléctrica de alta tensión y la operación del sistema eléctrico en España (como operador del sistema o TSO), además de diversificar en telecomunicaciones (Airtel/Redeia) y satélites (Hispasat). 
 
-### Informe Fundamental Integral: Redeia Corporación, S.A. (`RED.MC`)
+* **Cotización y Mercado:** Bolsa de Madrid (MCE), cotizando en Euros (EUR) bajo el ticker `RED.MC`.
+* **Capitalización Bursátil:** 9.200.109.568,00 EUR (aprox. 9.200 millones de EUR).
+* **Índice de Referencia:** ^IBEX.
 
-#### 1. Perfil de la Compañía y Negocio Principal
-* **Identidad Resuelta:** Redeia Corporación, S.A. (`RED.MC`) cotiza en la Bolsa de Madrid (MCE) y opera dentro del sector de **Utilities (Servicios Públicos)**, específicamente en la subcategoría de **Utilities - Regulated Electric**.
-* **Modelo de Negocio:** Funciona como el transportista y operador del sistema eléctrico en España (Red Eléctrica de España), lo que le otorga un perfil de ingresos altamente regulados y estables, sujeto a las directrices de la Comisión Nacional de los Mercados y la Competencia (CNMC).
-* **Actualidad Regulatoria reciente (Noviembre de 2026):** De acuerdo con noticias del sector del 25 de noviembre de 2026 (`Merca2.es`), la CNMC ha sometido a consulta la retribución de `RED.MC` como operador del sistema eléctrico para el ejercicio 2027, un hito clave que determinará la visibilidad de sus flujos regulatorios futuros.
+### 2. Análisis Financiero Fundamental (Estados Financieros)
+Los datos financieros extraídos de los estados contables de la compañía muestran la evolución reciente de sus principales métricas (cifras en EUR):
 
-#### 2. Análisis de Estados Financieros y Fundamentales
-A partir de los datos históricos e informes financieros adjuntos en la instantánea de noviembre de 2026:
+#### Cuenta de Resultados (Income Statement)
+* **Ingresos Totales (Total Revenue):**
+  * Ejercicio 2025: 1.659.517.000 EUR
+  * Ejercicio 2024: 1.594.204.000 EUR
+  * Ejercicio 2023: 1.818.791.000 EUR
+* **EBITDA:**
+  * Ejercicio 2025: 1.305.522.000 EUR (Frente a 1.280.896.000 EUR en 2024 y 1.442.909.000 EUR en 2023).
+* **Beneficio Neto (Net Income):**
+  * Ejercicio 2025: 505.643.000 EUR
+  * Ejercicio 2024: 368.438.000 EUR
+  * Ejercicio 2023: 689.640.000 EUR
+  * *Comentario:* Se observa una recuperación en el beneficio neto del ejercicio 2025 frente al bache de 2024, situándose en línea con la estabilidad propia de un negocio regulado.
 
-* **Capitalización Bursátil y Valoración:**
-  * Capitalización de mercado: **9.200.109.568 EUR** (~9.200 millones de EUR).
-  * PER Histórico (*Trailing P/E*): **18.14x**.
-  * PER Adelantado (*Forward P/E*): **17.71x**.
-  * Ratio Precio/Valor en Libros (*Price to Book*): **1.55x**.
-  * EV/EBITDA: **13.14x**.
-  * Consenso de Analistas (*Target Mean Price*): **16,44 EUR** frente a un precio de cierre actual de **17,05 EUR** (precio de fecha 2026-11-27), lo que implica una valoración de consenso ligeramente inferior al precio actual de mercado (**-3,60%** de upside respecto a la media de analistas, con un rango entre 13,50 EUR y 19,40 EUR aportado por 22 analistas).
+#### Balance de Situación (Balance Sheet)
+* **Activos Totales:** 15.345.312.000 EUR (2025) vs 15.090.219.000 EUR (2024).
+* **Deuda Total (Total Debt):** 6.144.376.000 EUR (2025) / 5.982.499.840 EUR (según datos actualizados de instantánea de deuda).
+* **Patrimonio Neto (Stockholders Equity):** 5.248.068.000 EUR (2025) / Valor en libros por acción (Book Value): 10,974 EUR.
+* **Ratio Deuda Neta / EBITDA:** 4,96x (`net_debt_ebitda`: 4.963), lo cual refleja el perfil intensivo en capital y apalancamiento moderado-alto típico de las grandes redes eléctricas reguladas.
 
-* **Cuenta de Resultados (Ingresos, EBITDA y Beneficio Neto):**
-  * **2025:** Ingresos Totales de **1.659.517.000 EUR**, EBITDA de **1.305.522.000 EUR** y Beneficio Neto de **505.643.000 EUR**.
-  * **2024:** Ingresos Totales de **1.594.204.000 EUR**, EBITDA de **1.280.896.000 EUR** y Beneficio Neto de **368.438.000 EUR**.
-  * **2023:** Ingresos Totales de **1.818.791.000 EUR**, EBITDA de **1.442.909.000 EUR** y Beneficio Neto de **689.640.000 EUR**.
-  * *Observación:* Se aprecia una recuperación en el beneficio neto en 2025 frente al bache de 2024, con un crecimiento de ingresos anual reportado en torno al **9,2%**.
+#### Flujo de Caja (Cash Flow)
+* **Flujo de Caja Operativo (Operating Cash Flow):** 1.013.195.000 EUR (2025) y 1.007.337.984 EUR (datos actuales).
+* **Gastos de Capital (CapEx):** -1.407.063.000 EUR en 2025 (incremento significativo frente a -1.078.626.000 EUR en 2024 debido a inversiones en la transición energética y redes de transporte).
+* **Flujo de Caja Libre (Free Cash Flow):** Registra valores negativos recurrentes recientes (-393.868.000 EUR en 2025 y -585.476.864 EUR según métricas consolidadas), condicionado por el fuerte esfuerzo inversor en CapEx de infraestructura.
 
-* **Balance y Endeudamiento:**
-  * Deuda Total: **5.982.499.840 EUR** (o 6.144.376.000 EUR según el cierre de 2025).
-  * Efectivo Total y Equivalentes: **381.700.000 EUR**.
-  * Deuda Neta / EBITDA: **4,96x**, lo que refleja un apalancamiento elevado característico de las redes de transporte eléctrico intensivas en capital.
-  * Patrimonio Neto (*Stockholders Equity*): **5.248.068.000 EUR** al cierre de 2025.
+### 3. Métricas de Valoración y Dividendos
+* **PER (Trailing PE):** 18,14x | **PER Adelantado (Forward PE):** 17,69x.
+* **Precio / Valor en Libros (Price to Book):** 1,55x.
+* **EV / EBITDA:** 13,14x.
+* **Rentabilidad por Dividendo (Dividend Yield):** Atractiva rentabilidad del **4,69%** (con un dividendo ordinario de 0,80 EUR por acción y un ratio de pago o *payout ratio* estimado en torno al 85,3%).
+* **Consenso de Analistas y Precios Objetivo:** El precio de cotización actual se sitúa en **17,05 EUR** (a fecha de cierre del 27 de noviembre de 2026). El precio objetivo medio de consenso de los analistas (`targetMeanPrice`) es de **16,44 EUR** (con un rango que va desde un mínimo de 13,50 EUR hasta un máximo de 19,40 EUR, respaldado por una muestra de 22 analistas). Esto arroja un potencial de crecimiento frente al consenso (*consensus upside*) de aproximadamente un **-3,60%**, debido a las recientes subidas de cotización.
 
-* **Flujo de Caja y CapEx:**
-  * Flujo de Caja Operativo (*Operating Cashflow*): **1.007.337.984 EUR** (2025: 1.013.195.000 EUR).
-  * Inversiones de Capital (*CapEx*): En 2025 alcanzó **-1.407.063.000 EUR**, reflejando un fuerte despliegue inversor en redes.
-  * Flujo de Caja Libre (*Free Cashflow*): Se mantiene en terreno negativo (**-585.476.864 EUR** en métrica rodante / **-393.868.000 EUR** en 2025) debido al fuerte esfuerzo inversor en infraestructuras.
+### 4. Contexto Técnico y Noticias Recientes (Noviembre 2026)
+* **Situación Técnica:** A fecha 27 de noviembre de 2026, `RED.MC` cotiza a **17,05 EUR**, mostrando un tono alcista a corto plazo respaldado por medias móviles crecientes (SMA20 en 16,06 EUR; SMA50 en 15,37 EUR; SMA200 en 14,90 EUR). Presenta un RSI(14) elevado en **79,82**, lo que advierte de condiciones de sobrecompra a corto plazo, tras una rentabilidad en los últimos 21 sesiones del 11,29%.
+* **Noticias y Entorno Macroeconómico:**
+  * Informes recientes de bancos de inversión (como Deutsche Bank a finales de noviembre de 2026) han revisado al alza las perspectivas de valoraciones en el sector de redes en España, observando potencial alcista en grandes utilities como Iberdrola y Redeia.
+  * `RED.MC` junto con otros valores defensivos ha liderado la resistencia y el rebote en el Ibex 35 frente a la volatilidad de finales de otoño de 2026.
+  * El IPC de noviembre de 2026 en España se moderó al 4,1%, manteniendo un marco de tipos e inflación vigilado por el mercado de bonos y utilities reguladas.
 
-* **Política de Dividendos:**
-  * Rentabilidad por dividendo (*Dividend Yield*): **4,69%** (con un dividendo anual de **0,80 EUR** por acción y un *payout ratio* elevado del **85,3%**).
+### 5. Evidencia Faltante y Limitaciones
+* No se dispone de detalles granulares sobre transacciones recientes de iniciados (*insider transactions*) en el dataset inmediato, por lo que no se puede valorar la actividad reciente de compra/venta de directivos.
+* Las estimaciones de precios objetivos son dinámicas y provienen del consenso de analistas recopilado, no de un modelo de descuento de flujos de caja intrínseco propio ejecutado en esta sesión.
 
-#### 3. Análisis Técnico y Comportamiento de Mercado
-* **Precio de Cierre (27/11/2026):** **17,05 EUR** (+0,77% en la sesión).
-* **Tendencia y Medias Móviles:**
-  * SMA 20: **16,06 EUR**
-  * SMA 50: **15,37 EUR**
-  * SMA 200: **14,90 EUR**
-  * *Interpretación:* El valor cotiza claramente por encima de sus medias de corto, medio y largo plazo, mostrando una tendencia alcista robusta.
-* **Momentum e Indicadores:**
-  * RSI (14): **79,82**, lo que indica una situación de **sobrecompra técnica muy acusada**.
-  * MACD: **0,44** (con línea de señal en **0,35**), validando la fuerza compradora reciente.
-  * Rentabilidades acumuladas: Retorno a 21 sesiones del **+11,29%** y a 252 sesiones del **+17,57%**.
-  * Comportamiento relativo: Supera al índice de referencia (`^IBEX`) con un diferencial positivo de **+15,57 pp** a 63 sesiones. La compañía ha liderado junto a otros valores la resistencia del Ibex 35 tras las correcciones recientes de noviembre (según informes de *Traders Union* del 27 de noviembre de 2026).
+---
 
-#### 4. Perspectivas, Datos Faltantes y Conclusión para Traders
-* **Datos Faltantes:** No se dispone de un desglose detallado pormenorizado del libro de órdenes institucional ni de transacciones recientes de iniciados (*insider transactions*) dentro de la ventana semanal exacta, por lo que el análisis se ciñe estricteramente a los estados financieros consolidados y métricas de mercado oficiales proporcionadas.
-* **Insights Accionables:** 
-  * A pesar de la excelente solidez defensiva y del atractivo dividendo del **4,69%**, el RSI en **79,82** advierte de un agotamiento técnico a corto plazo (sobrecompra).
-  * El precio actual (**17,05 EUR**) supera el precio objetivo medio de consenso de los analistas (**16,44 EUR**), sugiriendo que gran parte de las expectativas favorables ya están descontadas en precio.
-  * Se recomienda una postura de **HOLD** (mantener para inversores orientados a dividendo regulado,
+### Resumen de Datos Clave (Markdown

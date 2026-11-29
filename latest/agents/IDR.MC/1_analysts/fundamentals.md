@@ -1,39 +1,96 @@
-A continuación, se presenta un informe fundamental detallado sobre **Indra Sistemas, S.A. (IDR.MC)**, basado en la información financiera y el contexto de mercado a fecha de 28 de noviembre de 2026.
+**Rating**: HOLD  
+**FINAL TRANSACTION PROPOSAL**: HOLD  
 
-### Informe Fundamental: Indra Sistemas, S.A. (IDR.MC)
+# Informe Fundamental y Análisis Estratégico: Indra Sistemas, S.A. (`IDR.MC`)
 
-#### 1. Perfil y Situación Estratégica
-Indra (IDR.MC) es una compañía tecnológica líder en servicios de TI y defensa. El catalizador principal de la última semana ha sido la presentación de su nuevo **plan estratégico "Forward2030"** (25 de noviembre de 2026). Este plan ha sido recibido con optimismo por los mercados, impulsando la cotización tras su anuncio inicial (alzas del 7% el 25 de noviembre), aunque posteriormente la acción mostró una consolidación natural (cerrando a 57,38 EUR el 27 de noviembre).
+Este informe recopila y analiza la información fundamental, financiera y de mercado más reciente disponible para **Indra Sistemas, S.A. (`IDR.MC`)**, cotizada en el mercado continuo español (Bolsa de Madrid) y perteneciente al selectivo ^IBEX. Todos los datos cuantitativos y cualitativos proceden del archivo de instantáneas con fecha de referencia del 29 de noviembre de 2026.
 
-#### 2. Análisis Financiero
-*   **Resultados Históricos:** Indra ha mostrado una trayectoria de crecimiento sostenido. Los ingresos aumentaron de 4.343 millones EUR en 2023 a 5.456 millones EUR en 2025. El EBITDA ha seguido una tendencia ascendente, pasando de 455 millones EUR en 2023 a 768 millones EUR en 2025.
-*   **Rentabilidad y Valoración:** La compañía presenta un PER (Forward) de 17,35, lo que sugiere una valoración razonable considerando el crecimiento proyectado. El ROE (Return on Equity) se sitúa en un sólido 26,3%, reflejando una gestión eficiente de los recursos.
-*   **Liquidez y Deuda:** La posición financiera es robusta con un ratio de deuda neta/EBITDA de -1,43, indicando una situación de caja neta positiva (2.611 millones EUR en caja frente a 1.441 millones EUR de deuda total).
-*   **Flujo de Caja:** Aunque el flujo de caja libre (FCF) reportado para 2025 es de 378 millones EUR, los datos más recientes indican una cifra de FCF de -106,6 millones EUR, lo que requiere un seguimiento detallado en el próximo informe trimestral para evaluar si esto se debe a inversiones cíclicas o cambios operativos.
+---
 
-#### 3. Perspectivas y Opiniones
-El consenso de analistas es positivo, con un precio objetivo medio de 71,32 EUR, lo que representa un **upside potencial del 24,3%** desde el nivel actual de 57,38 EUR. Las noticias recientes (Bolsamania, Rankia, 25 de noviembre) subrayan que el mercado confía en la ejecución de la hoja de ruta "Forward2030" para mejorar los márgenes y la escala global.
+## 1. Perfil de la Compañía y Contexto Estratégico
 
-#### 4. Factores de Riesgo y Evidencia Contraria
-*   **Volatilidad:** El activo presenta una volatilidad del 39,56%, lo cual es elevado para perfiles conservadores.
-*   **Indicadores Técnicos:** El RSI de 14 días en 50,85 indica una situación neutral, sin estar sobrecomprada ni sobrevendida. El MACD se encuentra en -1,76 por debajo de su señal, lo que sugiere una pausa en el impulso alcista a corto plazo tras el salto inicial.
-*   **Datos faltantes:** No se dispone de detalles granulares sobre el desglose por segmentos de negocio en la última presentación, ni información sobre movimientos de "insider trading" en los últimos 30 días, lo cual limita la visión sobre la confianza interna.
+* **Identidad Resuelta**: Indra Sistemas, S.A. (`IDR.MC`)
+* **Clasificación Sectorial**: Tecnología / Servicios de Tecnologías de la Información (*Information Technology Services*).
+* **Bolsa / Divisa**: MCE / EUR.
+* **Capitalización Bursátil**: Aprox. 10.026 millones de euros (`10.026.008.576.0` EUR).
 
-### Resumen de Datos Clave
+### Eventos Recientes y Plan Estratégico (Noviembre 2026)
+Durante la última semana de noviembre de 2026, la cotización de `IDR.MC` se ha visto fuertemente impulsada y analizada tras la presentación oficial de su nuevo plan estratégico a largo plazo, denominado **"Forward2030"** (reportado por medios como *Demócrata* y *Rankia* el 25 de noviembre de 2026). Este plan ha centrado la atención de los analistas (con entidades como Bankinter actualizando sus análisis fundamentales el 27 de noviembre de 2026) en la capacidad de la compañía para expandir sus márgenes y consolidar su posición de liderazgo en los sectores de defensa, aeroespacial y tecnologías avanzadas.
 
-| Indicador | Valor / Detalle |
-| :--- | :--- |
-| **Precio Actual** | 57,38 EUR |
-| **Market Cap** | 10.026 M EUR |
-| **Forward PE** | 17,35 |
-| **Consensus Upside** | 24,3% |
-| **Dividend Yield** | 0,52% |
-| **Net Debt/EBITDA** | -1,43 (Caja neta) |
-| **RSI (14)** | 50,85 (Neutral) |
-| **Tendencia Reciente** | Impulso por Plan Forward2030 |
+---
 
-**Rating**: OVERWEIGHT
+## 2. Análisis de Estados Financieros Históricos
 
-FINAL TRANSACTION PROPOSAL: No trade executed. Hypothetical allocation should consider the high volatility (39.5%) and the medium-term growth expectations defined by the new "Forward2030" plan, which aligns with a long-term position strategy rather than a short-term swing trade.
+Los datos financieros extraídos de los informes anuales muestran la trayectoria de crecimiento y expansión patrimonial de la compañía:
 
-*Fuentes: Yahoo Finance (IDR.MC), Google News (Demócrata, Rankia, Bolsamania, 25-27 Nov 2026).*
+### Cuenta de Resultados (*Income Statement*)
+* **Ingresos Totales (*Total Revenue*)**:
+  * **2025**: 5.456.652.000 EUR
+  * **2024**: 4.842.857.000 EUR
+  * **2023**: 4.343.072.000 EUR
+  * *Evolución*: Se observa una tendencia de crecimiento constante y sólida de los ingresos interanuales.
+* **Beneficio Neto (*Net Income*)**:
+  * **2025**: 435.829.000 EUR
+  * **2024**: 277.541.000 EUR
+  * **2023**: 205.752.000 EUR
+  * *Evolución*: El beneficio neto muestra una aceleración notable, duplicándose prácticamente entre 2023 y 2025.
+* **EBITDA**:
+  * **2025**: 768.751.000 EUR (Frente a los 815.347.008 EUR reportados en métricas operativas generales actualizadas).
+  * **2024**: 545.285.000 EUR
+  * **2023**: 455.064.000 EUR
+
+### Balance de Situación (*Balance Sheet*)
+* **Activos Totales (*Total Assets*)**:
+  * **2025**: 9.134.785.000 EUR
+  * **2024**: 4.955.684.000 EUR
+  * **2023**: 4.722.590.000 EUR
+  * *Nota*: Se registra una expansión significativa en el activo total al cierre de 2025.
+* **Deuda Total (*Total Debt*)**:
+  * **2025**: 3.358.242.000 EUR (con una lectura de pasivos financieros totales de corto/largo plazo en instantánea general de 1.441.100.032 EUR a efectos operativos).
+  * **2024**: 850.874.000 EUR
+  * **2023**: 1.036.543.000 EUR
+* **Patrimonio Neto (*Stockholders Equity*)**:
+  * **2025**: 1.734.179.000 EUR
+  * **2024**: 1.297.157.000 EUR
+  * **2023**: 1.117.507.000 EUR
+
+### Flujo de Caja (*Cash Flow*)
+* **Flujo de Caja Operativo (*Operating Cash Flow*)**:
+  * **2025**: 516.238.000 EUR
+  * **2024**: 450.895.000 EUR
+  * **2023**: 379.521.000 EUR
+* **Gastos de Capital (*Capital Expenditure*)**:
+  * **2025**: -137.781.000 EUR
+  * **2024**: -111.000.000 EUR
+  * **2023**: -62.707.000 EUR
+* **Flujo de Caja Libre (*Free Cash Flow*)**:
+  * **2025**: 378.457.000 EUR
+  * **2024**: 339.895.000 EUR
+  * **2023**: 316.814.000 EUR
+
+---
+
+## 3. Métricas de Valoración y Fundamentales Clave
+
+* **Precio de Cierre (27/11/2026)**: `57.38` EUR
+* **Ratio PER (Trailing PE)**: `17.49x`
+* **PER Adelantado (Forward PE)**: `17.34x`
+* **Precio/Valor Contable (*Price to Book*)**: `4.82x`
+* **Valor de Empresa sobre EBITDA (*Enterprise to EBITDA*)**: `11.29x`
+* **BPA Histórico (*Trailing EPS*)**: `3.28` EUR
+* **BPA Estimado (*Forward EPS*)**: `3.31` EUR
+* **Crecimiento de Ingresos (*Revenue Growth*)**: `22.7%`
+* **Crecimiento de Beneficios (*Earnings Growth*)**: `77.9%`
+* **Rentabilidad sobre Recursos Propios (ROE)**: `26.33%`
+* **Márgenes de Beneficio (*Profit Margins*)**: `7.69%`
+* **Ratio Deuda Neta / EBITDA**: `-1.44x` (Lo que indica una sólida posición de caja neta, respaldada por un total de efectivo de `2.611.699.968` EUR frente a una deuda total de `1.441.100.032` EUR).
+* **Política de Dividendos**:
+  * Dividendo por acción (*Dividend Rate*): `0.30` EUR
+  * Rentabilidad por dividendo (*Dividend Yield*): `0.52%`
+  * Ratio de reparto (*Payout Ratio*): `10.56%`
+
+---
+
+## 4. Consenso de Analistas y Perspectivas Técnicas
+
+* **Precio Objetivo Medio del Consenso (*Target Mean Price*)**: `71.3
