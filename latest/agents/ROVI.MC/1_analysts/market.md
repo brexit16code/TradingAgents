@@ -1,68 +1,43 @@
-**Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: HOLD
+**Rating**: HOLD
 
-### Informe de Análisis Financiero y Técnico para `ROVI.MC`
-
-#### 1. Resumen de Identidad y Contexto de Mercado
-* **Compañía:** Laboratorios Farmaceuticos Rovi, S.A. (`ROVI.MC`)
-* **Clasificación de Negocio:** Healthcare / Drug Manufacturers - Specialty & Generic
-* **Bolsa / Divisa:** MCE (Madrid) / EUR
-* **Fecha de Análisis / Referencia:** 29 de noviembre de 2026 (datos de precio y técnicos cerrados a 27 de noviembre de 2026).
-* **Fuentes de Datos:** Yahoo Finance (`https://finance.yahoo.com/quote/ROVI.MC/`, `https://finance.yahoo.com/quote/ROVI.MC/financials/`) y titulares de macroeconomía recientes.
+FINAL TRANSACTION PROPOSAL: Mantener una postura neutral de observación (HOLD) sobre **ROVI.MC** con un enfoque táctico a corto y medio plazo, dado que el valor cotiza en un rango lateral-neutral con señales técnicas mixtas, a la espera de una ruptura clara de soportes o resistencias clave.
 
 ---
 
-#### 2. Análisis Fundamental y Financiero
-Basado en los estados financieros y datos fundamentales suministrados:
-* **Capitalización de Mercado:** 3.252.702.720 EUR.
-* **Valoración (PER):** Ratio P/E *trailing* de 15.59x y un P/E *forward* de 19.31x, lo que refleja una valoración moderada para el sector farmacéutico europeo especializado.
-* **Ingresos y Resultados:** La compañía reportó ingresos totales de 743.483.000 EUR en el ejercicio 2025 (frente a 763.749.000 EUR en 2024 y 829.509.000 EUR en 2023), mostrando un ajuste posterior al boom de los años anteriores, aunque mantiene un beneficio neto sólido de 140.442.000 EUR en 2025 (Margen de beneficio neto del 24.81%).
-* **Solidez Financiera:** Deuda total de 100.946.000 EUR (o 121.724.000 EUR según el balance a cierre de 2025) frente a un efectivo de 70.916.000 EUR. Su ratio de deuda neta sobre EBITDA se sitúa en un bajo 0.15x (`net_debt_ebitda` de 0.1534), demostrando una estructura de capital muy conservadora y saludable.
-* **Rentabilidad y Dividendos:** Retorno sobre el capital (ROE) elevado del 28.71%. Ofrece una rentabilidad por dividendo (*dividend yield*) del 1.51% con un *payout ratio* sostenible del 25.83%.
-* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) de los analistas se sitúa en 74.78 EUR, con un rango que va desde un mínimo de 67.00 EUR hasta un máximo de 89.00 EUR (basado en 9 opiniones de analistas). Tomando el precio de cierre actual de 63.60 EUR, el potencial alcista estimado (*consensus upside pct*) es del **17.58%**.
+### Análisis Financiero y Fundamental de Laboratorios Farmaceuticos Rovi, S.A. (`ROVI.MC`)
+
+Conforme a los datos y estados financieros provistos para **ROVI.MC** a fecha de 30 de noviembre de 2026, la compañía presenta una capitalización bursátil de aproximadamente **3.227 millones de euros**, consolidándose como un actor destacado dentro del sector sanitario europeo (Healthcare / Drug Manufacturers - Specialty & Generic).
+
+*   **Valoración y Múltiplos:** Las acciones de **ROVI.MC** cotizan a un precio de cierre reciente de **63,10 EUR**, lo que arroja un ratio *Trailing P/E* de **15,70x** y un *Forward P/E* de **19,09x**. El valor en libros por acción (*book value*) se sitúa en **15,25 EUR**, traduciéndose en un ratio Precio/Valor en Libros (*Price-to-Book*) de **4,14x**. El ratio *Enterprise Value to EBITDA* (*EV/EBITDA*) se sitúa en **16,87x**.
+*   **Resultados y Rentabilidad:** En el ejercicio fiscal cerrado a 31 de diciembre de 2025 (`2025-12-31`), la compañía reportó unos ingresos totales de **743,48 millones de euros** (frente a los 763,75 millones de 2024 y los 829,51 millones de 2023), reflejando una ligera moderación en la cifra de negocio histórica tras los años de pico asociados a la pandemia y fabricación a terceros. No obstante, la compañía mantiene una alta rentabilidad sobre el capital contiguo (*Return on Equity* o ROE) del **28,71%** y unos márgenes de beneficio neto atractivos del **24,81%** (con un beneficio neto en 2025 de **140,44 millones de euros** frente a los 136,88 millones de 2024).
+*   **Solvencia y Flujo de Caja:** La estructura de capital de **ROVI.MC** es muy sólida. Con una deuda total de **100,95 millones de euros** (o 121,72 millones según el balance estricto a cierre de 2025) y una posición de efectivo de **70,92 millones de euros**, la deuda neta sobre EBITDA se sitúa en un bajo **0,15x**. El flujo de caja operativo (*Operating Cash Flow*) para 2025 alcanzó los **187,08 millones de euros** (mejorando sensiblemente los 138,28 millones de 2024), con un flujo de caja libre (*Free Cash Flow*) de **119,27 millones de euros**.
+*   **Política de Dividendos:** **ROVI.MC** ofrece una rentabilidad por dividendo (*dividend yield*) de aproximadamente el **1,52%**, con un dividendo por acción de **0,96 EUR** y un ratio de reparto (*payout ratio*) conservador del **25,83%**, lo que deja un margen operativo amplio para reinversión en I+D y capex (que ascendió a **67,81 millones de euros** en 2025).
+*   **Consenso de Analistas:** El precio objetivo medio de consenso de los analistas se sitúa en **74,78 EUR** (con un rango entre un mínimo de **67,00 EUR** y un máximo de **89,00 EUR** basado en 9 opiniones), lo que implica un potencial de revalorización (*consensus upside*) del **18,51%** desde el nivel actual de 63,10 EUR.
 
 ---
 
-#### 3. Análisis Técnico y Dinámica de Precios
-* **Precio de Cierre (27/11/2026):** 63.60 EUR (variación diaria del -0.70%).
-* **Medias Móviles:** 
-  * SMA 20: 66.66 EUR
-  * SMA 50: 62.13 EUR
-  * SMA 200: 64.74 EUR
-  * *Observación:* El precio cotiza ligeramente por debajo de la media de 200 sesiones (64.74 EUR) y de la media de 20 sesiones (66.66 EUR), pero se mantiene por encima de la SMA 50 (62.13 EUR), lo que denota una fase de consolidación lateral a medio plazo sin una tendencia direccional agresiva.
-* **Indicadores de Momento y Volatilidad:**
-  * **RSI (14):** 45.44, indicando una zona neutral (ligeramente sesgada hacia el soporte bajista a corto plazo, lejos de sobreventa <30 o sobrecompra >70).
-  * **MACD:** 0.53 frente a una línea de señal (*macd_signal*) de 1.34. El histograma y los valores sugieren una pérdida temporal de impulso alcista a corto plazo.
-  * **Volatilidad y Drawdown:** Volatilidad anualizada del 27.36% y un *drawdown* actual del -24.36% desde máximos previos.
-  * **Rentabilidades a Plazos:** Retorno a 21 sesiones del +3.33%, a 63 sesiones del +6.00%, y a 252 sesiones del +9.31%, mostrando recuperación anual pero con altibajos recientes.
+### Análisis Técnico (`ROVI.MC`)
+
+El análisis técnico de **ROVI.MC** con datos cerrados al 30 de noviembre de 2026 muestra un activo en fase de consolidación a medio plazo, lidiando con señales cruzadas de tendencia y volatilidad moderada:
+
+*   **Niveles de Precio y Medias Móviles:** El precio de cierre es de **63,10 EUR**. La media móvil de 20 sesiones (*sma20*) se encuentra en **66,65 EUR**, la de 50 sesiones (*sma50*) en **62,22 EUR**, y la de 200 sesiones (*sma200*) en **64,67 EUR**. El título cotiza ligeramente por debajo de su media de 200 y 20 sesiones, pero por encima de la media de 50 sesiones, lo que delata un sesgo lateral en el rango de los 60-68 EUR.
+*   **Osciladores y Momentum:** El índice de fuerza relativa a 14 sesiones (*rsi14*) se sitúa en **43,63**, reflejando una zona neutral ligeramente sesgada hacia el lado bajista pero alejada de condiciones de sobreventa extrema o sobrecompra. El indicador MACD registra un valor de **0,32**, mientras que su línea de señal (*macd_signal*) se ubica en **1,14**, evidenciando una presión de impulso alcista a corto plazo debilitada o en fase de corrección técnica.
+*   **Volatilidad y Drawdown:** La volatilidad porcentual anualizada se sitúa en el **27,42%**, mientras que el indicador de máximo retroceso desde picos (*drawdown_pct*) alcanza el **-24,96%**, marcando la corrección acumulada desde máximos previos del ciclo.
+*   **Rentabilidades Recientes:** Los retornos muestran estabilidad reciente: un **+0,88%** a 21 sesiones, un **+5,34%** a 63 sesiones (con un rendimiento relativo positivo frente al índice de referencia *^IBEX* de **+7,29 pp**), y un **+7,45%** a 252 sesiones.
 
 ---
 
-#### 4. Selección de Indicadores Técnicos Recomendados
-Siguiendo los criterios metodológicos para evaluar este contexto de mercado (consolidación con volatilidad moderada), los 8 indicadores clave seleccionados y su justificación son:
-1. `close_50_sma`: Para identificar la dirección de tendencia a medio plazo y actuar como soporte dinámico.
-2. `close_200_sma`: Para confirmar el sesgo estructural a largo plazo del valor en el MCE.
-3. `close_10_ema`: Para capturar giros rápidos de momentum y entradas tácticas a corto plazo.
-4. `macd`: Para evaluar la divergencia y cruces de impulso principal.
-5. `macds`: Como línea de señal para filtrar falsos positivos en los cruces del MACD.
-6. `rsi`: Para vigilar zonas de equilibrio, sobrecompra y sobreventa sin redundancias con estocásticos.
-7. `atr`: Esencial para dimensionar el riesgo y establecer niveles de *stop-loss* adaptados a su volatilidad del 27.36%.
-8. `vwma`: Para integrar el volumen de contratación en la confirmación de rupturas de precio en el mercado continuo español.
+### Contexto Macroeconómico y Noticias
+
+El análisis del valor debe enmarcarse en el entorno macroeconómico europeo actual de finales de noviembre de 2026. Los titulares financieros recientes destacan presiones en los costes hipotecarios y de financiación debido a la evolución del euríbor (que toca niveles máximos desde julio de 2024), junto con una inflación en España que se modera al **4,1%** en noviembre de 2026. A pesar de los retos macroeconómicos y la cautela general en los mercados de renta variable europea, las bolsas han mostrado síntomas de rebote técnico (con el IBEX 35 cerrando en la zona de los 19.386 puntos a finales de noviembre). Específicamente sobre **ROVI.MC**, las noticias recientes monitorizadas a través de fuentes como Bolsamania reflejan el seguimiento habitual de mercado corporativo sin eventos extraordinarios adversos de carácter urgente en este momento preciso.
 
 ---
 
-#### 5. Evidencia Contaria y Datos Faltantes
-* **Evidencia Contaria:** El precio se encuentra por debajo de su media móvil de 200 sesiones (64.74 EUR) y el MACD se sitúa por debajo de su señal, lo que advierte sobre la persistencia de presión compradora limitada en el muy corto plazo. Asimismo, la muestra de noticias específicas de la compañía en la última semana es reducida (*warnings* reportados en metadatos).
-* **Datos Faltantes:** No se dispone de un desglose pormenorizado en tiempo real de flujos institucionales intradía ni de proyecciones detalladas de ensayos clínicos específicos de su división de tecnologías de liberación prolongada (*FluidCrystal*) para el ejercicio posterior sin consultar informes regulatorios adicionales (CNMV).
+### Selección de Indicadores Técnicos Clave (Framework de Trading)
 
----
+De acuerdo con la metodología de selección de indicadores complementarios y no redundantes para evaluar este contexto de mercado lateral-neutral, se seleccionan los siguientes 8 parámetros fundamentales:
 
-#### 6. Tabla Resumen de Puntos Clave
-
-| Categoría / Métrica | Valor / Dato | Implicación para el Inversor |
-| :--- | :--- | :--- |
-| **Precio Actual (`ROVI.MC`)** | 63.60 EUR (27-11-2026) | Cotiza cerca del rango medio entre sus medias de 50 y 200 sesiones. |
-| **Valoración P/E (Trailing)** | 15.59x | Moderada atractividad en múltiplos comparativos de Specialty Pharma. |
-| **Deuda Neta / EBITDA** | 0.15x | Estructura financiera extremadamente sólida y desapalancada. |
-| **Consenso de Analistas** | 74.78 EUR (Objetivo Medio) | Potencial alcista estimado del 17.58% frente al precio actual. |
-| **R
+1.  `close_50_sma`: Para identificar la dirección de la tendencia a medio plazo y actuar como referencia dinámica de soporte/resistencia.
+2.  `close_200_sma`: Como referencia de largo plazo para confirmar la estructura general del mercado y grandes cambios de ciclo.
+3.  `close_10_ema`: Para capturar con rapidez los cambios de impulso a muy corto plazo en un valor de comportamiento lateral.
+4.  `macd`: Para vigilar el momentum

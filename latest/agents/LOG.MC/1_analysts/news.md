@@ -1,47 +1,74 @@
 **Rating**: HOLD
 
-### Informe de Análisis y Estado de Situación para `LOG.MC` (Logista Integral, S.A.)
+**FINAL TRANSACTION PROPOSAL:** None (Read-only analysis based on preloaded data snapshot).
 
-#### 1. Resumen Ejecutivo y Entorno Macroeconómico
-El análisis se centra en `LOG.MC` (Logista Integral, S.A.), compañía cotizada en la Bolsa de Madrid dentro del sector industrial (Integrated Freight & Logistics) y referenciada al índice selectivo español `^IBEX`. 
-
-Durante la semana de finales de noviembre de 2026, los mercados europeos y globales han mostrado un tono de recuperación y rebote técnico (con el índice Dow Jones y las bolsas europeas registrando fuertes subidas semanales a pesar de la ralentización de economías clave como la francesa). En España, la agenda macroeconómica reciente destaca la moderación del IPC de noviembre de 2026 hasta el 4,1% y la atención continua sobre el empleo y la vivienda.
-
-#### 2. Análisis Fundamental y Financiero de `LOG.MC`
-Basándonos en la última información financiera disponible (cierre de periodo fiscal a septiembre de 2026):
-* **Capitalización de Mercado:** 5.162,47 millones de EUR.
-* **Ingresos Totales (2026):** 13.837,00 millones de EUR (superando los 12.985,53 millones de EUR de 2024).
-* **Beneficio Neto (2026):** 282,04 millones de EUR (frente a 308,24 millones de EUR en 2024).
-* **EBITDA (2026):** 568,20 millones de EUR.
-* **Múltiplos de Valoración:** PER histórico (*trailing PE*) de 18,34x y PER estimado (*forward PE*) de 15,46x. La ratio EV/EBITDA se sitúa en 13,26x.
-* **Solidez Financiera y Deuda:** Deuda total de aproximadamente 309,26 millones de EUR (con una caja total de 82,94 millones de EUR), lo que arroja una ratio de deuda neta sobre EBITDA muy controlada de ~0,60x.
-* **Rentabilidad por Dividendo:** Destaca positivamente por su atractivo rendimiento, ofreciendo una rentabilidad por dividendo (*dividend yield*) del **5,20%**, respaldada por un dividendo de 2,03 EUR por acción (aunque con un *payout ratio* elevado del 95,31%).
-* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en 35,24 EUR (con un rango entre 32,10 EUR y 40,00 EUR basado en 10 opiniones de analistas), lo que representa una ligera corrección potencial de -9,77% frente al precio actual de mercado de 39,06 EUR.
-
-#### 3. Análisis Técnico y Momentum
-* **Precio de Cierre (2026-11-27):** 39,06 EUR.
-* **Tendencia y Medias Móviles:** La acción muestra un fuerte sesgo alcista a corto y medio plazo, cotizando por encima de sus medias móviles clave (SMA20 de 37,01 EUR, SMA50 de 36,31 EUR y SMA200 de 33,93 EUR).
-* **Indicadores de Momento:** El RSI de 14 sesiones se encuentra en **69,95**, rozando la zona de sobrecompra pero reflejando un fuerte impulso comprador reciente. El MACD (0,31) se sitúa por encima de su línea de señal (0,23).
-* **Rentabilidad Reciente:** Retornos positivos del 7,96% a 21 sesiones y del 40,22% a 252 sesiones, batiendo holgadamente al mercado de referencia (*relative63_pp* de +10,88 pp).
-
-#### 4. Eventos Corporativos y Noticias Relevantes
-En el plano informativo recientes (noviembre de 2026), han surgido noticias de interés sectorial que afectan indirectamente a la estructura accionarial de Logista: Altria está estudiando una potencial oferta de adquisición sobre Imperial Brands (dueña de Altadis y accionista histórico/vinculado a Logista). Aunque esto ha despertado el interés de los inversores y foros especializados como Rankia y Cinco Días, no altera fundamentalmente el negocio operativo diario de la compañía de distribución logística.
-
-#### 5. Datos Faltantes y Limitaciones
-* No se dispone de las estimaciones detalladas de desgloses de flujo de caja libre operativo futuro más allá de los datos anuales cerrados en septiembre de 2026.
-* Ausencia de carteras de inversión hipotéticas suministradas (cualquier asignación futura debe ser estrictamente evaluada por el inversor de forma independiente).
+A continuación se presenta un informe detallado sobre **LOG.MC** (Logista Integral, S.A.), elaborado exclusivamente a partir de los datos preconstruidos e históricos facilitados (snapshot con fecha 30 de noviembre de 2026), cubriendo aspectos fundamentales, técnicos, noticias recientes y evidencias macroeconómicas.
 
 ---
 
-| Concepto / Métrica | Valor Actual / Referencia | Comentario / Implicación |
-| :--- | :--- | :--- |
-| **Ticker y Mercado** | `LOG.MC` (MCE, EUR) | Empresa de logística integrada en España |
-| **Precio de Acción** | 39,06 EUR (2026-11-27) | Tendencia alcista sólida por encima de medias móviles |
-| **Capitalización Bursátil** | ~5.162 Millones de EUR | Empresa de mediana-gran capitalización en el IBEX |
-| **PER Adelantado (Forward PE)** | 15,46x | Valoración razonable frente al sector industrial |
-| **Dividend Yield** | 5,20% | Atractivo flujo de rentabilidad para el inversor por dividendo |
-| **Ratio Deuda Neta / EBITDA** | ~0,60x | Balance saludable con bajo apalancamiento financiero |
-| **RSI (14)** | 69,95 | Cerca de niveles de sobrecompra técnica |
-| **Precio Objetivo Consenso** | 35,24 EUR | Ligeramente por debajo de la cotización actual actual |
+### 1. Resumen de Fundamentales y Valoración
 
-FINAL TRANSACTION PROPOSAL: HOLD
+* **Identidad y Negocio**: Empresa cotizada en la Bolsa de Madrid (MCE), sector Industrial (Integrated Freight & Logistics), operando en euros (`EUR`).
+* **Capitalización de Mercado**: 5.257,63 millones de EUR.
+* **Precio de Cierre (30/11/2026)**: 39,78 EUR.
+* **Múltiplos de Valoración**: 
+  * *Trailing P/E*: 18,68x
+  * *Forward P/E*: 15,74x
+  * *EV/EBITDA*: 13,26x
+  * *Price to Book (P/B)*: 8,09x
+* **Rentabilidad y Dividendos**: 
+  * *ROE*: 43,62% (muy elevado, reflejando eficiencia en el uso de recursos propios).
+  * *Dividend Yield*: ~5,10% - 5,20% (con una tasa de dividendo de 2,03 EUR por acción y un *payout ratio* del 95,31%).
+* **Estructura Financiera**: 
+  * *Deuda Total*: ~328,57 millones de EUR.
+  * *EBITDA*: ~407,74 millones de EUR.
+  * *Ratio Deuda Neta / EBITDA*: ~0,60x (nivel moderado y conservador).
+* **Consenso de Analistas**: 
+  * *Precio Objetivo Medio*: 35,96 EUR (con un rango entre 32,64 EUR de mínimo y 40,0,0 EUR de máximo, basado en 10 opiniones de analistas).
+  * *Upside / Downside del Consenso*: -9,59% respecto al precio de cotización actual (39,78 EUR), lo que indica que el título cotiza actualmente por encima de la media del consenso de analistas.
+* **Valoración Relativa**: Según el informe, la etiqueta asignada es *"PER relativo intermedio"* con un ratio de 0,91 frente a la mediana de los *peers* del sector (`ANA.MC`, `ACS.MC`, `AENA.MC`, `FER.MC`, `IAG.MC`, `LOG.MC`, `SCYR.MC`), cuya mediana de *forward PE* se sitúa en 17,25x.
+
+---
+
+### 2. Análisis Técnico e Indicadores de Mercado
+
+* **Tendencia y Medias Móviles**: 
+  * El precio de cierre (39,78 EUR) se sitúa holgadamente por encima de su SMA20 (37,17 EUR), SMA50 (36,40 EUR) y SMA200 (33,98 EUR), lo que denota una tendencia alcista clara a medio y largo plazo.
+* **Momento y Volatilidad**:
+  * *RSI (14)*: 73,47, situándose en zona de **sobrecompra**, lo que advierte de un posible agotamiento a corto plazo o necesidad de consolidación.
+  * *MACD*: 0,49 frente a su señal de 0,28, confirmando el sesgo alcista del impulso reciente.
+  * *Retornos*: Retorno a 21 sesiones del +9,41%, a 63 sesiones del +12,44% y a 252 sesiones del +42,91%. El *drawdown* actual es del 0,0% (máximos recientes).
+
+---
+
+### 3. Noticias Recientes y Factores Corporativos (Noviembre 2026)
+
+Las noticias de finales de noviembre de 2026 en torno a **LOG.MC** y su entorno corporativo incluyen:
+1. **Interés de Altria en Imperial Brands**: El 26 y 27 de noviembre de 2026, medios como *Cinco Días* y *Rankia* reportaron que Altria estudia lanzar una oferta para comprar Imperial Brands (propietaria de Altadis y accionista de referencia de Logista). Esto genera un foco de especulación corporativa y preguntas sobre el impacto estratégico para los accionistas de Logista.
+2. **Análisis de Resultados y Cobertura**: Bankinter publicó un análisis de los resultados de Logista a finales de noviembre. Asimismo, portales como *MarketScreener* y *Rankia* han incluido a la compañía en consultorios de análisis técnico y guías de inversión para particulares en España.
+
+---
+
+### 4. Contexto Macroeconómico
+
+* **Inflación y Tipos en la Eurozona**: Las noticias macroeconómicas de finales de noviembre de 2026 señalan que el IPC de noviembre en España baja al 4,1%, mientras que el Euríbor alcanza su nivel más alto desde julio de 2024 (incrementando la carga hipotecaria media), en un contexto donde las bolsas europeas muestran rebotes y optimismo de cara a 2027 a pesar de los riesgos macro (como el frenazo de la economía francesa y la evolución de los tipos del BCE).
+
+---
+
+### 5. Datos Faltantes y Limitaciones
+
+* **Datos Faltantes**: El snapshot proporcionado no detalla estimaciones desagregadas de flujo de caja libre más allá de los agregados anuales reportados ni proyecciones detalladas más allá del *forward EPS* (2,53 EUR) y *forward PE* (15,74x). No se dispone de un desglose geográfico pormenorizado del volumen de negocio en el informe actual.
+
+---
+
+### Tabla Resumen
+
+| Categoría | Métrica / Indicador | Valor / Estado | Implicación para el Trader |
+| :--- | :--- | :--- | :--- |
+| **Precio y Valor** | Precio Actual (`30/11/2026`) | 39,78 EUR | Por encima de la media del consenso objetivo (35,96 EUR). |
+| **Técnico** | RSI (14) | 73,47 | Señal de **sobrecompra** técnica a corto plazo. |
+| **Técnico** | Tendencia (SMA20 / SMA50 / SMA200) | 37,17 / 36,40 / 33,98 EUR | Estructura netamente alcista. |
+| **Fundamental** | Forward P/E | 15,74x | Ligeramente inferior a la mediana de peers (17,25x). |
+| **Fundamental** | Dividend Yield | ~5,10% | Atractivo retorno por dividendo, aunque con un *payout* elevado (~95%). |
+| **Corporativo** | Oper M&A (Altria / Imperial Brands) | Especulación de mercado | Posible catalizador de volatilidad por movimientos en el accionista de referencia. |
+| **Macro** | Entorno Tipos / Inflación | Euríbor al alza / IPC en España al 4,1% | Presión sobre costes de financiación y renta fija disponible. |

@@ -12,8 +12,8 @@
     "dividends": "Brutos devengados en exfecha; separados del efectivo y sin reinversión."
   },
   "started_at": "2026-11-01T15:07:55.196232+01:00",
-  "updated_at": "2026-11-29T22:01:01.126339+01:00",
-  "cursor": "2026-11-27",
+  "updated_at": "2026-11-30T22:15:42.594785+01:00",
+  "cursor": "2026-11-30",
   "cash": 26.8,
   "positions": {
     "SAN.MC": {
@@ -22,8 +22,8 @@
       "basis": 999.26,
       "opened_on": "2026-11-02",
       "source": "paper-history/2026-11-01_7993a337800b77b28efd15c8.json",
-      "last_close": 10.902000427246094,
-      "price_date": "2026-11-27"
+      "last_close": 10.847999572753906,
+      "price_date": "2026-11-30"
     },
     "BBVA.MC": {
       "name": "BBVA",
@@ -31,8 +31,8 @@
       "basis": 996.1,
       "opened_on": "2026-11-02",
       "source": "paper-history/2026-11-01_0b3cdbf2495eb4a606b8ce53.json",
-      "last_close": 22.25,
-      "price_date": "2026-11-27"
+      "last_close": 22.149999618530273,
+      "price_date": "2026-11-30"
     },
     "BKT.MC": {
       "name": "Bankinter",
@@ -40,8 +40,8 @@
       "basis": 992.73,
       "opened_on": "2026-11-02",
       "source": "paper-history/2026-11-01_0b3cdbf2495eb4a606b8ce53.json",
-      "last_close": 13.960000038146973,
-      "price_date": "2026-11-27"
+      "last_close": 13.524999618530273,
+      "price_date": "2026-11-30"
     },
     "PUIG.MC": {
       "name": "Puig",
@@ -49,8 +49,8 @@
       "basis": 987.28,
       "opened_on": "2026-11-02",
       "source": "paper-history/2026-11-01_0b3cdbf2495eb4a606b8ce53.json",
-      "last_close": 21.020000457763672,
-      "price_date": "2026-11-27"
+      "last_close": 22.200000762939453,
+      "price_date": "2026-11-30"
     },
     "SCYR.MC": {
       "name": "Sacyr",
@@ -58,8 +58,8 @@
       "basis": 997.33,
       "opened_on": "2026-11-02",
       "source": "paper-history/2026-11-01_0b3cdbf2495eb4a606b8ce53.json",
-      "last_close": 4.203999996185303,
-      "price_date": "2026-11-27"
+      "last_close": 4.211999893188477,
+      "price_date": "2026-11-30"
     },
     "SLR.MC": {
       "name": "Solaria",
@@ -67,8 +67,8 @@
       "basis": 999.2,
       "opened_on": "2026-11-02",
       "source": "paper-history/2026-11-01_0b3cdbf2495eb4a606b8ce53.json",
-      "last_close": 14.265000343322754,
-      "price_date": "2026-11-27"
+      "last_close": 14.520000457763672,
+      "price_date": "2026-11-30"
     },
     "IAG.MC": {
       "name": "IAG",
@@ -76,8 +76,8 @@
       "basis": 996.44,
       "opened_on": "2026-11-13",
       "source": "paper-history/2026-11-12_ce6a0fae195ca947915f49dd.json",
-      "last_close": 5.317999839782715,
-      "price_date": "2026-11-27"
+      "last_close": 5.326000213623047,
+      "price_date": "2026-11-30"
     },
     "AMS.MC": {
       "name": "Amadeus",
@@ -85,8 +85,8 @@
       "basis": 938.64,
       "opened_on": "2026-11-16",
       "source": "paper-history/2026-11-15_facb97ac04bb78280051e020.json",
-      "last_close": 62.7599983215332,
-      "price_date": "2026-11-27"
+      "last_close": 63.119998931884766,
+      "price_date": "2026-11-30"
     },
     "FDR.MC": {
       "name": "Fluidra",
@@ -94,8 +94,8 @@
       "basis": 980.48,
       "opened_on": "2026-11-16",
       "source": "paper-history/2026-11-15_facb97ac04bb78280051e020.json",
-      "last_close": 18.790000915527344,
-      "price_date": "2026-11-27"
+      "last_close": 18.65999984741211,
+      "price_date": "2026-11-30"
     },
     "IDR.MC": {
       "name": "Indra",
@@ -103,8 +103,8 @@
       "basis": 971.97,
       "opened_on": "2026-11-27",
       "source": "paper-history/2026-11-26_6c380e40fd6e2386c4fe6ed5.json",
-      "last_close": 57.380001068115234,
-      "price_date": "2026-11-27"
+      "last_close": 58.560001373291016,
+      "price_date": "2026-11-30"
     }
   },
   "orders": [
@@ -429,6 +429,29 @@
       "requested_at": "2026-11-29T22:01:01.126339+01:00",
       "after": "2026-11-29",
       "source": "paper-history/2026-11-29_d5050dee5ef2418490cfdb7c.json",
+      "status": "rejected",
+      "note": "Ya existe posición o se ha alcanzado el máximo de diez."
+    },
+    {
+      "id": "74b1d1925897dec4b671cf07",
+      "ticker": "MRL.MC",
+      "name": "Merlin Properties",
+      "side": "BUY",
+      "rating": "Overweight",
+      "requested_at": "2026-11-30T22:15:42.594785+01:00",
+      "after": "2026-11-30",
+      "source": "paper-history/2026-11-30_9e32289dee79b38ffa02b3b2.json",
+      "status": "pending"
+    },
+    {
+      "id": "4045e57d6ada92155dc60a59",
+      "ticker": "PUIG.MC",
+      "name": "Puig",
+      "side": "SELL",
+      "rating": "Underweight",
+      "requested_at": "2026-11-30T22:15:42.594785+01:00",
+      "after": "2026-11-30",
+      "source": "paper-history/2026-11-30_9e32289dee79b38ffa02b3b2.json",
       "status": "pending"
     }
   ],
@@ -614,7 +637,15 @@
       "rating": "Overweight"
     }
   ],
-  "dividends": [],
+  "dividends": [
+    {
+      "ticker": "BKT.MC",
+      "date": "2026-11-30",
+      "per_share": 0.337761,
+      "quantity": 71.0,
+      "amount": 23.98
+    }
+  ],
   "splits": [],
   "sources": [
     {
@@ -776,6 +807,14 @@
       "id": "d5050dee5ef2418490cfdb7c",
       "observed_at": "2026-11-29T22:01:01.126339+01:00",
       "path": "paper-history/2026-11-29_d5050dee5ef2418490cfdb7c.json"
+    },
+    {
+      "report_date": "2026-11-30",
+      "generated_at": "2026-11-30T20:48:01.412583+01:00",
+      "universe_verified": true,
+      "id": "9e32289dee79b38ffa02b3b2",
+      "observed_at": "2026-11-30T22:15:42.594785+01:00",
+      "path": "paper-history/2026-11-30_9e32289dee79b38ffa02b3b2.json"
     }
   ],
   "latest_signals": [
@@ -785,17 +824,17 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 82.8499984741211
+      "price_date": "2026-11-30",
+      "close": 83.80000305175781
     },
     {
       "ticker": "ACX.MC",
       "name": "Acerinox",
       "rating": "Hold",
       "action": "HOLD",
-      "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 14.880000114440918
+      "model": "gemini-3.1-flash-lite",
+      "price_date": "2026-11-30",
+      "close": 14.930000305175781
     },
     {
       "ticker": "AENA.MC",
@@ -803,26 +842,26 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 28.5
+      "price_date": "2026-11-30",
+      "close": 28.479999542236328
     },
     {
       "ticker": "AMS.MC",
       "name": "Amadeus",
-      "rating": "Hold",
-      "action": "HOLD",
+      "rating": "Overweight",
+      "action": "BUY",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 62.7599983215332
+      "price_date": "2026-11-30",
+      "close": 63.119998931884766
     },
     {
       "ticker": "ANA.MC",
       "name": "Acciona",
-      "rating": "Hold",
-      "action": "HOLD",
+      "rating": "Sell",
+      "action": "SELL",
       "model": "gemini-3.1-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 187.3000030517578
+      "price_date": "2026-11-30",
+      "close": 186.5
     },
     {
       "ticker": "ANE.MC",
@@ -830,8 +869,8 @@
       "rating": "Underweight",
       "action": "SELL",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 19.790000915527344
+      "price_date": "2026-11-30",
+      "close": 19.93000030517578
     },
     {
       "ticker": "BBVA.MC",
@@ -839,8 +878,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 22.25
+      "price_date": "2026-11-30",
+      "close": 22.149999618530273
     },
     {
       "ticker": "BKT.MC",
@@ -848,8 +887,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 13.960000038146973
+      "price_date": "2026-11-30",
+      "close": 13.524999618530273
     },
     {
       "ticker": "CABK.MC",
@@ -857,8 +896,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 11.520000457763672
+      "price_date": "2026-11-30",
+      "close": 11.529999732971191
     },
     {
       "ticker": "CLNX.MC",
@@ -866,8 +905,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 25.600000381469727
+      "price_date": "2026-11-30",
+      "close": 25.56999969482422
     },
     {
       "ticker": "COL.MC",
@@ -875,8 +914,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 5.085000038146973
+      "price_date": "2026-11-30",
+      "close": 5.050000190734863
     },
     {
       "ticker": "ELE.MC",
@@ -884,17 +923,17 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 43.7400016784668
+      "price_date": "2026-11-30",
+      "close": 43.52000045776367
     },
     {
       "ticker": "ENG.MC",
       "name": "Enagás",
-      "rating": "Underweight",
-      "action": "SELL",
+      "rating": "Hold",
+      "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 18.309999465942383
+      "price_date": "2026-11-30",
+      "close": 18.1299991607666
     },
     {
       "ticker": "FDR.MC",
@@ -902,8 +941,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 18.790000915527344
+      "price_date": "2026-11-30",
+      "close": 18.65999984741211
     },
     {
       "ticker": "FER.MC",
@@ -911,8 +950,8 @@
       "rating": "Underweight",
       "action": "SELL",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 54.880001068115234
+      "price_date": "2026-11-30",
+      "close": 55.040000915527344
     },
     {
       "ticker": "GRF.MC",
@@ -920,17 +959,17 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 11.550000190734863
+      "price_date": "2026-11-30",
+      "close": 11.444999694824219
     },
     {
       "ticker": "IAG.MC",
       "name": "IAG",
-      "rating": "Hold",
-      "action": "HOLD",
+      "rating": "Overweight",
+      "action": "BUY",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 5.317999839782715
+      "price_date": "2026-11-30",
+      "close": 5.326000213623047
     },
     {
       "ticker": "IBE.MC",
@@ -938,8 +977,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 23.209999084472656
+      "price_date": "2026-11-30",
+      "close": 23.510000228881836
     },
     {
       "ticker": "IDR.MC",
@@ -947,8 +986,8 @@
       "rating": "Overweight",
       "action": "BUY",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 57.380001068115234
+      "price_date": "2026-11-30",
+      "close": 58.560001373291016
     },
     {
       "ticker": "ITX.MC",
@@ -956,17 +995,17 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 58.63999938964844
+      "price_date": "2026-11-30",
+      "close": 57.84000015258789
     },
     {
       "ticker": "LOG.MC",
       "name": "Logista",
-      "rating": "Underweight",
-      "action": "SELL",
+      "rating": "Hold",
+      "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 39.060001373291016
+      "price_date": "2026-11-30",
+      "close": 39.779998779296875
     },
     {
       "ticker": "MAP.MC",
@@ -974,8 +1013,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 4.053999900817871
+      "price_date": "2026-11-30",
+      "close": 4.072000026702881
     },
     {
       "ticker": "MRL.MC",
@@ -983,8 +1022,8 @@
       "rating": "Overweight",
       "action": "BUY",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 11.789999961853027
+      "price_date": "2026-11-30",
+      "close": 11.90999984741211
     },
     {
       "ticker": "MTS.MC",
@@ -992,8 +1031,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 54.41999816894531
+      "price_date": "2026-11-30",
+      "close": 54.7599983215332
     },
     {
       "ticker": "NTGY.MC",
@@ -1001,17 +1040,17 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 30.3799991607666
+      "price_date": "2026-11-30",
+      "close": 30.81999969482422
     },
     {
       "ticker": "PUIG.MC",
       "name": "Puig",
-      "rating": "Hold",
-      "action": "HOLD",
+      "rating": "Underweight",
+      "action": "SELL",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 21.020000457763672
+      "price_date": "2026-11-30",
+      "close": 22.200000762939453
     },
     {
       "ticker": "RED.MC",
@@ -1019,8 +1058,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 17.049999237060547
+      "price_date": "2026-11-30",
+      "close": 16.899999618530273
     },
     {
       "ticker": "REP.MC",
@@ -1028,8 +1067,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 27.799999237060547
+      "price_date": "2026-11-30",
+      "close": 28.530000686645508
     },
     {
       "ticker": "ROVI.MC",
@@ -1037,8 +1076,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 63.599998474121094
+      "price_date": "2026-11-30",
+      "close": 63.099998474121094
     },
     {
       "ticker": "SAB.MC",
@@ -1046,8 +1085,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 3.561000108718872
+      "price_date": "2026-11-30",
+      "close": 3.556999921798706
     },
     {
       "ticker": "SAN.MC",
@@ -1055,8 +1094,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 10.902000427246094
+      "price_date": "2026-11-30",
+      "close": 10.847999572753906
     },
     {
       "ticker": "SCYR.MC",
@@ -1064,8 +1103,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 4.203999996185303
+      "price_date": "2026-11-30",
+      "close": 4.211999893188477
     },
     {
       "ticker": "SLR.MC",
@@ -1073,8 +1112,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 14.265000343322754
+      "price_date": "2026-11-30",
+      "close": 14.520000457763672
     },
     {
       "ticker": "TEF.MC",
@@ -1082,8 +1121,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 3.444000005722046
+      "price_date": "2026-11-30",
+      "close": 3.375999927520752
     },
     {
       "ticker": "UNI.MC",
@@ -1091,8 +1130,8 @@
       "rating": "Hold",
       "action": "HOLD",
       "model": "gemini-3.5-flash-lite",
-      "price_date": "2026-11-27",
-      "close": 3.2860000133514404
+      "price_date": "2026-11-30",
+      "close": 3.2939999103546143
     }
   ],
   "valuations": [
@@ -1375,6 +1414,20 @@
       "date": "2026-11-27",
       "ibex_return_pct": 3.531579203187866,
       "drawdown_pct": -4.320585625216619
+    },
+    {
+      "cash": 26.8,
+      "market_value": 10080.77,
+      "dividends": 23.98,
+      "equity": 10131.55,
+      "profit": 131.55,
+      "return_pct": 1.3155,
+      "realized": -113.77,
+      "unrealized": 221.34,
+      "fees": 24.0,
+      "date": "2026-11-30",
+      "ibex_return_pct": 3.57163196435638,
+      "drawdown_pct": -3.5299953914768984
     }
   ],
   "benchmark": {
@@ -1382,20 +1435,20 @@
     "units": 0.5340368155801903,
     "started_on": "2026-11-02",
     "entry": 18725.30078125,
-    "last_close": 19386.599609375,
-    "price_date": "2026-11-27"
+    "last_close": 19394.099609375,
+    "price_date": "2026-11-30"
   },
   "warnings": [],
   "status": "ok",
   "summary": {
     "cash": 26.8,
-    "market_value": 10021.72,
-    "dividends": 0.0,
-    "equity": 10048.52,
-    "profit": 48.52,
-    "return_pct": 0.4852,
+    "market_value": 10080.77,
+    "dividends": 23.98,
+    "equity": 10131.55,
+    "profit": 131.55,
+    "return_pct": 1.3155,
     "realized": -113.77,
-    "unrealized": 162.29,
+    "unrealized": 221.34,
     "fees": 24.0
   }
 }

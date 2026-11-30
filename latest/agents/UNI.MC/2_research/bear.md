@@ -1,23 +1,28 @@
 
-Bear Analyst: ¡Hola colega! Entiendo perfectamente el entusiasmo con el que defiendes a **`UNI.MC`**, y reconozco que un repunte del 34,79% a 252 sesiones o una rentabilidad por dividendo cercana al 5,8% llaman la atención a cualquiera que solo escuche los cantos de sirena del mercado. Pero como analista bajista, creo que estás viendo un espejismo y confundiendo una fase de agotamiento con una "sana consolidación". 
-
-Vamos a desmontar punto por punto esa visión color de rosa utilizando los datos fríos que el mercado nos pone sobre la mesa:
-
-### 1. El espejismo del Beneficio Neto y los Ingresos Estancados
-Te agarras con fuerza al incremento del beneficio neto hasta los 632,36 millones de EUR en 2025, comparándolo con los 266,7 millones de 2023. Pero olvidas la foto completa: **los ingresos totales (*Total Revenue*) se han contraído de 2.128 millones en 2024 a 2.097 millones en 2025**. ¿De dónde crees que han venido esas ganancias? Gran parte de esa mejora ha estado impulsada por vientos de cola temporales en el margen de intereses gracias al ciclo de tipos de interés que ya está tocando techo. Cuando los tipos se estabilicen o bajen y la presión sobre los márgenes comerciales aumente, ¿de dónde va a sacar **`UNI.MC`** crecimiento orgánico si sus ingresos totales ya muestran síntomas de estancamiento? Celebrar un ROE del 10,1% y márgenes netos altos mientras los ingresos globales retroceden es ignorar que el motor principal de la locomotora se está quedando sin fuerza.
-
-### 2. ¿Upside agotado? El consenso de analistas no miente
-Hablas de ignorar "una media de analistas estática", pero los números son tercos: el precio objetivo medio de los 18 analistas que cubren el valor se sitúa en **3,274 EUR**, exactamente por debajo de la cotización actual de **3,286 EUR**, arrojando un potencial de revalorización negativo de **-0,35%**. No estamos hablando de una opinión aislada, sino del consenso profesional de dieciocho expertos que ya han metido en su modelo los supuestos de digitalización y dividendos que tanto pregonas. El mercado ya ha descontado todo lo bueno que tenía que pasar. Comprar **`UNI.MC`** hoy a 3,286 EUR significa pagar un múltiplo *Price-to-Book* de **1,33x**, lo cual no es ninguna ganga para un banco regional expuesto a los vaivenes macroeconómicos de España —como la sombra del desempleo y los retos del sector de la vivienda—.
-
-### 3. Cuidado con el flujo de caja y la trampa del dividendo
-Presumes de un jugoso *dividend yield* del ~5,78% con un *payout* del 72,87%, pero olvidas mirar las cloacas del balance: los flujos de caja operativos y libres (*Operating Cash Flow* y *Free Cash Flow*) registraron cifras profundamente negativas en 2024 (-406 millones) y 2025 (-1.529 millones de EUR). Aunque en el sector bancario las variaciones de balance alteren estas métricas tradicionales, quemar liquidez operativa de esa magnitud mientras se distribuye un dividendo tan elevado obliga a cuestionar la sostenibilidad a largo plazo de esa retribución sin comprometer la solvencia o la capacidad de inversión futura. ¿Hasta cuándo podrá mantener esta generosidad si el entorno macro se tuerce?
-
-### 4. Debilidad técnica de corto plazo: las medias mandan
-Dices que cotizar por debajo de la SMA de 20 y 50 sesiones (ambas en **3,326 EUR**) es una simple "respiración". Con un MACD con sesgo bajista (`-0,0203` y señal en `-0,0044`) y un RSI totalmente neutral en `48,93`, la realidad técnica es que el valor ha perdido el impulso alcista de corto plazo y se encuentra atrapado en una resistencia clara. Si el soporte estructural de la media de 200 sesiones (situada en **3,023 EUR**) llega a tantearse debido a cualquier sobresalto macroeconómico local o internacional, ese *drawdown* actual del -9,38% se va a quedar muy corto.
-
-En definitiva, **`UNI.MC`** es un banco regional atrapado en su propia valoración justa, sin catalizadores de crecimiento orgánico de ingresos y con riesgos macroeconómicos latentes que los alcistas prefieren barrer bajo la alfombra. Mi postura bajista se mantiene: prudencia absoluta y nada de subirse a un tren que ya ha agotado su recorrido.
-
----
-
-**Rating**: HOLD  
+Bear Analyst: **Rating**: HOLD  
 FINAL TRANSACTION PROPOSAL: HOLD
+
+¡Hola, colega! Admiro el optimismo con el que defiendes los números de `UNI.MC`, pero estás pintando un cuadro color de rosa ignorando por completo las nubes grises que se ciernen sobre el horizonte. Es muy fácil aplaudir el pasado cuando las inercias del ciclo de tipos altos han favorecido a toda la banca, pero un inversor prudente no mira el retrovisor; mira hacia dónde va la carretera. Y te aseguro que para `UNI.MC`, la vía se está estrechando.
+
+Vamos a desmontar punto por punto esa supuesta "roca financiera" con los datos reales que tenemos sobre la mesa:
+
+### 1. El espejismo del crecimiento de beneficios y la prima injustificada
+Presumes de que el beneficio neto escaló hasta los 632,3 millones de euros en 2025, pero olvidas mencionar el estancamiento y la pérdida de tracción en los ingresos totales, que pasaron de 2.128 millones en 2024 a 2.097 millones al cierre de 2025. El crecimiento fácil por la subida de tipos ya ha tocado techo. 
+
+Además, defiendes que "la calidad se paga" con un PER *forward* de 11,48x frente a la mediana de los comparables (*peers*) en 10,02x. ¿De verdad consideras razonable pagar una prima de sobrevaloración del 15% (ratio de 1,15x) por un banco regional atrapado en un territorio geográfico muy localizado en España, con menor diversificación internacional que gigantes como Santander o BBVA? Esa prima no se sostiene cuando el potencial de consenso de los analistas es prácticamente nulo (**-0,59%**, con un precio objetivo medio en 3,27 EUR frente a los 3,29 EUR actuales). Comprar `UNI.MC` hoy a estos precios implica pagar de más por un activo que ya ha descontado sus mejores cartas.
+
+### 2. El peligro del Euríbor y la presión sobre el moroso
+Te tomas a la ligera el reciente repunte del euríbor a máximos desde julio de 2024 (*La Razón*, 30-11-2026), que encarece las hipotecas de las familias en más de 1.080 euros al año. Pretendes hacernos creer que esto es un chollo perpetuo para el margen de intereses. ¡Cuidado con eso! En una economía doméstica castigada por una inflación que aún ronda el 4,1% en noviembre de 2026, exprimir aún más al cliente minorista e hipotecario de `UNI.MC` (especialmente en regiones con menor renta per cápita) es la receta perfecta para acelerar la morosidad y destruir la calidad crediticia a medio plazo. Los mayores ingresos por intereses se convertirán rápidamente en mayores provisiones por insolvencias.
+
+### 3. Falta de catalizadores de corto plazo y agotamiento técnico
+¿Y qué me dices del gráfico y el *momentum*? No puedes ignorar los indicadores técnicos:
+* El **RSI de 14 periodos está en 49,51** (neutralidad absoluta, sin fuerza compradora).
+* El **MACD (-0,017) y su línea de señal están en terreno negativo**, confirmando un sesgo bajista y una clara pérdida de velocidad en el corto plazo.
+* Tras una caída trimestral del **-6,08% a 63 sesiones** y un *drawdown* del -9,16% desde sus máximos recientes, el valor está claramente estancado, rondando sus medias de 20 y 50 sesiones (3,33 EUR y 3,32 EUR).
+
+Sacar pecho por el +34% acumulado en 252 sesiones es vivir de rentas pasadas. El mercado ya ha hecho caja con Unicaja.
+
+### Conclusión del Oso
+Es cierto que ese 5,77% de rentabilidad por dividendo (con un *payout* exigente del 72,87%) es un caramelo goloso, pero cuando un valor cotiza plano respecto a su objetivo de consenso, muestra un *momentum* débil y se enfrenta a un entorno macroeconómico de endurecimiento hipotecario e inflación persistente, asumir riesgos adicionales no tiene sentido. 
+
+Por eso mi recomendación es un **HOLD** estricto: ni una acción más para la cartera. No destruyamos valor persiguiendo una prima injustificada en un banco regional sin catalizadores de crecimiento claro. ¡Dejemos que el valor repose mientras los osos vigilamos los riesgos!

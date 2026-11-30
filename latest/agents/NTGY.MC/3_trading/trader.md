@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: La valoracion de Naturgy Energy Group, S.A. ofrece un atractivo rendimiento por dividendo del 7.80% y un PER forward de 14.06x que cotiza con descuento frente a la mediana de sus comparables, apoyado por una situacion financiera solvente y un ratio de deuda neta sobre EBITDA controlado en 2.42x. Sin embargo, el potencial de revalorizacion segun el precio objetivo de consenso se encuentra limitado a un estrecho margen del 3.13% frente al cierre de 30.38 EUR, lo que, unido a una dinamica de ingresos estabilizada y a la cercania de las medias moviles tecnicas clave (como la SMA20 en 29.97 EUR y la SMA200 en 27.46 EUR), aconseja mantener la posicion actual sin incrementar la exposicion hasta observar catalizadores de crecimiento mas claros.
+**Reasoning**: La cotizacion actual de NTGY.MC en 30.82 EUR se encuentra muy cerca del precio objetivo medio de consenso de 31.33 EUR, lo que deja un potencial alcista limitado del 1.66%. A pesar de que los fundamentos muestran un atractivo descuento por PER forward frente a sus comparables y una excelente rentabilidad por dividendo del 7.7%, los riesgos macroeconómicos derivados de un euríbor elevado y la presión sobre la deuda corporativa justifican mantener la posición y no incrementar la exposición en este nivel técnico.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 27.46
+**Stop Loss**: not provided
 
-**Position Sizing**: 5% of portfolio
+**Position Sizing**: Mantener la posicion actual sin ampliaciones adicionales.
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

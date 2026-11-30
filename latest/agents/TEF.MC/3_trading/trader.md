@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: Telefónica presenta una sólida rentabilidad por dividendo del 4,36% y soporte técnico en las medias móviles de corto plazo, pero su elevado apalancamiento (deuda neta sobre EBITDA de 5,11x) y las pérdidas netas reportadas limitan cualquier atractivo alcista estructural. Con el precio cotizando por debajo de la SMA200 (3,58 EUR) y un potencial de consenso moderado, se justifica una postura neutral de mantenimiento sin ampliar exposición.
+**Reasoning**: La recomendación de mantenimiento se fundamenta en la disyuntiva entre el atractivo de valor por dividendo y los múltiplos de Forward PE (8,31x) frente a la elevada carga de deuda neta sobre EBITDA (5,11x) y las pérdidas netas recientes. Dado que cotiza en un rango neutral con un RSI de 48,02 y se encuentra a la espera de estabilidad política local y de tipos, no se justifica ni abrir nuevas posiciones de compra ni ejecutar ventas forzosas.
 
 **Entry Price**: not provided
 
-**Stop Loss**: not provided
+**Stop Loss**: 3.1
 
-**Position Sizing**: Mantener la asignación actual dentro de un límite defensivo
+**Position Sizing**: 3% of portfolio
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

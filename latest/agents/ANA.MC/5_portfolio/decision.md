@@ -1,9 +1,9 @@
-**Rating**: Hold
+**Rating**: Sell
 
-**Executive Summary**: Se recomienda mantener la posición actual sin realizar compras adicionales debido a la fragilidad financiera estructural. Cualquier incremento en la exposición debe posponerse hasta observar una ruptura técnica sostenida por encima de la SMA50 y una mejora verificable en la generación de flujo de caja libre. La estrategia debe centrarse en la preservación del capital frente a la alta volatilidad y el apalancamiento excesivo.
+**Executive Summary**: Exit all positions in ANA.MC to mitigate risks of further capital erosion in a fundamentally impaired balance sheet. Do not attempt to catch a falling knife at current levels, as the stock remains structurally challenged by high leverage and technical weakness. Maintain a defensive posture with zero exposure until there is clear evidence of debt reduction and a reversal of the persistent bearish trend.
 
-**Investment Thesis**: La tesis de 'Hold' se fundamenta en la contradicción entre un valor operativo teóricamente atractivo y una realidad financiera precaria. Aunque el consenso apunta a un potencial de revalorización, la ratio de Deuda Neta/EBITDA de 6,14x y un payout ratio del 166,66% invalidan una entrada agresiva, ya que la empresa financia retribuciones con un flujo de caja libre que ha sido históricamente errático. El argumento a favor, basado en un Forward PE de 16,64x y el crecimiento del beneficio neto, resulta insuficiente ante unos márgenes operativos estrechos (1,64%) y la tendencia técnica bajista que sitúa al activo bajo sus medias móviles de 50 y 200 días. Un cambio en esta tesis requeriría: 1) una reducción material en el apalancamiento operativo por debajo de los niveles de 5x, 2) la estabilización del flujo de caja positivo, y 3) una confirmación técnica de cambio de tendencia con el precio operando consistentemente sobre las medias móviles clave.
+**Investment Thesis**: The decision to sell is driven by the company's precarious financial health, specifically the 6.14x Net Debt/EBITDA ratio which is unsustainable in the current high-interest-rate environment. The negative free cash flow of -722 million EUR, combined with the failure of the energy subsidiary divestment, confirms a lack of liquidity catalysts. Technically, the stock is trapped in a confirmed downtrend, trading below all major moving averages (20, 50, 200 days), and the market is consistently rejecting the 'value' thesis proposed by the aggressive analyst. The thesis would only be reconsidered if the company demonstrates a concrete, verifiable deleveraging plan that significantly lowers the debt-to-EBITDA ratio and achieves consistent positive free cash flow, supported by a technical breakout above the 50-day moving average.
 
-**Price Target**: 224.86
+**Price Target**: 150.0
 
-**Time Horizon**: 3-6 meses
+**Time Horizon**: 6-12 months

@@ -1,62 +1,81 @@
-**Rating**: REVIEW
+**Rating**: HOLD  
 
-**FINAL TRANSACTION PROPOSAL:** HOLD
+### Análisis Fundamental y Situación Financiera de Grifols, S.A. (`GRF.MC`)
 
----
-
-### Informe Fundamental Integral: Grifols, S.A. (`GRF.MC`)
-
-#### 1. Perfil de la Compañía y Resumen de Negocio
-Grifols, S.A. (`GRF.MC`) es una compañía multinacional española especializada en el sector de la salud (**Healthcare**) y, más específicamente, en la industria farmacéutica de fabricación de medicamentos generales y productos biológicos derivados del plasma sanguíneo (**Drug Manufacturers - General**). Cotiza en la bolsa española (Mercado Continuo de Madrid, MCE) y forma parte de su índice de referencia, el IBEX 35. 
-
-#### 2. Datos Financieros Clave y Valoración Actual
-A fecha de la última instantánea de mercado (29 de noviembre de 2026), los datos fundamentales de `GRF.MC` son los siguientes:
-* **Precio de Cierre (27/11/2026):** €11.55
-* **Capitalización Bursátil:** €7,861,517,824
-* **PER (Trailing):** 16.04x
-* **PER Forward:** 10.56x
-* **Precio / Valor en Libros (P/B):** 1.36x
-* **EV / EBITDA:** 10.98x
-* **BPA (Trailing):** €0.72 | **BPA Forward:** €1.09
-* **Margen de Beneficio Netos:** 6.44% | **ROE:** 7.33%
-* **Deuda Neta / EBITDA:** ~5.04x (Deuda Total: €9.24B frente a caja de €486M y EBITDA de €1.74B)
-* **Consenso de Analistas (Target Mean Price):** €15.25 (con un rango entre €9.00 y €23.70, basado en 11 opiniones de analistas, lo que representa un potencial de revalorización o *upside* del ~32.07%).
-
-#### 3. Análisis de Estados Financieros Históricos
-Los estados financieros consolidados (ingresos, balance y flujos de caja) muestran la siguiente evolución plurianual:
-
-* **Cuenta de Resultados (Income Statement):**
-  * *Ejercicio 2023:* Ingresos Totales de €6,592M, EBITDA de €1,168M y un beneficio neto limitado de €42M.
-  * *Ejercicio 2024:* Ingresos Totales de €7,212M, EBITDA de €1,484M y beneficio neto de €157M.
-  * *Ejercicio 2025:* Ingresos Totales de €7,524M, EBITDA de €1,641M y un beneficio neto que repunta hasta los €402M, mostrando una trayectoria ascendente en la recuperación de márgenes operativos.
-* **Balance de Situación (Balance Sheet):**
-  * La compañía maneja una estructura de activos considerable (€19,712M al cierre de 2025, frente a €21,405M en 2024). 
-  * La **deuda total** se ha ido reduciendo de manera paulatina desde los €10,972M en 2023 y €10,113M en 2024 hasta los €9,566M al cierre de 2025 (y €9,240M según los datos de flujo de caja y métricas recientes). No obstante, el apalancamiento sigue siendo un factor crítico de vigilancia con una ratio Deuda Neta/EBITDA superior a 5x.
-  * El patrimonio neto (*Stockholders Equity*) se sitúa en €5,271M (2025).
-* **Flujo de Caja (Cash Flow):**
-  * El flujo de caja operativo ha mostrado una mejoría notable, pasando deprimido en 2023 (€217M) a €902M en 2024 y alcanzando los €1,047M en 2025.
-  * El Flujo de Caja Libre (*Free Cash Flow*) se consolida positivamente en €624M para el ejercicio 2025 (después de inversiones en CAPEX de €423M), mejorando de forma directa la capacidad de generación de liquidez de la firma.
-
-#### 4. Eventos Recientes y Noticias de la Semana
-* **Retribución al Accionista:** Se ha anunciado oficialmente que Grifols abonará un dividendo de **0,15 euros por acción** con cargo a las cuentas del ejercicio 2026, lo que supone un desembolso total de aproximadamente 102 millones de euros, previsto para el próximo **4 de diciembre de 2026** (según publicaciones de *Cinco Días*, *El Nacional.cat* y *The Officer* entre el 26 y 27 de noviembre de 2026). Esto complementa la rentabilidad por dividendo implícita de la compañía (cercana al 0.7%).
-* **Entorno Macroeconómico:** Los mercados europeos y el IBEX 35 han mostrado un tono de rebote generalizado a finales de noviembre de 2026, con un descenso de la inflación interanual en España hasta el 4,1% en noviembre y optimismo general en las bolsas europeas.
-
-#### 5. Datos Faltantes y Limitaciones
-* No se dispone de datos pormenorizados sobre transacciones de iniciados (*insider transactions*) en la instantánea actual, por lo que no es posible evaluar compras o ventas recientes de directivos de forma concluyente.
-* Las comparativas sectoriales directas automatizadas no están completas en el bloque de valoración, obligando a usar métricas absolutas (PER forward de ~10.5x y EV/EBITDA de ~11x).
-
-#### 6. Perspectivas y Conclusión para Traders
-Grifols (`GRF.MC`) cotiza a €11.55 con un sesgo técnico alcista a corto plazo (RSI de 65.6 y medias móviles de 20, 50 y 200 sesiones superadas al alza). Fundamentalmente, la compañía muestra una sólida progresión en ingresos y recuperación de beneficios netos e incrementos en el flujo de caja libre. Sin embargo, su elevado endeudamiento continúa exigiendo cautela, lo que justifica mantener una postura de **HOLD** a la espera de una mayor reducción de deuda o consolidación de los flujos de caja antes de adoptar posiciones direccionales agresivas de compra a largo plazo, pese a que el consenso de analistas sitúe su precio objetivo medio en €15.25.
+Este informe recopila y analiza la información fundamental, financiera y de mercado reciente para **Grifols, S.A. (`GRF.MC`)**, cotizada en las Bolsas de Madrid dentro del sector de salud (*Drug Manufacturers - General*) y componente del índice de referencia ibérico (`^IBEX`), a fecha de **30 de noviembre de 2026**.
 
 ---
 
-### Resumen de Puntos Clave
+### 1. Perfil de la Compañía y Resumen de Mercado
+* **Ticker:** `GRF.MC` (Bolsa de Madrid, EUR)
+* **Capitalización de Mercado:** 7.790 millones de EUR
+* **Precio de Cierre (30/11/2026):** 11,45 EUR
+* **Rango Analistas (Consenso):** Precio objetivo medio en 15,25 EUR (mínimo 9,00 EUR, máximo 23,70 EUR con 11 opiniones de analistas, arrojando un potencial de revalorización o *consensus upside* del 33,29%).
+* **Valor en Libros:** 8,505 EUR por acción (Ratio Precio/Valor Contable o P/B de ~1,35x).
 
-| Categoría | Métrica / Indicador | Valor / Detalle | Evidencia / Fuente |
-| :--- | :--- | :--- | :--- |
-| **Valor de Mercado** | Precio de Cierre (`GRF.MC`) | €11.55 (27/11/2026) | Datos de cotización oficiales |
-| **Valoración** | PER / PER Forward | 16.04x / 10.56x | Datos fundamentales consolidados |
-| **Valoración** | EV / EBITDA | 10.98x | Datos fundamentales consolidados |
-| **Rentabilidad** | Margen Neto / ROE | 6.44% / 7.33% | Estados financieros |
-| **Endeudamiento** | Deuda Total / Deuda Neta / EBITDA | €9,240M / Deuda Neta/EBITDA ~5.04x | Datos de balance y flujos |
-| **Generación de Caja** | FCF (2025) / Operating CF (2025) | €624
+Grifols es una multinacional del sector farmacéutico y hospitalario, líder global en el sector de hemoderivados (plasma sanguíneo) y soluciones de diagnóstico biológico.
+
+---
+
+### 2. Análisis Financiero y Evolución Histórica
+
+#### A. Cuenta de Resultados (Income Statement)
+* **Ingresos Totales:**
+  * Ejercicio 2023: 6.592 millones de EUR
+  * Ejercicio 2024: 7.212 millones de EUR
+  * Ejercicio 2025: 7.524 millones de EUR *(Crecimiento interanual en torno al 9,4% según métricas actuales)*
+* **EBITDA:**
+  * Ejercicio 2023: 1.168 millones de EUR
+  * Ejercicio 2024: 1.484 millones de EUR
+  * Ejercicio 2025: 1.641 millones de EUR *(El EBITDA reportado consolidado actual se sitúa en 1.736 millones de EUR)*
+* **Beneficio Neto (Net Income):**
+  * Ejercicio 2023: 42 millones de EUR
+  * Ejercicio 2024: 157 millones de EUR
+  * Ejercicio 2025: 402 millones de EUR
+* **Márgenes y Valoración de Beneficios:**
+  * Margen de beneficio neto: ~6,44%
+  * PER Histórico (*Trailing P/E*): 16,12x
+  * PER Previsto (*Forward P/E*): 10,47x (basado en un EPS estimado de 1,09 EUR frente a los 0,71 EUR actuales).
+
+#### B. Balance de Situación (Balance Sheet)
+* **Activos Totales:** 19.712 millones de EUR (cierre de 2025), mostrando una optimización frente a los 21.405 millones de EUR de 2024.
+* **Patrimonio Neto (*Stockholders Equity*):** 5.271 millones de EUR (2025).
+* **Deuda Total y Apalancamiento:**
+  * Deuda total consolidada: 9.240 millones de EUR (con caja y equivalentes de 486 millones de EUR, situando la **deuda neta sobre EBITDA en torno a 5,04x**).
+  * La deuda total ha mostrado un comportamiento decreciente desde los 10.973 millones de EUR (2023) y 10.113 millones de EUR (2024) hasta los 9.566 millones de EUR (cierre contable 2025) / 9.240 millones de EUR actuales, evidenciando los esfuerzos de desapalancamiento operativo y corporativo.
+
+#### C. Flujo de Caja (Cash Flow)
+* **Flujo de Caja Operativo (*Operating Cash Flow*):**
+  * 2023: 217 millones de EUR
+  * 2024: 902 millones de EUR
+  * 2025: 1.047 millones de EUR (Dato consolidado actual de 1.116 millones de EUR).
+* **Inversión en CapEx:** -423 millones de EUR en 2025 (-372 millones en 2024).
+* **Flujo de Caja Libre (*Free Cash Flow*):**
+  * 2023: -93 millones de EUR
+  * 2024: 530 millones de EUR
+  * 2025: 624 millones de EUR (Valor actual en torno a 194 millones de EUR, condicionado por pagos de intereses y compromisos financieros).
+
+---
+
+### 3. Acontecimientos Recientes y Contexto de Noticias (Noviembre 2026)
+* **Retorno del Dividendo:** Grifols anunció a finales de noviembre de 2026 el pago de un dividendo de **0,15 euros por acción** con cargo a las cuentas de 2026, lo que representa un desembolso total de aproximadamente 102 millones de euros, programado para abonarse el próximo **4 de diciembre de 2026** (Fuente: *Cinco Días*, *El Nacional.cat*, 26 de noviembre de 2026). Esto refleja una recuperación gradual de la retribución al accionista, ofreciendo una rentabilidad por dividendo (*dividend yield*) cercana al 0,70%.
+* **Análisis Externos y Entorno Macroeconómico:** Entidades como Bankinter mantienen cobertura y análisis periódicos sobre la acción (27 de noviembre de 2026). El contexto macro europeo viene marcado por una ligera relajación de la inflación en España hacia el 4,1% en noviembre de 2026, en contraste con las tensiones en los costes hipotecarios y tipos de interés derivados del euríbor.
+
+---
+
+### 4. Indicadores Técnicos Clave
+* **RSI (14):** 61,72 (zona de fortaleza moderada, sin sobrecompra extrema).
+* **MACD:** 0,198 (por debajo de la línea de señal de 0,237, indicando un breve tono de consolidación tras las recientes subidas).
+* **Medias Móviles:** Cotiza por encima de su SMA20 (11,32 EUR), SMA50 (10,53 EUR) y SMA200 (9,70 EUR), lo que confirma una tendencia alcista a medio y largo plazo.
+* **Rentabilidades Recientes:** +4,28% a 21 sesiones y +15,63% a 63 sesiones, superando al mercado de referencia (`^IBEX`).
+
+---
+
+### 5. Datos Faltantes y Limitaciones
+* *Datos Faltantes:* No se dispone de un desglose granular pormenorizado en tiempo real de operaciones de insiders corporativos dentro del periodo estricto de la última semana, ni de ratios comparativos sectoriales automatizados específicos en el bloque de valoración de terceros. El análisis descansa sobre los estados financieros oficiales reportados y los registros de mercado consolidados.
+
+---
+
+### 6. Conclusión y Recomendación
+
+Grifols (`GRF.MC`) muestra una mejora fundamental sostenida: la expansión de ingresos hacia los 7.500 millones de euros, la recuperación del flujo de caja operativo por encima de los 1.000 millones de euros y una senda de reducción de deuda (

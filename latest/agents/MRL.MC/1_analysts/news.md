@@ -1,44 +1,48 @@
 **Rating**: REVIEW
 
-**ANÁLISIS MACROECONÓMICO Y DE MERCADO**
+### Informe de Mercado y Macroeconomía — MRL.MC (MERLIN Properties SOCIMI, S.A.)
 
-Durante la semana del 24 al 29 de noviembre de 2026, los mercados financieros europeos y globales han experimentado un notable repunte y rebote técnico, impulsados por los sectores de tecnología y banca. En España, el selectivo Ibex 35 cerró con ganancias destacadas (alcanzando los 19.386 puntos en la sesión del 27 de noviembre), en línea con el optimismo generalizado en las bolsas europeas. En el frente macroeconómico local, se ha destacado la moderación de la inflación de noviembre de 2026 en España hasta el 4,1% interanual (según datos reseñados por Rankia el 27 de noviembre de 2026), mientras que la agenda financiera semanal se mantiene atenta a los datos de paro y vivienda en España y el empleo en EE. UU.
+#### 1. Resumen de Mercado y Contexto Macroeconómico
+A fecha de 30 de noviembre de 2026, el entorno macroeconómico europeo muestra señales mixtas de presión inflacionaria y volatilidad en los tipos de interés. Según la prensa reciente, el euríbor ha escalado a su nivel más alto desde julio de 2024, encareciendo las hipotecas y afectando las condiciones de financiación (con noticias destacadas el 30 de noviembre de 2026 en *La Razón*). Paralelamente, el IPC en España se situó en noviembre de 2026 en el 4,1% (*Rankia*), lo que subraya la persistencia de tensiones en los precios que obligan a vigilar de cerca los costes de servicio de la deuda y las valoraciones de activos inmobiliarios (REITs). 
+
+En el plano bursátil general, las bolsas europeas han intentado un rebote técnico a finales de noviembre de 2026, impulsadas por un tono más optimista en los mercados globales (con menciones de Ostrum AM esperando subidas del 10% en bolsas europeas para 2027, *Bolsamania*, 27 de noviembre de 2026).
+
+#### 2. Análisis del Instrumento: MRL.MC
+**MERLIN Properties SOCIMI, S.A.** (MRL.MC) cotiza a **11,91 EUR** (precio de cierre al 30/11/2026), reflejando una recuperación reciente de +1,02% en la sesión y un avance del +5,70% en los últimos 21 días, a pesar de mantener una corrección del -8,22% a 63 días y un descenso del -23,02% desde sus máximos (drawdown).
+
+* **Datos Fundamentales y Valoración:**
+  * **Capitalización de mercado:** ~7.370 millones de EUR.
+  * **PER (Trailing):** 8,21x; **PER Forward:** 21,02x.
+  * **Precio sobre Valor en Libros (P/B):** 0,85x (con un valor en libros por acción de 13,94 EUR, frente al precio de mercado de 11,91 EUR, lo que indica que cotiza con un descuento patrimonial del ~14,6%).
+  * **Deuda y Solvencia:** Deuda total de 5.386 millones de EUR (frente a caja de 1.476 millones de EUR). Los estados financieros reportan ingresos totales de 538,96 millones de EUR y un beneficio neto de 786,13 millones de EUR para el ejercicio 2025.
+  * **Dividendos:** Ofrece una rentabilidad por dividendo (*dividend yield*) estimada en torno al 3,36% - 3,39%.
+  * **Consenso de Analistas:** El precio objetivo medio (*targetMeanPrice*) se sitúa en **16,86 EUR**, con un rango entre 13,60 EUR y 20,85 EUR (basado en 21 opiniones de analistas), arrojando un potencial alcista de consenso (*consensus_upside_pct*) del **41,53%**.
+
+* **Noticias y Catalizadores Recientes de MRL.MC:**
+  * **Análisis Técnico:** El valor ha activado un patrón de recuperación tras romper la barrera técnica de los 11,75 euros (*El Español*, 30 de noviembre de 2026). El RSI de 14 días se sitúa en 60,30, indicando un impulso moderadamente alcista sin estar en sobrecompra extrema.
+  * **Centros de Datos (Data Centers):** El consejo de administración de Merlin Properties aprobó recientemente los avales de Banco Santander para conectar a la red eléctrica su centro de datos en Portugal (*MarketScreener España*, 30 de noviembre de 2026). No obstante, entidades como Bankinter señalan que existe una creciente incertidumbre u escrutinio en torno al despliegue y rentabilidad de los centros de datos (*Bankinter*, 27 de noviembre de 2026), un vector estratégico de crecimiento para la compañía.
+
+#### 3. Datos Faltantes y Limitaciones
+* No se dispone de flujos de caja operativos ni libres actualizados explícitamente en el snapshot para los trimestres más recientes de 2026 (los campos aparecen como `null` en el flujo de caja operativo reciente, aunque se registran flujos positivos en los cierres anuales previos).
+* Las métricas específicas de Deuda Neta / EBITDA no se encuentran calculadas de forma directa en el resumen, requiriendo cautela en el análisis de apalancamiento exacto bajo tipos de interés elevados.
+
+#### 4. Conclusión y Recomendación
+A pesar de que el potencial de consenso de los analistas (*+41,5%.*) y el descuento frente al valor en libros (P/B 0,85x) sugieren un atractivo fundamental a estos niveles de precio (11,91 EUR), el repunte de los costes de financiación en la Eurozona (euríbor al alza) y las incertidumbres operativas en el segmento de centros de datos aconsejan prudencia. Debido a la insuficiencia de datos detallados de flujos de caja operativos recientes en el snapshot para modelar un valor intrínseco exhaustivo, la recomendación formal es **REVIEW** en lugar de emitir una valoración estricta.
 
 ---
 
-**ANÁLISIS DE MERLIN PROPERTIES SOCIMI, S.A. (`MRL.MC`)**
+### Resumen Estructurado (Tabla Clave)
 
-**1. Contexto de Negocio y Situación Bursátil:**
-`MRL.MC` cotiza a **11,79 EUR** (según el cierre del 27 de noviembre de 2026), registrando una rentabilidad a 5 sesiones del +3,88% y un RSI de 14 días en 58,28, lo que refleja un tono de recuperación a corto plazo tras una caída acumulada a 12 meses del -4,88% y una rentabilidad a 63 días del -10,10% (con una bajada desde máximos que sitúa el *drawdown* en el -23,80%). Su capitalización bursátil se sitúa en aproximadamente 7.300 millones de EUR.
-
-**2. Noticias Recientes y Catalizadores Clave:**
-* **Centros de Datos e Incertidumbre Regulatoria:** A finales de noviembre de 2026, el sector y `MRL.MC` han estado bajo el foco debido a la incertidumbre regulatoria en torno a los centros de datos (un pilar estratégico de crecimiento para la compañía). Informes de entidades como Bankinter señalan un aumento de la cautela ("Aumenta la incertidumbre sobre los centros de datos", 27 de noviembre de 2026), mientras que otras casas de análisis como Jefferies han expresado una visión más optimista tras los decretos recientes ("Jefferies ve despejada la incertidumbre regulatoria para Merlin tras el decreto de centros de datos", 23 de noviembre de 2026).
-* **Señales de Gobierno Corporativo:** El consejero delegado (CEO) de `MRL.MC` respaldó el valor mediante la adquisición pública de 10.000 acciones (Yahoo Finanzas, 24 de noviembre de 2026), un movimiento interpretado habitualmente por los inversores como una señal de confianza interna en la valoración de la compañía.
-
-**3. Fundamentos y Valoración:**
-* **Cuentas y Estados Financieros:** Los estados financieros correspondientes al cierre del ejercicio 2025 muestran unos ingresos totales de 538,96 millones de EUR y un beneficio neto de 786,13 millones de EUR, con un EBITDA de 954,23 millones de EUR. El activo total asciende a 14.268 millones de EUR y el patrimonio neto (*Stockholders Equity*) se sitúa en 8.074 millones de EUR (frente a una deuda total de 5.062 millones de EUR en 2025).
-* **Ratios Clave:** 
-  * `trailingPE`: 8,13x; `forwardPE`: 20,88x.
-  * `priceToBook`: 0,85x (con un valor contable por acción de 13,94 EUR, cotizando por tanto con un descuento cercano al 15% sobre su valor en libros).
-  * `dividendYield`: ~3,39% (con un dividendo ordinario reportado de 0,40 EUR).
-* **Consenso de Analistas:** El precio objetivo medio (*targetMeanPrice*) recopilado por el consenso de analistas (con una muestra de 21 opiniones) se sitúa en **16,86 EUR**, con un rango que va desde un mínimo de 13,60 EUR hasta un máximo de 20,85 EUR. Esto ofrece un potencial alcista teórico (*consensus upside*) del **42,97%** respecto al precio de cotización actual de 11,79 EUR.
-
-**4. Datos Faltantes / Limitaciones:**
-* No se dispone de datos detallados e individualizados sobre flujos de caja operativos y libres plenamente actualizados para las métricas fraccionales de 2026 en el set de datos resumidos, operando con los cierres anuales oficiales de 2025.
-
----
+| Concepto / Métrica | Valor / Dato Actual | Observaciones y Contexto |
+| :--- | :--- | :--- |
+| **Ticker / Instrumento** | `MRL.MC` (MERLIN Properties) | Negociado en MCE (Madrid), sector REIT - Office. |
+| **Precio de Cierre** | 11,91 EUR (30/11/2026) | Variación diaria de +1,02%; RSI(14) en 60,30. |
+| **Valor en Libros (BVPS)** | 13,94 EUR | Precio actual cotiza con descuento (P/B de 0,85x). |
+| **Precio Objetivo Consenso** | 16,86 EUR | Rango entre 13,60 EUR y 20,85 EUR (21 analistas). |
+| **Upside de Consenso** | +41,53% | Potencial teórico según estimaciones de analistas. |
+| **Dividend Yield** | ~3,36% - 3,39% | Tasa de dividendo actual reportada. |
+| **Deuda Total / Caja** | 5.38.600 M EUR / 1.476 M EUR | Posición financiera sujeta al entorno de tipos de interés altos. |
+| **Catalizador Reciente** | Avales para Data Center (Portugal) | Aprobación de Santander para conexión eléctrica (Nov 2026). |
+| **Contexto Macro** | Euríbor al alza / IPC al 4,1% | Presiones macroeconómicas en costes de financiación (Nov 2026). |
 
 FINAL TRANSACTION PROPOSAL: REVIEW
-
-| Concepto / Métrica | Valor / Detalle | Fuente / Referencia |
-| :--- | :--- | :--- |
-| **Ticker y Activo** | `MRL.MC` (MERLIN Properties SOCIMI, S.A.) | Identidad resuelta (MCE, REIT - Office) |
-| **Precio de Cierre** | 11,79 EUR (27-Nov-2026) | Yahoo Finance (`MRL.MC`) |
-| **Capitalización Bursátil** | ~7.300 millones de EUR | Datos fundamentales |
-| **Valor Contable por Acción** | 13,94 EUR (Price to Book: 0,85x) | Balance general / Fundamentos |
-| **Precio Objetivo Consenso** | 16,86 EUR (Upside: +42,97%) | 21 opiniones de analistas |
-| **Rentabilidad por Dividendo** | 3,39% | Datos fundamentales |
-| **Catalizador Reciente (Negativo/Cautela)** | Incertidumbre sobre centros de datos | Bankinter (27-Nov-2026) |
-| **Catalizador Reciente (Positivo/Regulación)**| Despeje regulatorio en centros de datos | Jefferies / Demócrata (23-Nov-2026) |
-| **Operativa Interna** | Compra de 10.000 acciones por parte del CEO | Yahoo Finanzas (24-Nov-2026) |
-| **Contexto Macroeconómico España** | IPC de noviembre de 2026 baja al 4,1% | Rankia (27-Nov-2026) |

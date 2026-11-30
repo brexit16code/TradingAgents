@@ -1,23 +1,29 @@
 
-Bear Analyst: ¡Hola colega! Entiendo perfectamente tu entusiasmo al ver un ROE del 28,71% y una caja limpia sobre el papel, pero estás cayendo en la trampa clásica de mirar el retrovisor en lugar de la carretera que tenemos por delante con **ROVI.MC**. Calificar esto de "ganga" es ignorar las grietas estructurales que el mercado ya está empezando a descontar. Vamos a desmantelar ese optimismo exagerado punto por punto.
+Bear Analyst: **Rating**: SELL
 
-### 1. El espejismo de los márgenes y la caída de ingresos reales
-Te agarras con fuerza a los 140,4 millones de euros de beneficio neto de 2025 y a un margen del 24,81%, pero miras hacia otro lado cuando se trata de la línea superior. Los ingresos totales de **ROVI.MC** llevan una trayectoria descendente clara y preocupante: pasaron de 829,5 millones de euros en 2023 a 763,7 millones en 2024, y se redujeron aún más hasta los 734,5 millones al cierre de 2025. 
+FINAL TRANSACTION PROPOSAL: Adoptar una postura bajista o de infraponderación (SELL) sobre **ROVI.MC**, priorizando la salida de posiciones o la cobertura táctica ante la clara compresión de beneficios futuros, la erosión de ingresos estructurales y un perfil técnico inestable que anticipan correcciones adicionales.
 
-¿Qué nos dice esto? Que el colchón extraordinario del negocio de fabricación a terceros de vacunas se ha desinflado irremediablemente, y la compañía **no está encontrando nuevos motores de ingresos** con la misma pegada para compensar esa pérdida. Un negocio cuyos ingresos netos se contraen año tras año no merece múltiplos de crecimiento, por mucho que maquillen los márgenes mediante recortes operativos o menor gasto puntual.
+---
 
-### 2. Vulnerabilidades técnicas y compresión de múltiplos (*Forward P/E*)
-Hablas de un PER *trailing* de 15,59x como si fuera un chollo, pero omites convenientemente el **PER *forward*, que asciende a 19,31x**. El mercado te está diciendo claramente que los beneficios futuros van a contraerse, exigiendo pagar más cara una ganancia esperada menor. 
+¡Hola a todos! Es comprensible que el analista alcista intente arropar sus argumentos en los sólidos márgenes pasados de **ROVI.MC**, pero aferrarse a glorias pretéritas mientras ignoramos las señales evidentes de fatiga operativa es un ejercicio de optimismo infundado. Nos encontramos ante una compañía que cotiza a 63,10 EUR y cuyo castillo de naipes fundamental empieza a tambalearse bajo el peso de la propia realidad sectorial. 
 
-Y técnicamente pintas un panorama de color de rosa que no se sostiene en la pantalla: **ROVI.MC** cotiza a 63,60 EUR, **por debajo de su media móvil de 200 sesiones (64,74 EUR)** y por debajo de su SMA20 (66,66 EUR). El indicador MACD (0,53) está claramente por debajo de su línea de señal (1,34), lo que evidencia un impulso alcista totalmente agotado. Un valor con un *drawdown* del -24,36% desde sus máximos y atrapado en una banda lateral no es un cohete despegando; es un activo estancado sin catalizadores a corto plazo.
+Vamos a desmontar ese discurso complaciente punto por punto con los datos fríos que los alcistas prefieren maquillar:
 
-### 3. Falta de catalizadores y riesgos macro en España
-¿Dónde están las noticias o los grandes anuncios sobre el despliegue comercial masivo de *FluidCrystal* que justifiquen ese precio objetivo del consenso en 74,78 EUR? La realidad es que la muestra de noticias de la última semana está completamente vacía; la acción flota a la deriva en el MCE sin un flujo de noticias fresco que reavive el interés institucional. 
+### 1. ¿Crecimiento superado o contracción estructural de los ingresos?
+Mi estimado colega descarta la caída de los ingresos —que han descendido desde los 829,5 millones de euros en 2023 hasta los 743,5 millones en 2025— como una simple «normalización post-pandemia». ¡Cuidado con subestimar esta tendencia! No estamos ante un bache temporal, sino ante la constatación de que el negocio CDMO (fabricación a terceros) ha perdido fuelle de forma permanente. 
 
-Además, operamos en un entorno macroeconómico en España marcado por una inflación persistente (IPC en noviembre al 4,1%) y un consumo bajo presión. Confiar ciegamente en que el inversor minorista e institucional va a pagar múltiplos más altos por una farmacéutica mediana de genéricos y especialidades, mientras su cifra de negocios total mengua, es una apuesta sumamente frágil.
+Lo más preocupante, y que el bando alcista omite convenientemente, es la dinámica del Beneficio por Acción (BPA): el *trailing EPS* se sitúa en 4,02 EUR, pero **el *forward EPS* estimado se desploma hasta los 3,31 EUR**. Esto significa que los beneficios van a contraerse de manera notable. ¿Cómo se justifica pagar un *Forward P/E* de **19,09x** por una empresa cuyos beneficios futuros van a menguar? Los márgenes netos del 24,81% y el ROE del 28,71% son fotografías del pasado, alimentadas por contratos extraordinarios que ya no volverán. El futuro inmediato dibuja una desaceleración clara de la rentabilidad sobre los activos.
 
-### Conclusión a tu argumento
-Me hablas de un *payout* conservador del 25,83% y una rentabilidad por dividendo del 1,51%... ¡con eso apenas cubres la inflación actual en España! Ofrecer un dividendo tan pobre mientras el valor sufre una atonía técnica evidente no compensa el riesgo de compresión de múltiplos. Comprar **ROVI.MC** ahora mismo basándose en glorias pasadas es buscarse un dolor de cabeza innecesario. ¡Mantenerse al margen es la única jugada sensata!
+### 2. La trampa del balance "a prueba de bombas"
+Es cierto que **ROVI.MC** presume de una ratio de deuda neta sobre EBITDA baja (0,15x) y un colchón de efectivo de unos 70,9 millones de euros frente a 100,9 millones de deuda. Sin embargo, un balance saneado no es sinónimo de creación de valor si el negocio principal carece de catalizadores de crecimiento orgánico a corto plazo. 
 
-**Rating**: HOLD
-FINAL TRANSACTION PROPOSAL: HOLD
+En un contexto macroeconómico europeo donde el euríbor marca máximos desde julio de 2024 y el IPC se mantiene tensionado al 4,1% en España, los costes operativos y de I+D siguen escalando (el CapEx superó los 67,8 millones en 2025). Tener un balance limpio pero una capacidad de expansión estancada convierte a **ROVI.MC** en un valor defensivo mediocre que absorbe capital sin ofrecer un retorno dinámico acorde al riesgo de oportunidad.
+
+### 3. Cuidado con el espejismo del consenso de analistas y la valoración
+El toro se aferra al precio objetivo medio del consenso de 74,78 EUR para prometer un espejismo de revalorización del 18,51%. Pero recordemos que los analistas suelen ir a remolque de las inercias pasadas. Con un ratio *Price-to-Book* (P/B) de **4,14x** y un *EV/EBITDA* de **16,87x**, **ROVI.MC** no cotiza precisamente con descuento; está pagando una prima injustificada para una empresa en fase de contracción de beneficios. Si el *forward EPS* se reduce a 3,31 EUR, el múltiplo real al que estamos comprando los beneficios futuros es mucho más exigente de lo que aparenta el retrovisor.
+
+### 4. Realidad técnica: el valor está atrapado y sin impulso
+El análisis técnico no miente, aunque el bando alcista intente maquillar un *drawdown* del **-24,96%** desde máximos como una "magnífica ventana de acumulación". La realidad es que el valor se encuentra atrapado en un rango lateral-neutral francamente desalentador. Cotiza por debajo de su media móvil de 20 sesiones (66,65 EUR) y de su media de 200 sesiones (64,67 EUR), con un RSI débil en 43,63 y un MACD que languidece frente a su línea de señal. No hay volumen ni momento alcista; lo que hay es fatiga compradora y un riesgo evidente de que el soporte ceda si el entorno macroeconómico se complica aún más en los próximos meses.
+
+### Conclusión
+etiquetar a **ROVI.MC** como una ganga o una "joya oculta" es ignorar los datos prospectivos. Con una previsión de beneficios a la baja, un estancamiento en la contratación CDMO y un gráfico técnico sin pulso, el perfil de riesgo-retorno está profundamente desequilibrado hacia el lado bajista. Es momento de vender o mantenerse al margen.

@@ -1,84 +1,38 @@
-# Informe Fundamental y de Mercado: Acerinox, S.A. (`ACX.MC`)
+### Informe Fundamental: Acerinox, S.A. (ACX.MC)
 
-**Fecha del informe:** 29 de noviembre de 2026  
-**Ticker:** `ACX.MC` (Bolsa de Madrid, EUR)  
-**Índice de referencia:** `^IBEX`  
+**Fecha del análisis:** 30 de noviembre de 2026
 
----
+#### 1. Perfil y Situación de Mercado
+Acerinox, S.A. (`ACX.MC`) es una empresa líder en el sector de materiales básicos (acero inoxidable) que cotiza en el Mercado Continuo Español (MCE). Con una capitalización bursátil de aproximadamente 3.720 millones de euros, la compañía enfrenta un entorno macroeconómico complejo, caracterizado por una inflación persistente (IPC en España al 4,1% en noviembre de 2026) y tipos de interés que presionan el coste de la deuda.
 
-## 1. Perfil de la Compañía y Resumen de Negocio
+#### 2. Análisis Financiero (Basado en datos al 31/12/2025)
+*   **Rentabilidad y Resultados:** El ejercicio 2025 cerró con unos ingresos de 5.780,5 millones de euros, un incremento respecto a los 5.413 millones de 2024, pero con una pérdida neta de 40,07 millones de euros, contrastando con el beneficio de 224,9 millones obtenido el año anterior. Esto refleja presiones significativas en los márgenes operativos.
+*   **Balance:** La empresa mantiene una estructura de capital con activos totales de 5.620 millones de euros y un nivel de deuda total de 2.158 millones de euros. El ratio `net_debt/EBITDA` se sitúa en 3,15x, lo que indica un apalancamiento moderado-alto que requiere vigilancia dada la volatilidad del sector.
+*   **Valoración:** La acción cotiza a un `forward PE` de 9,60, significativamente inferior al `trailing PE` de 28,17, lo que sugiere que los analistas prevén una recuperación en los beneficios para los próximos periodos. El `dividend yield` es del 4,15%, ofreciendo un atractivo retorno para el inversor paciente, a pesar de que el `payout ratio` es elevado (1,44).
 
-**Acerinox, S.A.** opera dentro del sector de **Materiales Básicos** y la industria del **Acero**. Es uno de los líderes mundiales en la fabricación de aceros inoxidables y aleaciones de alto rendimiento, contando con una sólida presencia internacional a través de plantas de producción y redes comerciales en América, Europa, África y Asia. 
+#### 3. Eventos Recientes y Sentimiento
+La acción ha experimentado presión bajista recientemente, con titulares que mencionan la pérdida de soportes técnicos (MarketScreener, 24/11/2026). No obstante, existe un interés institucional relevante, destacando que Arconas ha elevado su participación al 5%, convirtiéndose en el tercer mayor accionista (Demócrata, 27/11/2026).
 
-### Actualidad Corporativa (Noviembre de 2026)
-Durante la última semana de noviembre de 2026, la actualidad de la compañía ha estado marcada por movimientos accionariales relevantes:
-* **Entrada de Arconas:** Se ha notificado que *Arconas* ha alcanzado una participación del 5% en el capital social de Acerinox, convirtiéndose en su tercer máximo accionista (*Bolsamania*, 27 de noviembre de 2026; *Demócrata*, 27 de noviembre de 2026).
-* **Entorno técnico y de mercado:** Las acciones de la compañía cotizan en un entorno de cautela generalizada en el sector industrial español. Informes de análisis técnico señalan que el valor ha puesto a prueba soportes clave de corto plazo en un contexto donde el Ibex 35 y las bolsas europeas han intentado consolidar rebotes (*MarketScreener España*, 24 de noviembre de 2026; *CapitalMadrid*, 25 de noviembre de 2026).
+#### 4. Riesgos y Oportunidades
+*   **Contras:** La volatilidad en el sector del acero, la deuda neta y las pérdidas netas del último ejercicio completo son factores de riesgo. El entorno de tipos de interés altos eleva el coste financiero, lo que limita la capacidad de reinversión.
+*   **Pros:** El consenso de los analistas apunta a un potencial de revalorización del 34,47% con un precio objetivo medio de 20,07 EUR. La solidez de la base accionarial y la diversificación geográfica proporcionan cierto colchón ante las turbulencias locales.
 
----
+#### 5. Datos Faltantes
+*   No se dispone de desglose detallado de los márgenes por segmento geográfico o tipo de producto para el año 2026.
+*   No hay acceso a estados financieros intermedios (Q1-Q3 2026) que permitan confirmar si la tendencia de recuperación se ha materializado tras el cierre fiscal de 2025.
 
-## 2. Análisis Financiero e Historial de Resultados
+**Resumen de métricas clave:**
 
-Los estados financieros consolidados de Acerinox reflejan la ciclicidad propia del sector del acero y los metales básicos, con oscilaciones significativas en ingresos y rentabilidad neta en los últimos ejercicios.
+| Indicador | Valor |
+| :--- | :--- |
+| Precio Actual | 14,93 EUR |
+| Precio Objetivo (Consenso) | 20,08 EUR |
+| Forward PE | 9,60 |
+| Dividend Yield | 4,15% |
+| Net Debt/EBITDA | 3,15x |
+| RSI (14) | 42,45 |
+| Upside Consenso | 34,47% |
 
-### Cuentas de Resultados Anuales (en EUR)
-* **Ejercicio 2023:** 
-  * Ingresos Totales: `6.607.978.000`
-  * EBITDA: `627.519.000`
-  * Beneficio Neto: `228.128.000`
-* **Ejercicio 2024:** 
-  * Ingresos Totales: `5.413.128.000`
-  * EBITDA: `609.626.000`
-  * Beneficio Neto: `224.946.000`
-* **Ejercicio 2025:** 
-  * Ingresos Totales: `5.780.513.000` (refleja un repunte interanual del crecimiento de ingresos del `12,4%`)
-  * EBITDA: `378.700.000`
-  * Beneficio Neto: `-40.074.000` (pérdidas netas debido a presiones en márgenes y reestructuraciones operativas)
+**Rating**: REVIEW
 
-### Balance de Situación y Estructura de Capital
-* **Activos Totales (2025):** `5.620.528.000 EUR` (frente a `6.467.183.000 EUR` en 2024).
-* **Patrimonio Neto / Stockholders Equity (2025):** `2.063.970.000 EUR`.
-* **Deuda Total (2025):** `2.158.489.000 EUR` (los datos actualizados de fundamentales sitúan la deuda total en `2.438.000.128 EUR` con una caja de `903.000.000 EUR`, arrojando una ratio de Deuda Neta sobre EBITDA de `3.15x`).
-* **Valor en libros por acción (Book Value):** `8,94 EUR`.
-
-### Flujos de Caja
-* **Flujo de Caja Operativo (2025):** `455.489.000 EUR` (mejorando desde los `293.673.000 EUR` de 2024).
-* **Gastos de Capital / CapEx (2025):** `-309.803.000 EUR`.
-* **Flujo de Caja Libre / FCF (2025):** `145.686.000 EUR` (recuperando terreno positivo tras la contracción previa).
-
----
-
-## 3. Valoración, Múltiplos y Datos de Mercado
-
-A fecha de cierre de sesión del **27 de noviembre de 2026**, la cotización de `ACX.MC` se sitúa en **`14,88 EUR`**.
-
-* **Capitalización Bursátil:** `3.707.482.368 EUR`.
-* **PER Trailing (Trailing P/E):** `28,08x` (impactado por el resultado neto negativo del ejercicio anterior).
-* **PER Estimado (Forward P/E):** `9,57x` (anticipando una fuerte recuperación del beneficio por acción para los próximos periodos, con un EPS estimado de `1,55 EUR` frente a los `0,53 EUR` actuales).
-* **Precio / Valor en Libros (Price to Book):** `1,66x`.
-* **EV / EBITDA:** `10,78x`.
-* **Política de Dividendos:** Ofrece una rentabilidad por dividendo (*dividend yield*) del **`4,17%`** (dividendo anual de `0,62 EUR` por acción), aunque con un ratio de pago (*payout ratio*) elevado del `144,19%` sobre los beneficios deprimidos del último ejercicio.
-* **Consenso de Analistas:** 
-  * Número de analistas: `13`
-  * Precio Objetivo Medio (Target Mean): `20,08 EUR`
-  * Precio Objetivo Bajo: `14,10 EUR`
-  * Precio Objetivo Alto: `25,50 EUR`
-  * **Potencial alcista de consenso (Upside):** `+34,93%`
-
----
-
-## 4. Análisis Técnico Breve
-
-* **Precio de Cierre:** `14,88 EUR` (27/11/2026).
-* **Medias Móviles:** Cotiza por debajo de su SMA20 (`15,26 EUR`), SMA50 (`16,30 EUR`) y ligeramente por debajo de la SMA200 (`15,44 EUR`), lo que denota una corrección a medio plazo.
-* **RSI (14):** `41,68` (zona neutral, ligeramente inclinada hacia la debilidad sin entrar en territorio de sobreventa extrema).
-* **MACD:** `-0,51` (señal en `-0,48`), mostrando sesgo bajista reciente.
-* **Drawdown:** `-19,48%` desde máximos recientes, con una volatilidad anualizada del `30,28%`.
-
----
-
-## 5. Insights Accionables e Información Faltante
-
-### Puntos a Favor (Argumentos Alcistas)
-1. **Atractivo Descuento frente a Consenso:** Con un precio de mercado en `14,88 EUR` y un precio objetivo medio de analistas de `20,08 EUR`, el potencial de revalorización estimado supera el `34%`.
-2. **Normalización de Beneficios:** El Forward P/E desciende hasta los `9,57x`, respaldando la tesis
+FINAL TRANSACTION PROPOSAL: No trade executed. Monitor support levels around 14.10 EUR and institutional accumulation patterns.

@@ -1,93 +1,83 @@
-**Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: REVIEW  
+**Rating**: REVIEW
 
-# Informe Fundamental y Análisis Financiero de Repsol, S.A. (`REP.MC`)
-
-**Fecha del informe:** 29 de noviembre de 2026  
-**Ticker:** `REP.MC` (Bolsa de Madrid, cotizado en EUR)  
-**Índice de referencia:** ^IBEX  
-**Sector:** Energía / Petróleo y Gas Integrado (Energy / Oil & Gas Integrated)  
+**FINAL TRANSACTION PROPOSAL**: HOLD
 
 ---
 
-## 1. Perfil de la Compañía y Resumen de Negocio
+### Informe Fundamental Integral: Repsol, S.A. (`REP.MC`)
 
-Repsol, S.A. (`REP.MC`) es una compañía energética global integrada con sede en Madrid, España. Sus operaciones abarcan toda la cadena de valor del sector de hidrocarburos y energías diversificadas: exploración y producción (upstream), refino y comercialización (downstream), química, y generación de energía baja en emisiones (renovables y nuevos vectores energéticos). 
-
-La compañía cotiza en el Mercado Continuo de la bolsa española y forma parte del selectivo IBEX 35. Su modelo de negocio combina la resiliencia tradicional del negocio de refino y exploración con una transición progresiva hacia fuentes de energía sostenible.
-
----
-
-## 2. Análisis de los Estados Financieros Históricos
-
-A partir de los datos financieros consolidados suministrados en las fuentes oficiales y la instantánea de datos, se examinan las cuentas anuales de los últimos tres ejercicios cerrados (2023, 2024 y 2025):
-
-### A. Cuenta de Resultados (Income Statement)
-* **Ingresos Totales (Total Revenue):**
-  * Ejercicio 2023: 58.948 millones de EUR
-  * Ejercicio 2024: 57.122 millones de EUR
-  * Ejercicio 2025: 54.861 millones de EUR
-  * *Comentario:* Se observa una contracción gradual y constante en la cifra de negocios de la compañía durante los últimos tres años, reflejando la normalización de los precios de las materias primas energéticas en comparación con los máximos registrados en 2022/2023.
-* **EBITDA:**
-  * Ejercicio 2023: 7.251 millones de EUR
-  * Ejercicio 2024: 5.605 millones de EUR
-  * Ejercicio 2025: 5.728 millones de EUR
-  * *Comentario:* El EBITDA muestra una fuerte caída en 2024 frente a 2023, logrando una ligera estabilización en 2025 en el entorno de los 5.730 millones de EUR.
-* **Beneficio Neto (Net Income):**
-  * Ejercicio 2023: 3.168 millones de EUR
-  * Ejercicio 2024: 1.756 millones de EUR
-  * Ejercicio 2025: 1.899 millones de EUR
-  * *Comentario:* El beneficio neto se redujo casi a la mitad entre 2023 y 2024, con un leve repunte en 2025 hasta los 1.899 millones de EUR, apoyado por la eficiencia operativa y márgenes de refino estables.
-
-### B. Balance de Situación (Balance Sheet)
-* **Activos Totales (Total Assets):**
-  * Ejercicio 2023: 61.633 millones de EUR
-  * Ejercicio 2024: 63.186 millones de EUR
-  * Ejercicio 2025: 59.428 millones de EUR
-* **Deuda Total (Total Debt):**
-  * Ejercicio 2023: 10.562 millones de EUR
-  * Ejercicio 2024: 12.185 millones de EUR
-  * Ejercicio 2025: 13.238 millones de EUR (Nota: la instantánea a fecha de corte refleja 13.170 millones de EUR en deuda total frente a 9.736 millones de EUR en efectivo total).
-* **Patrimonio Neto (Stockholders Equity):**
-  * Ejercicio 2023: 26.197 millones de EUR
-  * Ejercicio 2024: 26.489 millones de EUR
-  * Ejercicio 2025: 25.140 millones de EUR
-
-### C. Flujo de Caja (Cash Flow)
-* **Flujo de Caja Operativo (Operating Cash Flow):**
-  * Ejercicio 2023: 6.511 millones de EUR
-  * Ejercicio 2024: 4.965 millones de EUR
-  * Ejercicio 2025: 5.365 millones de EUR
-* **Inversión de Capital (Capital Expenditure - CapEx):**
-  * Ejercicio 2023: -4.289 millones de EUR
-  * Ejercicio 2024: -5.106 millones de EUR
-  * Ejercicio 2025: -3.746 millones de EUR
-* **Flujo de Caja Libre (Free Cash Flow):**
-  * Ejercicio 2023: 2.222 millones de EUR
-  * Ejercicio 2024: -141 millones de EUR
-  * Ejercicio 2025: 1.619 millones de EUR (La instantánea más reciente indica un FCF de 1.770 millones de EUR).
+#### 1. Perfil de la Compañía y Contexto de Negocio
+* **Identidad:** Repsol, S.A. (`REP.MC`), empresa cotizada en la Bolsa de Madrid (MCE) e integrada en el selectivo nacional benchmark `^IBEX`.
+* **Clasificación de Negocio:** Energía / Oil & Gas Integrated (Energía Integrada de Petróleo y Gas).
+* **Moneda de cotización y financiera:** EUR.
+* **Capitalización de mercado:** Aproximadamente 30.062,57 millones de euros (`30.062.565.376 EUR`).
+* **Resumen de Actividad Reciente:** La compañía opera en un entorno macroeconómico y geopolítico exigente. Según noticias recientes de finales de noviembre de 2026, la acción de `REP.MC` ha registrado ciertos avances en las sesiones poselectorales del Ibex 35 (noticia de *Estrategias de Inversión* del 30/11/2026), mientras el mercado europeo evalúa la evolución de los tipos (con el euríbor al alza) y el comportamiento de la OPEP+ (cobertura de *Investing.com* del 30/11/2026). Asimismo, entidades como *Bankinter* han publicado análisis recientes sobre los últimos resultados de la compañía (27/11/2026).
 
 ---
 
-## 3. Métricas de Valoración y Fundamentales Clave
+#### 2. Análisis Financiero (Estados Financieros y Historial)
 
-* **Precio de Cotización:** 27,80 EUR (al cierre del 27 de noviembre de 2026).
-* **Capitalización de Mercado:** ~29.293 millones de EUR.
-* **PER (Trailing P/E):** 4,94x (muy atractivo en términos absolutos, reflejando generación de caja histórica sólida respecto a la capitalización).
-* **PER Forward (Forward P/E):** 5,78x (con un beneficio por acción estimado *forward EPS* de 4,81 EUR).
-* **Precio/Valor en Libros (Price to Book):** 1,20x (valor contable por acción de 23,11 EUR).
-* **EV/EBITDA:** 3,41x, lo que indica que la compañía cotiza a múltiplos reducidos frente a sus comparables industriales globales.
-* **Rentabilidad por Dividendo (Dividend Yield):** 3,78% (con un dividendo anual de 1,05 EUR por acción y un ratio de pago o *payout ratio* conservador del 20,45%).
-* **Endeudamiento Neto / EBITDA:** 0,32x, reflejando un balance muy saneado y una posición financiera robusta con un volumen de caja significativo (9.736 millones de EUR).
-* **Rentabilidad sobre Recursos Propios (ROE):** 21,07%, indicando una alta eficiencia en la asignación de capital para los accionistas.
-* **Consenso de Analistas (Target Price):** Precio objetivo medio de 31,16 EUR (con un rango bajo de 23,70 EUR y alto de 38,00 EUR basado en 23 opiniones de analistas), lo que ofrece un **potencial alcista (*consensus upside*) del 12,09%**.
+A partir de los datos financieros consolidados facilitados para el periodo 2023-2025:
+
+* **Cuenta de Resultados (Income Statement):**
+  * **Ingresos Totales (Total Revenue):** 
+    * 2023: 58.948 millones de euros
+    * 2024: 57.122 millones de euros
+    * 2025: 54.861 millones de euros
+    *(Se observa una ligera tendencia descendente en la cifra de negocios consolidada en el trienio).*
+  * **EBITDA:** 
+    * 2023: 7.251 millones de euros
+    * 2024: 5.605 millones de euros
+    * 2025: 5.728 millones de euros
+    *(El EBITDA muestra una contracción importante desde el pico de 2023, estabilizándose en torno a los 5.700 millones en 2025).*
+  * **Beneficio Neto (Net Income):** 
+    * 2023: 3.168 millones de euros
+    * 2024: 1.756 millones de euros
+    * 2025: 1.899 millones de euros
+
+* **Balance de Situación (Balance Sheet):**
+  * **Activos Totales:** 61.633 M€ (2023) $\rightarrow$ 63.186 M€ (2024) $\rightarrow$ 59.428 M€ (2025).
+  * **Deuda Total:** 10.562 M€ (2023) $\rightarrow$ 12.185 M€ (2024) $\rightarrow$ 13.238 M€ (2025). *(La deuda total refleja un incremento moderado hacia los 13.238 millones de euros al cierre de 2025).*
+  * **Patrimonio Neto (Stockholders Equity):** 26.197 M€ (2023) $\rightarrow$ 26.489 M€ (2024) $\rightarrow$ 25.140 M€ (2025).
+
+* **Flujo de Caja (Cash Flow):**
+  * **Flujo de Caja Operativo:** 6.511 M€ (2023) $\rightarrow$ 4.965 M€ (2024) $\rightarrow$ 5.365 M€ (2025).
+  * **Gastos de Capital (CapEx):** -4.289 M€ (2023) $\rightarrow$ -5.106 M€ (2024) $\rightarrow$ -3.746 M€ (2025).
+  * **Flujo de Caja Libre (Free Cash Flow):** 2.222 M€ (2023) $\rightarrow$ -141 M€ (2024) $\rightarrow$ 1.619 M€ (2025).
 
 ---
 
-## 4. Análisis Técnico Breve
+#### 3. Métricas Fundamentales y Valoración Actual (`REP.MC`)
 
-* **Precio de Cierre (27/11/2026):** 27,80 EUR.
-* **Medias Móviles:** 
-  * SMA 20: 29,19 EUR (presión bajista a corto plazo).
-  * SMA 50: 29,45 EUR.
-  
+* **Precio de Cierre (30/11/2026):** 28,53 EUR.
+* **Valoración y Múltiplos:**
+  * **Trailing P/E:** 5,07x *(demuestra una valoración de beneficios históricos muy comprimida)*.
+  * **Forward P/E:** 5,93x.
+  * **Price to Book (Precio/Valor en Libros):** 1,23x (con un valor en libros por acción de 23,11 EUR frente a los 28,53 EUR de cotización).
+  * **Enterprise Value to EBITDA (EV/EBITDA):** 3,41x.
+* **Rentabilidad y Deuda:**
+  * **Rentabilidad sobre el Patrimonio (ROE):** 21,07%.
+  * **Margen de Beneficio Netos (Profit Margins):** 9,36%.
+  * **Deuda Neta / EBITDA:** 0,32x *(baja intensidad de apalancamiento neto sobre EBITDA, situando la posición financiera en un rango de solidez aceptable)*.
+* **Remuneración al Accionista:**
+  * **Dividend Yield:** 3,68% a 3,78% (con una tasa de dividendo anual estimada de 1,05 EUR y un ratio de reparto o payout ratio conservador del 20,45%).
+* **Consenso de Analistas:**
+  * **Precio Objetivo Medio (Target Mean Price):** 31,12 EUR.
+  * **Precio Objetivo Bajo:** 23,70 EUR | **Precio Objetivo Alto:** 38,00 EUR.
+  * **Número de Opiniones de Analistas:** 23.
+  * **Upside Potencial Consenso:** 9,07% sobre el precio actual de 28,53 EUR.
+
+---
+
+#### 4. Indicadores Técnicos Clave
+* **RSI (14):** 47,30 (zona neutral).
+* **MACD:** -0,43 (con línea de señal en -0,26, denotando un sesgo de consolidación a corto plazo).
+* **Medias Móviles:** SMA20 en 29,12 EUR y SMA50 en 29,44 EUR (el precio actual de 28,53 EUR cotiza ligeramente por debajo de sus medias de corto/medio plazo), mientras que la SMA200 se sitúa en 24,85 EUR (tendencia alcista estructural de fondo intacta).
+* **Volatilidad (1A):** 35,74%.
+* **Drawdown Actual:** -9,54% desde sus referencias máximas recientes.
+
+---
+
+#### 5. Datos Faltantes y Limitaciones
+* No se dispone de detalles granulares sobre transacciones recientes de iniciados (*insider transactions*) en el paquete de datos actual.
+* Faltan desglose trimestrales detallados de los últimos trimestres de 2026, operándose sobre los estados anuales auditados

@@ -1,57 +1,85 @@
 **Rating**: REVIEW
 
-**FINAL TRANSACTION PROPOSAL**: HOLD
+### Informe de Investigación y Análisis Macroeconómico y de Mercado para `CABK.MC`
 
-### Informe de Análisis y Estado de Situación para CaixaBank, S.A. (`CABK.MC`)
+Este informe analiza la situación actual de **CaixaBank, S.A. (`CABK.MC`)**, entidad cotizada en la Bolsa de Madrid y clasificada en el sector de Servicios Financieros / Bancos Regionales, utilizando exclusivamente los datos y noticias adjuntos con fecha de corte al 30 de noviembre de 2026.
 
-#### 1. Resumen Ejecutivo y Contexto de Mercado
-A fecha de 29 de noviembre de 2026, el valor de cotización de **CaixaBank, S.A. (`CABK.MC`)** en la Bolsa de Madrid es de **11,52 EUR** por acción (precio de cierre al 27 de noviembre de 2026). La entidad opera bajo la clasificación de Servicios Financieros / Bancos Regionales, con una capitalización de mercado aproximada de 79.916 millones de EUR. 
+---
 
-El entorno macroeconómico reciente de finales de noviembre de 2026 muestra un tono de recuperación en las bolsas europeas y estadounidenses, con el IBEX 35 rebotando hacia los 19.386 puntos (según el cierre del 27 de noviembre de 2026) y cotizaciones de IPC en España moderándose al 4,1% en noviembre de 2026. Sin embargo, el sector bancario español ha sufrido volatilidad regulatoria y fiscal reciente, destacando la prórroga del impuesto extraordinario a la banca en España, lo que provocó correcciones puntuales en la cotización de `CABK.MC` (caídas cercanas al 4,2% en sesiones recientes de noviembre).
+### 1. Resumen de la Situación y Datos Clave de `CABK.MC`
 
-#### 2. Fundamentos Financieros y Valoración
-* **Métricas de Valoración:** 
-  * *Trailing P/E*: 12,52x
-  * *Forward P/E*: 10,62x (frente a la mediana sectorial de pares de 10,11x, situándose en un PER relativo intermedio según el snapshot de valoración).
-  * *Price-to-Book (P/B)*: 2,01x (con un valor en libros por acción de 5,72 EUR).
-  * *Rentabilidad por Dividendo (Dividend Yield)*: Atractiva rentabilidad del **4,51%** (dividendo de 0,52 EUR, con un *payout ratio* del 56,8%).
-* **Rentabilidad y Crecimiento:**
-  * *Return on Equity (ROE)*: Sólido, situado en el **16,52%**.
-  * *Margenes*: Márgenes de beneficio neto elevados, del **40,55%**, respaldados por unos ingresos totales de 16.762 millones de EUR y un beneficio neto de 5.891 millones de EUR para el ejercicio cerrado a 31 de diciembre de 2025.
-* **Consenso de Analistas:** 
-  * El precio objetivo medio (*target mean price*) del consenso de 21 analistas es de **13,30 EUR**, lo que arroja un potencial de revalorización (*consensus upside*) del **15,49%** sobre el precio actual de 11,52 EUR. El rango oscila entre un precio mínimo (*target low price*) de 6,80 EUR y un máximo (*target high price*) de 15,30 EUR.
+* **Precio de Cotización y Datos Técnicos (`2026-11-30`):**
+  * Precio de cierre: **11.53 EUR**
+  * Capitalización bursátil: **79.985 millones de EUR**
+  * RSI (14 sesiones): **46.96** (zona neutral)
+  * Medias móviles: SMA 20 en 11.80 EUR, SMA 50 en 11.80 EUR y SMA 200 en 11.54 EUR. El precio actual se sitúa ligeramente por debajo de la media de corto/medio plazo, registrando un descenso del 13.35% desde sus máximos recientes (drawdown).
+  * Retornos: Retorno a 21 sesiones del +4.64%, retorno a 63 sesiones del -11.31%, y retorno a 252 sesiones del +23.17%.
 
-#### 3. Análisis Técnico
-* **Precio de Cierre:** 11,52 EUR (al 27 de noviembre de 2026).
-* **Medias Móviles:** 
-  * SMA20: 11,78 EUR
-  * SMA50: 11,82 EUR
-  * SMA200: 11,53 EUR
-  * *Interpretación*: La cotización se encuentra ligeramente por debajo de sus medias de corto y medio plazo (SMA20 y SMA50) y testeando la media de largo plazo (SMA200), reflejando una fase de consolidación tras las correcciones regulatorias.
-* **Indicadores de Momentum y Volatilidad:**
-  * *RSI (14)*: 46,77 (zona neutral, sin señales claras de sobrecompra ni sobreventa).
-  * *MACD*: -0,11 (con línea de señal en -0,04), indicando un sesgo de corto plazo bajista o de estabilización.
-  * *Volatilidad anualizada (30s)*: 31,55%.
-  * *Drawdown*: -13,42% desde máximos recientes.
-  * *Rentabilidades pasadas*: Retorno a 21 sesiones de +4,88%, a 63 sesiones de -10,47% y a 252 sesiones de +21,99%.
+* **Fundamentales y Valoración:**
+  * PER Histórico (Trailing P/E): **12.53x**
+  * PER Adelantado (Forward P/E): **10.63x**
+  * Precio/Valor en Libros (Price-to-Book): **2.01x** (Valor contable por acción de 5.72 EUR)
+  * Beneficio por acción (EPS trailing): **0.92 EUR**; EPS adelantado (Forward EPS): **1.085 EUR**
+  * Rentabilidad por dividendo (Dividend Yield): **4.51%** (Dividendo anual de 0.52 EUR por acción, con un ratio de reparto / payout de ~56.8%)
+  * Rentabilidad sobre recursos propios (ROE): **16.52%**
+  * Márgenes de beneficio neto: **40.56%**
+  * Precio objetivo del consenso de analistas: Media de **13.34 EUR** (rango bajo de 6.80 EUR, rango alto de 15.30 EUR, con 21 opiniones de analistas y un potencial de revalorización / upside estimado del **15.74%**).
 
-#### 4. Evidencia de Noticias y Factores Catalizadores
-* **Prórroga del Impuesto a la Banca:** A finales de noviembre de 2026, la confirmación de la prórroga del gravamen extraordinario a la banca en España ha pesado sobre el sentimiento inversor a corto plazo, generando caídas puntuales en la sesión del 26 de noviembre.
-* **Planes Estratégicos y Perspectivas:** La entidad mantiene una hoja de ruta ambiciosa, apuntando a un beneficio neto elevado hacia 2028 (en torno a los 8.000 millones de EUR) y políticas de retribución al accionista crecientes, lo cual mantiene el atractivo estructural a largo plazo para inversores orientados a dividendo (Rankia, Finanzas.com).
+---
 
-#### 5. Datos Faltantes y Limitaciones
-* No se dispone de datos detallados sobre la cartera exacta de derivados o desglose pormenorizado de morosidad en el último trimestre más allá de los estados financieros anuales cerrados a diciembre de 2025 y los ratios de capital globales proporcionados. 
-* Los precios objetivos de los analistas constituyen estimaciones de consenso y no deben interpretarse como un valor intrínseco garantizado.
+### 2. Contexto Macroeconómico y Sectorial (Noviembre 2026)
 
-#### Tabla Resumen de Puntos Clave
+El entorno macroeconómico europeo y español de finales de noviembre de 2026 presenta dinámicas críticas para el negocio bancario:
+* **Euríbor e Hipotecas:** Según titulares recientes de prensa económica (**2026-11-30**, *La Razón*), el euríbor alcanza su nivel más alto desde julio de 2024, lo que encarece las hipotecas en un promedio de 1.080 euros al año, afectando al poder adquisitivo de los hogares pero influyendo de manera compleja en los márgenes de intermediación y los volúmenes de morosidad.
+* **Inflación en España:** La tasa de IPC de noviembre de 2026 muestra una moderación hasta el **4.1%** (*Rankia*, 2026-11-27), manteniendo presiones sobre los costes de vida y las políticas de los bancos centrales.
+* **Clima Bursátil:** Las bolsas europeas han mostrado un repunte generalizado a finales de noviembre (el Ibex 35 cerró en 19.386 puntos el 27 de noviembre), con proyecciones de analistas (Ostrum AM) que contemplan subidas adicionales del 10% en bolsas europeas de cara a 2027 a pesar de un régimen de riesgos renovado.
 
-| Categoría | Métrica / Dato Clave | Evidencia / Comentario |
+---
+
+### 3. Noticias Corporativas y Catalizadores Recientes
+
+* **Perspectivas a Medio Plazo (2027-2028):** 
+  * Informes de *Finanzas.com* del 26 de noviembre de 2026 señalan que CaixaBank apunta a **alcanzar un beneficio neto de 8.000 millones de euros en 2028** y elevar su dividendo un 38%, respaldado por un plan estratégico que focaliza la atención de los inversores en la eficiencia y la remuneración al accionista (rentabilidad por dividendo actual del 4.5%).
+  * Artículos especializados (*Estrategias de Inversión*, 30 de noviembre de 2026) sitúan el foco en las estrategias de inversión para 2027 y la comparativa con el banco considerado de mayor valoración (*Rankia*, 26 de noviembre de 2026: *"Acciones de CaixaBank: ¿comprar el banco más caro? Dividendo del 4.5%"*).
+* **Riesgo Político / Regulatorio:** 
+  * Un informe de *Finect* del 27 de noviembre de 2026 destaca la propuesta del Partido Popular (PP) de plantear la salida del Estado del capital de grandes corporaciones como CaixaBank, Telefónica y Talgo, un factor de gobernanza y oferta flotante que los accionistas deben vigilar de cerca ante posibles volatilidades en el accionariado de referencia (FROB / Fundación "la Caixa").
+
+---
+
+### 4. Evidencia Contraria y de Apoyo
+
+* **Argumentos de Apoyo (Bullish):**
+  * Sólido ROE del 16.52% y márgenes netos elevados (40.56
+%).
+  * Consenso de analistas alcista con un precio objetivo medio de 13.34 EUR (potencial superior al 15%).
+  * Compromiso de crecimiento de beneficios hasta 2028 y atractiva retribución al accionista mediante dividendo (~4.5%).
+* **Argumentos Contrarios y Riesgos (Bearish):**
+  * Valoración exigente en términos relativos (Price-to-Book superior a 2.0x y PER de doble dígito, catalogado en debates de mercado como uno de los bancos más caros del PER sectorial).
+  * Incertidumbre regulatoria y política en torno a la participación estatal en el capital de la entidad.
+  * Presión en el entorno hipotecario por el repunte del euríbor a máximos plurianuales, lo que podría elevar el riesgo de crédito si la macroeconomía se desacelera.
+
+---
+
+### 5. Datos Faltantes y Advertencias
+
+* **Datos Faltantes:** No se dispone en el dataset de los flujos de caja operativos ni del EBITDA normalizado correspondientes al último trimestre detallado (los campos de EBITDA y Operating Cashflow aparecen vacíos o nulos en los extractos automatizados recientes). Asimismo, falta el desglose detallado por segmentos de negocio del último trimestre de 2026.
+* **Nota Metodológica:** Los precios objetivos de los analistas son estimaciones de consenso y no deben interpretarse como valoraciones intrínsecas definitivas. No se aplican reglas de deuda industrial a entidades financieras.
+
+---
+
+### Tabla Resumen
+
+| Concepto / Métrica | Valor Actual / Dato Clave | Fuente / Fecha |
 | :--- | :--- | :--- |
-| **Identidad e Instrumento** | `CABK.MC` (CaixaBank, S.A.) | Cotización en MCE, Sector Bancos Regionales, EUR. |
-| **Precio Actual** | 11,52 EUR | Cierre a 27 de noviembre de 2026. |
-| **Valoración (P/E)** | Forward P/E: 10,62x / Trailing P/E: 12,52x | Alineado de manera intermedia frente a la mediana de peers (10,11x). |
-| **Rentabilidad / Solvencia** | ROE: 16,52% / Margen Neto: 40,56% | Alta eficiencia operativa y rentabilidad sobre recursos propios. |
-| **Dividendo** | Yield: 4,51% (Payout: 56,8%) | Atractivo flujo de retorno vía dividendo (0,52 EUR por acción). |
-| **Consenso de Mercado** | Target Mean: 13,30 EUR | Upside potencial estimado del 15,49% (21 analistas). |
-| **Técnico** | SMA20: 11,78 EUR / RSI: 46,77 | Fase de consolidación técnica, cotizando en torno a la SMA200 (11,53 EUR). |
-| **Catalizadores Macroeconómicos** | Prórroga impuesto a la banca en España | Impacto negativo temporal contrarrestado parcialmente por el rebote general del IBEX 35 y bajada del IPC al 4,1%. |
+| **Ticker / Instrumento** | `CABK.MC` (CaixaBank, S.A.) | Yahoo Finance / MCE (`2026-11-30`) |
+| **Precio de Cierre** | 11.53 EUR | Yahoo Finance (`2026-11-30`) |
+| **Capitalización Bursátil** | 79.985 millones de EUR | Yahoo Finance (`2026-11-30`) |
+| **PER Adelantado (Forward P/E)** | 10.63x | Yahoo Finance (`2026-11-30`) |
+| **Precio a Valor en Libros** | 2.01x (Valor contable: 5.72 EUR) | Yahoo Finance (`2026-11-30`) |
+| **Rentabilidad por Dividendo** | 4.51% (Dividendo: 0.52 EUR) | Yahoo Finance (`2026-11-30`) |
+| **ROE y Márgenes Netos** | ROE: 16.52% / Margen Neto: 40.56% | Yahoo Finance (`2026-11-30`) |
+| **Consenso de Analistas (Objetivo)**| 13.34 EUR (Upside: +15.74%) | 21 analistas analizados (`2026-11-30`) |
+| **Contexto Macroeconómico** | Euríbor en máximos desde julio 2024; IPC Nov 2026 en 4.1% | La Razón / Rankia (`2026-11-30`) |
+| **Catalizadores Corporativos** | Plan a 2028 (objetivo 8.000M€ beneficio); Debate sobre salida del Estado | Finanzas.com / Finect (`2026-11-27`) |
+
+FINAL TRANSACTION PROPOSAL: REVIEW

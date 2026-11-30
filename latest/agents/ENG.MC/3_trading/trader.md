@@ -1,11 +1,11 @@
-**Action**: Sell
+**Action**: Hold
 
-**Reasoning**: A pesar de la tendencia técnica alcista a corto plazo con el precio en 18,31 EUR por encima de sus medias móviles y un RSI de 66,36, los fundamentales muestran vulnerabilidades críticas como un apalancamiento elevado de 6,15x de deuda neta sobre EBITDA y una contracción severa del flujo de caja libre. El valor cotiza por encima del precio objetivo de consenso de 17,23 EUR, lo que justifica una postura de venta bajo la recomendación Underweight para asegurar beneficios antes de una corrección técnica.
+**Reasoning**: ENG.MC cotiza en 18,13 EUR, superando el precio objetivo medio del consenso de analistas (17,23 EUR) y presentando un apalancamiento elevado de 6,15x de deuda neta sobre EBITDA. No obstante, la fortaleza técnica por encima de las medias móviles y el catalizador positivo del fallo judicial del caso Castor (273 millones de euros exigidos antes del 21 de enero de 2027) equilibran los riesgos fundamentales y justifican mantener una postura neutral de espera.
 
-**Entry Price**: 18.31
+**Entry Price**: 17.9
 
-**Stop Loss**: 19.15
+**Stop Loss**: 17.0
 
 **Position Sizing**: 3% of portfolio
 
-FINAL TRANSACTION PROPOSAL: **SELL**
+FINAL TRANSACTION PROPOSAL: **HOLD**

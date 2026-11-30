@@ -1,43 +1,44 @@
 **Rating**: HOLD
 
-FINAL TRANSACTION PROPOSAL: REVIEW
+**FINAL TRANSACTION PROPOSAL:** No trade executed (Read-only research report).
 
-### Informe Macroeconómico y de Mercado para Sacyr, S.A. (`SCYR.MC`)
+### Informe de Análisis y Estado de Situación Macroeconómica / Sectorial para Sacyr, S.A. (`SCYR.MC`)
 
-#### 1. Contexto Macroeconómico y de Sentimiento de Mercado (Semana al 29 de Noviembre de 2026)
-El entorno macroeconómico reciente en Europa y España muestra dinámicas mixtas pero con un sesgo positivo hacia los mercados bursátiles de renta variable. A finales de noviembre de 2026, los mercados europeos y el índice español IBEX 35 han experimentado rebotes técnicos importantes (con el IBEX cotizando en torno a los 19.386 puntos al cierre del 27 de noviembre de 2026, impulsado por fuertes subidas semanales en sectores clave como banca y tecnología). 
+Fecha de referencia: 30 de noviembre de 2026.
 
-A nivel de precios en España, la tasa de inflación interanual (IPC) de noviembre de 2026 se moderó hasta el **4,1%** (según datos publicados el 27 de noviembre de 2026, fuente: *Rankia*), un factor que continúa tensionando el poder adquisitivo de los ahorradores y manteniendo la atención sobre los costes de financiación y la evolución de los tipos de interés en la Eurozona. Paralelamente, la agenda financiera de la semana destaca temáticas recurrentes como el paro y la vivienda en España, así como el empleo en Estados Unidos (*El Boletín*).
+#### 1. Resumen Ejecutivo y Entorno Macroeconómico
+El entorno macroeconómico al cierre de noviembre de 2026 muestra señales mixtas en Europa y España. Destaca la publicación del IPC de noviembre de 2026 en España, que se moderó hasta el **4,1%** (según datos reseñados por Rankia el 27/11/2026), mientras que en el mercado de deuda el euríbor alcanza su nivel más alto desde julio de 2024, encareciendo las hipotecas y afectando las condiciones financieras (La Razón, 30/11/2026). A pesar de estas presiones inflacionistas y de tipo de interés, las bolsas europeas han prolongado su tono de rebote apoyadas en expectativas de estabilización a medio plazo (Merca2.es, Bolsamania).
 
-#### 2. Análisis Fundamental y Situación Financiera de Sacyr (`SCYR.MC`)
-Tomando como base los datos financieros e indicadores de mercado proporcionados en el snapshot a fecha de 29 de noviembre de 2026:
+#### 2. Fundamentales y Situación Financiera de `SCYR.MC`
+Sacyr, S.A. cotiza a **4,21 EUR** por acción (con un rango de capitalización bursátil de aprox. 3.349 millones de euros). Los datos fundamentales clave extraídos de la instantánea de datos reflejan:
+* **Métricas de Valoración:** P/E rastreador (*Trailing PE*) de 23,40x, P/E adelantado (*Forward PE*) de 18,03x. Precio sobre valor en libros (*Price to Book*) de 3,15x. El ratio EV/EBITDA se sitúa en 8,82x.
+* **Crecimiento y Márgenes:** Margen de beneficio (*Profit Margins*) del 2,78% y rentabilidad sobre recursos propios (*ROE*) del 12,04%. El crecimiento de ingresos interanual se sitúa en el 14%.
+* **Deuda y Solvencia:** Deuda total de aproximadamente 9.557 millones de euros frente a una caja de 2.285 millones de euros. La ratio de deuda neta sobre EBITDA (*net_debt_ebitda*) alcanza **5,41x**, lo que denota un apalancamiento elevado característico del sector de concesiones de infraestructuras.
+* **Política de Dividendos:** Ofrece una rentabilidad por dividendo (*dividend yield*) atractiva del **4,75%** (dividendo de 0,20 EUR por acción).
+* **Consenso de Analistas:** El precio objetivo medio (*targetMeanPrice*) se sitúa en **5,35 EUR**, con un rango entre 4,80 EUR y 5,75 EUR (basado en 10 opiniones de analistas), lo que implica un potencial alcista (*consensus upside*) del **26,99%**. Recientemente, entidades como Bankinter han mejorado su valoración y reiterado su recomendación de compra tras los resultados del tercer trimestre, destacando que la compañía ofrece catalizadores interesantes (Bolsamania, 30/11/2026).
 
-*   **Valor de cotización y técnico:** Sacyr (`SCYR.MC`) cotiza a **4,20 EUR** (con fecha de precio a 27 de noviembre de 2026). Presenta un cambio positivo del 2,34% en la sesión reciente, un RSI de 14 días en **55,10** (neutral-alcista) y una volatilidad del **24,12%**. Su media móvil de 50 sesiones se sitúa en 4,07 EUR y la de 200 sesiones en 4,36 EUR.
-*   **Valoración:** La compañía opera en el sector industrial (*Engineering & Construction*, mercado MCE, denominación en EUR). Su capitalización bursátil es de **3.342,7 millones de EUR**. El PER histórico (*trailing PE*) se sitúa en **23,36x**, mientras que el PER adelantado (*forward PE*) desciende a **17,00x** (17,99), situándose en una valoración relativa intermedia respecto a sus pares (*peer median forward PE* de 16,64x, ratio de 1,08). El ratio Precio/Valor en Libros (*Price to Book*) es de **3,14x**.
-*   **Resultados y Estados Financieros:** 
-    *   Para el ejercicio cerrado a 31 de diciembre de 2025, Sacyr reportó una cifra de **Total Revenue** de 4.659,5 millones de EUR (comparado con 4.571,0 millones en 2024 y 4.609,4 millones en 2023).
-    *   El **EBITDA** en 2025 se situó en **1.301,6 millones de EUR** (frente a 1.341,6 millones en 2024 y 1.431,9 millones en 2023).
-    *   El **Net Income** (beneficio neto) de 2025 fue de **85,8 millones de EUR**, experimentando una contracción frente a los 113,4 millones de 2024 y los 153,2 millones de 2023.
-    *   En términos de endeudamiento, la deuda total al cierre de 2025 asciende a **9.347,5 millones de EUR** (con un total de activos de 17.571,1 millones y un patrimonio neto de 1.040,3 millones). El ratio de deuda neta sobre EBITDA se sitúa elevado, en **5,41x**, reflejo de la intensidad de capital propia de su modelo de concesiones e infraestructuras.
-    *   El **Free Cash Flow** reportado para 2025 alcanzó los **1.103,6 millones de EUR** (superando los 961,3 millones de 2024).
-*   **Retribución al Accionista:** Sacyr ofrece una rentabilidad por dividendo (*dividend yield*) atractiva del **4,76%** (con un dividendo anual de 0,20 EUR por acción y un ratio de reparto / *payout ratio* del 83,83%).
-*   **Consenso de Analistas:** El precio objetivo medio de consenso (*target mean price*) se sitúa en **5,33 EUR** (con un rango entre un mínimo de 4,80 EUR y un máximo de 5,75 EUR, basado en 10 opiniones de analistas), lo que representa un potencial de revalorización (*consensus upside*) del **26,76%**.
+#### 3. Análisis Técnico
+* **Precio actual:** 4,21 EUR.
+* **Medias Móviles:** SMA20 en 4,16 EUR, SMA50 en 4,07 EUR y SMA200 en 4,36 EUR. La cotización se encuentra ligeramente por encima de su media de 20 y 50 sesiones, pero por debajo de la media de largo plazo (SMA200), mostrando un comportamiento de consolidación lateral-alcista.
+* **Osciladores:** RSI(14) en **55,57** (zona neutral sin sobrecompra ni sobreventa). El MACD se sitúa en 0,015 frente a una línea de señal de 0,020.
+* **Volatilidad y Drawdown:** La volatilidad anualizada a 509 sesiones es del **23,97%** y el *drawdown* actual se sitúa en el **-14,46%** respecto a máximos recientes.
 
-#### 3. Evidencia Contraria y Evidencia de Apoyo
-*   **Apoyo:** El potencial de subida según el consenso de analistas supera el 26%, respaldado por sólidos flujos de caja libre generados en el último ejercicio fiscal (más de 1.100 millones de EUR en 2025) y una atractiva rentabilidad por dividendo cercana al 4,8%. El contexto de rebote generalizado en las bolsas europeas también favorece el apetito por el valor.
-*   **Contraria:** El ratio de endeudamiento neto sobre EBITDA (por encima de 5x) y un nivel de apalancamiento elevado imponen cautela en un escenario donde los tipos de interés se mantienen vigilados y la inflación en España se sitúa en el 4,1%. Además, el beneficio neto ha mostrado una tendencia decreciente entre 2023 y 2025 (desde 153,2M€ hasta 85,8M€).
+#### 4. Evidencia Reciente de Noticias y Catalizadores
+Las noticias recientes sobre Sacyr (recogidas en Bolsamania y Bankinter entre el 27 y el 30 de noviembre de 2026) señalan un tono favorable por parte de los analistas tras la presentación de los resultados del tercer trimestre. Bankinter destaca que el valor "ofrece catalizadores", lo que ha llevado a revisar al alza sus valoraciones. No obstante, el sector de construcción y concesiones sigue expuesto a la evolución de los tipos de interés y la financiación a largo plazo.
 
-#### 4. Datos Faltantes
-*   No se dispone de desglose pormenorizado en tiempo real de los flujos de caja operativos y de inversión correspondientes al ejercicio en curso de 2026, ni estimaciones detalladas de adjudicaciones de contratos internacionales recientes más allá de los agregados del snapshot.
+#### 5. Datos Faltantes y Limitaciones
+* No se dispone de flujos de caja operativos (*Operating Cashflow*) ni de flujo de caja libre (*Free Cashflow*) actualizados en la instantánea de métricas fundamentales del periodo más reciente, aunque los estados financieros anuales de 2025 muestran un FCF de aproximadamente 1.103 millones de euros.
+* No se han incluido estimaciones de probabilidades de predicción de mercados externos al no estar disponibles en el snapshot.
 
 ---
 
-| Concepto Clave | Dato / Métrica (`SCYR.MC`) | Observaciones / Comentarios |
-| :--- | :--- | :--- |
-| **Precio de Cierre** | 4,20 EUR | Datos a fecha de 27 de noviembre de 2026. |
-| **Capitalización Bursátil** | 3.342,7 Millones EUR | Segmento de mediana capitalización en el MCE. |
-| **PER Adelantado (Forward PE)** | 17,00x | Alineado de forma intermedia frente a la mediana de pares (16,64x). |
-| **EBITDA (2025)** | 1.301,6 Millones EUR | Ligeramente inferior a los 1.341,6M€ de 2024 y 1.431,9M€ de 2023. |
-| **Deuda Neta / EBITDA** | 5,41x | Apalancamiento elevado, característico del negocio de concesiones. |
-| **Rentabilidad por Dividendo** | 4,76% | Dividendo de 0,20 EUR por acción (*payout* del 83,8%). |
-| **Consenso de Analistas (Target)** | 5,33 EUR | Potencial alcista estimado del
+### Tabla Resumen de Puntos Clave
+
+| Categoría | Métrica / Indicador | Valor / Estado | Implicación para el Inversionista |
+| :--- | :--- | :--- | :--- |
+| **Precio y Mercado** | Precio de cierre (`SCYR.MC`) | 4,21 EUR (30/11/2026) | Consolidación por encima de SMA20/50 y bajo SMA200. |
+| **Valoración** | Forward P/E / EV/EBITDA | 18,03x / 8,82x | Valoración razonable alineada con el sector de infraestructuras (*peer median forward PE* en 17,25x). |
+| **Rentabilidad** | Dividend Yield | 4,75% (0,20 EUR) | Atractivo flujo de rentabilidad por dividendo para inversores por rentabilidad. |
+| **Apalancamiento** | Net Debt / EBITDA | 5,41x | Nivel de endeudamiento elevado, típico de modelos de negocio concesionales intensivos en capital. |
+| **Consenso de Mercado**| Target Mean Price | 5,35 EUR (+26,99% potencial) | Potencial alcista respaldado por analistas (ej. Bankinter, 30/11/2026). |
+| **Entorno Macroeconómico**| IPC España (Nov 2026) / Euríbor | 4,1% / Alza destacada | Presiones inflacionistas y de costes de financiación que afectan al sector. |

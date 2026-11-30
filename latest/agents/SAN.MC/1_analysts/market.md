@@ -1,64 +1,67 @@
-**Rating**: Neutral  
-FINAL TRANSACTION PROPOSAL: HOLD
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: Mantener posición actual con seguimiento estricto de soportes en 10,74 EUR (SMA 20) y resistencia en 11,33 EUR (SMA 50).
+
+### Informe de Análisis Técnico y Fundamental: Banco Santander, S.A. (`SAN.MC`)
+
+#### 1. Contexto de Mercado y Datos Identificados
+De acuerdo con la instantánea verificada del mercado al **30 de noviembre de 2026**, el instrumento cotiza bajo el ticker **`SAN.MC`** (Banco Santander, S.A., sector Servicios Financieros / Bancos Diversificados, cotizado en la Bolsa de Madrid en EUR y referenciado al índice `^IBEX`). 
+
+* **Precio de Cierre Actual**: 10,848 EUR (`10.847999572753906` EUR)
+* **Variación en la sesión**: -0,50%
+* **RSI (14)**: 49,60 (zona neutral, sin sobrecompra ni sobreventa)
+* **MACD**: -0,195 y Señal MACD: -0,240 (el histograma muestra una ligera mejora en el impulso alcista a corto plazo, cruzando por encima de la línea de señal).
+* **Medias Móviles**: 
+  * SMA 20: 10,74 EUR
+  * SMA 50: 11,33 EUR
+  * SMA 200: 11,15 EUR
+* **Volatilidad anualizada (34,76%)** y **Drawdown actual**: -15,23% respecto a máximos recientes.
+* **Rentabilidades pasadas**: Retorno a 21 sesiones del +7,21%, retorno a 63 sesiones del -13,63%, y retorno a 252 sesiones del +19,28%.
 
 ---
 
-### Análisis Técnico y Fundamental de Banco Santander, S.A. (`SAN.MC`)
-
-El presente informe detalla la situación actual de **Banco Santander, S.A. (`SAN.MC`)**, entidad cotizada en la Bolsa de Madrid y perteneciente al sector financiero (Bancos Diversificados), utilizando los datos verificados al **29 de noviembre de 2026**.
-
-#### 1. Contexto de Mercado y Datos de Precio
-A fecha de cierre del **27 de noviembre de 2026**, las acciones de `SAN.MC` cotizan a un precio de **10,90 EUR** (`10,902000427246094` EUR), habiendo experimentado un rendimiento positivo en las últimas 511 sesiones con una ganancia porcentual reciente del **4,43%**. El valor se encuentra experimentando un rebote técnico que le ha permitido perforar resistencias recientes, acompañado de un tono positivo generalizado en el selectivo Ibex 35 impulsado por el sector bancario (según noticias de *MarketScreener España* y *Yahoo Finance* del 27 de noviembre de 2026).
-
-Métricas técnicas clave extraídas del snapshot verificado:
-- **RSI (14 períodos)**: `50,48`, situándose en una zona neutral, lo que indica ausencia de condiciones extremas de sobrecompra o sobreventa a corto plazo.
-- **MACD**: `-0,2298` (con línea de señal en `-0,2516`), reflejando una convergencia de la tendencia bajista previa hacia una estabilización o leve sesgo alcista.
-- **Medias Móviles**: 
-  - SMA 20: `10,719 EUR`
-  - SMA 50: `11,366 EUR`
-  - SMA 200: `11,145 EUR`
-- **Volatilidad (30d anualizada)**: `34,84%`.
-- **Drawdown actual**: `-14,81%` desde máximos recientes.
-
-#### 2. Fundamentos Financieros y Valoración
-Desde una perspectiva fundamental, `SAN.MC` muestra métricas sólidas con una capitalización bursátil de aproximadamente **157.053 millones de EUR**. 
-
-- **PER Ttrailer (Trailing P/E)**: `11,98x` frente a un Forward P/E estimado de `8,75x`, lo que sugiere una mejora en los beneficios por acción proyectados (`forwardEps` de `1,246 EUR` frente a un `trailingEps` de `0,91 EUR`).
-- **Precio / Valor en Libros (P/B)**: `1,39x`, sobre un valor contable por acción (*book value*) de `7,867 EUR`.
-- **Rentabilidad por Dividendo**: Cerca del **2,29%** (`2,33%` reportado), con una tasa de dividendo de `0,25 EUR` y un *payout ratio* conservador del `25,42%`.
-- **Rentabilidad sobre el Patrimonio (ROE)**: Se sitúa en un respetable **13,06%**, con márgenes de beneficio neto elevados del **32,58%**.
-- **Consenso de Analistas**: La media de precios objetivo de los analistas (*target mean price*) se ubica en **13,70 EUR** (con un rango entre `11,30 EUR` y `15,05 EUR`), lo que representa un potencial de revalorización (*consensus upside*) del **25,70%** basado en 21 opiniones analíticas.
-
-#### 3. Indicadores Técnicos Seleccionados y Justificación
-Siguiendo las directrices de selección de indicadores no redundantes para complementar la estrategia de trading sobre `SAN.MC`:
-1. **`close_50_sma`**: Media móvil simple de 50 sesiones, ideal para identificar la dirección de tendencia a medio plazo y actuar como soporte/resistencia dinámica.
-2. **`close_200_sma`**: Media móvil simple de 200 sesiones, benchmark fundamental para confirmar la tendencia a largo plazo.
-3. **`close_10_ema`**: Media móvil exponencial rápida para capturar giros dinámicos de impulso a muy corto plazo.
-4. **`macd`**: Indicador de divergencia/convergencia de medias móviles para medir la fortaleza del impulso de los precios.
-5. **`macds`**: Línea de señal del MACD para validar cruces operativos.
-6. **`rsi`**: Índice de Fuerza Relativa para vigilar niveles de sobrecompra o sobreventa (actualmente en neutralidad con 50.48).
-7. **`atr`**: Rango Verdadero Promedio para dimensionar el riesgo y establecer niveles adecuados de *stop-loss* dada la volatilidad del valor (`34,84%`).
-8. **`vwma`**: Media móvil ponderada por volumen para contrastar los movimientos de precios con la actividad de contratación en el mercado español.
-
-#### 4. Evidencia y Fuentes de Noticias
-- **Noticias destacadas**: 
-  - *MarketScreener España* (27-11-2026): Señala que Santander perforó resistencias técnicas al cierre de semana, impulsando al Ibex 35 junto a ArcelorMittal.
-  - *Finanzas.com* (27-11-2026): Analiza las claves para que la entidad pueda buscar subidas adicionales del 50% en el medio/largo plazo.
-  - *MarketScreener España* (27-11-2026): Anuncio de amortización de bonos con vencimiento en 2028 por parte de Santander UK Group.
-
-#### 5. Datos Faltantes y Limitaciones
-- No se dispone de un flujo de caja libre (*Free Cash Flow*) normalizado positivo consistente en los estados contables anuales recientes debido a la naturaleza específica de la contabilidad bancaria y partidas de capital circulante operativo propias del sector financiero, por lo que el análisis de valoración debe basarse estrictamente en múltiplos de beneficios (P/E) y valor en libros (P/B), evitando métricas de descuento de flujos de caja industriales o ratios de deuda EBITDA industriales (los cuales no aplican a entidades bancarias).
+#### 2. Análisis Fundamental y Valoración
+* **Capitalización de Mercado**: ~156.275 millones de EUR.
+* **PER (Trailing)**: 11,92x | **PER (Forward)**: 8,71x, lo que refleja una expectativa de incremento en beneficios por acción (EPS forward de 1,25 EUR frente al trailing EPS de 0,91 EUR).
+* **Precio/Valor en Libros (P/B)**: 1,38x (con un valor contable por acción de 7,867 EUR).
+* **Dividend Yield**: 2,30% - 2,33% (con un dividendo por acción de 0,25 EUR y un *payout ratio* moderado del 25,42%).
+* **Rentabilidad sobre el Capital (ROE)**: 13,06% y márgenes de beneficio neto sólidos del 32,58%.
+* **Consenso de Analistas**: El precio objetivo medio (*targetMeanPrice*) se sitúa en 13,70 EUR (con un rango entre 11,30 EUR y 15,05 EUR aportado por 21 analistas), lo que implica un potencial alcista de consenso (*consensus_upside_pct*) del **26,32%**. Cabe recordar que las estimaciones de analistas son opiniones de consenso y no valores intrínsecos definitivos.
 
 ---
 
-### Resumen Estructurado (Tabla Clave)
+#### 3. Análisis de Noticias y Contexto Macroeconómico Reciente
+* **Recomendaciones y analistas**: UBS ha emitido recientemente una recomendación de compra sobre `SAN.MC` (30 de noviembre de 2026).
+* **Operativa corporativa**: Se destaca la aprobación de avales de Santander para conectar a la red eléctrica un centro de datos de Merlin Properties en Portugal, así como la amortización de bonos con vencimiento en 2028 por parte de Santander UK Group y la renovación de direcciones territoriales de empresas.
+* **Entorno macroeconómico**: El euríbor ha escalado a su nivel más alto desde julio de 2024 (según titulares de finales de noviembre de 2026), encareciendo las hipotecas en 1.080 euros anuales de media en España, en un contexto de inflación en torno al 4,1% en noviembre de 2026 y bolsas europeas recuperando terreno general en el tramo final de mes. Este entorno de tipos e inflación impacta directamente en los márgenes de intermediación de la banca diversificada.
 
-| Categoría | Métrica / Indicador | Valor / Estado | Implicación para el Trader |
-| :--- | :--- | :--- | :--- |
-| **Precio y Tendencia** | Cotización Actual (`close`) | 10,90 EUR (27-11-2026) | Rebote técnico reciente tras perforar resistencias. |
-| **Medias Móviles** | SMA 50 / SMA 200 | 11,37 EUR / 11,15 EUR | El precio cotiza ligeramente por debajo de las medias principales a medio/largo plazo. |
-| **Momentum** | RSI (14) | 50,48 | Zona neutral; sin señales extremas de sobrecompra o sobreventa. |
-| **MACD** | Línea MACD y Señal | MACD: -0,2298 / Señal: -0,2516 | Ligera convergencia alcista en el corto plazo tras correcciones. |
-| **Valoración** | Forward P / E | 8,75x | Valuación atractiva frente al PER histórico (*trailing* de 11,98x). |
-| **Rentabilidad** | ROE / Margen Neto | 13,06% / 32,58% | Alta eficiencia operativa y rentabilidad sobre recursos propios. |
-| **Consenso** | Target Mean Price | 13,70 EUR (Upside: 25,70%) | Perspectiva positiva a
+---
+
+#### 4. Selección de Indicadores Clave (Asignación Técnica)
+Para el seguimiento y gestión de riesgos de `SAN.MC`, se seleccionan los siguientes indicadores complementarios y no redundantes:
+1. `close_50_sma`: Para identificar la tendencia a medio plazo y actuar como resistencia dinámica.
+2. `close_200_sma`: Benchmark a largo plazo para confirmar la estructura de ciclo alcista/bajista general.
+3. `close_10_ema`: Captura de giros rápidos de impulso a muy corto plazo.
+4. `macd`: Medición de la convergencia/divergencia de medias para detectar cambios de tendencia.
+5. `rsi`: Control de zonas de sobrecompra (70) y sobreventa (30) en el oscilador de momento.
+6. `atr`: Medición de la volatilidad real para dimensionar stop-losses y gestión de tamaño de posición.
+7. `boll`: Banda media (SMA de 20 periodos, situada en 10,74 EUR) como referencia de equilibrio de precios.
+8. `vwma`: Media móvil ponderada por volumen para validar la fuerza de las rupturas de precio apoyadas en negociación real.
+
+---
+
+#### 5. Evidencia Contaria y Limitaciones de Datos
+* **Evidencia contraria**: El precio (10,848 EUR) se mantiene por debajo de la media móvil de 50 sesiones (11,33 EUR) y de la de 200 sesiones (11,15 EUR), lo que indica que a medio y largo plazo el valor sufre presión correctiva tras el retroceso del 13,63% en los últimos tres meses. Asimismo, las cifras de flujo de caja operativo informadas en las tablas anuales muestran valores negativos en 2024 y 2025 (característico de ajustes de consolidación o partidas regulatorias/financieras en grandes grupos bancarios; se advierte que no se deben aplicar reglas de deuda industrial a entidades financieras).
+* **Datos faltantes**: No se dispone de un desglose detallado de caja libre operativa operativa normalizada fuera de las declaraciones consolidadas estándar reportadas por la fuente ni de un desglose pormenorizado diario del volumen exacto de cada sesión bursátil.
+
+---
+
+#### Resumen en Tabla Markdown
+
+| Categoría / Métrica | Valor / Dato Clave | Interpretación Operativa |
+| :--- | :--- | :--- |
+| **Precio de Cierre** | 10,848 EUR | Cotización a 30/11/2026, por encima de la SMA 20 (10,74 EUR). |
+| **RSI (14)** | 49,60 | Neutralidad absoluta; espacio para maniobrar en ambas direcciones. |
+| **MACD / Señal** | -0,195 / -0,240 | Ligera mejora de impulso alcista en el histograma a corto plazo. |
+| **Medias Móviles** | SMA 20: 10,74 / SMA 50: 11,33 / SMA 200: 11,15 | Presión bajista de medio plazo al cotizar bajo la SMA 50 y SMA 200. |
+| **PER Forward** | 8,71x | Valuación atractiva frente al PER histórico/trailing (11,92x). |
+| **Consenso Analistas** | 13,70 EUR (26,32%

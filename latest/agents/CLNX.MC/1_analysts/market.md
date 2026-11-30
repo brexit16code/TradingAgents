@@ -1,46 +1,49 @@
 **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Mantener posición actual (HOLD) con enfoque de vigilancia en soporte técnico y evolución del flujo de caja.
+FINAL TRANSACTION PROPOSAL: Mantener una postura de vigilancia neutral (HOLD) para `CLNX.MC`, esperando confirmación de ruptura de soportes o resistencias clave antes de comprometer nuevo capital.
 
 ---
 
-### Informe Técnico y Fundamental de Cellnex Telecom, S.A. (`CLNX.MC`)
+### Análisis Técnico y Fundamental de Cellnex Telecom, S.A. (`CLNX.MC`)
 
-#### 1. Contexto de Mercado y Estado Actual
-El valor analizado es **Cellnex Telecom, S.A.** (`CLNX.MC`), cotizado en Bolsas y Mercados Españoles (MCE) en Euros (EUR), bajo la clasificación de sector *Real Estate* / *Real Estate Services*. A fecha de 29 de noviembre de 2026 (tomando como referencia el último cierre de sesión del 27 de noviembre de 2026), el precio de la acción se sitúa en **25,60 EUR**, registrando una variación del +0,39% en la sesión.
+#### 1. Contexto de Mercado y Datos Fundamentales
+A fecha de 30 de noviembre de 2026, la entidad **Cellnex Telecom, S.A.** (`CLNX.MC`), cotizada en el Mercado Continuo Español (MCE) dentro del sector inmobiliario / servicios inmobiliarios, presenta los siguientes datos clave extraídos de la instantánea verificada:
+- **Precio de cierre actual**: 25.57 EUR (con una ligera variación de -0,12% en la última sesión registrada).
+- **Capitalización de mercado**: ~16.760 millones de EUR.
+- **Valoración y Deuda**: Presenta una ratio Deuda Neta / EBITDA de aproximadamente 7,96x y un total de deuda de 22.126 millones de EUR frente a una caja de 1.503 millones de EUR. Su ratio *Price-to-Book* se sitúa en 1.30.
+- **Dividendos**: Ofrece un rendimiento por dividendo (*dividend yield*) del 2,93% con un dividendo por acción de 0.75 EUR.
+- **Consenso de Analistas**: El precio objetivo medio (*targetMeanPrice*) se sitúa en 34.18 EUR, lo que implica un potencial alcista teórico (*consensus_upside_pct*) del 33,67%, con un rango que va desde los 21.0 EUR (mínimo) hasta los 45.8 EUR (máximo) basados en 23 opiniones de analistas.
 
-El contexto macroeconómico reciente muestra un tono de rebote en las bolsas europeas durante la última semana de noviembre de 2026 (impulsado por sectores de tecnología y banca, con el Ibex 35 rebotando hacia la zona de los 19.386 puntos, según fuentes de *Revista Consejeros* y *Merca2.es* del 27 de noviembre de 2026). No obstante, los inversores siguen monitorizando de cerca el IPC en España (situado en el 4,1% en noviembre de 2026, según *Rankia*) y la evolución de los tipos de interés y la vivienda.
+#### 2. Comportamiento Técnico y Medias Móviles
+El análisis técnico revela una estructura de mercado en fase de consolidación a medio plazo pero bajo presión correctiva a largo plazo:
+- **Medias Móviles**: 
+  - SMA 20: 25.99 EUR
+  - SMA 50: 25.08 EUR
+  - SMA 200: 26.80 EUR
+  El precio (25.57 EUR) cotiza ligeramente por debajo de su media de 20 y 200 sesiones, pero por encima de la media de 50 sesiones, lo que denota una lucha en el rango medio sin una dirección clara definida.
+- **Indicadores de Momento y Tendencia**:
+  - **RSI (14)**: Se sitúa en 49.17, reflejando una total neutralidad en el mercado (zona estrictamente intermedia entre sobrecompra y sobreventa).
+  - **MACD**: Muestra un valor de -0.042 y una línea de señal de 0.054, con un histograma ligeramente deprimido, lo que corrobora la ausencia de un impulso alcista robusto a corto plazo.
+- **Volatilidad y Drawdown**:
+  - Volatilidad del 27.53%.
+  - El *drawdown* actual alcanza el -20.08%, evidenciando que el valor se encuentra considerablemente alejado de sus máximos recientes.
+  - Rentabilidad a 21 sesiones: -1,77%; a 63 sesiones: +0,27%; y a 252 sesiones: +5,19%.
 
-#### 2. Análisis Técnico e Indicadores Seleccionados
-De acuerdo con la metodología solicitada y los datos técnicos verificados para `CLNX.MC`, se evalúan los siguientes indicadores complementarios y sin redundancias:
+#### 3. Evidencia Macro y Noticias Recientes
+El entorno macroeconómico europeo y español sigue condicionado por tensiones en los costes de financiación y la evolución de los tipos de interés (con el euríbor repuntando hacia máximos recientes, según titulares recientes de finales de noviembre de 2026). Las últimas coberturas de análisis por parte de entidades como Bankinter (*"Análisis de los últimos resultados de Cellnex"*, publicado el 27 de noviembre de 2026 en [Google RSS Bankinter](https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeFNNdWV3U2JkdVUxSFhNMGU1c2wzbExrTEZDNEpxb0J1QjR6UGJ0M1FsVGhPRkZHdWZiQTNYbW1hVVpxWWp1MmNNRHlIa3U4RE84WldVb2tNb3laY25QZ19BQzZPZmVEZUE?oc=5)) subrayan la necesidad de monitorear la compresión de la deuda y la generación de flujo de caja libre (*Free Cash Flow*), que registró 525,8 millones de euros al cierre del ejercicio 2025 frente a los 276,2 millones de 2024.
 
-1. **`close_50_sma` (SMA 50)**: Se sitúa en **25,08 EUR**, lo que sitúa el precio actual (25,60 EUR) ligeramente por encima de la media móvil de medio plazo, indicando una estabilidad relativa en el corto/medio plazo.
-2. **`close_200_sma` (SMA 200)**: Se encuentra en **26,83 EUR**. Al estar el precio de cotización por debajo de esta media de largo plazo, se confirma que la tendencia estructural de fondo mantiene un sesgo de cautela o mercado lateral-bajista a largo plazo.
-3. **`rsi` (RSI de 14 periodos)**: Registra un valor de **49,54**, lo que denota una total neutralidad en el impulso a corto plazo, sin señales de sobrecompra ni de sobreventa.
-4. **`macd` / `macds` (MACD y Línea de Señal)**: El MACD se sitúa en **-0,0435** frente a su línea de señal en **0,0790**. Esta configuración refleja una ligera presión bajista o cruce desfavorable en el momentum a corto plazo, aconsejando prudencia.
-5. **`atr` (Average True Range / Volatilidad)**: La volatilidad porcentual de 511 sesiones se sitúa en **27,54%**, con un *drawdown* actual del **-19,98%** respecto a máximos recientes. Esto exige una gestión estricta del riesgo y dimensionamiento de posiciones mediante stop-loss basados en rangos de volatilidad.
-6. **`boll_ub` / `boll_lb` (Bandas de Bollinger Superior e Inferior)**: Tomando como referencia la SMA de 20 sesiones (`sma20` = **26,02 EUR**), el precio oscila en la parte media-baja de las bandas, lo que descarta rupturas inminentes de rango extremo, sugiriendo consolidación lateral.
-
-*Nota sobre divergencias*: Cabe señalar que las métricas internas muestran consistencia con los datos de cierre proporcionados para la fecha del 27/11/2026.
-
-#### 3. Análisis Fundamental y Financiero
-Los estados financieros y métricas fundamentales de `CLNX.MC` reflejan las siguientes magnitudes clave:
-* **Capitalización de Mercado**: 16.780.753.920 EUR.
-* **Ingresos (2025)**: 4.102.257.000 EUR (frente a 4.070.205.000 EUR en 2024 y 3.804.076.000 EUR en 2023), mostrando una tendencia positiva en la cifra de negocio (crecimiento interanual de ingresos del 30,1%).
-* **EBITDA (2025)**: 2.988.078.000 EUR (comparado con 2.723.866.000 EUR en 2024).
-* **Beneficio Neto (2025)**: -360.776.000 EUR (pérdidas netas mayores que los -28.043.000 EUR de 2024), lo que explica un *trailing EPS* negativo (-0,48 EUR).
-* **Deuda y Solvencia**: Deuda total de aproximadamente 21.889.472.000 EUR (según balance 2025) / 22.126.999.552 EUR (datos actuales), con una ratio de *net debt to EBITDA* elevada situada en **7,96x**. El total de efectivo asciende a 1.503.000.064 EUR.
-* **Flujo de Caja**: El ejercicio 2025 cerró con un flujo de caja operativo de 2.286.046.000 EUR, Capex de -1.760.224.000 EUR y un *Free Cash Flow* positivo de **525.822.000 EUR** (notable mejora frente a los -126.003.000 EUR de 2023 y 276.237.000 EUR de 2024).
-* **Dividendo**: Ofrece una rentabilidad por dividendo (*dividend yield*) estimada en el **2,93%** (con un *dividend rate* de 0,75 EUR por acción y un *payout ratio* del 16,04%).
-* **Consenso de Analistas**: El precio objetivo medio (*targetMeanPrice*) se sitúa en **34,18 EUR**, con un rango que va desde un mínimo de 21,00 EUR hasta un máximo de 45,80 EUR (opiniones de 23 analistas). Esto implica un potencial alcista de consenso (*consensus upside*) del **33,51%** sobre el precio actual de 25,60 EUR.
-
-#### 4. Evidencia, Fuentes y Datos Faltantes
-* **Fuentes consultadas**: Yahoo Finance (`CLNX.MC` quote y financials), Bolsamania (`https://news.google.com/rss/articles/...`), Investing.com España, Merca2.es, Rankia, Revista Consejeros y Negocios.com con fecha de referencia de noticias del 26 al 29 de noviembre de 2026.
-* **Datos faltantes**: No se dispone de estimaciones formales desagregadas de flujo de caja libre operativo futuro más allá de los cierres oficiales de 2025, ni se han suministrado carteras de inversión particulares para simulaciones de asignación de activos.
+#### 4. Datos Faltantes y Limitaciones
+No se dispone de estimaciones detalladas de flujos de caja operativos para el ejercicio en curso fuera de los estados financieros históricos facilitados (donde figuran ingresos de 4.120 millones de EUR en 2025). Cualquier decisión de asignación de activos debe ser estrictamente hipotética al no haberse suministrado una cartera de inversión previa.
 
 ---
 
-### Tabla Resumen de Indicadores y Métricas Clave (`CLNX.MC`)
+### Tabla Resumen de Indicadores Clave (`CLNX.MC`)
 
-| Categoría / Métrica | Valor / Nivel Actual | Interpretación Operativa |
-| :--- | :--- | :--- |
-| **Precio de Cierre** | 25,60 EUR (27/11/2026) | Cotización actual en M
+| Categoría de Indicador | Nombre del Indicador | Valor Actual / Referencia | Implicación Analítica |
+| :--- | :--- | :--- | :--- |
+| **Precio y Tendencia** | `close` / SMA 50 / SMA 200 | Precio: 25.57 EUR <br> SMA 50: 25.08 EUR <br> SMA 200: 26.80 EUR | Consolidación lateral; el precio respeta el soporte de la media de 50 sesiones pero frena bajo la de 200. |
+| **Momento** | `rsi` (14) | 49.17 | Neutralidad absoluta; ausencia de señales claras de sobrecompra o sobreventa. |
+| **MACD Relacionado** | `macd` / `macds` | MACD: -0.043 / Señal: 0.055 | Impulso bajista leve a corto plazo; sugiere precaución ante posibles giros de tendencia. |
+| **Volatilidad** | Volatilidad Anualizada | 27.53% | Riesgo moderado-alto, coherente con la estructura de pasivos de la compañía y el sector de infraestructuras de telecomunicaciones. |
+| **Riesgo / Descenso** | `drawdown_pct` | -20.08% | Refleja la corrección acumulada desde máximos de referencia previos. |
+| **Valoración Fundamental** | *Enterprise to EBITDA* | 14.51x | Múltiplo de valoración sectorial que equilibra la escala de activos con la alta carga de deuda neta. |
+| **Consenso de Mercado** | *Target Mean Price* | 34.18 EUR (Upside: 33.67%) | Potencial alcista teórico significativo según las estimaciones de los 23 analistas consultados. |

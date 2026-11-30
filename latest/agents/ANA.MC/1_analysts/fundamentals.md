@@ -1,40 +1,32 @@
-### Informe de Análisis Fundamental: Acciona, S.A. (`ANA.MC`)
+Este informe técnico fundamental sobre **Acciona, S.A. (`ANA.MC`)** se basa en los datos financieros y de mercado actualizados al 30 de noviembre de 2026.
 
-**Fecha de análisis:** 29 de noviembre de 2026
-**Sector:** Industriales / Engineering & Construction
+### 1. Perfil y Situación Estratégica
+Acciona es un grupo global de ingeniería, construcción y energía con sede en España. Actualmente, la compañía atraviesa una fase de incertidumbre estratégica. Según informes recientes (*Expansión*, 26 de noviembre de 2026), Acciona está evaluando integrar su filial energética (Acciona Energía) tras no haber encontrado un comprador en el mercado. Este evento es crítico para los inversores, ya que una posible exclusión de bolsa de su filial o un cambio en la estructura del grupo altera la visibilidad de los flujos de caja futuros.
 
-#### 1. Perfil y Situación Actual
-Acciona, S.A. (`ANA.MC`) es una compañía líder en ingeniería y construcción con un enfoque estratégico en energías renovables e infraestructuras sostenibles. A fecha de 27 de noviembre de 2026, la acción cotiza a 187,30 EUR, mostrando una tendencia a la baja reciente (-9,43% en los últimos 21 días) y situándose por debajo de sus medias móviles de 20, 50 y 200 sesiones, lo que indica un momento técnico bajista o de corrección.
+### 2. Análisis Financiero
+*   **Resultados Operativos:** La compañía muestra un crecimiento en ingresos, pasando de 17.021 millones EUR en 2023 a 20.236 millones EUR en 2025. Sin embargo, los márgenes de beneficio neto son extremadamente estrechos (1,64%), lo que expone a la empresa a cualquier volatilidad de costes.
+*   **Deuda y Solvencia:** El ratio **Net Debt/EBITDA de 6,14x** es elevado, lo que refleja un fuerte apalancamiento en un entorno de tipos de interés que, aunque han fluctuado, mantienen una presión sobre el coste de financiación (como indica el reciente repunte del Euríbor, *La Razón*, 30 de noviembre de 2026).
+*   **Flujo de Caja:** Existe una inconsistencia preocupante en la generación de caja. Aunque el flujo de caja operativo fue de 2.148 millones EUR en 2025, el alto nivel de CAPEX (1.769 millones EUR) limita la capacidad de generación de *Free Cash Flow* real, que apenas alcanzó los 379 millones EUR, tras haber tenido cifras negativas en años anteriores.
 
-#### 2. Análisis Financiero
-*   **Resultados:** En 2025, la compañía reportó ingresos de 20.236 millones de EUR con un beneficio neto de 803 millones de EUR, superando significativamente las cifras de 2024 (422 millones de EUR de beneficio neto). A pesar del crecimiento en ingresos, la compañía enfrenta una presión significativa por su nivel de endeudamiento.
-*   **Deuda y Solvencia:** La ratio de **Net Debt/EBITDA es de 6,14x**, un nivel elevado para el sector industrial, lo que sugiere una estructura de capital tensa. La deuda total asciende a 14.574 millones de EUR frente a una caja de 5.824 millones de EUR.
-*   **Flujo de Caja:** Existe una discrepancia notable entre el beneficio contable y el flujo de caja libre. En 2025, el flujo de caja operativo fue sólido (2.148 millones EUR), pero tras inversiones masivas (Capex de 1.769 millones EUR), el flujo de caja libre resultante fue de 379 millones EUR, tras haber tenido valores negativos en 2023 y 2024.
+### 3. Valoración y Expectativas
+*   **Múltiplos:** Cotiza a un Forward PE de 17,25x, lo cual es razonable para el sector de infraestructuras, pero el elevado ratio de deuda es un factor de riesgo significativo.
+*   **Consenso:** Los analistas mantienen un precio objetivo medio de 224,86 EUR, lo que implica un potencial alcista del 20,57% desde los 186,5 EUR actuales. Sin embargo, el RSI (36,96) indica una debilidad técnica cercana a zona de sobreventa, sugiriendo cautela a corto plazo.
 
-#### 3. Valoración y Expectativas
-*   **Valoración:** Cotiza a un Forward PE de 16,64x, que se sitúa cerca de la media del sector. La valoración actual (P/B de 2,11x) refleja un mercado cauto ante la ejecución de sus proyectos.
-*   **Consenso:** El precio objetivo medio de los analistas es de 224,86 EUR, lo que implica un **upside potencial del 20,05%**. Sin embargo, la volatilidad del 36,6% y el MACD en terreno negativo advierten sobre el riesgo de continuidad en las caídas a corto plazo.
+### 4. Riesgos y Aspectos a Considerar
+*   **Falta de datos:** No se dispone de detalles sobre la composición específica del *backlog* de construcción para 2027 ni el impacto contable detallado de la fallida venta de Acciona Energía.
+*   **Contexto Macro:** El descenso del IPC en España al 4,1% (noviembre 2026) es una señal mixta; ayuda a los costes operativos pero mantiene los tipos en niveles que encarecen el servicio de la abultada deuda de Acciona.
 
-#### 4. Riesgos y Catalizadores
-*   **Riesgos:** La principal preocupación del mercado, reflejada en las noticias recientes (Rankia, 27/11/2026), es la incertidumbre sobre Acciona Energía y los rumores de exclusión de bolsa o falta de compradores, lo cual genera incertidumbre en la estructura corporativa.
-*   **Catalizadores:** La mejora en el beneficio neto en 2025 demuestra una capacidad operativa resiliente. Un posible giro en la política monetaria o una resolución sobre el futuro de su división de energía podrían ser puntos de inflexión positivos.
+### Resumen de Datos Clave (ANA.MC)
 
-#### 5. Conclusión para Traders
-La acción se encuentra en un soporte crítico desde el punto de vista técnico (drawdown del -32,69%). Fundamentalmente, aunque el upside es atractivo según el consenso, la elevada deuda exige cautela. Se recomienda monitorear cualquier anuncio corporativo sobre Acciona Energía, que es el principal catalizador de volatilidad actual.
+| Indicador | Valor | Comentario |
+| :--- | :--- | :--- |
+| Precio Actual | 186,5 EUR | Tendencia bajista, SMA20 en 201,8 EUR |
+| Capitalización | 9.922 M EUR | Refleja ajuste del mercado por incertidumbre |
+| Net Debt/EBITDA | 6,14x | Apalancamiento alto; requiere vigilancia |
+| Yield Dividendo | 3,08% | Rentabilidad atractiva en el contexto actual |
+| Forward PE | 17,25x | Valoración intermedia respecto a peers |
+| Consenso Upside | +20,57% | Divergencia entre precio y target de analistas |
 
-**Rating:** HOLD
+**Rating**: REVIEW
 
-FINAL TRANSACTION PROPOSAL: No trade execution suggested. Given the elevated debt and negative technical momentum, a "wait-and-see" approach for stabilization above the 200-day SMA is advised.
-
-| Indicador | Valor / Dato |
-| :--- | :--- |
-| Precio Actual | 187,30 EUR |
-| Precio Objetivo Medio | 224,86 EUR |
-| Upside Consenso | +20,05% |
-| Net Debt/EBITDA | 6,14x |
-| Dividend Yield | 3,07% |
-| Payout Ratio | 166,66% |
-| RSI (14 días) | 37,51 (Neutral-Bajo) |
-| SMA 200 | 224,97 EUR |
-
-*Nota: La información ha sido extraída de los datos proporcionados con fecha de corte 29 de noviembre de 2026. Se carece de información detallada sobre transacciones de insiders posteriores al último reporte trimestral.*
+FINAL TRANSACTION PROPOSAL: No action recommended. El elevado nivel de apalancamiento (6,14x Net Debt/EBITDA) y la incertidumbre corporativa sobre la integración de la filial energética aconsejan mantener una posición de espera hasta obtener claridad sobre la reestructuración del grupo.

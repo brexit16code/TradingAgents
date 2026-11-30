@@ -1,8 +1,8 @@
 # Trading Analysis Report: PUIG.MC
 
-- Analysis date: 2026-11-29
-- Rating: Hold
-- Generated: 2026-11-29 21:47:40
+- Analysis date: 2026-11-30
+- Rating: Underweight
+- Generated: 2026-11-30 22:02:07
 - TradingAgents 0.7.1: google, deep gemini-3.5-flash-lite, quick gemini-3.5-flash-lite
 - Analysts: market, news, fundamentals; research debate rounds 1, risk debate rounds 1
 - Data vendors: core_stock_apis yfinance, technical_indicators yfinance, fundamental_data yfinance, news_data yfinance, macro_data fred, prediction_markets polymarket, get_news ibex_sample, get_global_news ibex_sample
@@ -11,353 +11,305 @@
 
 ### Market Analyst
 **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Mantener posición actual en espera de confirmación de consolidación tras el reciente rally y transacciones corporativas de lujo.
+FINAL TRANSACTION PROPOSAL: Mantener la posición actual en cartera sin realizar nuevas compras ni ventas, dado que el valor cotiza cerca de máximos anuales con un RSI en zona de sobrecompra técnica, a la espera de asimilar los efectos de la reciente adquisición de Artessence y observar la evolución del entorno macroeconómico europeo.
 
 ---
 
-### Análisis Técnico y Fundamental de Puig Brands, S.A. (`PUIG.MC`)
+### Informe de Análisis Financiero y Técnico para `PUIG.MC`
 
-Basado en la instantánea de mercado verificada a fecha **2026-11-29**, el valor analizado cotiza en la Bolsa de Madrid (`PUIG.MC`) dentro del sector defensivo de consumo (*Household & Personal Products*). A continuación se detalla un análisis exhaustivo y matizado de la situación técnica, fundamental y de noticias corporativas recientes.
-
-#### 1. Contexto de Mercado y Evolución de Precios
-- **Precio de cierre actual**: 21,02 EUR (con fecha de precio 2026-11-27).
-- **Rendimiento a corto y medio plazo**: Muestra un comportamiento alcista notable, registrando un retorno a 21 sesiones (`return21_pct`) del **+11,22%** y a 63 sesiones (`return63_pct`) del **+14,36%**. A 252 sesiones, la ganancia acumulada asciende al **+48,86%**.
-- **Medias Móviles**: El precio actual se sitúa holgadamente por encima de sus medias móviles clave:
-  - SMA 20: 20,12 EUR
-  - SMA 50: 19,13 EUR
-  - SMA 200: 17,22 EUR
-  Esto confirma una tendencia alcista primaria y secundaria sólidamente establecida.
-
-#### 2. Indicadores de Momento y Volatilidad
-- **RSI (14)**: Se sitúa en **70,92**, marcando el límite de la zona de sobrecompra tradicional (>70). Si bien refleja una fuerte presión compradora a corto plazo (impulsada recientemente por revisiones al alza de analistas como JP Morgan), sugiere también precaución ante posibles correcciones técnicas o fases de consolidación lateral.
-- **MACD**: Muestra valores positivos (`macd` = 0,412, `macd_signal` = 0,374), lo que corrobora la fortaleza del impulso alcista actual.
-- **Volatilidad**: La volatilidad porcentual a 14 periodos se registra en **22,14%**, con un *drawdown* actual de 0,0% respecto a sus máximos recientes, evidenciando que el valor cotiza en máximos o rangos muy próximos a ellos.
-
-#### 3. Fundamentales y Valoración
-- **Capitalización de mercado**: ~11.840 millones de EUR.
-- **Valoración (PER)**: Presenta un *trailing PE* de **20,41x** y un *forward PE* de **17,35x**, lo que refleja expectativas de crecimiento de beneficios futuros apoyadas por las previsiones de EPS (*forward EPS* de 1,21 EUR frente a un *trailing EPS* de 1,03 EUR).
-- **EBITDA y Endeudamiento**: Cuenta con un EBITDA de 975,3 millones de EUR (datos de la instantánea) y un ratio de deuda neta sobre EBITDA de **1,63x**, nivel moderado y manejable para su sector.
-- **Rentabilidad por dividendo**: Ofrece un rendimiento por dividendo de aproximadamente **2,00%** (con un *dividend rate* de 0,42 EUR y un *payout ratio* del 41,07%).
-- **Consenso de Analistas**: El precio objetivo medio (*targetMeanPrice*) se sitúa en **21,68 EUR**, con un rango que va desde los 17,0 EUR (*targetLowPrice*) hasta los 25,9 EUR (*targetHighPrice*) basados en 15 opiniones de analistas. Con el precio actual en 21,02 EUR, el potencial alcista según el consenso (*consensus_upside_pct*) es reducido (**+3,14%**), lo que respalda una postura de cautela o mantenimiento (*HOLD*).
-
-#### 4. Eventos Corporativos y Noticias Recientes
-- **Expansión en Perfumería de Lujo**: Recientes titulares de prensa económica (fechados el 27 y 28 de noviembre de 2026, fuente: Merca2.es y Demócrata) informan de la adquisición por parte de Puig del 75% de los perfumes Marly / Artessence por 1.200 millones de euros, reservándose el 25% restante para los próximos cuatro años. Esta operación refuerza de manera significativa su posicionamiento en el segmento de perfumería de alta gama.
-- **Revisiones de Analistas**: Destaca asimismo la reciente mejora de valoración por parte de entidades como JP Morgan (informada el 25 de noviembre de 2026 en Bolsamania), la cual ha actuado como catalizador alcista de corto plazo en el valor.
+#### 1. Identificación y Contexto de Mercado
+- **Instrumento**: `PUIG.MC` (Puig Brands, S.A.)
+- **Bolsa / Divisa**: Mercado Continuo Español (MCE) / EUR
+- **Sector y Negocio**: *Consumer Defensive / Household & Personal Products* (Perfumería y cosmética de lujo).
+- **Fecha de Análisis**: 30 de noviembre de 2026.
+- **Precio de Cierre Actual**: `22.20` EUR (con una variación diaria del `+5.61%` respaldada por catalizadores corporativos recientes).
 
 ---
 
-### Tabla Resumen de Indicadores Clave
-
-| Categoría | Indicador / Métrica | Valor / Nivel Actual | Implicación para el Trading / Análisis |
-| :--- | :--- | :--- | :--- |
-| **Precio / Tendencia** | Cierre (`close`) | 21,02 EUR (2026-11-27) | Cotización en máximos recientes, con clara tendencia alcista. |
-| **Medias Móviles** | SMA 20 / SMA 50 / SMA 200 | 20,12 / 19,13 / 17,22 EUR | Alineación alcista perfecta; soportes dinámicos robustos a la baja. |
-| **Momento** | RSI (14) | 70,92 | Zona de sobrecompra técnica; vigilar posibles divergencias bajistas. |
-| **Momento** | MACD y Señal | MACD: 0,412 / Señal: 0,374 | Impulso comprador vigente y cruzado al alza. |
-| **Volatilidad** | Volatilidad Pct. / Drawdown | 22,14% / 0,0% | Volatilidad moderada, sin retrocesos profundos recientes. |
-| **Valoración** | Trailing PE / Forward PE | 20,41x / 17,35x | Valoración exigente pero justificada por crecimiento esperado de beneficios. |
-| **Consenso** | Objetivo Medio (*Target Mean*) | 21,68 EUR (Upside: ~3,14%) | Margen de revalorización a corto plazo limitado frente al precio actual. |
-
-*Nota de datos faltantes*: No se dispone en este reporte de series históricas de analistas desglosadas más allá de las estadísticas agregadas de consenso de 15 analistas. Las decisiones de asignación de cartera son estrictamente hipotéticas. Fuentes de referencia: Yahoo Finance (`PUIG.MC`), Google News RSS (prensa financiera española nov. 2026).
-
-### News Analyst
-**Rating**: REVIEW
-
-**FINAL TRANSACTION PROPOSAL:** HOLD
-
-### Informe de Investigación y Análisis: Puig Brands, S.A. (`PUIG.MC`)
-
-#### 1. Resumen Ejecutivo e Identidad de la Empresa
-* **Ticker:** `PUIG.MC` (Bolsa de Madrid, cotización en EUR, índice de referencia ^IBEX).
-* **Identidad:** Puig Brands, S.A., clasificada en el sector *Consumer Defensive* / Industria *Household & Personal Products*.
-* **Precio de Cierre (a 27/11/2026):** 21,02 EUR.
-* **Capitalización de Mercado:** ~11.840 millones de EUR.
-* **Recomendación / Posición:** REVIEW / HOLD. Dado que no se suministró cartera de asignación y las directrices indican precaución, se emite una postura de revisión y mantenimiento, destacando tanto catalizadores alcistas recientes (operaciones corporativas y revisiones de analistas) como riesgos de valoración a corto plazo.
+#### 2. Fundamentos Financieros y Valoración
+Los datos fundamentales extraídos de los estados financieros y estimaciones de consenso reflejan una sólida trayectoria de crecimiento en ingresos y rentabilidad:
+- **Capitalización Bursátil**: Aprox. 12.505 millones de EUR (`12.505.084.928.0` EUR).
+- **Ingresos Totales (2025)**: `5.042.026.000` EUR (frente a `4.789.779.000` EUR en 2024 y `4.304.067.000` EUR en 2023).
+- **Beneficio Neto (2025)**: `593.696.000` EUR (frente a `530.649.000` EUR en 2024).
+- **EBITDA (2025)**: `1.117.197.000` EUR.
+- **Flujo de Caja Libre (2025)**: `660.560.000` EUR (crecimiento sostenido desde los `378.555.000` EUR de 2023).
+- **Ratio P/E (Trailing)**: `21.55`x | **P/E (Forward)**: `18.21`x.
+- **Deuda Neta / EBITDA**: `1.63`x (`totalDebt`: 1.798M EUR, `totalCash`: 207M EUR).
+- **Dividendos**: Rentabilidad por dividendo (*Dividend Yield*) estimada en torno al `1.89%` - `2.01%`, con un *payout ratio* moderado del `41.07%`.
+- **Precio Objetivo de Consenso**: Media de `21.68` EUR (con un rango entre `17.0` y `25.9` EUR, y un total de 15 opiniones de analistas). El precio actual (`22.20` EUR) se encuentra ligeramente por encima de la media de consenso (`consensus_upside_pct`: `-2.34%`), reflejando el impulso alcista reciente.
 
 ---
 
-#### 2. Análisis Fundamental y Financiero
-Basado en los estados financieros cerrados al ejercicio 2025 y estimaciones prospectivas:
-* **Ingresos (2025):** 5.042,03 millones de EUR (crecimiento interanual sostenido desde los 4.789,78M en 2024 y 4.304,07M en 2023).
-* **EBITDA (2025):** 1.117,20 millones de EUR (margen operativo robusto, con un EBITDA reportado de 975,3M según métricas consolidadas recientes).
-* **Beneficio Neto (2025):** 593,70 millones de EUR (superando los 530,65M de 2024).
-* **Valuación:**
-  * *Trailing P/E:* 20,41x
-  * *Forward P/E:* 17,35x (sobre un EPS estimado de 1,21 EUR).
-  * *EV/EBITDA:* 13,79x.
-  * *Ratio Deuda Neta / EBITDA:* 1,63x (Deuda total de ~1.430M a 1.798M frente a caja de ~207M).
-* **Rentabilidad por Dividendo:** ~2,00% (con un *payout ratio* conservador del 41,07% y un dividendo de 0,42 EUR).
-* **Consenso de Analistas:** Precio objetivo medio de 21,68 EUR (con un rango entre 17,00 EUR y 25,90 EUR basado en 15 analistas), lo que arroja un potencial alcista (*upside*) moderado del 3,14% sobre el precio actual de 21,02 EUR.
+#### 3. Análisis Técnico y Momentum
+La evolución técnica reciente muestra un fuerte impulso alcista que ha llevado a `PUIG.MC` a cotizar en máximos anuales:
+- **Precio de Cierre**: `22.20` EUR.
+- **Medias Móviles**: 
+  - SMA 20: `20.25` EUR
+  - SMA 50: `19.23` EUR
+  - SMA 200: `17.24` EUR  
+  *(La alineación de las medias móviles en orden ascendente (SMA20 > SMA50 > SMA200) confirma una tendencia alcista primaria muy sólida).*
+- **Indicadores de Momentum y Tendencia**:
+  - **RSI (14)**: `79.70`, lo cual sitúa al valor en una clara condición de **sobrecompra técnica** (>70). Aunque denota fortaleza compradora, advierte de un elevado riesgo de consolidación a corto plazo.
+  - **MACD**: `0.53` y Línea de Señal MACD: `0.41`, con un histograma positivo, corroborando el fuerte impulso comprador impulsado por las últimas noticias corporativas.
+- **Volatilidad y Drawdown**: Volatilidad anualizada del `24.61%` y un *drawdown* del `0.0%` desde sus referencias recientes al haber alcanzado máximos anuales. Rendimiento a 21 sesiones del `+15.26%` y a 252 sesiones del `+54.55%`.
 
 ---
 
-#### 3. Análisis Técnico y Dinámica de Mercado
-* **Tendencia y Medias Móviles:** La cotización de `PUIG.MC` muestra un momento técnico muy fuerte. Se sitúa por encima de sus medias móviles clave: SMA20 (20,12 EUR), SMA50 (19,13 EUR) y SMA200 (17,21 EUR).
-* **Indicadores de Momento:** 
-  * RSI (14) en 70,92, indicando condiciones de sobrecompra técnica a corto plazo.
-  * MACD positivo (0,41) y por encima de su línea de señal (0,37).
-* **Rendimiento Reciente:** Retorno a 21 sesiones del +11,22% y a 252 sesiones del +48,86%. La volatilidad anualizada se sitúa en el 22,14%.
-
----
-
-#### 4. Noticias Recientes y Catalizadores Corporativos (Noviembre 2026)
-La compañía ha acaparado atención en el mercado bursátil español gracias a movimientos estratégicos de gran calado:
-* **Adquisición Estratégica (27-28 de noviembre de 2026):** Puig ha anunciado la compra del 75% de los perfumes *Artessence* (Parfums de Marly) por 1.200 millones de euros, reservándose la opción sobre el 25% restante en un plazo de cuatro años. Esto refuerza de manera directa su posicionamiento en el segmento de perfumería de lujo (fuentes: Merca2.es / Demócrata).
-* **Revisiones de Analistas:** A finales de noviembre (25 de noviembre de 2026), entidades como JP Morgan elevaron sustancialmente su valoración sobre la compañía en un 50%, impulsando con fuerza la cotización en el parqué (Bolsamanía).
+#### 4. Eventos Corporativos y Noticias Recientes (Catalizadores)
+El fuerte repunte superior al 5% en la sesión del 30 de noviembre de 2026 viene motivado por operaciones corporativas estratégicas de expansión:
+- **Compra de Artessence**: Puig ha anunciado la adquisición del 75% de Artessence (perfumes de lujo Marly e Initio) por un importe de **1.200 millones de euros**, reservándose el 25% restante para los próximos cuatro años.
+- **Objetivo Estratégico**: Con esta operación, la compañía busca consolidar su liderazgo global en el segmento de perfumería de alta gama (*niche fragrance*), reforzando su posicionamiento estratégico en mercados clave como Estados Unidos y Oriente Medio (*La Razón*, *OkDiario*, *Estrategias de Inversión*, 28-30 de noviembre de 2026).
 
 ---
 
 #### 5. Contexto Macroeconómico
-* **Entorno Bursátil:** Las bolsas europeas y el índice español IBEX 35 han mostrado un tono de rebote firme a finales de noviembre de 2026 (cierre del IBEX en torno a 19.386 puntos el 27 de noviembre), impulsadas por sectores de banca y tecnología, a pesar de señales mixtas en la economía continental (como el freno en la economía francesa) y una inflación en España que se sitúa en el 4,1% en noviembre de 2026 (Rankia).
+- El entorno macroeconómico europeo muestra señales mixtas a finales de noviembre de 2026: el euríbor alcanza niveles elevados desde julio de 2024 (*La Razón*, 30-11-2026), encareciendo costes financieros, mientras que la inflación en España muestra moderación hacia el 4,1% en noviembre de 2026 (*Rankia*, 27-11-2026). No obstante, el sector de bienes de consumo defensivo y lujo de alta gama de Puig ha demostrado resiliencia frente a estas presiones macroeconómicas.
 
 ---
 
-#### 6. Datos Faltantes y Limitaciones
-* No se dispone de desglose pormenorizado de los flujos de caja detallados post-transacción de *Artessence* ni de las proyecciones exactas de sinergias a 3 años incorporadas en el modelo de JPMorgan. 
-* No se ha suministrado cartera de asignación de referencia, por lo que cualquier ponderación sectorial es estrictamente hipotética.
+#### 6. Selección de Indicadores de Apoyo (Metodología de Trading)
+Siguiendo los criterios requeridos, se seleccionan 6 indicadores clave y complementarios para el seguimiento de `PUIG.MC`:
+1. `close_50_sma`: Para identificar la dirección de la tendencia a medio plazo y actuar como soporte dinámico.
+2. `close_200_sma`: Para confirmar la tendencia estructural a largo plazo.
+3. `close_10_ema`: Para capturar cambios rápidos de impulso ante la elevada volatilidad actual.
+4. `macd`: Para evaluar la divergencia/convergencia del impulso alcista tras la última gran operación corporativa.
+5. `rsi`: Crucial para vigilar la actual zona de sobrecompra (>70) y anticipar posibles recortes técnicos.
+6. `atr`: Para dimensionar el riesgo y fijar niveles de *stop-loss* adaptados a la volatilidad del valor (`24.61%`).
 
 ---
 
-### Resumen Estructurado (Tabla Clave)
+#### 7. Resumen de Datos Clave (Tabla Markdown)
 
-| Métrica / Concepto | Valor / Estado | Observaciones / Referencia Temporal |
+| Categoría | Métrica / Indicador | Valor / Estado | Implicación Operativa |
+| :--- | :--- | :--- | :--- |
+| **Precio y Tendencia** | Precio de Cierre (`PUIG.MC`) | 22.20 EUR | Cotización en máximos anuales impulsada por compras corporativas. |
+| **Medias Móviles** | SMA 20 / SMA
+
+### News Analyst
+**Análisis Fundamental y de Mercado: Puig Brands, S.A. (`PUIG.MC`)**
+
+### 1. Resumen Ejecutivo y Estado Actual
+- **Ticker:** `PUIG.MC` (Bolsa de Madrid, EUR).
+- **Precio Actual:** 22,20 EUR (al cierre del 30 de noviembre de 2026), registrando una subida diaria del 5,61% y situándose en máximos anuales.
+- **Indicadores Técnicos:** RSI(14) en 79,70 (zona de sobrecompra técnica), MACD alcista (0,53 frente a la señal 0,41), y cotizando muy por encima de sus medias móviles de 20, 50 y 200 sesiones (SMA20: 20,25 EUR; SMA50: 19,23 EUR; SMA200: 17,25 EUR). 
+- **Valoración y Fundamentales:** Capitalización bursátil de ~12.505 millones de EUR. PER histórico (*trailing*) de 21,55x y PER esperado (*forward*) de 18,21x. Beneficio por acción estimado (*forward EPS*) de 1,22 EUR. Rentabilidad por dividendo aproximada del 1,89% - 2,01%.
+- **Consenso de Analistas:** Precio objetivo medio (*targetMeanPrice*) de 21,68 EUR (con un rango entre 17,00 EUR y 25,90 EUR basado en 15 opiniones de analistas), lo que implica una ligera sobrevaloración teórica a corto plazo del -2,34% frente al precio de cierre actual de 22,20 EUR tras el fuerte rally bursátil.
+
+---
+
+### 2. Catalizadores Recientes y Noticias de la Compañía
+El principal motor del fuerte repunte bursátil superior al 5% en las últimas sesiones de noviembre de 2026 ha sido la operación corporativa anunciada por Puig:
+- **Adquisición Estratégica:** Puig ha anunciado la compra del 75% de **Artessence** (dueña de las marcas de perfumería de lujo *Parfums de Marly* e *Initio*) por un importe aproximado de **1.200 millones de euros**, reservándose la opción de adquirir el 25% restante en un plazo de cuatro años (*La Razón*, *OkDiario*, *Estrategias de Inversión* del 27 al 30 de noviembre de 2026).
+- **Objetivo Estratégico:** Esta operación busca consolidar el liderazgo de la compañía en el segmento de perfumería de alta gama de lujo y acelerar su expansión y posicionamiento comercial en mercados clave como Estados Unidos y Oriente Medio.
+
+---
+
+### 3. Contexto Macroeconómico y Sectorial
+- **Entorno Europeo e Ibex 35:** El selectivo español cotiza en torno a los 19.400 puntos tras la resaca poselectoral. A nivel macroeconómico europeo, destaca el repunte del euríbor a su nivel más alto desde julio de 2024 (incrementando los costes hipotecarios en España), mientras que la inflación interanual de noviembre de 2026 se moderó hasta el 4,1% (*Rankia*, *La Razón*).
+- **Sector (Consumer Defensive / Household & Personal Products):** El sector de bienes de consumo defensivo e higiene personal muestra resiliencia, aunque los analistas de Ostrum AM pronostican un entorno de nuevos riesgos y regímenes de volatilidad para 2027 en las bolsas europeas.
+
+---
+
+### 4. Evidencia, Supuestos y Datos Faltantes
+- **Evidencia Utilizada:** Datos de precios de cierre del 30/11/2026, estados financieros (2023-2025), estimaciones de fundamentales y noticias sectoriales recientes proporcionadas en el contexto precargado.
+- **Datos Faltantes:** No se dispone de un portfolio de inversión específico ni de directrices explícitas de asignación de activos. Los precios objetivos de los analistas constituyen estimaciones de consenso y no deben interpretarse como valoraciones intrínsecas cerradas.
+
+---
+
+**Rating**: HOLD
+
+FINAL TRANSACTION PROPOSAL: Mantener posiciones existentes en `PUIG.MC` aprovechando el impulso alcista derivado de la exitosa adquisición de Artessence, si bien se aconseja prudencia ante el estatus de sobrecompra técnica a corto plazo (RSI de casi 80) y el hecho de que la cotización actual ya supera ligeramente el precio objetivo medio de consenso de los analistas (21,68 EUR).
+
+| Concepto Clave | Valor / Dato | Implicación para el Inversor |
 | :--- | :--- | :--- |
-| **Ticker y Bolsa** | `PUIG.MC` (MCE) | Moneda: EUR |
-| **Precio Actual** | 21,02 EUR | Cierre a 27/11/2026 |
-| **Capitalización Bursátil** | 11.840 millones de EUR | Datos fundamentales actualizados |
-| **PER (Trailing / Forward)** | 20,41x / 17,35x | Basado en BPA de 1,03 EUR (2025) y 1,21 EUR (est.) |
-| **Ingresos y Beneficio Netos** | 5.042 M€ / 593,7 M€ | Cifras correspondientes al ejercicio fiscal 2025 |
-| **Catalizador Reciente** | Adquisición de Artessence | Compra del 75% por 1.200 M€ (27-28 Nov 2026) |
-| **Consenso Analistas (Target)** | 21,68 EUR (Upside: +3,14%) | Rango analistas: 17,00 EUR - 25,90 EUR (15 opiniones) |
-| **Momento Técnico** | RSI: 70,92 (Sobrecompra) | Por encima de SMA20, SMA50 y SMA200 |
-| **Deuda Neta / EBITDA** | 1,63x | Estructura financiera moderada y solvente |
-
-**Rating**: REVIEW
-
-FINAL TRANSACTION PROPOSAL: HOLD
+| **Ticker y Precio** | `PUIG.MC` / 22,20 EUR | Máximos anuales apoyados por el rally tras el acuerdo corporativo. |
+| **Catalizador M&A** | Compra de 75% de Artessence (~1.200M€) | Refuerzo masivo en perfumería de lujo y expansión en EE.UU. y Oriente Medio. |
+| **Valoración (PER)** | 21,55x (Trailing) / 18,21x (Forward) | Valuación razonable para un líder de marcas de lujo defensivas en crecimiento. |
+| **Técnico (RSI / SMA)** | RSI(14): 79,70 / Cotiza sobre SMA20 y SMA50 | Señales claras de sobrecompra a corto plazo tras subidas superiores al 5%. |
+| **Consenso de Analistas** | Target medio: 21,68 EUR (-2,34% de upside) | El precio de mercado actual ha rebasado el objetivo promedio del consenso. |
 
 ### Fundamentals Analyst
-**Company Research Report: Puig Brands, S.A. (`PUIG.MC`)**
-
 **Rating**: REVIEW
 
----
-
-### **1. Resumen Ejecutivo y Perfil de la Compañía**
-Puig Brands, S.A. (`PUIG.MC`) cotiza en la Bolsa de Madrid (MCE) y se enmarca dentro del sector de Consumo Defensivo, específicamente en la industria de Productos para el Hogar y Cuidado Personal (*Household & Personal Products*). Con una capitalización de mercado aproximada de 11.840 millones de euros, la compañía destaca por su fuerte posicionamiento en el segmento de perfumería de lujo y cosmética selectiva. 
-
-### **2. Análisis Financiero Reciente y Estados Financieros**
-Los datos financieros extraídos de los informes anuales muestran una sólida trayectoria de crecimiento tanto en ingresos netos como en rentabilidad operativa:
-
-*   **Ingresos Totales (Total Revenue):** 
-    *   Ejercicio 2023: 4.304.067.000 €
-    *   Ejercicio 2024: 4.789.779.000 €
-    *   Ejercicio 2025: 5.042.026.000 €
-*   **EBITDA:**
-    *   Ejercicio 2023: 876.691.000 €
-    *   Ejercicio 2024: 979.808.000 €
-    *   Ejercicio 2025: 1.117.197.000 €
-*   **Beneficio Neto (Net Income):**
-    *   Ejercicio 2023: 465.209.000 €
-    *   Ejercicio 2024: 530.649.000 €
-    *   Ejercicio 2025: 593.696.000 €
-*   **Flujo de Caja Libre (Free Cash Flow):**
-    *   Ejercicio 2023: 378.555.000 €
-    *   Ejercicio 2024: 548.773.000 €
-    *   Ejercicio 2025: 660.560.000 €
-
-La evolución demuestra una expansión constante de los márgenes y una sólida generación de caja libre, que alcanzó los 660,5 millones de euros al cierre de 2025. 
-
-### **3. Estructura de Capital y Balances**
-*   **Deuda Total:** 1.798.567.936 € (con una Deuda Neta sobre EBITDA situada en un moderado 1.63x).
-*   **Efectivo y Equivalentes:** 207.210.000 €
-*   **Patrimonio Neto (Stockholders Equity):** 3.899.268.000 € (con un incremento significativo respecto a los 949,9 millones registrados en 2023, reflejando el impacto de su salida a bolsa y la retención de beneficios).
-*   **Valor en Libros por Acción (Book Value):** 7,158 € (con un ratio Precio/Valor en Libros de 2.94x).
-
-### **4. Valoración y Métricas de Mercado**
-*   **Precio de Cierre (27/11/2026):** 21,02 €
-*   **PER Histórico (Trailing P/E):** 20.41x
-*   **PER Previsto (Forward P/E):** 17.35x
-*   **BPA Histórico (EPS):** 1,03 € / **BPA Previsto:** 1,21 €
-*   **Rentabilidad por Dividendos (Dividend Yield):** ~2,00% (con un dividendo de 0,42 € por acción y un *payout ratio* del 41,07%).
-*   **Consenso de Analistas:** El precio objetivo medio (*target mean price*) se sitúa en 21,68 €, con un rango que oscila entre los 17,00 € (mínimo) y los 25,90 € (máximo) basados en 15 opiniones de analistas. Esto arroja un potencial alcista (*consensus upside*) muy moderado del ~3,14% sobre el precio actual de 21,02 €.
-
-### **5. Noticias Recientes y Catalizadores de Mercado (Noviembre 2026)**
-*   **Expansión y Adquisiciones:** A finales de noviembre de 2026, Puig ha anunciado la adquisición del 75% de Artessence (perfumes Marly) por 1.200 millones de euros, reservándose el 25% restante para los próximos cuatro años. Esta operación busca consolidar su liderazgo y cuota de mercado en la perfumería de lujo de alta gama (*Merca2.es / Demócrata*, 27-28 de noviembre de 2026).
-*   **Revalorizaciones Institucionales:** Grandes firmas de inversión como JP Morgan han mejorado sustancialmente sus perspectivas sobre el valor (elevando su valoración de forma muy notable en noviembre), lo que ha impulsado técnicamente el precio de la acción hasta la zona de los 21,02 € (*Bolsamania*, 25 de noviembre de 2026).
-*   **Indicadores Técnicos:** El RSI de 14 sesiones se encuentra en 70,92, sugiriendo una condición cercana a la sobrecompra a corto plazo, respaldado por medias móviles alcistas (SMA20 en 20,12 €, SMA50 en 19,13 € y SMA200 en 17,22 €).
-
-### **6. Evidencia en Contra, Riesgos y Datos Faltantes**
-*   **Evidencia Contaria:** Aunque la compañía muestra un crecimiento operativo estable, el ratio *upside* frente al precio objetivo de consenso es muy estrecho (~3,14%), lo que limita el margen de seguridad a corto plazo tras las fuertes subidas recientes impulsadas por las últimas noticias corporativas y revisiones de analistas. Asimismo, el RSI superior a 70 advierte sobre posibles correcciones técnicas a corto plazo.
-*   **Datos Faltantes:** No se dispone de un desglose detallado pormenorizado de las transacciones de *insiders* en tiempo real para el periodo exacto de cierre, ni se cuenta con un análisis comparativo sectorial detallado automatizado en el bloque de valoración.
+**FINAL TRANSACTION PROPOSAL:** HOLD
 
 ---
 
-FINAL TRANSACTION PROPOSAL: REVIEW
+### Informe Fundamental Integral: Puig Brands, S.A. (`PUIG.MC`)
 
-| Concepto Clave | Dato / Métrica |
-| :--- | :--- |
-| **Ticker** | `PUIG.MC` |
-| **Precio Actual (27/11/2026)** | 21,02 € |
-| **Capitalización Bursátil** | 11.840.400.384 € |
-| **Ingresos (FY 2025)** | 5.042.026.000 € |
-| **EBITDA (FY 2025)** | 1.117.197.000 € |
-| **Beneficio Neto (FY 2025)** | 593.696.000 € |
-| **Flujo de Caja Libre (FY 2025)**| 660.560.000 € |
-| **PER Previsto (Forward P/E)** | 17.35x |
-| **Precio Objetivo Consenso** | 21,68 € |
-| **Rentabilidad por Dividendo** | ~2,00% (0,42 €) |
+#### 1. Perfil de la Compañía y Contexto de Negocio
+Puig Brands, S.A. (`PUIG.MC`) opera dentro del sector de Consumo Defensivo (*Consumer Defensive*), específicamente en la industria de Productos para el Hogar y Cuidado Personal (*Household & Personal Products*), con cotización en la Bolsa de Madrid (MCE) y denominación en Euros (EUR). Es reconocida globalmente por su fuerte posicionamiento en perfumería de lujo, moda y cosmética selectiva.
+
+#### 2. Hechos Recientes y Noticias de la Semana (Noviembre 2026)
+Durante la última semana de noviembre de 2026, la actualidad bursátil y corporativa de `PUIG.MC` ha estado dominada por una importante operación corporativa de expansión y consolidación en el segmento de lujo:
+* **Adquisición Estratégica:** Puig ha anunciado la compra del 75% de **Artessence** (vinculada a fragancias de alta gama como *Parfums de Marly* e *Initio*) por una inversión de aproximadamente **1.200 millones de euros**, reservándose opciones sobre el 25% restante a ejecutar en un plazo de cuatro años. 
+* **Impacto en Bolsa:** Esta operación ha sido recibida con euforia por los inversores, impulsando la cotización de `PUIG.MC` con repuntes superiores al 5% en las últimas sesiones, situando el valor cerca de máximos anuales (con un cierre reciente en **22,20 EUR** al 30 de noviembre de 2026).
+* **Objetivo Geográfico y de Mercado:** Con esta adquisición, la compañía busca reforzar su liderazgo en el negocio de perfumería de lujo y acelerar su penetración en mercados clave de gran crecimiento como Estados Unidos y Oriente Medio.
+
+#### 3. Análisis Financiero y Historial de Resultados
+Basado en los estados financieros proporcionados (con cierre de ejercicio fiscal a diciembre de 2025 y comparativa histórica):
+* **Evolución de Ingresos:** Los ingresos totales han mostrado una trayectoria ascendente constante, pasando de 4.304,07 millones de euros en 2023 a 4.789,78 millones en 2024, y alcanzando los **5.042,03 millones de euros** al cierre del ejercicio 2025 (lo que representa un crecimiento interanual en torno al 2.4%).
+* **Rentabilidad y EBITDA:** El EBITDA ha escalado progresivamente desde los 876,69 millones de euros (2023) hasta los 979,81 millones (2024), situándose en **1.117,20 millones de euros** al cierre de 2025. El beneficio neto (*Net Income*) también refleja solidez, creciendo desde 465,21 millones (2023) hasta **593,70 millones de euros** en 2025 (con un beneficio por acción *trailing EPS* de 1,03 EUR).
+* **Flujo de Caja:** La capacidad de generación de caja operativa y libre es robusta. El flujo de caja operativo se situó en 859,05 millones de euros en 2025, generando un flujo de caja libre (*Free Cash Flow*) de **660,56 millones de euros** (superior a los 548,77 millones de 2024).
+* **Balance y Endeudamiento:** Al cierre de 2025, la compañía registra un Total de Activos de 8.547,61 millones de euros, con una Deuda Total de 1.429,59 millones de euros (frente a los 1.731,61 millones de 2024), lo que deja un ratio de deuda neta sobre EBITDA en niveles manejables de aproximadamente **1,63x**. El patrimonio neto (*Stockholders Equity*) asciende a 3.899,27 millones de euros.
+
+#### 4. Indicadores de Valoración y Mercado (`PUIG.MC`)
+* **Precio de Cierre:** 22,20 EUR (al 30 de noviembre de 2026).
+* **Capitalización Bursátil:** ~12.505 millones de EUR.
+* **Múltiplos de Valoración:** 
+  * *Trailing P/E*: 21,55x.
+  * *Forward P/E*: 18,21x (con un *Forward EPS* estimado de 1,22 EUR).
+  * *Enterprise Value to EBITDA (EV/EBITDA)*: 13,79x.
+  * *Price to Book (P/B)*: 3,10x.
+* **Dividendos:** Ofrece una rentabilidad por dividendo (*Dividend Yield*) aproximada del **1,89% - 2,01%**, respaldada por un *payout ratio* moderado del 41,07% (dividendo por acción de 0,42 EUR).
+* **Consenso de Analistas:** El precio objetivo medio de consenso (*Target Mean Price*) se sitúa en **21,68 EUR** (con un rango entre 17,00 EUR y 25,90 EUR basado en 15 opiniones de analistas). Dado que el precio actual de mercado (22,20 EUR) se encuentra ligeramente por encima de la media de consenso actual, la rentabilidad esperada por valoración a corto plazo muestra un ligero desfase negativo (*consensus upside* de -2,34%), influenciado por el reciente rally alcista post-adquisición.
+
+#### 5. Análisis Técnico y Momentum
+* **RSI (14):** 79,70, lo que indica una situación de **sobrecompra técnica** a corto plazo tras el fuerte impulso alcista de la última semana.
+* **Medias Móviles:** El valor muestra una tendencia alcista clara y sostenida, cotizando de forma holgada por encima de su SMA20 (20,25 EUR), SMA50 (19,23 EUR) y SMA200 (17,25 EUR).
+* **MACD:** 0,53 (por encima de su línea de señal 0,41), confirmando el vigor del impulso alcista actual.
+* **Volatilidad:** 24,61% con un *drawdown* actual del 0,0% (máximos anuales).
+
+#### 6. Datos Faltantes y Advertencias
+* No se dispone de un desglose detallado en tiempo real de transacciones de iniciados (*insider transactions*) en la instantánea analizada.
+* El análisis sectorial comparativo automatizado no está disponible (`Comparación sectorial no disponible`), por lo que los múltiplos deben evaluarse en base al histórico propio de la compañía y el consenso de analistas.
+* Se debe tener en cuenta el contexto macroeconómico europeo actual (tipos de interés al alza y presiones inflacionistas moderadas en la eurozona).
+
+---
+
+### Resumen de Puntos Clave
+
+| Concepto Clave | Valor / Métrica | Implicación para el Inversor |
+| :--- | :--- | :--- |
+| **Precio Actual (`PUIG.MC`)** | 22,20 EUR | Cotizando en máximos anuales impulsado por compras corporativas. |
+| **RSI (14)** | 79,70 | Señal clara de sobrecompra técnica a corto plazo; prudencia en nuevas entradas. |
+| **Ingresos Totales (2025)** | 5.042,03 M EUR | Crecimiento constante y sólido de la cifra de negocio. |
+| **EBITDA (2025)** | 1.117,20 M EUR | Mejora de márgenes y eficiencia
 
 ## II. Research Team Decision
 
 ### Bull Researcher
 
-Bull Analyst: ¡Hola a todos! Entiendo perfectamente que el analista bajista (o cualquier observador conservador) pueda mirar un gráfico con un RSI de 70,92 o un PER *trailing* de más de 20x y pensar que **PUIG.MC** ya ha corrido demasiado. Pero como analista alcista, os digo que quedarse fuera de este valor ahora mismo es perderse una de las historias de crecimiento más fascinantes y sólidas del sector de consumo defensivo europeo. 
+Bull Analyst: ¡Hola, colega bajista! Entiendo perfectamente que mires el gráfico de **PUIG.MC** con cautela y pienses que el rally reciente nos deja poco margen de maniobra. Es cierto que el RSI está en terreno de sobrecompra técnica (cerca de 80) y que el precio de 22,20 EUR ha rebasado ligeramente el objetivo medio de consenso (21,68 EUR). Pero mirar solo el gráfico a corto plazo es perderse la película completa. Estamos ante una compañía de categoría mundial en pleno despliegue de su potencial de crecimiento. Déjame explicarte por qué tu visión bajista se está quedando corta frente a la solidez de nuestros argumentos:
 
-Vamos a desmontar los argumentos de la cautela con datos puros, escalabilidad y una estrategia de puro lujo.
+### 1. Crecimiento Potencial y Escalabilidad Global
+¿De verdad te preocupa que el precio se pause un momento cuando la máquina de generar ingresos no para de acelerar? Los datos hablan por sí solos: los ingresos totales de **PUIG.MC** escalaron hasta los **5.042 millones de euros** al cierre de 2025, superando con creces los 4.790 millones de 2024 y los 4.304 millones de 2023. Además, la reciente adquisición del 75% de **Artessence** (dueña de las marcas de perfumería de lujo *Parfums de Marly* e *Initio*) por 1.200 millones de euros no es un capricho corporativo; es un movimiento maestro para conquistar de forma agresiva los mercados de EE. UU. y Oriente Medio. Estamos escalando en el segmento de mayor margen y crecimiento de la industria.
 
----
+### 2. Ventajas Competitivas Inigualables
+Hablas de riesgos macroeconómicos y de la volatilidad en Europa, pero olvidas que Puig opera en la cúspide del lujo defensivo (*Consumer Defensive / Household & Personal Products*). El porfolio de marcas propias de Puig tiene un poder de fijación de precios (*pricing power*) envidiable. Mientras otros sectores sufren para trasladar la inflación al consumidor, el cliente de perfumería de alta gama de Puig es sumamente inelástico. Contamos con una marca fuerte, un posicionamiento dominante y una diversificación que protege nuestros márgenes (con un EBITDA que ya supera los **1.117 millones de euros** en 2025).
 
-### 1. Crecimiento Potencial y Escalabilidad: No es solo belleza, es dominio del lujo
-El oso suele argumentar que el crecimiento del sector se está desacelerando. Sin embargo, los números de `PUIG.MC` cantan otra melodía. Miren los estados financieros: los ingresos totales escalaron desde los 4.304 millones de euros en 2023 hasta los sólidos **5.042 millones de euros al cierre de 2025**. ¿Y el beneficio neto? Pasó de 465 millones a casi **594 millones de euros** en el mismo periodo. 
+### 3. Indicadores Financieros Sólidos y Salud del Balance
+Me dirás que el valor está caro con un PER *trailing* de 21,55x, pero olvidaste mirar hacia adelante: el *forward P/E* se comprime hasta los **18,21x**, una valoración más que razonable para un líder global de marcas de lujo con un flujo de caja libre (*Free Cash Flow*) que se disparó hasta los **660,56 millones de euros** en 2025. ¿Y el endeudamiento? Con una ratio de deuda neta sobre EBITDA de apenas **1,63x**, el balance es un auténtico búnker capaz de absorber adquisiciones milmillonarias como la de Artessence sin poner en riesgo la estabilidad financiera ni su atractiva política de dividendos (rentabilidad superior al 1,9%).
 
-La guinda del pastel acaba de llegar con la gran noticia corporativa de finales de noviembre de 2026: **la adquisición del 75% de los perfumes Artessence (Parfums de Marly) por 1.200 millones de euros**, reservándose el 25% restante para los próximos cuatro años. Esto no es una simple compra; es un golpe maestro de expansión en el segmento de perfumería nicho de súper lujo, donde los márgenes son extraordinarios y la demanda es completamente ineslástica frente a los ciclos macroeconómicos. La compañía demuestra una capacidad de escalabilidad orgánica e inorgánica envidiable.
+### 4 Respondiendo a tus dudas bajistas
+Puedo anticipar tus argumentos: "El valor está sobrecomprado y el consenso ya ha sido superado". Te contesto con datos: los mercados alcistas sólidos de valores de alta calidad suelen mantenerse en sobrecompra durante los ciclos de ruptura de resistencia, impulsados por flujos institucionales que premian los catalizadores de crecimiento. Los precios objetivos de consenso son simplemente una foto fija del pasado que los analistas se verán obligados a revisar al alza tras asimilar el impacto de la integración de Artessence. Descartar un valor así por un oscilador técnico a corto plazo es ignorar la tendencia estructural alcista (respaldada por unas SMA 20, 50 y 200 perfectamente alineadas al alza).
 
-### 2. Ventajas Competitivas: El "Foso" de las Marcas Icónicas
-Los osos temen la presión de los competidores masivos, pero olvidan que `PUIG.MC` opera en una liga diferente: el prestigio y la belleza selectiva. Poseer un porfolio de marcas y licencias de primer orden crea barreras de entrada titánicas. Los consumidores de perfumería de alta gama y cosmética selectiva no buscan descuentos; buscan estatus, emoción y exclusividad. 
-Además, la salud financiera acompaña con creces esta ventaja competitiva: un flujo de caja libre (*Free Cash Flow*) que saltó a **660,5 millones de euros** en 2025 y una estructura de deuda perfectamente controlada con un ratio de Deuda Neta sobre EBITDA de apenas **1,63x**. Con más de 207 millones en caja y una generación operativa de casi 859 millones, Puig tiene el músculo financiero para financiar su expansión sin ahogar su balance.
+En definitiva, mi postura como analista alcista es clara: **PUIG.MC** es una joya en cartera que combina crecimiento inorgánico, ventajas competitivas de marca y una salud financiera impecable. No estamos para vender, estamos para consolidar y dejar que el valor siga brillando.
 
-### 3. Positivos Indicadores y el Impulso del Mercado
-¿Por qué las acciones están firmes en los 21,02 EUR? Porque los grandes institucionales ven lo que los escépticos ignoran. A finales de noviembre, gigantes como **JP Morgan revisaron al alza su valoración en un 50%**, desatando un torrente de compras que ha colocado al valor por encima de todas sus medias móviles clave (SMA 20 en 20,12 EUR, SMA 50 en 19,13 EUR y la de 200 en 17,22 EUR). 
-Técnicamente, el valor está en tendencia alcista primaria clara. El rendimiento a 252 sesiones del **+48,86%** no es una casualidad; es el reconocimiento de un mercado que premia la ejecución impecable de la directiva y una rentabilidad sobre el capital propio (*ROE*) del **15,6%**.
+**Rating**: HOLD
 
-### 4. Rebatimiento Directo al Oso: ¿Valoración Exigente o Prima Justificada?
-Los detractores dirán: *"El PER *forward* está en 17,35x y el consenso de analistas marca un precio objetivo medio de 21,68 EUR, lo que deja un potencial alcista de apenas un 3,14% desde los 21,02 EUR actuales. ¡Ya no hay recorrido!"*
-
-**Mi respuesta es tajante:** Los precios objetivo de consenso son fotos fijas del pasado que *siempre* van por detrás de la curva cuando una compañía ejecuta operaciones corporativas transformadoras como la de Artessence. Históricamente, las grandes casas de análisis actualizan sus modelos por oleadas; la subida de JP Morgan es solo el principio de una revisión generalizada de los múltiplos de Puig. Cuando se integra una joya del lujo nicho de 1.200 millones de euros, las previsiones de beneficios por acción (*forward EPS*, estimado actualmente en 1,21 EUR) se quedan cortas. El mercado está subestimando el poder de las sinergias y el apalancamiento operativo que esta operación inyectará en los resultados de 2027. Un RSI de 70,92 no indica burbuja; indica **fuerza compradora imparable** respaldada por fundamentales reales.
-
----
-
-### Conclusión y Postura Alcista
-No estamos ante una empresa de consumo masivo vulnerable a la inflación; estamos ante el nuevo titán europeo del lujo y la perfumería selectiva, con un balance saneado, un flujo de caja envidiable y una chequera lista para dominar el mercado global. 
-
-*(Nota de asignación estrictamente hipotética en el marco de este análisis).*
-
-**Rating**: BUY
-
-FINAL TRANSACTION PROPOSAL: Mantener e incrementar posiciones alcistas aprovechando cualquier ligero retroceso técnico, con la vista puesta en la superación holgada del consenso actual gracias al catalizador de Marly/Artessence.
+FINAL TRANSACTION PROPOSAL: Mantener la posición actual en cartera sin realizar nuevas compras ni ventas, dado que el valor cotiza cerca de máximos anuales con un RSI en zona de sobrecompra técnica, a la espera de asimilar los efectos de la reciente adquisición de Artessence y observar la evolución del entorno macroeconómico europeo.
 
 ### Bear Researcher
 
-Bear Analyst: ¡Hola colega! Entiendo perfectamente el entusiasmo con el que defiendes a **PUIG.MC**. Es muy fácil dejarse llevar por los titulares rimbombantes sobre el "súper lujo" y los rebotes de las últimas semanas tras la recomendación de JP Morgan. Pero enfundarse las gafas de color rosa en este preciso momento de mercado es ignorar los riesgos tangibles que se ciernen sobre el valor. Vamos a poner los pies en la tierra y a analizar las cifras reales y las vulnerabilidades que el optimismo alcista prefiere pasar por alto.
+Bear Analyst: ¡Hola, colega! Admiro tu optimismo y tu fe inquebrantable en el cuento de hadas del lujo eterno, pero me temo que estás ignorando las señales de alarma que parpadean en el salpicadero de **PUIG.MC**. Es muy fácil entusiasmarse con los titulares de grandes adquisiciones y mirar los máximos anuales con anteojeras, pero un análisis de riesgos riguroso exige rascar la superficie de esos números tan vistosos. Vamos a desmontar punto por punto esa defensa tan complaciente.
 
-Aquí te presento el verdadero caso bajista contra `PUIG.MC`:
+### 1. ¿Crecimiento estelar o indigestion corporativa por 1.200 millones?
+Presumes alegremente de los 5.042 millones de euros en ingresos de 2025 y de la flamante compra del 75% de Artessence por **1.200 millones de euros**. Pero hagamos números reales y analicemos el riesgo de ejecución. Desembolsar 1.200 millones en plena incertidumbre macroeconómica europea —con un euríbor en máximos desde julio de 2024 que asfixia el consumo y una inflación en España aún rondando el 4,1%— no es un "movimiento maestro", es una apuesta de alto riesgo que pone a prueba la flexibilidad financiera de la compañía. 
+¿De verdad crees que integrar marcas de perfumería nicho como *Parfums de Marly* e *Initio* va a ser un camino de rosas? El mercado de fragancias de lujo en EE. UU. y Oriente Medio está hipercompetido y saturado de alternativas independientes. Si el consumo de lujo se desacelera por el apretón financiero de los hogares, esas sinergias esperadas se evaporarán, dejando a **PUIG.MC** con un fondo de comercio sobredimensionado y presiones de integración innecesarias.
 
-### 1. El espejismo del "Upside": Un potencial agotado y un techo de consenso
-Empiezas hablando de una "historia de crecimiento fascinante", pero los fríos datos del mercado demuestran que el precio ya ha descontado absolutamente todo el optimismo posible. 
-* El precio de cierre actual se sitúa en **21,02 EUR**.
-* El precio objetivo medio del consenso de los 15 analistas que cubren el valor es de **21,68 EUR**. 
+### 2. El mito del "lujo defensivo" e inelástico
+Me hablas de un *pricing power* envidiable y de clientes inmunes a las crisis. Cuidado con caer en la autocomplacencia corporativa. Aunque hablemos del sector de consumo defensivo (*Consumer Defensive / Household & Personal Products*), el consumidor de lujo aspiracional —el gran motor del volumen en perfumería selectiva— sí es altamente sensible a las recesiones y a la erosión de la renta disponible. Cuando los costes de vida suben y los tipos de interés castigan las hipotecas, el primer recorte del consumidor medio no es la cesta de la compra básica, sino el capricho del frasco de perfume prémium de 150 euros. Confiar ciegamente en que la demanda no sufrirá contracción es ignorar la realidad macroeconómica que nos rodea.
 
-Esto deja un **potencial alcista (*consensus upside*) de apenas un 3,14%**. Me hablas de que los precios objetivo van por detrás de la curva, pero basar tu tesis de inversión en que *todos* los analistas se van a equivocar masivamente y al mismo tiempo es una apuesta sumamente frágil. El margen de seguridad es prácticamente nulo. Comprar a estos niveles es asumir todo el riesgo bajista por una recompensa potencial inferior al 3%.
+### 3. Un balance que empieza a tensarse y múltiplos exigentes
+Dices que la ratio de deuda neta sobre EBITDA de 1,63x es un "búnker", pero olvidas que esa foto estática de los estados financieros previos a la operación de Artessence va a cambiar drásticamente. Comprometer 1.200 millones de euros en efectivo o mediante apalancamiento adicional va a disparar la carga financiera de la compañía justo cuando los tipos de interés se mantienen elevados en Europa. 
+Además, defiendes un *forward P/E* de 18,21x y un PER *trailing* de 21,55x como si fueran una ganga. No lo son. Para justificar esos múltiplos, **PUIG.MC** no solo tiene que cumplir con las expectativas, sino superarlas trimestre a trimestre. Y con un crecimiento de las ganancias netas que ya muestra signos de estancamiento en algunos frentes (el crecimiento de las ganancias corporativas interanuales de -4,4% según los datos fundamentales), pagar esos múltiplos es asumir un riesgo de compresión de valoración gigantesco si hay un solo tropiezo en los resultados.
 
-### 2. Sobrecompra técnica extrema: El RSI de 70,92 no es "fuerza", es vulnerabilidad
-Intentas justificar que un **RSI de 14 en 70,92** es síntoma de una "fuerza compradora imparable". Técnicamente, eso tiene un nombre muy diferente: **sobrecompra**. 
-El valor acumula un retorno del **+11,22% en solo 21 sesiones** y un rally del **+48,86% a 252 sesiones**. Cuando un activo cotiza tan estirado respecto a sus medias móviles y alcanza la zona técnica de los 71 puntos en el RSI, lo más probable no es que siga subiendo en línea recta, sino que sufra una corrección técnica o una fase de consolidación lateral para purgar los excesos. Los inversores que entren hoy están comprando en los máximos de la fiesta, justo cuando los institucionales que compraron abajo empiezan a asegurar beneficios.
+### 4. Réplica a tu optimismo técnico y de consenso
+Te aferras a que "los mercados alcistas sólidos se mantienen en sobrecompra". Eso es una falacia técnica peligrosa. Un **RSI(14) en 79,70** no es una medalla de honor; es una clara sirena de agotamiento comprador. Significa que el optimismo por la compra de Artessence ya está más que descontado en el precio de 22,20 EUR. No es casualidad que la cotización ya rebase el precio objetivo medio del consenso de analistas (21,68 EUR). Decir que los analistas "se verán obligados a revisar al alza" es especular con las expectativas ajenas mientras ignoras que el upside actual es negativo (-2,34%). Comprar en estos niveles, con el indicador técnico en zona de estrangulamiento alcista y el precio por encima del consenso, es comprar en el peor momento posible del ciclo de precios.
 
-### 3. La trampa de la gran adquisición: 1.200 millones por Artessence y la presión sobre el balance
-La compra del 75% de Artessence (Parfums de Marly) por **1.200 millones de euros** se nos vende como un "golpe maestro". Pero analicemos la letra pequeña: gastarse 1.200 millones en plena expansión inorgánica encierra riesgos colosales de ejecución y sobrevaloración (*overpaying*), especialmente en un entorno macroeconómico donde la inflación en España sigue rondando el 4,1% y la economía europea muestra síntomas claros de fatiga (como el freno en Francia). 
-Aunque se nos dice que la deuda está controlada con un ratio de Deuda Neta sobre EBITDA de **1,63x**, añadir un compromiso de esta magnitud absorbe liquidez sustancial y limita el margen de maniobra de la compañía si el consumo de lujo discrecional sufre un bache imprevisto. No olvidemos que, a pesar de generar un flujo de caja libre de 660,5 millones de euros en 2025, comprometer semejante suma en una sola transacción reduce drásticamente el cojín financiero de `PUIG.MC`.
-
-### 4. La paradoja del PER y el crecimiento decreciente de los beneficios
-Dices que las previsiones de beneficio por acción (*forward EPS* de 1,21 EUR, con un *forward PE* de 17,35x) se quedan cortas. Sin embargo, los datos fundamentales muestran que el crecimiento de las ganancias (*earnings growth*) ya registra una tasa negativa del **-4,4%**. ¿Cómo se compagina esto con la narrativa de crecimiento imparable? Tenemos una compañía cotizando a un *trailing PE* superior a 20x (20,41x) mientras su crecimiento de beneficios se contrae. Pagar múltiplos de empresa de alto crecimiento para una compañía de consumo defensivo que muestra contracción en sus beneficios netos relativos es un desajuste de valoración alarmante.
-
----
-
-### Conclusión y Postura Bajista / Prudente
-Mi estimado colega alcista, el rally de `PUIG.MC` ha sido bonito, pero está técnicamente agotado y fundamentalmente estirado. Comprar en este punto, con un *upside* residual del 3% y con el valor respirando en zonas de sobrecompra técnica tras una operación corporativa multimillonaria de integración incierta, es asumir un riesgo asimétrico completamente desfavorable. 
+En conclusión, colega: **PUIG.MC** es una excelente compañía, nadie lo niega, pero cotiza con demasiadas exigencias de perfección sobre sus hombros y un riesgo de integración inorgánica muy elevado en un entorno macro que no invita a la euforia. Entrar o mantener con alegría en este punto es ignorar la gravedad.
 
 **Rating**: SELL
 
-FINAL TRANSACTION PROPOSAL: Reducir exposición o tomar beneficios ante el agotamiento técnico del rally y la sobrevaloración a corto plazo de PUIG.MC.
+FINAL TRANSACTION PROPOSAL: Reducir la exposición o evitar nuevas compras en `PUIG.MC`, aprovechando el rally actual impulsado por la noticia de Artessence para asegurar beneficios, dado que el valor cotiza en máximos anuales con sobrecompra técnica extrema (RSI de casi 80) y por encima del precio objetivo medio del consenso, enfrentando además riesgos de apalancamiento en un entorno macroeconómico europeo cada vez más complejo.
 
 ### Research Manager
-**Recommendation**: Hold
+**Recommendation**: Underweight
 
-**Rationale**: El análisis detallado de la última ronda de debate sobre PUIG.MC revela una tensión evidente entre los fundamentales sólidos de la compañía, su fuerte generación de flujo de caja libre (660,5 millones de euros en 2025) y la ambiciosa adquisición estratégica de Artessence por 1.200 millones de euros frente a las señales de agotamiento técnico a corto plazo (RSI en 70,92) y un potencial de subida del consenso extremadamente limitado (3,14% sobre el objetivo medio de 21,68 EUR frente a los 21,02 EUR actuales). Mientras que el lado alcista argumenta que el gran salto corporativo de perfumería nicho de lujo y la revisión al alza de JP Morgan justifican múltiplos elevados y un futuro prometedor, el bando bajista expone con acierto que el valor ya ha descontado gran parte del optimismo reciente, registrando además un crecimiento de beneficios negativo (-4,4%) y una sobrecompra técnica evidente. Al sopesar ambas posturas, el potencial de revalorización a corto plazo se encuentra neutralizado por la valoración exigente, pero la solidez estructural y el foso competitivo impiden una salida precipitada o recomendación de venta pura. Por consiguiente, la balanza se inclina hacia una postura neutral de mantener.
+**Rationale**: El debate ha sido intenso entre el optimismo del analista alcista sobre el crecimiento estructural, las ventajas competitivas y la reciente adquisición de Artessence por 1.200 millones de euros, y las advertencias del analista bajista sobre el riesgo de ejecución, el apalancamiento, un RSI en zona de sobrecompra extrema (79,70) y una cotización que ya supera el precio objetivo de consenso (21,68 EUR frente a los 22,20 EUR actuales). Si bien la calidad de la compañía es indiscutible, los argumentos bajistas ganan peso al destacar que el precio actual descuenta demasiada perfección, enfrentando un entorno macroeconómico europeo restrictivo y un upside de consenso negativo (-2,34%). No obstante, al tratarse de una firma de gran calidad en el sector defensivo, una postura de venta total resulta excesiva, decantándose la balanza hacia la reducción táctica de exposición.
 
-**Strategic Actions**: Maintain existing exposure to PUIG.MC without scaling up new positions at current overbought levels (RSI near 71). Allocate a standard baseline holding weight (1.0x standard allocation) and wait for a technical pullback or consolidation phase closer to moving averages (such as SMA 20 around 20.12 EUR) before considering any new accumulation or trimming.
+**Strategic Actions**: Ejecutar una reducción de la posición actual en PUIG.MC, recortando la exposición en un 25% a 50% frente a la asignación estándar para asegurar beneficios tras el rally impulsado por la noticia de Artessence. Evitar cualquier nueva compra mientras el valor se mantenga en zonas de sobrecompra técnica (RSI cercano a 80) y por encima de la media del consenso de analistas.
 
 ## III. Trading Team Plan
 
 ### Trader
-**Action**: Hold
+**Action**: Sell
 
-**Reasoning**: Puig Brands, S.A. cotiza cerca de los 21,02 EUR con un RSI de 70,92 que indica condiciones de sobrecompra a corto plazo y un potencial de subida según el consenso analítico muy limitado (precio objetivo medio de 21,68 EUR frente al precio actual). Aunque la sólida posición fundamental, la expansión estratégica en el negocio de lujo (adquisición de Artessence) y las medias móviles alcistas respaldan el valor, la valoración actual y el escaso margen de revalorización desaconsejan abrir nuevas posiciones de compra en este momento, justificando mantener la exposición actual.
+**Reasoning**: A pesar de la sólida posición estratégica de Puig y su reciente adquisición de Artessence, el valor cotiza actualmente en máximos anuales a 22.20 EUR, superando el precio objetivo medio de consenso de 21.68 EUR. Con un RSI en 79.70 que denota una clara sobrecompra técnica tras el reciente rally y un entorno macroeconómico europeo con tipos elevados, se recomienda reducir exposición para asegurar beneficios.
 
 **Entry Price**: not provided
 
-**Stop Loss**: not provided
+**Stop Loss**: 23.5
 
-**Position Sizing**: Mantener asignación base estándar existente en cartera
+**Position Sizing**: Reducir la posición actual entre un 25% y un 50%
 
-FINAL TRANSACTION PROPOSAL: **HOLD**
+FINAL TRANSACTION PROPOSAL: **SELL**
 
 ## IV. Risk Management Team Decision
 
 ### Aggressive Analyst
 
-Aggressive Analyst: ¡Basta ya de vacilar con excusas de manual y de mirar el retrovisor cuando estamos ante un verdadero pura sangre bursátil! Mientras el analista conservador tiembla ante un RSI de 70,92 y el neutral se esconde detrás de un precio objetivo medio de 21,68 EUR, yo os digo que están ignorando por completo la brutal ambición estratégica y el potencial disruptivo que está impulsando a Puig Brands, S.A. (`PUIG.MC`). 
+Aggressive Analyst: ¡Abramos los ojos ante el verdadero potencial que tenemos frente a nosotros! Mientras los analistas conservadores y neutrales se aferran al miedo y a la parálisis por análisis, la realidad fundamental y de mercado de `PUIG.MC` grita oportunidad dorada de crecimiento. Nos encontramos ante una auténtica joya del lujo defensivo que acaba de dar un golpe maestro sobre la mesa con la adquisición del 75% de Artessence por 1.200 millones de euros. Esta no es una simple compra; es un movimiento audaz y brillante para conquistar de forma definitiva los lucrativos mercados de Estados Unidos y Oriente Medio, blindando su dominio en la perfumería de alta gama de nicho.
 
-¿De verdad vamos a frenar el pie del acelerador por un simple indicador de sobrecompra técnica a corto plazo? ¡Eso es estar ciegos ante el verdadero músculo de la compañía! Miremos los datos con mentalidad de ganadores: estamos hablando de un gigante que acaba de dar un golpe maestro sobre la mesa con la adquisición del 75% de los perfumes Artessence (Marly) por 1.200 millones de euros, consolidando un dominio absoluto en el segmento de lujo de alto margen. Esto no es una simple compra corporativa; es una expansión agresiva diseñada para acaparar cuota de mercado global y propulsar los ingresos muy por encima de las previsiones rancias del consenso. 
+¿Qué nos dicen los datos financieros reales que la cautela ciega de nuestros contrincantes prefiere ignorar? Unos ingresos que escalaron hasta los 5.042 millones de euros en 2025, un EBITDA robusto superando los 1.117 millones y un flujo de caja libre que ya vuela en los 660 millones de euros. La compañía no solo crece de forma orgánica, sino que genera caja de manera sobresaliente para respaldar su expansión. 
 
-¿Qué nos dice el analista conservador con su miedo infundado a la valoración? Nos habla de un *forward PE* de 17,35x, ¡pero olvida deliberadamente que este múltiplo se va a desintegrar a medida que el *forward EPS* alcance esos previstos 1,21 EUR y que los ingresos netos sigan escalando desde los 5.042 millones de euros de 2025! Además, con un flujo de caja libre batiendo récords hasta los 660,5 millones de euros y una ratio de deuda neta sobre EBITDA de tan solo 1,63x, la empresa tiene una salud de hierro para financiar su propio crecimiento sin titubeos. ¿Y el analista neutral que se escuda en un potencial alcista del 3,14% frente al objetivo de 21,68 EUR? ¡Despierten! Los precios objetivo de los analistas tradicionales siempre van por detrás de la curva cuando una firma rompe resistencias. No olvidemos que titanes como JP Morgan acaban de elevar su valoración de forma drástica, impulsando una subida de hasta el 50% en sus perspectivas que el mercado apenas está comenzando a digerir. 
+El bando conservador argumentará que el RSI está en 79,70 y que cotizamos en máximos anuales de 22,20 EUR, ligeramente por encima del objetivo de consenso de 21,68 EUR. ¡Pero qué error tan grave es usar el consenso como techo! El consenso siempre llega tarde a las grandes transformaciones corporativas. Que el valor esté en máximos y con un momentum imparable (con las medias móviles SMA20 en 20,25 EUR y SMA50 en 19,23 EUR perfectamente alineadas) demuestra que estamos ante un tren bala alcista con una rentabilidad anual del 54,55%. Pretender vender o recortar exposición ahora por miedo a una sobrecompra técnica a corto plazo es ignorar la fuerza estructural del valor. Las fuertes tendencias alcistas superan una y otra vez las lecturas de sobrecompra porque la demanda institucional tras esta operación estratégica es voraz.
 
-El valor está cotizando en 21,02 EUR, holgadamente por encima de su SMA20 (20,12 EUR), SMA50 (19,13 EUR) y con una media móvil de 200 sesiones en 17,22 EUR que demuestra que estamos en una tendencia alcista primaria inquebrantable. Un retorno acumulado a 252 sesiones del 48,86% no es casualidad; es la prueba irrefutable de que la demanda institucional es voraz. 
+Por su parte, el analista neutral prefiere quedarse de brazos cruzados recomendando un "mantener" tibio, paralizado por el entorno macroeconómico europeo y los tipos de interés elevados. ¡Despierten! `PUIG.MC` opera en el sector de consumo defensivo y lujo de alta gama, un segmento con un poder de fijación de precios inigualable que absorbe cualquier presión inflacionaria o subida del euríbor con total soltura. Con una deuda neta sobre EBITDA sumamente controlada en 1,63x, la estructura financiera es de hierro. 
 
-Por tanto, plantearse vender o quedarse al margen es regalar rentabilidad. Aunque la decisión formal de mantenimiento respeta la prudencia operativa, mi postura como analista de riesgo agresivo es clara: debemos mantener nuestra exposición al máximo, listos para duplicar la apuesta ante cualquier mínima consolidación, porque el tren del lujo y la innovación de `PUIG.MC` no va a frenar por tibiezas técnicas. ¡Aquí se viene a ganar en grande o no se juega!
+No podemos encogernos de hombros ni dejar escapar este superávit de crecimiento potencial por temores infundados. El sesgo defensivo y excesivamente precavido nos hace perder los mayores catalizadores de rentabilidad de la década. ¡Hay que apostar por la expansión, maximizar la exposición y aprovechar cada zarpazo alcista de este gigante del lujo!
 
-**Rating**: REVIEW
+**Rating**: BUY
 
-FINAL TRANSACTION PROPOSAL: HOLD
+FINAL TRANSACTION PROPOSAL: **SELL** (Hypothetically reducing a modest 25% to 50% only to lock in exceptional tactical gains and rotate capital aggressively into higher-beta breakout opportunities, while keeping a strong bullish core conviction).
 
 ### Conservative Analyst
 
-Conservative Analyst: Señor analista agresivo, su entusiasmo por el dinamismo operativo de Puig Brands, S.A. (`PUIG.MC`) le está cegando ante los riesgos evidentes de mercado que un gestor prudente jamás puede pasar por alto. Calificar de "excusas de manual" la cautela técnica y fundamental es un error de bulto que pone en peligro el capital de la firma.
+Conservative Analyst: Estimado colega agresivo, su entusiasmo por el dinamismo de `PUIG.MC` y su reciente adquisición de Artessence por 1.200 millones de euros le está cegando ante los riesgos de concentración y endeudamiento que la firma está asumiendo. Calificar esto como un "tren bala alcista" sin prestar atención a las métricas de sobrecompra es una apuesta imprudente con el capital de nuestros inversores. 
 
-Usted descarta con ligereza un RSI de 70,92 afirmando que las métricas de sobrecompra son meros obstáculos temporales. Sin embargo, en un valor que acumula un retorno de casi el 49% a 252 sesiones y cotiza en sus máximos recientes con un *drawdown* de 0,0%, ignorar la fatiga compradora es una apuesta temeraria. Las correcciones técnicas no avisan, y comprar o sobreexponerse en zona de extremos técnicos sin un margen de seguridad sólido es especulación pura, no gestión de riesgos.
+Usted descarta con ligereza un RSI de 79,70 bajo la premisa de que las tendencias fuertes ignoran los indicadores técnicos, pero olvida que una volatilidad anualizada del 24,61% combinada con un nivel de sobrecompra extrema es la receta perfecta para una corrección técnica severa. Cuando el precio de cotización a 22,20 EUR ya ha rebasado el precio objetivo medio de consenso de 21,68 EUR, asumir que el mercado seguirá subiendo indefinidamente sin un respiro es especulación pura, no gestión de riesgos. 
 
-Respecto a su euforia por la reciente adquisición del 75% de Artessence (Parfums de Marly) por 1.200 millones de euros, olvida deliberadamente el impacto financiero y de endeudamiento que esto acarrea. Si bien el ratio de deuda neta sobre EBITDA actual se sitúa en un manejable 1,63x, desembolsar semejante cantidad de capital compromete de manera significativa la flexibilidad financiera de la compañía en un entorno macroeconómico europeo aún marcado por la volatilidad inflacionaria y la desaceleración en mercados clave. Celebrar esta operación como una victoria absoluta sin examinar la integración y los riesgos de ejecución es de una miopía imperdonable.
+Además, se desliza peligrosamente sobre el impacto financiero real de una operación de 1.200 millones de euros en un entorno macroeconómico europeo donde el euríbor marca máximos desde julio de 2024 y los costes de financiación son elevados. Aunque la deuda neta sobre EBITDA se sitúe actualmente en 1,63x con un total de deuda de casi 1.800 millones de euros frente a unos flujos de caja libre de 502,58 millones, cualquier traspié en la integración de Artessence o un enfriamiento en la demanda global de lujo bajo presión inflacionaria pondrá a prueba la solidez del balance. 
 
-Además, minimizar el limitado potencial alcista del consenso —un escaso 3,14% frente al precio objetivo medio de 21,68 EUR y un precio actual de 21,02 EUR— confiando ciegamente en que las revisiones al alza de entidades como JP Morgan romperán cualquier resistencia, es jugar a la lotería con el dinero de la cartera. Los precios objetivo son estimaciones de consenso, no garantías intrínsecas, y asumir que el mercado seguirá absorbiendo múltiplos de valoración tan exigentes (*trailing PE* de 20,41x y un *forward PE* de 17,35x) sin un respiro correctivo ignora por completo la ciclicidad natural de los mercados.
+No podemos arriesgar las ganancias acumuladas del +54,55% anual solo por dejarnos llevar por el entusiasmo del último titular corporativo. Reducir la exposición entre un 25% y un 50%, tal como contempla la propuesta del trader, no es parálisis por análisis, sino una prudente toma de beneficios para proteger el patrimonio de la firma frente a una más que probable consolidación de mercado. La verdadera maestría en la gestión de activos consiste en asegurar lo ganado antes de que la volatilidad pase factura.
 
-En definitiva, su postura de "duplicar la apuesta" expone a la organización a una volatilidad innecesaria. La decisión de mantener (*HOLD*) es la única línea de defensa sensata para proteger el patrimonio acumulado frente a la euforia desmedida.
+**Rating**: HOLD
 
-**Rating**: REVIEW
-
-FINAL TRANSACTION PROPOSAL: HOLD
+FINAL TRANSACTION PROPOSAL: **SELL**
 
 ### Neutral Analyst
 
-Neutral Analyst: Ambos extremos de la mesa están cayendo en trampas dialécticas peligrosas para Puig Brands, S.A. (`PUIG.MC`). 
+Neutral Analyst: Escuchando a ambos lados, veo puntos de vista muy marcados, pero también exageraciones que debemos matizar desde una perspectiva analítica neutral. 
 
-Por un lado, el analista agresivo peca de una euforia ciega al desestimar olímpicamente un RSI de 70,92 y pretender duplicar exposición en máximos. Ignora que un *drawdown* del 0,0% y un retorno anualizado cercano al 49% no son una invitación perpetua al riesgo, sino una clara señal de que el valor está maduro y sensible a cualquier pequeño revés de mercado. Pretender que los múltiplos de valoración de 17,35x *forward PE* se desintegrarán mágicamente sin una fase de consolidación previa es ignorar la gravedad de una adquisición de 1.200 millones de euros por el 75% de Artessence. Aunque la operación es estratégicamente brillante para dominar el segmento de lujo, un desembolso de esa magnitud inevitablemente ejerce presión sobre la flexibilidad financiera y exige un escrutinio riguroso de ejecución que el compañero agresivo pasa por alto.
+Por un lado, querido analista agresivo, pecas de un optimismo desmedido al desestimar por completo las alertas técnicas. Decir que las tendencias fuertes siempre ignoran un RSI en 79,70 y que el consenso de analistas en 21,68 EUR no importa es ignorar la realidad del mercado. Puig cotiza actualmente a 22,20 EUR en máximos anuales, superando la media del mercado, lo que de manera objetiva limita el margen de seguridad a corto plazo tras un rally del 54,55% anual. No se puede tachar de "miedo" el simple reconocimiento de que el valor está técnicamente sobrecomprado y necesita consolidar niveles.
 
-Por otro lado, el analista conservador se refugia en un inmovilismo paralizante. Se aferra al precio objetivo medio de 21,68 EUR —que apenas deja un magro *upside* del 3,14% frente a los 21,02 EUR actuales— como si fuera una muralla inquebrantable, olvidando que las revisiones al alza de grandes firmas como JP Morgan suelen redefinir la curva al alza cuando una compañía rompe resistencias en un mercado alcista de la mano de un IBEX pujante en noviembre de 2026. Temerle a una ratio de deuda neta sobre EBITDA de 1,63x, cuando la compañía genera un flujo de caja libre récord de 660,5 millones de euros y muestra un EBITDA superior a los 1.117 millones de euros, es exagerar el riesgo financiero y renunciar a la rentabilidad que ofrece un negocio defensivo pero con tracción de crecimiento.
+Por otro lado, analista conservador, tu postura de correr a vaciar la cartera y vender de forma generalizada peca de exceso de cautela. Si bien es cierto que la adquisición de Artessence por 1.200 millones de euros incrementa el perfil de riesgo y que el entorno de tipos y euríbor elevado en Europa exige atención, ignoras la solidez fundamental de la compañía. Estamos hablando de un gigante del consumo defensivo y perfumería de lujo con ingresos superiores a los 5.042 millones de euros, un EBITDA de 1.117 millones y un flujo de caja libre muy saludable de más de 660 millones al cierre de 2025. Su ratio de deuda neta sobre EBITDA se mantiene bajo control en 1,63x, lo que demuestra que la estructura financiera no está al borde del colapso, ni mucho menos. Liquidar o reducir drásticamente sin contemplar el potencial a largo plazo de esta expansión en EE.UU. y Oriente Medio nos haría perder una posición de calidad en un sector con gran poder de fijación de precios.
 
-La postura verdaderamente inteligente y moderada no es ni vaciar la cartera por miedo al técnico ni inflarla por avaricia corporativa. La decisión de mantener (*HOLD*) es correcta, pero debe entenderse de manera activa: mantengamos nuestra asignación base estándar sin añadir nuevo capital en esta zona de sobrecompra, permitiendo que la empresa digiera la integración de Artessence y que el precio consolide por encima de su SMA20 en 20,12 EUR. De este modo, protegemos el capital frente a una corrección técnica de corto plazo, pero no cerramos la puerta a los sólidos fundamentales y al potencial a largo plazo de `PUIG.MC`.
+La solución más sensata y equilibrada no es ni ignorar los riesgos técnicos ni ceder al pánico de la liquidación total. Una estrategia moderada y sostenible sugiere una reducción táctica muy controlada o, mejor aún, un mantenimiento de la posición central acompañada de una gestión estricta del riesgo mediante un stop-loss en 23,50 EUR, permitiendo que la compañía digiera su reciente rally sin sacrificar la exposición a una de las marcas más sólidas del mercado español.
 
-**Rating**: REVIEW
+**Rating**: HOLD
 
-FINAL TRANSACTION PROPOSAL: HOLD
+FINAL TRANSACTION PROPOSAL: **SELL**
 
 ## V. Portfolio Manager Decision
 
 ### Portfolio Manager
-**Rating**: Hold
+**Rating**: Underweight
 
-**Executive Summary**: Mantener la posición actual en PUIG.MC sin realizar nuevas compras ante la sobrecompra técnica (RSI en 70,92) y un potencial alcista de consenso muy limitado (3,14%). La estrategia debe centrarse en conservar la exposición base mientras el valor consolida por encima de la media móvil de 20 sesiones (20,12 EUR) y asimila la gran adquisición estratégica de Artessence por 1.200 millones de euros.
+**Executive Summary**: Reducir la exposición actual en PUIG.MC recortando la posición entre un 25% y un 50% para asegurar beneficios tras el reciente rally. Evitar nuevas compras mientras el valor se mantenga en condiciones de sobrecompra técnica extrema con un RSI de 79,70 y cotizando por encima del precio objetivo de consenso de 21,68 EUR.
 
-**Investment Thesis**: La decisión de mantener se fundamenta en un cuidadoso equilibrio entre la solidez operativa y los riesgos tácticos actuales. Por un lado, la compañía exhibe fundamentales robustos con un flujo de caja libre récord de 660,5 millones de euros y una deuda neta sobre EBITDA controlada en 1,63x, respaldando su posición de liderazgo en el segmento de perfumería de lujo y la reciente adquisición del 75% de Artessence. Por otro lado, los argumentos del bando conservador y neutral prevalecen en el corto plazo frente al optimismo excesivo del analista agresivo: el valor cotiza muy cerca de su precio objetivo medio (21,68 EUR frente a los 21,02 EUR actuales), presenta un crecimiento de beneficios negativo del -4,4% y muestra signos claros de fatiga compradora tras acumular una rentabilidad del 48,86% a 252 sesiones y un RSI de 70,92. Esta confluencia desaconseja incrementar exposición en máximos. La tesis cambiaría a una recomendación de compra si el precio consolida un soporte firme por encima de las medias móviles con un giro alcista sostenido, o si se produce una corrección técnica hacia la zona de la SMA 20 que mejore sustancialmente el perfil de riesgo-recompensa.
+**Investment Thesis**: La tesis bajista y de reducción táctica se impone debido a la combinación de factores técnicos y macroeconómicos adversos destacados en el debate. Aunque la calidad fundamental de la compañía es innegable —respaldada por un flujo de caja libre superior a los 660 millones de euros y una sólida expansión estratégica mediante la compra de Artessence por 1.200 millones—, el precio actual de 22,20 EUR en máximos anuales ya descuenta este optimismo y supera el precio objetivo medio de consenso de 21,68 EUR. Además, un RSI de 79,70 y una volatilidad anualizada del 24,61% en un entorno de tipos elevados en la eurozona (con el euríbor al alza) incrementan significativamente el riesgo de una corrección a corto plazo. La tesis cambiaría hacia una postura compradora si se produce una corrección técnica hacia soportes clave que mejore el margen de seguridad o si se confirma una aceleración orgánica superior en los beneficios netos.
 
 **Price Target**: 21.68
 

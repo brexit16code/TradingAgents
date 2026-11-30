@@ -1,54 +1,70 @@
-**Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Mantener posición en `IDR.MC` (Indra Sistemas, S.A.) de manera hipotética, observando la consolidación de precios tras la presentación del plan estratégico *Forward2030* y gestionando el riesgo frente a la volatilidad de corto plazo.
+**Análisis Técnico y Fundamental de Indra Sistemas, S.A. (`IDR.MC`)**
+
+**Fecha de análisis**: 30 de noviembre de 2026  
+**Ticker**: `IDR.MC` (Bolsa de Madrid, EUR)  
+**Índice de referencia**: ^IBEX  
 
 ---
 
-### Informe de Análisis Técnico y Fundamental: IDR.MC (Indra Sistemas, S.A.)
+### 1. Contexto de Mercado y Evidencia Reciente
 
-#### 1. Contexto de Mercado y Estado Actual
-A fecha de 29 de noviembre de 2026, el valor de referencia para el análisis de la compañía tecnológica española Indra Sistemas, S.A. (`IDR.MC`, cotizada en el mercado continuo de Madrid / MCE bajo el índice de referencia IBEX 35) se sitúa en los 57,38 EUR por acción (precio de cierre registrado el 27 de noviembre de 2026). La acción muestra una rentabilidad en las últimas 511 sesiones con un cambio porcentual reciente del 1,20% en la última sesión, enmarcada dentro de un rebote generalizado de los mercados europeos y el sector tecnológico (como recogen los boletines de prensa de finales de noviembre de 2026, véase *Merca2.es* y *La Razón*).
+Durante la sesión del 30 de noviembre de 2026, las acciones de **Indra Sistemas, S.A. (`IDR.MC`)** registraron un avance diario del **2,06%**, cerrando en **58,56 EUR**. Este movimiento alcista estuvo impulsado principalmente por noticias de ámbito político y sectorial en España, destacando las expectativas de un mayor gasto en defensa bajo perspectivas políticas recientes (según coberturas de Europa Press, Demócrata y *el boletín* del 30/11/2026). 
 
-El reciente catalizador fundamental que ha impulsado la cotización y el interés de los inversores ha sido la presentación de su plan estratégico **Forward2030** (reportado por medios como *Demócrata* y *Rankia* el 25 de noviembre de 2026).
+A nivel macroeconómico, el entorno europeo muestra dinámicas mixtas: el euríbor alcanzó su nivel más alto desde julio de 2024 encareciendo hipotecas (*La Razón*, 30/11/2026), la inflación de noviembre de 2026 se moderó al 4,1% (Rankia, 27/11/2026), y las bolsas europeas han intentado prolongar un rebote generalizado a finales de noviembre.
 
-#### 2. Análisis Fundamental y Financiero
-Basado en los estados financieros y métricas de balance proporcionados en el entorno verificado:
-* **Capitalización de mercado:** 10.026.008.576 EUR (~10.030 millones de EUR).
-* **PER (Trailing PE):** 17,49x | **Forward PE:** 17,35x.
-* **Beneficio por acción (EPS):** 3,28 EUR (Trailing) y 3,31 EUR (Forward).
-* **Crecimiento de Ingresos (Revenue Growth):** 22,7% interanual.
-* **Crecimiento de Beneficios (Earnings Growth):** 77,9%.
-* **Rentabilidad sobre Recursos Propios (ROE):** 26,33%.
-* **Márgenes de Beneficio (Profit Margins):** 7,69%.
-* **EBITDA:** 815.347.008 EUR (con un ratio Deuda Neta / EBITDA de -1,44x, lo que refleja una sólida posición de caja neta, respaldada por un total de caja de 2.611.699.968 EUR frente a una deuda total de 1.441.100.032 EUR).
-* **Dividendo:** Rentabilidad por dividendo (*dividend yield*) del 0,52% (con un dividendo por acción de 0,30 EUR y un *payout ratio* muy conservador del 10,56%).
-* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) se sitúa en 71,32 EUR (con un rango entre 50,0 EUR de mínimo y 91,5 EUR de máximo), abarcando la opinión de 16 analistas, lo que arroja un potencial de revalorización (*consensus upside pct*) aproximado del 24,30%.
+### 2. Análisis Técnico
 
-#### 3. Análisis Técnico y de Indicadores Seleccionados
-Siguiendo las directrices de selección de indicadores no redundantes y complementarios para evaluar la condición de mercado de `IDR.MC`:
+Los datos técnicos cerrados a 30 de noviembre de 2026 para `IDR.MC` muestran:
+* **Precio de cierre**: 58,56 EUR
+* **RSI (14)**: 53,72, situándose en una zona neutral (sin sobrecompra ni sobreventa inminente).
+* **MACD**: -1,36 con una línea de señal en -1,81. El histograma muestra una convergencia positiva que refleja la recuperación reciente de los precios.
+* **Medias Móviles**: 
+  * SMA 20: 56,41 EUR
+  * SMA 50: 59,42 EUR
+  * SMA 200: 55,90 EUR
+* **Volatilidad (anualizada)**: 39,75%
+* **Drawdown actual**: -10,46% respecto a máximos recientes.
+* **Rendimientos**: Retorno a 21 sesiones de -8,33%; a 63 sesiones de -2,85%; y a 252 sesiones del +24,78%.
 
-1. **`close_50_sma` (SMA 50 - Media Móvil Simple de 50 sesiones):** Situada como referencia de medio plazo con un nivel de precio de referencia de 59,48 EUR. El precio actual (57,38 EUR) cotiza ligeramente por debajo de esta media, indicando una fase de consolidación a medio plazo tras el retroceso mensual.
-2. **`close_200_sma` (SMA 200 - Media Móvil Simple de 200 sesiones):** Ubicada en los 55,87 EUR. El hecho de que la cotización se mantenga por encima de la SMA de 200 confirma que la estructura de tendencia a largo plazo sigue siendo alcista a pesar de la reciente corrección.
-3. **`rsi` (RSI de 14 periodos):** Registra un valor neutral de 50,86, lo que indica ausencia de sobrecompra o sobreventa extrema, sugiriendo un equilibrio temporal entre compradores y vendedores tras el impulso del plan *Forward2030*.
-4. **`macd` y `macds` (MACD y Línea de Señal):** El valor del MACD es -1,76 y el de su señal (`macd_signal`) es -1,92. Aunque continúan en terreno ligeramente negativo por el retroceso acumulado de las últimas 21 sesiones (-12,26%), el histograma y la posición relativa sugieren una moderación del impulso bajista previo y el inicio de una convergencia técnica positiva impulsada por el reciente rebote.
-5. **`atr` (Average True Range):** La volatilidad porcentual anualizada de la acción se sitúa en el 39,56%, lo que demanda dimensionar adecuadamente las posiciones y establecer stop-losses holgados para evitar salidas prematuras por el ruido de mercado.
-6. **`boll_ub` y `boll_lb` (Bandas de Bollinger Superior e Inferior):** Construidas sobre una media móvil de 20 sesiones (`sma20` en 56,72 EUR). El precio actual (57,38 EUR) se mueve ligeramente por encima de la banda central, recuperándose desde zonas próximas a la banda inferior durante el recente drawdown de -12,26% a 21 sesiones.
+*Selección de indicadores complementarios recomendados para el seguimiento de la estrategia:*
+1. `close_50_sma`: Para identificar la dirección de tendencia a medio plazo y actuar como resistencia dinámica.
+2. `close_200_sma`: Como referencia estructural de largo plazo.
+3. `close_10_ema`: Para capturar giros rápidos de momentum a corto plazo.
+4. `macd`: Para evaluar divergencias y cambios en la fuerza del movimiento.
+5. `macds`: Como línea de activación para cruces de media móvil de convergencia/divergencia.
+6. `rsi`: Para controlar zonas de sobrecompra o sobreventa (nivel actual de 53,72).
+7. `boll_ub` / `boll_lb`: Bandas de Bollinger superior e inferior para monitorizar episodios de expansión de volatilidad y posibles rupturas de rango.
+8. `atr`: Para dimensionar el riesgo y fijar niveles dinámicos de *stop-loss* dada la volatilidad del 39,75%.
 
-#### 4. Evidencia y Datos de Noticias Recientes
-* **2026-11-27:** Análisis fundamental publicado por Bankinter sobre las acciones de Indra.
-* **2026-11-25:** Presentación del plan estratégico *Forward2030*, catalogado como el detonante principal que colocó a `IDR.MC` liderando las alzas del IBEX 35 en sesiones consecutivas (fuentes: *Demócrata* y *Rankia*).
-* **Contexto macroeconómico:** Clima bursátil europeo positivo a finales de noviembre de 2026, con el IBEX 35 recuperando cotas cercanas a los 19.386 puntos (*Revista Consejeros*, 27 de noviembre de 2026).
+### 3. Análisis Fundamental y Financiero
 
-#### 5. Datos Faltantes y Limitaciones
-* No se dispone de un desglose detallado en tiempo real de los flujos de órdenes institucionales más allá del volumen agregado y ratios financieros anuales cerrados.
-* Falta información específica sobre contratos de defensa o tecnología adjudicados en las últimas 48 horas posteriores al cierre de los datos.
+Con base en los estados financieros y métricas fundamentales disponibles:
+* **Capitalización de mercado**: ~10.232 millones de EUR.
+* **Ingresos (2025)**: 5.456,65 millones de EUR (frente a 4.842,86 millones en 2024 y 4.343,07 millones en 2023), demostrando un crecimiento sólido de la cifra de negocios (`revenueGrowth`: 22,7%).
+* **Beneficio Neto (2025)**: 435,83 millones de EUR (frente a 277,54 millones en 2024 y 205,75 millones en 2023), con un crecimiento de beneficios (`earningsGrowth`) del 77,9%.
+* **Métricas de valoración**:
+  * PER histórico (`trailingPE`): 17,85x
+  * PER estimado (`forwardPE`): 17,71x
+  * Precio/Valor en libros (`priceToBook`): 4,92x
+  * EV/EBITDA: 11,29x
+* **Solidez y Liquidez**: Deuda total de 1.441,10 millones de EUR (o 3.358,24 millones según balance consolidado 2025) frente a un efectivo de 2.611,70 millones de EUR, situando la ratio deuda neta/EBITDA en terreno negativo (-1,44x), lo que denota una posición de caja neta robusta.
+* **Flujos de caja**: Flujo de caja operativo de 2.504,74 millones de EUR (o 516,24 millones según desglose de estados 2025), mientras que el flujo de caja libre (*Free Cash Flow*) reportado muestra -106,61 millones de EUR (o 378,46 millones en base al cierre de cuentas 2025 por variaciones en capex y circulante).
+* **Consenso de analistas**: El precio objetivo medio (*targetMeanPrice*) se sitúa en **71,32 EUR**, con un rango que va desde un mínimo de 50,00 EUR hasta un máximo de 91,50 EUR (respaldado por 16 opiniones de analistas), lo que arroja un potencial alcista de consenso (*consensus_upside_pct*) aproximado del **21,79%**.
+
+### 4. Datos Faltantes y Advertencias
+* No se dispone de un desglose detallado intrasesión en tiempo real por hora, limitándose a los agregados diarios y snapshots oficiales aportados.
+* Las estimaciones de analistas y precios objetivos son opiniones de consenso y no constituyen una garantía de valor intrínseco futuro.
 
 ---
 
-### Resumen en Tabla Clave (`IDR.MC`)
+### Tabla Resumen Clave
 
-| Categoría / Métrica | Valor / Dato Clave | Implicación Analítica |
+| Métrica / Indicador | Valor Actual / Referencia | Comentario / Implicación |
 | :--- | :--- | :--- |
-| **Precio de Cierre** | 57,38 EUR (27/11/2026) | Rebote técnico reciente apoyado por el plan *Forward2030*. |
-| **Capitalización Bursátil** | ~10.026 Millones EUR | Gran empresa tecnológica y de defensa dentro del IBEX 35. |
-| **PER (Trailing / Forward)** | 17,49x / 17,35x | Valoración razonable frente al crecimiento proyectado de beneficios (77,9%). |
-| **Salud Financiera** | Deuda N
+| **Precio de Cierre (`IDR.MC`)** | 58,56 EUR | Subida diaria del 2,06% apoyada en expectativas de defensa. |
+| **RSI (14)** | 53,72 | Zona neutral, sin señales extremas de sobrecompra/sobreventa. |
+| **Medias Móviles (SMA 20 / 50 / 200)** | 56,41 / 59,42 / 55,90 EUR | Precio cotiza por encima de la SMA 20 y 200, testeando la resistencia de la SMA 50. |
+| **Capitalización Bursátil** | 10.232 millones de EUR | Gran capitalización dentro del mercado español y sector tecnológico/defensa. |
+| **Ingresos y Beneficio Neto (2025)** | 5.456M EUR / 435M EUR | Sólida expansión interanual en la línea de ingresos y rentabilidad neta. |
+| **PER Estimado (`forwardPE`)** | 17,71x | Valoración razonable en línea con los múltiplos históricos del sector. |
+| **Precio Objetivo Consenso** | 71,32 EUR | Implica un

@@ -1,40 +1,73 @@
-**Rating**: HOLD
+**Rating**: REVIEW
 
-### Informe de Investigación y Análisis Macroeconómico y de Mercado para `IAG.MC` (International Consolidated Airlines Group S.A.)
+**FINAL TRANSACTION PROPOSAL**: REVIEW
 
-#### 1. Contexto de Mercado y Datos Bursátiles (`IAG.MC`)
-A fecha de 29 de noviembre de 2026, la cotización de cierre más reciente para `IAG.MC` (en la Bolsa de Madrid, denominación en EUR) se sitúa en **5,32 EUR** (sesión del 27 de noviembre de 2026). El valor muestra una rentabilidad positiva a corto y medio plazo, registrando un retorno a 21 sesiones del 8,31% y a 252 sesiones del 21,19%. La capitalización bursátil de la compañía asciende aproximadamente a **22.978 millones de EUR**.
+### Informe de Investigación y Análisis de Mercado: IAG.MC (International Consolidated Airlines Group S.A.)
 
-*   **Indicadores Técnicos:** RSI de 14 sesiones en **54,23** (neutral/alcista moderado), MACD en **0,07** (con línea de señal en 0,08), y una volatilidad del **28,05%**. La cotización se encuentra por encima de sus medias móviles clave (SMA 20 en 5,30 EUR, SMA 50 en 5,11 EUR y SMA 200 en 4,87 EUR), lo que denota una tendencia alcista sostenida.
-*   **Fundamentales y Valoración:** 
-    *   PER histórico (Trailing PE) de **8,18x** y PER forward de **7,18x**.
-    *   Ratio Precio/Valor en Libros (P/B): **2,73x**.
-    *   EV/EBITDA: **4,72x**.
-    *   Deuda total de 13.867 millones de EUR (frente a 9.175 millones de EUR en efectivo), situando la ratio Deuda Neta/EBITDA en un nivel conservador de **0,78x**.
-    *   Rentabilidad por dividendo actual del **1,84%** (dividendo por acción de 0,10 EUR).
-    *   Precio objetivo de consenso de los analistas: **6,12 EUR** (con un rango entre 5,30 EUR y 7,00 EUR a partir de 11 opiniones), lo que arroja un potencial de revalorización (*consensus upside*) del **15,13%**.
+#### 1. Resumen de la Empresa e Identidad
+* **Ticker:** `IAG.MC`
+* **Empresa:** International Consolidated Airlines Group S.A.
+* **Clasificación de Negocio:** Industriales / Aerolíneas
+* **Bolsa:** Madrid (MCE), cotizado en EUR.
+* **Benchmark:** ^IBEX
 
-#### 2. Noticias y Catalizadores Recientes
-Durante la última semana de noviembre de 2026, la actualidad corporativa y sectorial de `IAG.MC` ha estado marcada por varios hitos relevantes:
-*   **Dinámica Bursátil y Recompra de Acciones:** La compañía ha acelerado su programa de recompra de acciones (*share buyback*), sumando más de 6,5 millones de títulos en una sola semana, lo que ha impulsado la confianza de los inversores y ha llevado a `IAG.MC` a aproximarse a la marca de los 25.000 millones de euros en capitalización bursátil (fuente: *CapitalMadrid*, 27-Nov-2026; *Demócrata*, 23-Nov-2026).
-*   **Factores de Costes (Queroseno):** Informes técnicos y de mercado destacan la aparición de una figura de bandera alcista en la cotización de `IAG.MC`, apoyada por la reciente caída en los precios del queroseno, un insumo crítico para la estructura de costes de las aerolíneas del grupo (Iberia, British Airways, Vueling, etc.) (fuente: *Invezz*, 27-Nov-2026).
-*   **Remuneración al Accionista:** `IAG.MC` figura entre las grandes cotizadas europeas que preparan pagos de dividendos de cara a la campaña navideña, reforzando su atractivo por retribución al accionista (fuente: *Demócrata*, 26-Nov-2026).
+---
 
-#### 3. Entorno Macroeconómico
-*   **Inflación y Tipos:** La tasa de IPC en la eurozona y España muestra moderación (con lecturas recientes en torno al 4,1% en noviembre de 2026), mientras los mercados europeos continúan prolongando un rebote generalizado impulsado por sectores tecnológicos y bancarios.
-*   **Sentimiento Bursátil Europeo:** Las bolsas europeas han registrado fuertes subidas semanales a pesar de signos de ralentización en economías como la francesa, con analistas proyectando un tono favorable para el mercado de renta variable europea hacia 2027 (fuentes: *Negocios.com*, *Bolsamania*, 27-Nov-2026).
+#### 2. Datos de Precio, Técnicos y Valoración (A fecha de 30 de noviembre de 2026)
+* **Precio de Cierre:** 5,33 EUR (+0,15% en la sesión).
+* **Indicadores Técnicos:** 
+  * RSI (14): 54,57 (neutral/moderado).
+  * MACD: 0,066 (señal: 0,083).
+  * Volatilidad anualizada (509 sesiones): 27,99%.
+  * Distancia al máximo / Drawdown: -5,97%.
+  * Medias Móviles: SMA 20 en 5,32 EUR; SMA 50 en 5,11 EUR; SMA 200 en 4,87 EUR. El valor se encuentra cotizando por encima de sus principales medias móviles de medio y largo plazo.
+  * Rentabilidades recientes: +10,20% a 21 días, +8,80% a 63 días, +20,10% a 252 días. Supera al benchmark en 63 días por +10,75 puntos porcentuales (*relative63_pp*).
+* **Fundamentales y Valoración:**
+  * Capitalización bursátil: ~23.013 millones de EUR.
+  * PER histórico (Trailing PE): 8,19x; PER estimado (Forward PE): 7,19x.
+  * Ratio Precio/Valor en Libros (P/B): 2,73x.
+  * Valor de Empresa / EBITDA (EV/EBITDA): 4,72x.
+  * Deuda Total: ~13.867 millones de EUR; Efectivo Total: ~9.175 millones de EUR; Deuda Neta / EBITDA: 0,78x.
+  * Dividendos: Rentabilidad por dividendo (*dividend yield*) del 1,85% al 1,88% (dividendo por acción de 0,10 EUR con un *payout ratio* del 15,19%).
+  * Consenso de analistas: Precio objetivo medio de 6,12 EUR (con un rango entre 5,30 EUR y 7,00 EUR basándose en 11 analistas), lo que arroja un potencial alcista de consenso (*consensus_upside_pct*) del 14,96%.
 
-#### 4. Asunciones, Datos Faltantes y Riesgos
-*   **Datos Faltantes:** Los datos de *return on equity* (ROE), flujo de caja operativo y flujo de caja libre (*free cash flow*) correspondientes al último periodo de desglose detallado constan como nulos o no disponibles en la instantánea analítica automatizada, aunque los estados financieros anuales de cierre de 2025 reflejan unos ingresos totales de 33.213 millones de EUR, un beneficio neto de 3.342 millones de EUR y un EBITDA de 7.951 millones de EUR.
-*   **Valoración y Método:** El método de valoración se apoya en múltiplos de mercado (PER forward de 7,18x y EV/EBITDA de 4,72x) en comparación con la mediana del sector industrial y de infraestructuras/aerolíneas, combinados con el consenso de analistas (*target mean price* de 6,12 EUR).
-*   **Riesgos:** La volatilidad inherente al sector del transporte aéreo (dependencia de la macroeconomía global, sensibilidad a eventos geopolíticos, evolución de la demanda de pasajeros de negocios y ocio, y fluctuación del precio del petróleo).
+---
 
-| Concepto Clave | Valor / Estado Actual | Implicación Analítica |
-| :--- | :--- | :--- |
-| **Precio de Cierre (`IAG.MC`)** | 5,32 EUR (27-Nov-2026) | Consolidación por encima de la SMA de 20 y 50 sesiones. |
-| **PER Forward** | 7,18x | Valuación atractiva frente al promedio histórico del sector aerocomercial. |
-| **Deuda Neta / EBITDA** | 0,78x | Posición de balance sólida y desapalancada tras la recuperación post-pandemia. |
-| **Consenso de Analistas** | 6,12 EUR (Upside: +15,13%) | Potencial alcista moderado según el panel de 11 analistas. |
-| **Catalizadores Operativos** | Recompra acelerada y abaratamiento del queroseno | Soporte fundamental para los márgenes operativos a corto plazo. |
+#### 3. Estados Financieros Clave (Cifras Anuales)
+* **Cuenta de Resultados:**
+  * Ingresos Totales: 33.213 M€ (2025) vs. 32.100 M€ (2024) y 29.453 M€ (2023).
+  * EBITDA: 7.951 M€ (2025) vs. 6.829 M€ (2024) y 6.214 M€ (2023).
+  * Beneficio Neto: 3.342 M€ (2025) vs. 2.732 M€ (2024) y 2.655 M€ (2023).
+* **Flujo de Caja:**
+  * Flujo de Caja Operativo: 6.588 M€ (2025) y 6.372 M€ (2024).
+  * Gasto de Capital (CapEx): -3.442 M€ (2025) y -2.816 M€ (2024).
+  * Flujo de Caja Libre (Free Cash Flow): 3.146 M€ (2025) y 3.556 M€ (2024).
+* **Balance:**
+  * Activos Totales: 42.849 M€ (2025).
+  * Fondos Propios (Stockholders Equity): 7.588 M€ (2025).
 
-FINAL TRANSACTION PROPOSAL: HOLD
+---
+
+#### 4. Análisis de Noticias Recientes y Contexto Macroeconómico
+* **Noticias Corporativas y de Sector:**
+  * *Expansión (30-11-2026):* Destaca que IAG, junto a valores como Puig y Amadeus, se ha disparado y ha impulsado al IBEX 35 cerca de un 4% durante el mes de noviembre.
+  * *CapitalMadrid (27-11-2026):* IAG exhibe notable fortaleza bursátil acercándose a los 25.000 millones de euros de capitalización.
+  * *Demócrata (26-11-2026):* IAG figura entre las diez cotizadas que repartirán dividendos de cara a la campaña navideña, liderando los pagos junto a Sabadell y Mapfre.
+  * *Bankinter (27-11-2026):* Publicación del análisis favorable de los últimos resultados de la compañía.
+* **Contexto Macroeconómico (España / Europa):**
+  * *La Razón (30-11-2026):* El euríbor alcanza su nivel más alto desde julio de 2024, encareciendo las hipotecas en torno a 1.080 euros al año, lo que podría incidir en la renta disponible de los consumidores en el mercado doméstico.
+  * *Rankia (27-11-2026):* El IPC de noviembre de 2026 en España baja al 4,1%.
+  * *Bolsamania / Merca2.es (27-11-2026):* Las bolsas europeas prolongan su rebote generalizado, con previsiones optimistas de firmas como Ostrum AM de cara al 2027 a pesar de un nuevo régimen de riesgos.
+
+---
+
+#### 5. Evidencia de Apoyo y Contradictoria (Argumentos a Favor y en Contra)
+
+* **Evidencia de Apoyo (Bullish):**
+  * Sólido comportamiento técnico reciente (cotizando por encima de la SMA de 20, 50 y 200 periodos, superando al mercado general en el corto/medio plazo).
+  * Crecimiento secuencial positivo en ingresos, EBITDA y beneficio neto hasta el cierre del ejercicio 2025, respaldando la generación de caja libre por encima de los 3.100 millones de euros.
+  * Multiplicadores de valoración atractivos en comparación con sus estimaciones de beneficios a futuro (Forward PE de ~7,19x y EV/EBITDA de 4,72x), junto a un ratio de endeudamiento contenido (Deuda Neta/EBITDA de 0,78x).
+  * Retorno al dividendo, reforzando la confianza del inversor minorista e institucional de cara a las fechas navideñas.
+* **Evidencia Contraria / Riesgos (Bearish):**
+  * El entorno macroeconómico europeo muestra presiones inflacionarias (IPC en 4,1% en noviembre de 2026) y tipos hipotecarios elevados por el repunte del euríbor, lo que podría desacelerar el consumo discrecional en viajes.
+  * El sector de aerolíneas es cíclico por naturaleza y altamente sensible a factores exógenos (como el coste del combustible o tensiones

@@ -1,11 +1,11 @@
-**Action**: Buy
+**Action**: Hold
 
-**Reasoning**: Banco Santander cotiza en 10,90 EUR con un atractivo forward P/E de 8,75x y un fuerte consenso de analistas que proyecta un precio objetivo medio de 13,70 EUR, lo que respalda la recomendación de sobreponderar. El valor ha perforado recientemente resistencias técnicas con un RSI neutral en 50,48, permitiendo una entrada táctica apoyada en sus sólidos fundamentales y rentabilidad.
+**Reasoning**: A pesar de que los fundamentos a largo plazo de SAN.MC son atractivos con un PER forward de 8,71x y un consenso alcista en 13,70 EUR, la presión técnica a corto plazo mantiene el precio cotizando por debajo de las medias móviles clave de 50 y 200 sesiones. La volatilidad anualizada del 34,76% y los riesgos macroeconómicos actuales aconsejan mantener la exposición actual sin realizar nuevas compras hasta superar resistencias clave o consolidar soportes.
 
-**Entry Price**: 10.902
+**Entry Price**: not provided
 
-**Stop Loss**: 10.145
+**Stop Loss**: 10.74
 
-**Position Sizing**: 3.5% of portfolio
+**Position Sizing**: 5% of portfolio
 
-FINAL TRANSACTION PROPOSAL: **BUY**
+FINAL TRANSACTION PROPOSAL: **HOLD**

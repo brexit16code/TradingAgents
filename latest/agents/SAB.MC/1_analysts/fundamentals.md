@@ -1,60 +1,59 @@
-**Rating**: REVIEW
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: HOLD
 
-**FINAL TRANSACTION PROPOSAL:** HOLD
+### Informe Fundamental de Banco de Sabadell, S.A. (`SAB.MC`)
 
-***
-
-### Informe Fundamental Integral: Banco Sabadell, S.A. (`SAB.MC`)
-
-Fecha de análisis: 29 de noviembre de 2026  
-Cotización de referencia: 3,561 EUR (cierre al 27/11/2026, fuente: `SAB.MC` Yahoo Finance / datos proporcionados)  
-Bolsa de cotización: Bolsas y Mercados Españoles (MCE), Sector Financiero / Bancos Diversificados, divisa EUR, índice de referencia `^IBEX`.
+Este informe recopila y analiza la información fundamental, financiera y de mercado disponible para **Banco de Sabadell, S.A. (`SAB.MC`)** cotizada en la bolsa de Madrid (MCE) y perteneciente al sector financiero y de banca diversificada. Toda la información procede de los datos y titulares recopilados al 30 de noviembre de 2026.
 
 ---
 
-### 1. Perfil de la Compañía y Contexto de Negocio
-Banco de Sabadell, S.A. (`SAB.MC`) es uno de los principales grupos bancarios de España, con una sólida presencia en banca comercial, corporativa y de particulares, además de operaciones internacionales relevantes (como a través de su filial TSB en el Reino Unido). El modelo de negocio se centra en la generación de margen de intereses, comisiones por servicios financieros y gestión de activos, operando dentro del sector de servicios financieros diversificados en Europa.
+### 1. Perfil de la Compañía y Contexto de Mercado
+* **Identidad:** Banco de Sabadell, S.A. (`SAB.MC`)
+* **Sector / Industria:** Financial Services / Banks - Diversified
+* **Capitalización de Mercado:** 16.632.896.512 EUR (~16.63 MM EUR)
+* **Precio de Cierre (30/11/2026):** 3,557 EUR
+* **Rango de Opinión de Analistas:** El precio objetivo medio de consenso (*targetMeanPrice*) se sitúa en **3,727 EUR**, con un rango bajo de **2,30 EUR** y un rango alto de **4,50 EUR**, basado en las estimaciones de 20 analistas. El potencial de revalorización (*consensus_upside_pct*) desde el precio actual es del **4,78%**.
+* **Contexto de Operaciones Corporativas (OPA):** A finales de noviembre de 2026, la actualidad bursátil y corporativa sigue muy marcada por la OPA de BBVA sobre la entidad. Declaraciones recientes del consejero delegado César González-Bueno (publicadas el 27 de noviembre de 2026 en *Estrategias de Inversión*) estiman que la aceptación de dicha OPA rondará el 30%. Asimismo, la entidad destaca en la temporada navideña por su política de retribución al accionista y reparto de dividendos.
 
-### 2. Análisis de Estados Financieros y Fundamentales
-A partir de la información financiera y de fundamentales proveída en el snapshot a fecha de noviembre de 2026:
+---
 
-*   **Capitalización Bursátil**: 16.651.601.920,00 EUR (~16.65 mil millones de euros).
-*   **Valoración (PER y Múltiplos)**:
-    *   *Trailing P/E*: 14,244x
-    *   *Forward P/E*: 10,672x (con un Forward EPS estimado de 0,334 EUR frente a un Trailing EPS de 0,25 EUR).
-    *   *Price to Book (P/B)*: 1,39x (sobre un valor contable por acción de 2,559 EUR).
-    *   *Valoración relativa sectorial*: Etiquetada como "PER relativo intermedio", con una mediana del PER forward de peers en 10,11x y un ratio respecto a sus pares de 1,055 (incluyendo entidades de referencia como `SAN.MC`, `BBVA.MC`, `CABK.MC`, `BKT.MC`, `UNI.MC`).
-*   **Dividendos**:
-    *   *Dividend Yield*: 1,97% (Dividend Rate de 0,07 EUR).
-    *   *Payout Ratio*: 28,51%, lo que refleja una política de retribución prudente y sostenible con margen de cobertura por beneficios. En las noticias recientes de finales de noviembre de 2026 se destaca a `SAB.MC` entre las cotizadas que repartirán dividendos de cara a la campaña navideña (fuente: *Demócrata*, 27/11/2026).
-*   **Evolución Histórica de Resultados (Ingresos y Beneficio Neto)**:
-    *   *Ejercicio 2023*: Total Revenue de 6.282.439.000 EUR; Net Income de 1.332.181.000 EUR.
-    *   *Ejercicio 2024*: Total Revenue de 5.141.263.000 EUR; Net Income de 1.826.805.000 EUR.
-    *   *Ejercicio 2025*: Total Revenue de 4.882.892.000 EUR; Net Income de 1.775.411.000 EUR.
-    *   *Crecimiento*: Se observa una contracción moderada en los ingresos totales (-15,1% reportado en crecimiento de ingresos), compensada por la estabilidad y robustez del beneficio neto y márgenes de beneficio (profit margins del 41,56%), impulsados por la eficiencia operativa y el entorno de tipos de interés de los últimos años.
-*   **Balance y Solvencia**:
-    *   *Total de Activos (2025)*: 245.392.394.000 EUR (crecimiento progresivo desde los 235.172.955.000 EUR de 2023).
-    *   *Patrimonio Neto (Stockholders Equity)*: 14.047.096.000 EUR en 2025.
-    *   *Deuda Total*: 22.534.811.000 EUR en 2025 (reducción importante frente a los 32.366.982.000 EUR registrados al cierre de 2024). *Nota metodológica*: No se aplican reglas industriales de deuda/EBITDA a entidades bancarias.
-*   **Flujos de Caja (Cash Flow)**:
-    *   *Operating Cash Flow (2025)*: 1.677.979.000 EUR.
-    *   *Free Cash Flow (2025)*: 1.067.184.000 EUR (tras Capex de -610.795.000 EUR). *(Nota: Los flujos operativos de 2023 y 2024 muestran valores negativos netos típicos en ciertos formatos consolidados bancarios por variaciones en activos/pasivos de intermediación financiera).*
+### 2. Análisis Financiero y de Resultados
 
-### 3. Análisis Técnico y Comportamiento de Mercado
-*   **Precio de Cierre**: 3,561 EUR (27/11/2026).
-*   **Medias Móviles**: SMA20 situada en 3,617 EUR, SMA50 en 3,593 EUR y SMA200 en 3,192 EUR. El precio cotiza ligeramente por debajo de su media de 20 y 50 sesiones, pero mantiene una estructura alcista de medio/largo plazo por encima de la media de 200 sesiones.
-*   **Indicadores de Momentum**:
-    *   *RSI (14)*: 48,20 (zona neutral, sin sobreventa ni sobrecompra).
-    *   *MACD*: -0,0186, con línea de señal en 0,0038 (sesgo plano a ligeramente bajista en el corto plazo).
-*   **Volatilidad y Retornos**: Volatilidad anualizada del 26,66%, con un rendimiento a 252 días (anual) del +33,15% y un drawdown actual moderado del -5,47%.
+#### A. Cuenta de Resultados (Income Statement)
+Histórico de ingresos totales y beneficio neto (en EUR):
+* **Ejercicio 2025:** Total Revenue = 4.882.892.000 EUR | Net Income = 1.775.411.000 EUR
+* **Ejercicio 2024:** Total Revenue = 5.141.263.000 EUR | Net Income = 1.826.805.000 EUR
+* **Ejercicio 2023:** Total Revenue = 6.282.439.000 EUR | Net Income = 1.332.181.000 EUR
 
-### 4. Consenso de Analistas y Perspectivas
-*   **Precio Objetivo Consenso**: Media de 3,713 EUR (rango entre un objetivo mínimo de 2,30 EUR y un objetivo máximo de 4,50 EUR), analizado a partir de 20 opiniones de analistas.
-*   **Upside de Consenso**: 4,28% respecto al precio de cierre actual de 3,561 EUR.
+*Análisis:* Se observa una contracción moderada en los ingresos totales entre 2023 y 2025 (desde 6,28 mil millones hasta 4,88 mil millones), reflejando un entorno de tipos y márgenes cambiantes. Sin embargo, la eficiencia y control de costes han permitido sostener un beneficio neto elevado y estable en torno a los 1.775 millones de euros en 2025.
 
-### 5. Datos Faltantes y Limitaciones
-*   No se dispone de datos de transacciones de iniciados (*insider transactions*) en la instantánea actual.
-*   Los indicadores de EBITDA y Net Debt/EBITDA no aplican ni se encuentran operativos para el análisis de entidades financieras bajo los criterios prudenciales estándar.
+#### B. Balance de Situación (Balance Sheet)
+Evolución de activos, deuda total y patrimonio neto (Stockholders' Equity):
+* **Ejercicio 2025:** Total Assets = 245.392.394.000 EUR | Total Debt = 22.534.811.000 EUR | Stockholders Equity = 14.047.096.000 EUR
+* **Ejercicio 2024:** Total Assets = 239.597.927.000 EUR | Total Debt = 32.366.982.000 EUR | Stockholders Equity = 14.998.139.000 EUR
+* **Ejercicio 2023:** Total Assets = 235.172.955.000 EUR | Total Debt = 30.112.199.000 EUR | Stockholders Equity = 13.844.993.000 EUR
 
-### 6. Conclusión y Recomendación Operativa (Trader Insights)
-Banco Sabadell (`SAB.MC`) muestra fundamentales estables, con márgenes de beneficio elevados (>41%) y un beneficio neto consolidado por encima de los 1.750 millones de euros en el último ejercicio fiscal reportado. No obstante, cotiza muy cerca de su precio objetivo de consenso de analistas (3,71 EUR), lo que limita el potencial de revalorización a corto plazo implícito
+*Análisis:* El balance muestra una expansión constante en el volumen total de activos, alcanzando los ~245,4 mil millones de euros en 2025. Destaca positivamente una reducción significativa de la deuda total en el ejercicio 2025 (hasta 22,53 mil millones frente a los 32,37 mil millones de 2024), fortaleciendo la solvencia patrimonial del banco.
+
+#### C. Flujos de Caja (Cash Flow)
+* **Ejercicio 2025:** Operating Cash Flow = 1.677.979.000 EUR | Capital Expenditure = -610.795.000 EUR | Free Cash Flow = 1.067.184.000 EUR
+* **Ejercicio 2024:** Operating Cash Flow = -11.063.733.000 EUR | Capital Expenditure = -552.186.000 EUR | Free Cash Flow = -11.615.919.000 EUR
+* **Ejercicio 2023:** Operating Cash Flow = -10.523.303.000 EUR | Capital Expenditure = -532.505.000 EUR | Free Cash Flow = -11.055.808.000 EUR
+
+*Nota metodológica:* Los flujos de caja operativos y libres en entidades bancarias suelen reflejar grandes oscilaciones debido a variaciones en activos y pasivos de operación interbancaria y comercial. En 2025, el flujo de caja libre (*Free Cash Flow*) se recupera positivamente hasta superar los 1.067 millones de euros.
+
+---
+
+### 3. Valoración y Ratios Clave
+* **PER (Trailing PE):** 14,23x
+* **PER Forward (Forward PE):** 10,66x (con un BPA estimado (*forwardEps*) de 0,334 EUR frente a un BPA histórico (*trailingEps*) de 0,25 EUR).
+* **Precio / Valor en Libros (Price to Book):** 1,39x (con un valor contable por acción (*bookValue*) de 2,559 EUR).
+* **Rentabilidad por Dividendo (Dividend Yield):** 1,97% (Dividend Rate de 0,07 EUR por acción, payout ratio del 28,51%). *Nota:* Existen expectativas de mercado e información sobre calendarios de pagos navideños en el sector, lo cual atrae el interés de inversores por dividendo.
+* **Márgenes y Rentabilidad:** Margen de beneficio (*profitMargins*) elevado del **41,57%** y una Rentabilidad sobre el Patrimonio (*ROE*) del **8,90%**.
+* **Valoración Relativa:** De acuerdo con los datos de pares (`SAB.MC`, `SAN.MC`, `BKT.MC`, `BBVA.MC`, `CABK.MC`, `UNI.MC`), la valoración presenta un PER relativo intermedio (`PER relativo intermedio`), con un ratio de 1,06x respecto a la mediana del sector (mediana de PER forward de los pares en 10,02x).
+
+---
+
+### 4. Análisis Técnico Resumido
+* **Medias Móviles:** La cotización de 3,557 EUR se encuentra ligeramente por debajo de su SMA20 (3,620 EUR) y SMA50 (3,590 EUR), pero mantiene una estructura alcista de medio-largo plazo al situarse por encima de la SMA200 (3,196 EUR).
+* **

@@ -2,67 +2,52 @@
 
 **FINAL TRANSACTION PROPOSAL**: HOLD
 
-A continuación se presenta el informe detallado sobre **Laboratorios Farmaceuticos Rovi, S.A. (`ROVI.MC`)**, estructurado en español con base en los datos financieros, técnicos y macroeconómicos suministrados en la evidencia adjunta, con fecha de corte al 29 de noviembre de 2026.
+---
+
+### Informe de Análisis Macroeconómico y Sectorial: Laboratorios Farmaceuticos Rovi, S.A. (`ROVI.MC`)
+
+#### 1. Contexto Macrofinanciero Actual (Noviembre de 2026)
+El análisis del entorno macroeconómico global y doméstico a finales de noviembre de 2026 muestra señales mixtas en los mercados europeos e ibéricos:
+* **Tipos de interés e inflación:** El euríbor ha registrado niveles máximos desde julio de 2024, encareciendo significativamente las hipotecas y la financiación (con un impacto estimado de unos 1.080 euros al año por hipoteca media, según datos de *La Razón* del 30 de noviembre de 2026). Por su parte, la inflación interanual en España (IPC de noviembre de 2026) se moderó hasta el 4,1% (*Rankia*), manteniendo la presión sobre el poder adquisitivo de los ahorradores y el coste de capital corporativo.
+* **Comportamiento bursátil:** Las bolsas europeas y el IBEX 35 han mostrado un tono de rebote reciente (el IBEX cerrando en torno a los 19.386 puntos a finales de noviembre), impulsadas por un optimismo estacional y proyecciones favorables de gestoras como Ostrum AM para 2027, a pesar de la persistencia de riesgos macro y el menor dinamismo económico en países clave como Francia.
+
+#### 2. Fundamentos y Situación Financiera de `ROVI.MC`
+Conforme a la información financiera y de mercado más reciente disponible a 30 de noviembre de 2026:
+* **Perfil de la compañía:** Laboratorios Farmaceuticos Rovi, S.A. opera en el sector de la salud (*Drug Manufacturers - Specialty & Generic*), cotizando en la Bolsa de Madrid (`ROVI.MC`) bajo la divisa EUR.
+* **Valoración y Múltiplos:** 
+  * Capitalización bursátil: ~3.227 millones de euros.
+  * Precio actual de cotización: 63,10 EUR (con un rango de 52 semanas que refleja una volatilidad del 27,4% y una caída desde máximos o *drawdown* del -24,96%).
+  * Ratio P/E histórico (*trailing PE*): 15,70x; P/E adelantado (*forward PE*): 19,09x.
+  * Ratio EV/EBITDA: 16,87x.
+  * Beneficio por acción (EPS actual): 4,02 EUR; EPS estimado a futuro (*forward EPS*): 3,31 EUR.
+* **Cuentas y Estructura de Capital:**
+  * Ingresos totales en el ejercicio 2025: 743,48 millones de euros (frente a los 763,75 millones de 2024 y 829,51 millones de 2023, reflejando una normalización pospandemia de los contratos de fabricación a terceros).
+  * Beneficio neto en 2025: 140,44 millones de euros (margen neto aproximado del 24,8%).
+  * Solvencia y Liquidez: Total de deuda de 100,9 millones de euros frente a un total de caja de 70,9 millones (Deuda Neta / EBITDA de apenas 0,15x, lo que denota una salud de balance extremadamente sólida).
+  * Flujo de Caja Libre (*Free Cash Flow*): 97,15 millones de euros (con un flujo de caja operativo de 196,7 millones y Capex de aproximadamente 67,8 millones en el último periodo reportado).
+* **Retorno al Accionista:** Rinde un dividendo por dividendo de 0,96 EUR por acción, lo que representa una rentabilidad por dividendo (*dividend yield*) del 1,51% a los precios actuales, con una ratio de reparto (*payout ratio*) conservadora del 25,8%.
+
+#### 3. Análisis Técnico y Consenso de Analistas
+* **Indicadores Técnicos:** El precio de la acción (`ROVI.MC`) se encuentra en 63,10 EUR, cotizando ligeramente por encima de su media móvil de 50 sesiones (62,22 EUR), pero por debajo de su media de 200 sesiones (64,67 EUR) y de la media de 20 sesiones (66,65 EUR). El RSI de 14 periodos se sitúa en 43,6, indicando una zona neutral sin claros signos de sobreventa ni sobrecompra. El MACD muestra lecturas planas (0,32 frente a una señal de 1,14).
+* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en 74,78 EUR (con un rango que va desde un mínimo de 67,0 EUR hasta un máximo de 89,0 EUR, basado en las estimaciones de 9 analistas). Esto implica un potencial alcista de consenso (*consensus upside*) del **18,51%**.
+
+#### 4. Evidencia Contrary e Incertidumbres
+* **Desaceleración de Ingresos:** Los ingresos han mostrado una ligera contracción desde los picos alcanzados durante los años extraordinarios de fabricación de vacunas, pasando de 829,5 millones en 2023 a 743,5 millones en 2025.
+* **Perspectivas de Beneficio por Acción (BPA):** El *forward EPS* (3,31 EUR) es inferior al *trailing EPS* (4,02 EUR), lo que indica que el mercado contempla una contracción temporal en los beneficios a corto plazo, justificación principal para asignar una recomendación prudente de **REVIEW** en lugar de una compra agresiva.
+* **Datos Faltantes / Limitaciones:** No se dispone en el dataset de proyecciones detalladas de ensayos clínicos específicos o desglose pautado de la división de heparinas de bajo peso molecular más allá de los estados financieros consolidados estándar facilitados por las fuentes públicas.
 
 ---
 
-### 1. Resumen Ejecutivo y Datos de Identidad
-* **Ticker y Empresa:** `ROVI.MC` (Laboratorios Farmaceuticos Rovi, S.A.)
-* **Bolsa y Divisa:** Madrid (MCE) en EUR
-* **Clasificación de Negocio:** Salud / Fabricantes de Medicamentos Especiales y Genéricos
-* **Precio de Cierre Actual:** 63.60 EUR (al 27 de noviembre de 2026)
-* **Capitalización de Mercado:** 3.253 millones de EUR
-* **Valoración general:** Se emite una calificación de **REVIEW** con una recomendación prudente de **HOLD**, debido a la falta de cobertura reciente de noticias en los últimos siete días, lo que limita la visibilidad sobre catalizadores inmediatos, a pesar de contar con fundamentos financieros sólidos y valoraciones estables.
+### Resumen de Puntos Clave
 
----
+| Categoría | Métrica / Dato Clave | Evidencia / Comentario |
+| :--- | :--- | :--- |
+| **Identidad e Instrumento** | `ROVI.MC` (Laboratorios Rovi) | Bolsa de Madrid (MCE), Sector Salud. |
+| **Precio y Valor de Mercado** | 63,10 EUR / Cap: 3.227 M€ | Datos de cotización a 30 de noviembre de 2026. |
+| **Valoración (Múltiplos)** | Trailing P/E: 15,70x / Forward P/E: 19,09x | Tasación moderada en línea con el sector farmacéutico especializado. |
+| **Salud Financiera** | Deuda Neta / EBITDA: 0,15x | Balance muy sólido; total deuda de ~100,9 M€ y caja de ~70,9 M€. |
+| **Generación de Caja** | FCF: ~97,15 M€ (Operating CF: ~196,7 M€) | Sólida capacidad de conversión de caja y cobertura de inversiones (Capex). |
+| **Consenso de Mercado** | Objetivo Medio: 74,78 EUR (+18,51% upside) | Basado en 9 opiniones de analistas (Rango: 67,0 - 89,0 EUR). |
+| **Entorno Macro** | Euríbor altos y IPC en España al 4,1% | Presión sobre costes de financiación y rentas, según noticias de noviembre de 2026. |
 
-### 2. Análisis Fundamental y Financiero
-Los datos financieros reflejan una compañía con una estructura de balance conservadora y márgenes atractivos:
-* **Ingresos y Rentabilidad:** Los ingresos totales cerraron en 743,48 millones de EUR para el ejercicio 2025 (frente a los 763,75 millones de EUR de 2024 y 829,51 millones de EUR de 2023), mostrando una normalización tras los picos anteriores impulsados por contratos extraordinarios (vacunas). El beneficio neto de 2025 se situó en 140,44 millones de EUR (comparado con 136,88 millones de EUR en 2024).
-* **Márgenes y Retornos:** Margen de beneficio neto del 24.81% y un Retorno sobre el Capital (ROE) de 28.71%, lo que evidencia una gran eficiencia operativa.
-* **Valoración por Múltiplos:** 
-  * *Trailing P/E:* 15.59x
-  * *Forward P/E:* 19.31x
-  * *EV/EBITDA:* 16.87x
-  * *Price-to-Book:* 4.17x
-* **Solvencia y Deuda:** Deuda total de aproximadamente 100.95 millones de EUR y efectivo de 70.92 millones de EUR (con una ratio de Deuda Neta a EBITDA muy baja de 0.15x). El flujo de caja libre (FCF) de 2025 alcanzó los 119.27 millones de EUR.
-* **Dividendos:** Ofrece una rentabilidad por dividendo (*dividend yield*) del 1.51%, con un pago por acción (*dividend rate*) de 0.96 EUR y un ratio de reparto (*payout ratio*) del 25.83%.
-* **Consenso de Analistas:** El precio objetivo medio de los analistas (*target mean price*) se sitúa en 74.78 EUR, con un rango que va desde los 67.00 EUR (mínimo) hasta los 89.00 EUR (máximo) y una opinión de consenso de 9 analistas, lo que implica un potencial alcista estimado (*consensus upside*) del 17.58% desde los niveles actuales de 63.60 EUR.
-
----
-
-### 3. Análisis Técnico
-* **Tendencia y Medias Móviles:** El precio de cierre más reciente es de 63.60 EUR. La cotización se encuentra ligeramente por debajo de su media móvil de 20 sesiones (SMA20: 66.66 EUR) y de su media móvil de 200 sesiones (SMA200: 64.74 EUR), pero por encima de la media de 50 sesiones (SMA50: 62.13 EUR).
-* **Indicadores de Moméntum:** 
-  * RSI (14 periodos): 45.44, situándose en una zona neutral, sin sobreventa ni sobrecompra.
-  * MACD: 0.53 frente a una línea de señal de 1.34, indicando un sesgo de consolidación a corto plazo.
-* **Volatilidad y Drawdown:** Volatilidad anualizada del 27.36% y un *drawdown* máximo reciente del -24.36%. Los retornos a 21, 63 y 252 días son del +3.33%, +6.00% y +9.31% respectivamente, mostrando una recuperación moderada.
-
----
-
-### 4. Contexto Macroeconómico y Entorno de Mercado (España / Europa)
-Las fuentes de noticias contextuales de finales de noviembre de 2026 destacan los siguientes puntos relevantes para el mercado europeo y español:
-* **Evolución Bursátil:** Las bolsas europeas y el índice Ibex 35 han mostrado un tono de recuperación y rebote (con cierres destacados en torno a los 19.386 puntos a finales de noviembre de 2026), impulsados por sectores como la banca y la tecnología, a pesar de datos macroeconómicos mixtos y el frenazo económico observado en economías clave como la francesa.
-* **Inflación y Tipos:** La tasa de IPC en España para noviembre de 2026 se moderó hasta el 4.1%, manteniendo la atención de los inversores sobre el poder adquisitivo y la futura senda de tipos de interés de los bancos centrales.
-* **Agenda Local:** La agenda financiera en España sigue marcada por debates en torno al paro, el mercado de vivienda y la evolución del empleo en Estados Unidos.
-
----
-
-### 5. Datos Faltantes y Limitaciones
-* **Noticias Recurrentes:** Las advertencias del sistema indican que la muestra de titulares no cubre la empresa específica (`ROVI.MC`) en los últimos siete días, lo que significa que no se dispone de comunicados de prensa recientes, eventos corporativos de última hora o actualizaciones regulatorias específicas de la compañía en este periodo.
-
----
-
-### 6. Tabla Resumen Estructurada
-
-| Categoría | Métrica / Indicador | Valor / Detalle | Fuente o Implicación |
-| :--- | :--- | :--- | :--- |
-| **Identidad** | Ticker y Mercado | `ROVI.MC` (MCE, España) | Sector Salud / Genéricos y Especiales |
-| **Valoración** | Precio de Cierre | 63.60 EUR | Datos de cotización al 27-11-2026 |
-| **Valoración** | Capitalización Bursátil | 3.253 millones de EUR | Datos fundamentales |
-| **Fundamentales** | P/E Ratio (Trailing / Forward) | 15.59x / 19.31x | Valuación moderada respecto al sector |
-| **Fundamentales** | Ingresos / Beneficio Neto (2025) | 743.48M EUR / 140.44M EUR | Normalización post-pandemia |
-| **Fundamentales** | Deuda Neta / EBITDA | 0.15x | Estructura de balance muy sólida |
-| **Consenso** | Precio Objetivo Medio | 74.78 EUR | Upside potencial estimado del 17.58% |
-| **Técnico** | RSI (14) / SMA200 | 45.44 / 64.74 EUR | Neutralidad técnica a corto plazo |
-| **Macro** | Entorno Ibex 35 / IPC España | 19.386 pts / IPC al 4.1% (Nov 
+*Fuentes consultadas: Yahoo Finance (`ROVI.MC`), estados financieros corporativos auditados, y bolet

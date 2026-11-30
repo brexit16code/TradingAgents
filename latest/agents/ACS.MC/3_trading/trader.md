@@ -1,11 +1,11 @@
-**Action**: Hold
+**Action**: Buy
 
-**Reasoning**: El activo cotiza a 82.85 EUR, manteniendo una estructura técnica muy deteriorada con un drawdown del -40.12% y por debajo de sus principales medias móviles (SMA 200 en 108.08 EUR), a pesar de contar con sólidos fundamentales y un atractivo potencial de consenso. Con un RSI neutral en 40.74 y el MACD en terreno negativo, no existen indicios técnicos de giro alcista que justifiquen nuevas compras, por lo que la estrategia adecuada es mantener posiciones evaluando el soporte actual sin comprometer capital adicional.
+**Reasoning**: A pesar de la presión bajista a corto plazo reflejada por las medias móviles y el entorno macroeconómico de tipos elevados, los fundamentales de ACS.MC son excepcionales con un crecimiento de ingresos del 19,4%, una sólida generación de flujo de caja libre y un apalancamiento moderado de 1,02x Deuda Neta/EBITDA. El fuerte descuento frente al precio objetivo medio de consenso de 128,50 EUR (que implica un upside de más del 50%) justifica una entrada escalonada para aprovechar la infravaloración a medio y largo plazo.
 
-**Entry Price**: not provided
+**Entry Price**: 83.8
 
-**Stop Loss**: 74.5
+**Stop Loss**: 75.0
 
-**Position Sizing**: Mantener asignación actual sin incrementos marginales
+**Position Sizing**: 4% of portfolio
 
-FINAL TRANSACTION PROPOSAL: **HOLD**
+FINAL TRANSACTION PROPOSAL: **BUY**

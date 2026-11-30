@@ -1,11 +1,11 @@
 **Action**: Buy
 
-**Reasoning**: Indra Sistemas (IDR.MC) presenta fundamentales sólidos tras el anuncio de su plan Forward2030, respaldado por un crecimiento de ingresos del 22,7%, un ROE del 26,3% y una sólida posición de caja neta con un ratio deuda neta/EBITDA de -1,44x. Aunque la volatilidad anualizada es elevada (39,56%) y el RSI se mantiene neutral en 50,86, el precio cotiza ligeramente por encima de la media móvil de 200 sesiones (55,87 EUR), ofreciendo un atractivo potencial alcista frente al precio objetivo de consenso de 71,32 EUR.
+**Reasoning**: La recomendación de sobreponderar se sustenta en unos sólidos fundamentales financieros, un crecimiento interanual robusto en ingresos y beneficios, y catalizadores sectoriales positivos en defensa. Aunque existen riesgos de volatilidad del 39,75% y una resistencia técnica en la media móvil de 50 sesiones (59,42 EUR), la sólida posición de caja neta y el potencial de consenso hacia los 71,32 EUR justifican una entrada táctica y gradual.
 
-**Entry Price**: 57.38
+**Entry Price**: 58.56
 
-**Stop Loss**: 53.5
+**Stop Loss**: 52.0
 
-**Position Sizing**: 3% of portfolio
+**Position Sizing**: 5% of portfolio
 
 FINAL TRANSACTION PROPOSAL: **BUY**

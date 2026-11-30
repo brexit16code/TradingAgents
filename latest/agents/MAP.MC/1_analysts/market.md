@@ -1,46 +1,59 @@
-Análisis detallado y matizado de la evolución y situación de mercado de **MAP.MC** (Mapfre, S.A.), cotizada en el mercado continuo de Madrid (MCE) dentro del sector de servicios financieros e seguros diversificados, referenciada frente al índice de referencia ^IBEX.
+**Análisis Financiero y Técnico de Mapfre, S.A. (`MAP.MC`)**
+
+### 1. Resumen de Identidad y Contexto Macroeconómico
+* **Compañía:** Mapfre, S.A. (`MAP.MC`)
+* **Negocio:** Servicios Financieros / Seguros Diversificados (Bolsa de Madrid - MCE, cotizado en EUR, benchmark `^IBEX`).
+* **Fecha de Análisis:** 30 de noviembre de 2026.
+* **Contexto Macroeconómico:** El entorno macroeconómico europeo de finales de noviembre de 2026 viene marcado por la presión en los tipos y la evolución del euríbor (tocando niveles altos que encarecen hipotecas), así como por dinámicas inflacionarias recientes en España (IPC de noviembre de 2026 bajando al 4,1%). A pesar de estos retos, las bolsas europeas muestran un tono de rebote y optimismo de cara al cierre de año, impulsando el interés por valores defensivos y de alta retribución al accionista como Mapfre, que destaca en el mercado navideño por sus atractivos pagos de dividendos (según titulares de prensa de Rankia y PressDigital de finales de noviembre de 2026).
 
 ---
 
-### 1. Contexto de Mercado y Datos Fundamentales
-A fecha de la última sesión bursátil recogida (27 de noviembre de 2026), **MAP.MC** cotiza a un precio de cierre de **4,05 EUR** (4,054 EUR exactos). Su capitalización bursátil asciende a 12.443 millones de euros. 
-
-* **Valoración y Múltiplos:** Presenta un *trailing P/E* de 10,67x y un *forward P/E* de 9,59x, con un beneficio por acción (EPS) estimado a futuro de 0,42 EUR (*forward EPS* 0,42255) y un beneficio por acción histórico (*trailing EPS*) de 0,38 EUR. Su ratio precio-valor en libros (*price-to-book*) se sitúa en 1,32x, reflejando una valoración moderada para el sector asegurador diversificado.
-* **Rentabilidad por Dividendo:** Uno de los atractivos principales de la compañía es su retribución al accionista. Ofrece una rentabilidad por dividendo (*dividend yield*) del **4,7%** (específicamente 4,69%), con un dividendo por acción de 0,19 EUR y un *payout ratio* sostenible del 47,42%. De hecho, recientes noticias de finales de noviembre de 2026 sitúan a Mapfre entre las cotizadas destacadas en el reparto de dividendos de la temporada navideña (con el último día para capturar el cupón de dicho tramo registrado a finales de noviembre de 2026, según fuentes como *El Economista* y *Rankia*).
-* **Solidez Financiera y Crecimiento:** La compañía muestra unos ingresos totales de 26.355 millones de euros a cierre del ejercicio 2025, con un beneficio neto de 1.132,6 millones de euros (superando los 967,5 millones de 2024 y los 677,2 millones de 2023). La rentabilidad sobre los recursos propios (*Return on Equity* - RoE) es notable, alcanzando el **18,38%**, con unos márgenes de beneficio neto (*profit margins*) del 3,94%. Su balance cuenta con un total de activos de 58.512,7 millones de euros y un patrimonio neto (*stockholders' equity*) de 9.409,9 millones de euros. La deuda total se sitúa en 2.980 millones de euros a cierre de 2025 (2.906,7 millones según agregaciones recientes de la instantánea), frente a una sólida posición de caja de 2.065,1 millones de euros.
-* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en **4,35 EUR** (4,3475 EUR), con una horquilla que va desde un mínimo de 3,80 EUR hasta un máximo de 5,00 EUR basada en la opinión de 10 analistas. Esto otorga un potencial alcista de consenso (*consensus upside*) aproximado del **7,24%** desde el nivel actual de 4,05 EUR.
-
----
-
-### 2. Análisis Técnico e Indicadores de Momento y Tendencia
-Los indicadores técnicos de **MAP.MC** reflejan un comportamiento mixto, caracterizado por una consolidación a corto plazo tras correcciones recientes:
-
-* **Medias Móviles:** El precio de cierre (4,05 EUR) se encuentra muy próximo a sus referencias principales. Cotiza ligeramente por debajo de su media móvil de 20 sesiones (SMA20 en 4,09 EUR) y de 50 sesiones (SMA50 en 4,16 EUR), mientras que se alinea prácticamente con su media móvil de largo plazo de 200 sesiones (SMA200 en 4,08 EUR). Esto denota un rango lateral-bajista a medio plazo, pero con soporte estructural a largo plazo intacto en torno a los 4,08 EUR.
-* **RSI (14 períodos):** Se sitúa en **46,07**, un nivel neutral que no muestra ni sobreventa ni sobrecompra, sugiriendo indecisión en el corto plazo y espacio para movimientos en ambas direcciones.
-* **MACD:** El valor del MACD es de -0,0414 y su línea de señal (*macds*) es de -0,0346, ambos en terreno ligeramente negativo, lo que corrobora la falta de un impulso alcista fuerte inmediato, aunque las diferencias son estrechas.
-* **Volatilidad y Rentabilidades Recientes:** La volatilidad anualizada a 14 períodos se sitúa en el **23,91%**. En cuanto a rendimientos, **MAP.MC** registra una subida del **3,10%** en el horizonte de 21 sesiones, pero acumula una corrección del **-7,30%** en las últimas 63 sesiones (-5,09 pp de rendimiento relativo frente al índice de referencia ^IBEX) y un avance del **4,83%** en el horizonte anual (252 sesiones). El *drawdown* actual desde máximos recientes se sitúa en el **-9,45%**.
+### 2. Análisis Fundamental y Financiero
+Basado en los estados financieros y métricas de fundamentales provistas en la instantánea a fecha de 30 de noviembre de 2026:
+* **Capitalización de Mercado:** ~12.498 millones de EUR.
+* **Valoración (PER y Múltiplos):** El PER histórico (*trailing PE*) se sitúa en 10.72x, mientras que el PER estimado a futuro (*forward PE*) desciende ligeramente a 9.64x, reflejando expectativas estables o ligeramente alcistas en el beneficio por acción (EPS estimado de 0.42 EUR frente a los 0.38 EUR actuales). La relación precio/valor en libros (*price-to-book*) es de 1.32x, con un valor contable por acción de 3.077 EUR frente a una cotización de mercado de 4.072 EUR.
+* **Rentabilidad y Márgenes:** Presenta una sólida rentabilidad sobre recursos propios (*Return on Equity* - RoE) del 18.38%, con márgenes de beneficio neto en torno al 3.94%. 
+* **Evolución de Ingresos y Beneficios:** Los ingresos totales alcanzaron los 26.355 millones de EUR al cierre del ejercicio 2025, mostrando un crecimiento constante frente a los 25.833 millones de 2024 y 25.639 millones de 2023. El beneficio neto (*Net Income*) escaló de forma notable hasta los 1.132,6 millones de EUR en 2025 (desde los 967,5 millones en 2024 y 677,2 millones en 2023).
+* **Política de Dividendos:** Ofrece una atractiva rentabilidad por dividendo (*dividend yield*) del **4.67%** (con un dividendo por acción de 0.19 EUR), respaldada por un *payout ratio* razonable del 47.42%, lo que garantiza la sostenibilidad de la retribución al accionista.
+* **Consenso de Analistas:** El precio objetivo medio de consenso (*targetMeanPrice*) se sitúa en **4.35 EUR** (con un rango que va desde un mínimo de 3.80 EUR hasta un máximo de 5.00 EUR basado en 10 opiniones de analistas). Tomando el precio de cierre actual de **4.072 EUR**, el potencial de revalorización (*consensus upside*) es del **6.77%**.
 
 ---
 
-### 3. Selección Óptima de Indicadores (Estrategia Complementaria)
-Siguiendo los criterios metodológicos de análisis de mercado para optimizar la lectura técnica sin redundancias, se seleccionan los siguientes 8 indicadores clave (explicados bajo el contexto de **MAP.MC**):
-
-1. **close_200_sma**: Esencial para confirmar el soporte estratégico de largo plazo de Mapfre, dado que el precio actual (4,05 EUR) oscila muy cerca de este benchmark (4,08 EUR).
-2. **close_50_sma**: Permite vigilar la tendencia a medio plazo y actúa como resistencia dinámica inmediata (situada en los 4,16 EUR).
-3. **rsi**: Clave para monitorizar el momento operativo neutral actual (46,07) y detectar posibles giros si se aproxima a zonas extremas (30/70).
-4. **macd**: Evalúa los cambios de impulso mediante la diferencia de EMAs, confirmando la actual fase de consolidación y posibles cruces de recuperación de tendencia.
-5. **macds**: Actúa como filtro de la línea MACD para mitigar señales falsas en un valor de baja volatilidad direccional a corto plazo.
-6. **boll_ub**: Banda Superior de Bollinger (2 desviaciones estándar sobre la SMA de 20), útil para identificar zonas de sobrecompra y objetivos de resistencia en caso de rebote.
-7. **boll_lb**: Banda Inferior de Bollinger, clave para fijar niveles potenciales de sobreventa o soportes de corto plazo en caso de extensiones bajistas del *drawdown* actual (-9,45%).
-8. **atr**: Mide el rango verdadero promedio para dimensionar adecuadamente la gestión del riesgo y la colocación de *stop-loss*, dado el entorno de volatilidad del 23,91%.
+### 3. Análisis Técnico
+* **Precio de Cierre (30/11/2026):** 4.072 EUR (variación diaria del +0.44%).
+* **Medias Móviles:** 
+  * SMA de 20 sesiones: 4.090 EUR
+  * SMA de 50 sesiones: 4.152 EUR
+  * SMA de 200 sesiones: 4.078 EUR
+  * *Interpretación:* El precio cotiza muy cerca de su media móvil de 200 sesiones (4.078 EUR) y ligeramente por debajo de la SMA de 50 sesiones, lo que denota una fase de consolidación a medio plazo tras la corrección reciente (-7.34% en los últimos 63 días), aunque con un rebote de corto plazo del +4.13% en los últimos 21 días.
+* **Osciladores de Momento y Volatilidad:**
+  * **RSI (14):** 47.57, situado en una zona neutral (ligeramente por debajo de 50), lo que indica ausencia de sobrecompra o sobreventa y equilibrio entre compradores y vendedores.
+  * **MACD:** Registra un valor de -0.037 y su línea de señal (*macd_signal*) se sitúa en -0.035, mostrando un sesgo ligeramente bajista o plano en el corto plazo, requiriendo confirmación de cruce alcista para mayores impulsos.
+  * **Volatilidad y Drawdown:** La volatilidad anualizada se sitúa en el 23.91%, con un *drawdown* actual del -9.05 respecto a máximos recientes.
 
 ---
 
-### 4. Resumen de Datos Clave (Tabla Resumen)
+### 4. Datos Faltantes y Advertencias
+* **Datos Faltantes:** No se dispone en la instantánea de los flujos de caja operativos y libres desglosados más allá del cierre anual 2025 (donde el *Free Cash Flow* reportado fue de 1.424 millones de EUR), ni métricas detalladas de deuda neta sobre EBITDA (no aplicable de forma estándar a aseguradoras).
+* **Fuentes y Fechas:** Precios de cotización oficiales y estados financieros extraídos de los registros validados a 30 de noviembre de 2026. Los titulares de noticias sobre dividendos y mercado proceden de fuentes especializadas de prensa financiera (Rankia, PressDigital, Demócrata) fechadas entre el 25 y el 28 de noviembre de 2026.
 
-| Concepto / Métrica | Valor / Dato |
-| :--- | :--- |
-| **Ticker** | `MAP.MC` (MCE, España) |
-| **Precio de Cierre (2026-11-27)** | 4,054 EUR |
-| **Capitalización Bursátil** | 12.443.025.408 EUR |
-| **Trailing P/E / Forward P/E** | 10,67x / 9,
+---
+
+### 5. Selección de Indicadores Técnicos Recomendados
+De acuerdo con las directrices de selección de indicadores para complementar la estrategia de trading en este rango de precios y contexto técnico neutral/de consolidación, se eligen los siguientes 6 indicadores clave (evitando redundancias):
+1. `close_200_sma` (Para confirmar la tendencia estructural a largo plazo y la zona de soporte actual en torno a los 4.07 EUR).
+2. `close_50_sma` (Como referencia dinámica de resistencia a medio plazo situada en 4.15 EUR).
+3. `close_10_ema` (Para capturar los giros rápidos de momentum a corto plazo en el rebote actual).
+4. `macd` (Para monitorizar la convergencia/divergencia de la tendencia principal).
+5. `rsi` (Para identificar zonas de entrada evitando falsas señales en el rango actual de 47).
+6. `atr` (Para medir la volatilidad del 23.91% y dimensionar adecuadamente los niveles de *stop-loss*).
+
+---
+
+### Tabla Resumen Clave
+
+| Métrica / Indicador | Valor Actual (`MAP.MC`) | Interpretación / Contexto |
+| :--- | :--- | :--- |
+| **Precio de Cierre** | 4.072 EUR | Cierre verificado a 30 de noviembre de 2026. |
+| **Capitalización Bursátil** | 12.498 M EUR | Gran capitalización dentro del sector financiero/asegurador del IBEX 35. |
+| **PER (Trailing / Forward)** | 1

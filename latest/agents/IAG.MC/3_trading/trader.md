@@ -1,10 +1,10 @@
 **Action**: Buy
 
-**Reasoning**: La recomendacion de Overweight se traduce en una operacion de compra basada en la sólida generación de caja de la compañia, un atractivo PER forward de 7,18x y el soporte técnico que mantiene el precio por encima de la media móvil de 50 sesiones (5,11 EUR) y de 200 sesiones (4,87 EUR). Aprovechamos el contexto de un menor coste del queroseno y la tendencia de recompra de acciones para buscar el potencial alcista estimado hacia los 6,12 EUR.
+**Reasoning**: IAG.MC muestra sólidos fundamentos con un PER adelantado atractivo de 7.19x, un fuerte flujo de caja y una deuda neta sobre EBITDA contenida en 0.78x, operando actualmente por encima de sus medias móviles de 20 y 50 sesiones. La acción cuenta con un objetivo de consenso en 6.12 EUR frente a su cotización actual de 5.326 EUR, justificando una estrategia de acumulación progresiva gestionando el riesgo por debajo de la media de 200 sesiones.
 
-**Entry Price**: 5.318
+**Entry Price**: 5.32
 
-**Stop Loss**: 4.869
+**Stop Loss**: 4.85
 
 **Position Sizing**: 5% of portfolio
 

@@ -1,36 +1,49 @@
 **Rating**: REVIEW
 
-**Análisis de Inmobiliaria Colonial, Socimi S.A. (`COL.MC`)**
+**Análisis Fundamental, Técnico y Macroeconómico de Colonial SFL, Socimi S. A. (`COL.MC`)**
 
-### 1. Contexto Macroesquemático y del Mercado Financiero (España y Europa)
-A finales de noviembre de 2026, los mercados europeos experimentan un tono de rebote generalizado impulsado por los sectores bancario y tecnológico, logrando cierres positivos pese al frenazo económico observado en economías clave de la eurozona como Francia. A nivel local en España, los datos de inflación de noviembre de 2026 muestran una moderación del IPC al 4,1%, lo que impacta de forma directa sobre el ahorro y el poder adquisitivo, manteniéndose la atención de los inversores en la agenda macroeconómica de empleo, paro y vivienda en España.
+### 1. Resumen de la Identidad y Datos Clave
+* **Ticker y Empresa:** `COL.MC` (Inmobiliaria Colonial, Socimi S.A., cotizada en la Bolsa de Madrid - MCE, valorada en EUR).
+* **Clasificación de Negocio:** Real Estate / REIT - Oficina.
+* **Precio de Cierre (30/11/2026):** 5.05 EUR.
+* **Capitalización de Mercado:** 3.161.761.536 EUR.
+* **Valor en Libros por Acción:** 9.579 EUR (Price to Book: 0.53x).
+* **Dividendo (Yield):** 6.34% (con un dividendo de 0.32 EUR y payout ratio del 58.56%).
+* **Consenso de Analistas (Target Mean Price):** 6.199 EUR (potencial alcista de consenso del 22.75% frente al precio actual, basado en 16 opiniones, con objetivo bajo de 4.20 EUR y alto de 8.50 EUR).
 
-### 2. Resumen Fundamental y Técnico de `COL.MC`
-- **Identidad Resuelta**: Colonial SFL, Socimi S.A. (`COL.MC`), cotizada en la Bolsa de Madrid (MCE) en Euros (EUR), clasificada en el sector inmobiliario como REIT de Oficinas (*REIT - Office*).
-- **Precio y Datos Técnicos**: Cierra a 5,085 EUR por acción (datos del 27 de noviembre de 2026). La acción muestra una volatilidad del 16,25% anualizada a 511 sesiones, un RSI neutral de 52,3 y una cotización que se encuentra cerca de su media móvil de 50 sesiones (5,036 EUR) y 200 sesiones (5,181 EUR). Presenta una bajada acumulada (*drawdown*) de aproximadamente el -10,08% desde sus máximos recientes.
-- **Valoración y Fundamentales**: 
-  - Capitalización bursátil: ~3.184 millones de EUR.
-  - Per Trailing (Trailing P/E): 9,25x; Forward P/E: 13,48x.
-  - Precio/Valor en Libros (*Price to Book*): 0,53x, lo que indica que cotiza con un descuento sustancial respecto a su valor contable (Valor contable por acción de 9,579 EUR).
-  - Rentabilidad por dividendo (*Dividend Yield*): 6,29% (tasa de dividendo de 0,32 EUR).
-  - Ingresos y Resultados: Los ingresos totales de 2025 se situaron en 408,4 millones de EUR, con un beneficio neto de 344,45 millones de EUR y un EBITDA de 462,19 millones de EUR. La deuda total asciende a 5.126,9 millones de EUR (a cierre de 2025), frente a un efectivo de aproximadamente 389,2 millones de EUR.
-- **Consenso de Analistas**: El precio objetivo medio (*targetMeanPrice*) se sitúa en 6,20 EUR, con un rango estimado entre un mínimo de 4,20 EUR y un máximo de 8,50 EUR (respaldado por 16 analistas), lo que arroja un potencial de revalorización (*consensus upside*) del 21,91%.
+### 2. Situación Financiera y Contable
+De acuerdo con los estados financieros provistos para el ejercicio cerrado a 31 de diciembre de 2025:
+* **Ingresos Totales:** 408.400.000 EUR (frente a 502.412.000 EUR en 2024, reflejando una contracción en la línea superior de ingresos del -5.5%).
+* **EBITDA:** 462.188.000 EUR (estable frente a los 464.662.000 EUR de 2024).
+* **Beneficio Neto (Net Income):** 344.449.000 EUR en 2025, recuperándose fuertemente de las pérdidas netas reportadas en 2023 (-1.018.973.000 EUR).
+* **Estructura de Balance:** Activos Totales por valor de 12.428.728.000 EUR, Deuda Total de 5.126.902.000 EUR y Fondos Propios (*Stockholders Equity*) de 5.873.045.000 EUR. 
+* **Flujos de Caja:** El flujo de caja operativo (*Operating Cash Flow*) para 2025 se situó en 287.763.000 EUR, generando un Free Cash Flow de 282.429.000 EUR tras capex mínimos.
 
-### 3. Evidencia Contraria y de Apoyo
-- **Apoyo**: Descuento muy atractivo frente a su valor en libros (P/B de 0,53x) y una rentabilidad por dividendo competitiva superior al 6,2%. El consenso de analistas otorga un potencial de subida superior al 21% desde los niveles actuales de 5,085 EUR.
-- **Contraria**: El sector de oficinas (*REIT - Office*) afronta retos estructurales debido a los cambios en los modelos de trabajo híbrido y costes de financiación elevados por el entorno de tipos de interés. Los ingresos de 2025 mostraron un descenso respecto a 2024 (502,4 millones de EUR). La deuda financiera total sigue siendo elevada (más de 5.100 millones de EUR), lo que exige prudencia en escenarios de tipos altos o volatilidad macroeconómica.
+### 3. Análisis Técnico (`COL.MC`)
+* **Precio actual:** 5.05 EUR, mostrando una caída en la sesión del -0.69%.
+* **Medias Móviles:** SMA20 en 5.095 EUR, SMA50 en 5.035 EUR y SMA200 en 5.182 EUR. La acción se encuentra cotizando en las inmediaciones de sus medias de corto y medio plazo, con un sesgo ligeramente lateral-bajista a largo plazo.
+* **RSI (14):** 50.45, lo que indica un mercado neutral, sin señales claras de sobrecompra o sobreventa.
+* **MACD:** -0.0287 (con señal en -0.0226), evidenciando un momento de inercia ligeramente negativo.
+* **Volatilidad y Drawdown:** Volatilidad anualizada del 16.30% y un *drawdown* del -10.70% respecto a sus referencias recientes.
 
-### 4. Datos Faltantes
-No se dispone de flujos de caja operativos y libres actualizados completos para el ejercicio más reciente en el resumen de métricas en directo, así como ratios desagregados de apalancamiento neto sobre EBITDA específicos actualizados al trimestre corriente.
+### 4. Contexto Macroeconómico
+El análisis de mercado de finales de noviembre de 2026 muestra un entorno de tipos e inflación complejos para el sector inmobiliario comercial (*REIT - Office*):
+* **Tipos de Interés y Euríbor:** El euríbor ha registrado niveles máximos desde julio de 2024, incrementando la presión sobre la financiación hipotecaria y el coste de la deuda corporativa (titulares macro del 30/11/2026).
+* **Inflación en España:** El IPC de noviembre de 2026 se sitúa en el 4.1% (Rankia, 27/11/2026), manteniendo un escenario de tipos reales restrictivos que impactan en las valoraciones de activos inmobiliarios y tasas de descuento de los flujos de caja.
+* **Cobertura de Noticias Específicas:** La muestra de titulares específicos de `COL.MC` no cubre la empresa en los últimos siete días (*warnings* explícitos de ausencia de noticias recientes de la compañía).
 
-| Concepto Clave | Valor / Métrica | Fuente / Observaciones |
+### 5. Datos Faltantes e Incertidumbres
+* Falta información detallada sobre las métricas de ocupación de oficinas en los mercados core de la compañía (Madrid, París y Barcelona).
+* Ausencia de estimaciones desagregadas de desinversiones o rotación de activos para el año fiscal en curso.
+* Carencia de flujos de caja operativos y libres reportados directamente para el tramo intermedio de 2026 (los últimos datos cerrados corresponden a los estados de 2025).
+
+FINAL TRANSACTION PROPOSAL: HOLD
+
+| Componente de Análisis | Estado / Métrica Clave (`COL.MC`) | Observaciones e Implicaciones |
 | :--- | :--- | :--- |
-| **Ticker y Cotización** | `COL.MC` / 5,085 EUR | Yahoo Finance / Cierre 27-Nov-2026 |
-| **Capitalización Bursátil** | 3.183.674.880 EUR | Yahoo Finance |
-| **Valor Contable por Acción** | 9,579 EUR | Estados Financieros (`COL.MC`) |
-| **Precio / Valor en Libros** | 0,53x | Descuento significativo del 47% frente a libros |
-| **Rentabilidad por Dividendo** | 6,29% | Tasa de 0,32 EUR por acción |
-| **Consenso Analistas (Target)** | 6,20 EUR (+21,91% upside) | Basado en 16 opiniones de analistas |
-| **Deuda Total** | 5.126.902.000 EUR (Cierre 2025) | Balance consolidado |
-
-FINAL TRANSACTION PROPOSAL: REVIEW
+| **Precio Actual** | 5.05 EUR | Cotización estable cercana a sus medias móviles de corto plazo. |
+| **Valoración (P/B)** | 0.53x | Cotiza con un descuento sustancial frente a su valor contable por acción (9.58 EUR). |
+| **Rentabilidad por Dividendo** | 6.34% | Atractiva retribución al accionista respaldada por un payout del 58.56%. |
+| **Estructura Financiera** | Deuda Total: ~5.130M EUR vs Fondos Propios: ~5.870M EUR | Apalancamiento moderado, sensible al actual ciclo de tipos de interés altos (euríbor elevado). |
+| **Consenso de Analistas** | Media: 6.20 EUR | Upside potencial del 22.75% respecto al precio de cotización actual. |
+| **Contexto Macroeconómico** | Euríbor al alza e IPC en 4.1% (España) | Presión sobre los costes de financiación de deuda inmobiliaria (*REIT - Office*). |

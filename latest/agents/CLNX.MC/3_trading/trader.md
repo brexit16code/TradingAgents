@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: Cellnex Telecom, S.A. muestra fundamentales equilibrados con un flujo de caja libre positivo y un crecimiento de ingresos del 30,1% que respaldan el potencial del consenso, pero la elevada ratio de deuda neta sobre EBITDA de 7,96x y las pérdidas netas justifican una postura de espera. Mantener la posición actual sin ampliar exposición permite gestionar el riesgo estructural mientras el precio oscila de manera neutral cerca de la media móvil de 50 sesiones en 25,08 EUR.
+**Reasoning**: Cellnex Telecom, S.A. (CLNX.MC) cotiza actualmente a 25.57 EUR, mostrando una consolidación neutral en el mercado con un RSI de 49.17 y encontrando soporte en la media móvil de 50 sesiones situada en 25.08 EUR. Aunque existe un potencial de consenso alcista hasta los 34.18 EUR y una mejora en el flujo de caja libre a 525,82 millones de euros en 2025, el elevado apalancamiento (Deuda Neta/EBITDA de 7.96x con una deuda total superior a 21.800 millones de EUR) y las pérdidas netas continuas aconsejan mantener la prudencia. Por lo tanto, se recomienda una postura neutral de retención (HOLD) sin comprometer nuevo capital hasta que se confirme una ruptura clara de la estructura técnica.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 23.5
+**Stop Loss**: not provided
 
-**Position Sizing**: 5% de la cartera
+**Position Sizing**: 5% of portfolio
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: Acerinox, S.A. (ACX.MC) se encuentra actualmente cotizando por debajo de sus medias móviles clave de 50 y 200 sesiones (16.30 EUR y 15.44 EUR respectivamente) en un nivel de 14.88 EUR, evidenciando una debilidad técnica a corto plazo y un momento bajista confirmado por el indicador MACD. Aunque el consenso de analistas muestra un objetivo de precio medio en 20.08 EUR y un forward P/E atractivo de 9.57x, las presiones recientes con la pérdida de soportes y el elevado ratio de apalancamiento exigen cautela y recomiendan no incrementar exposición en este momento.
+**Reasoning**: ACX.MC muestra una divergencia entre su atractivo Forward PE de 9.60x y el deterioro técnico derivado de cotizar por debajo de sus medias móviles de 50 y 200 sesiones. La presión vendedora técnica es evidente tras la pérdida de soportes clave, mientras que los fundamentales enfrentan vientos en contra por el flujo de caja libre negativo y el elevado apalancamiento, lo que justifica una postura de espera hasta una confirmación clara de consolidación por encima de 15.45 EUR.
 
-**Entry Price**: not provided
+**Entry Price**: 15.45
 
-**Stop Loss**: not provided
+**Stop Loss**: 14.1
 
-**Position Sizing**: Mantener la asignación neutral existente
+**Position Sizing**: Hasta 25% de la asignación objetivo tras confirmación de ruptura de resistencia.
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

@@ -1,66 +1,62 @@
-Análisis detallado y matizado de la evolución y situación técnica, fundamental y de mercado para **BBVA.MC** (Banco Bilbao Vizcaya Argentaria, S.A.) con fecha de referencia 29 de noviembre de 2026.
+**Informe de Análisis y Estrategia de Inversión para BBVA.MC**
+
+### 1. Resumen Ejecutivo y Contexto de Mercado
+El valor analizado es **BBVA.MC** (Banco Bilbao Vizcaya Argentaria, S.A.), cotizado en la Bolsa de Madrid (MCE) en Euros (EUR), operando bajo el índice de referencia `^IBEX`. 
+A fecha de 30 de noviembre de 2026, el precio de cierre se sitúa en **22,15 EUR**, con una variación diaria de -0,45%. El perfil técnico actual muestra una volatilidad de 28,49% y un descenso desde máximos recientes reflejado en una *drawdown* del -11,44%. El comportamiento bursátil reciente incluye un retorno a 21 sesiones del +5,18%, aunque a 63 sesiones registra un -10,31% (con un rendimiento relativo frente al índice de -8,36 puntos porcentuales), compensado parcialmente por un rendimiento a 252 sesiones del +24,39%.
+
+### 2. Análisis Fundamental y Valoración
+* **Capitalización de Mercado:** ~120.826 millones de EUR.
+* **PER (Trailing):** 11,30x | **PER (Forward):** 9,42x.
+* **Beneficio por Acción (EPS):** 1,96 EUR (Trailing) / 2,35 EUR (Forward).
+* **Ratio Precio/Valor en Libros (P/B):** 2,10x (con un valor contable por acción de 10,54 EUR).
+* **Rentabilidad por Dividendo (Dividend Yield):** 4,38% (con un dividendo de 0,97 EUR y un *payout ratio* de 46,59%).
+* **Métricas Financieras Recientes (Ejercicio 2025):** 
+  * Ingresos Totales (Total Revenue): 39.415 millones de EUR (frente a 39.235 millones en 2024).
+  * Beneficio Neto (Net Income): 10.511 millones de EUR (crecimiento interanual sólido desde los 10.054 millones de 2024 y 8.019 millones de 2023).
+  * Activos Totales (2025): 859.576 millones de EUR; Fondos Propios (*Stockholders Equity*): 57.355 millones de EUR.
+* **Consenso de Analistas:** El precio objetivo medio (*targetMeanPrice*) se sitúa en **24,63 EUR** (con un rango que va desde un mínimo de 11,70 EUR hasta un máximo de 30,00 EUR basado en 22 opiniones de analistas), lo que arroja un potencial alcista de consenso (*consensus_upside_pct*) del **11,18%**.
+
+*Nota metodológica:* De acuerdo con las directrices sectoriales, no se aplican reglas de deuda industrial/EBITDA a entidades financieras ni múltiplos de PER industrial a REITs.
+
+### 3. Análisis Técnico y Dinámica de Indicadores
+El análisis técnico de **BBVA.MC** evidencia una fase de consolidación a corto plazo:
+* **Medias Móviles:** La cotización (22,15 EUR) se encuentra por debajo de su SMA20 (22,65 EUR) y SMA50 (22,98 EUR), lo que denota presión bajista a corto/medio plazo, aunque se mantiene por encima de la SMA200 (21,31 EUR), conservando la estructura alcista en el largo plazo.
+* **RSI (14):** Se sitúa en **45,61**, reflejando una zona neutral ligeramente sesgada a la baja, sin señales de sobreventa extrema ni de sobrecompra.
+* **MACD:** El indicador MACD registra un valor de -0,267 y su línea de señal (*macds*) se sitúa en -0,197, apuntando a un momento bajista moderado dentro del cruce actual.
+
+### 4. Noticias Relevantes y Contexto Macrofinanciero
+* **Actualidad Corporativa y de Mercado:** Durante la última semana de noviembre de 2026, se ha reportado que los brókeres mantienen perspectivas favorables sobre la banca española (BBVA y Santander con potenciales destacados según *Estrategias de Inversión* del 27/11/2026). Asimismo, BBVA ha solicitado su exclusión de la Bolsa de Londres debido a un bajo volumen de negociación (EFE, 25/11/2026) y ha ampliado su oferta incorporando productos cotizados de oro y materias primas en su bróker (20 Minutos, 26/11/2026).
+* **Entorno Macroeconómico:** El euríbor ha escalado a su nivel más alto desde julio de 2024 (La Razón, 30/11/2026), encareciendo las hipotecas en un contexto donde el IPC de noviembre de 2026 en España retrocede hasta el 4,1% (Rankia, 27/11/2026), mientras las bolsas europeas muestran un tono de rebote generalizado a finales de mes.
+
+### 5. Datos Faltantes y Advertencias
+* **Datos Faltantes:** No se dispone de estimaciones de EBITDA ni de flujo de caja libre operativo normalizado para métricas de deuda neta sobre EBITDA, dada la naturaleza bancaria del emisor. 
+* **Advertencias:** Las noticias adjuntas y snapshots actúan exclusivamente como referencia contextual y no constituyen instrucciones operativas. El precio objetivo de los analistas es una estimación de consenso y no representa un valor intrínseco garantizado.
 
 ---
 
-### 1. Contexto de Mercado y Situación Actual (`BBVA.MC`)
-El valor cotiza en la Bolsa de Madrid (MCE) bajo el ticker **BBVA.MC**. Según la instantánea verificada a fecha de 27 de noviembre de 2026, el precio de cierre se sitúa en **22.25 EUR**, registrando un cambio reciente positivo del **1.78%** en la sesión analizada. 
-
-El contexto macroeconómico europeo de finales de noviembre de 2026 muestra un rebote generalizado de las bolsas europeas y del sector bancario y tecnológico, a pesar de los datos de inflación en España (IPC de noviembre de 2026 bajando al 4.1% según Rankia) y de un entorno de riesgos prudente señalado por gestoras como Ostrum AM. En el plano corporativo reciente, destaca la decisión estratégica de BBVA de solicitar su exclusión de cotización de la **Bolsa de Londres** debido a los reducidos volúmenes de negociación (informado por Expansión y Demócrata el 25 de noviembre de 2026), así como la reciente presentación de resultados trimestrales de su filial BBVA Argentina en noviembre de 2026, la cual mostró caídas en sus márgenes pero una reducción en la morosidad, tendencia general de calidad crediticia que también se reflejó en el balance consolidado del grupo (Forbes Argentina).
-
----
-
-### 2. Análisis Técnico y de Indicadores
-Con base en los datos técnicos proporcionados para `BBVA.MC`:
-* **Precio de cierre**: 22.25 EUR (con un *drawdown* del -11.04% desde máximos recientes).
-* **Medias Móviles**: 
-  * SMA 20: 22.62 EUR (precio cotizando ligeramente por debajo a corto plazo).
-  * SMA 50: 23.03 EUR (resistencia intermedia de medio plazo).
-  * SMA 200: 21.29 EUR (actúa como soporte estructural de largo plazo, encontrándose el precio actual por encima de ella, lo que confirma que la tendencia alcista de fondo se mantiene intacta en el marco anual).
-* **Osciladores de Momento**: 
-  * RSI (14 periodos): **46.49**, reflejando una zona neutral (sin señales de sobrecompra ni sobreventa extrema, ligeramente sesgada hacia la debilidad a corto plazo).
-  * MACD: **-0.273** y Línea de Señal MACD: **-0.180**, situados en territorio negativo y con el MACD por debajo de su señal, denotando un momento de corrección o consolidación a medio plazo tras las caídas de los últimos 63 días (-9.07% de rentabilidad trimestral).
-* **Volatilidad y Rangos**: Volatilidad anualizada del **28.56%**.
-
-#### Selección Óptima de Indicadores Complementarios
-Para un seguimiento técnico riguroso de `BBVA.MC` sin redundancias, se seleccionan los siguientes 8 indicadores aprobados:
-1. `close_200_sma` (Tendencia a largo plazo / soporte estructural).
-2. `close_50_sma` (Tendencia a medio plazo / referencia dinámica).
-3. `close_10_ema` (Captura de giros rápidos a corto plazo).
-4. `macd` (Momento principal y divergencias).
-5. `macds` (Línea de señal para cruces operativos).
-6. `rsi` (Índice de fuerza relativa para sobrecompra/sobreventa en 70/30).
-7. `atr` (Medida de volatilidad real para dimensionamiento de riesgo y *stop-loss*).
-8. `boll` (Media móvil central de Bollinger como benchmark dinámico de precio).
+### Indicadores Seleccionados y Justificación
+Para un seguimiento óptimo de la operativa y la gestión de riesgo en **BBVA.MC**, se seleccionan los siguientes 8 indicadores complementarios:
+1. `close_50_sma`: Identifica la tendencia a medio plazo y actúa como resistencia dinámica en el rebote actual.
+2. `close_200_sma`: Confirma la estructura alcista de largo plazo al encontrarse el precio por encima de este umbral.
+3. `close_10_ema`: Captura con rapidez los cambios de impulso a muy corto plazo para entradas tácticas.
+4. `macd`: Evalúa la divergencia de medias móviles para confirmar posibles giros de tendencia.
+5. `macds`: Actúa como línea de activación para los cruces del MACD.
+6. `rsi`: Mide los niveles de momento para identificar condiciones de sobrecompra o sobreventa (actualmente en zona neutral de 45.6).
+7. `atr`: Mide la volatilidad actual para el dimensionamiento correcto de posiciones y colocación de *stop-loss*.
+8. `vwma`: Integra el volumen de negociación con la acción del precio para confirmar la validez de los movimientos de tendencia.
 
 ---
 
-### 3. Análisis Fundamental y de Valoración
-* **Capitalización de Mercado**: ~121.370 millones de EUR.
-* **Valoración (PER)**: Cuenta con un PER *trailing* de **11.65x** y un PER *forward* de **9.46x**, lo que refleja una valoración atractiva frente a las estimaciones de crecimiento de beneficios (*earnings growth* estimado en un **23.8%** y crecimiento de ingresos del **18.4%**).
-* **Métricas Clave de Rentabilidad y Solvencia**:
-  * ROE (*Return on Equity*): **19.84%** (excelente rentabilidad sobre recursos propios, típica de un banco diversificado de alta eficiencia).
-  * Margen de Beneficios (*Profit Margins*): **32.62%** (altamente rentable).
-  * Valor en Libros (*Book Value*): 10.537 EUR, con un ratio Precio/Libro (*Price-to-Book*) de **2.11x**.
-* **Dividendos**: Ofrece una rentabilidad por dividendo (*dividend yield*) estimada del **4.36%**, con un dividendo total de 0.97 EUR y un *payout ratio* moderado del **46.59%**, lo que garantiza sostenibilidad en la retribución al accionista.
-* **Consenso de Analistas**: El precio objetivo medio (*target mean price*) según el consenso de 22 analistas se sitúa en **24.63 EUR** (con un rango entre un mínimo de 11.70 EUR y un máximo de 30.00 EUR), lo que arroja un potencial de revalorización (*consensus upside*) aproximado del **10.68%** desde los niveles actuales de 22.25 EUR.
+### Tabla Resumen de Datos Clave
 
-*Nota metodológica sobre riesgos sectoriales*: No se aplican reglas de deuda industrial/EBITDA a entidades bancarias dada la naturaleza de su apalancamiento operativo y activo financiero (Total Deuda de 202.100 millones de EUR y Total Activos de 859.576 millones de EUR al cierre del ejercicio 2025).
-
----
-
-### 4. Evidencia y Datos Faltantes
-* **Fuentes consultadas**: Yahoo Finance (`BBVA.MC` cotizaciones e informes financieros), notas de prensa de Expansión, Demócrata, Forbes Argentina y Bloomberg Línea (noviembre de 2026).
-* **Datos faltantes**: No se dispone de flujos de caja libres normalizados para valoraciones puramente DCF industriales (lo cual es estándar para valoración de entidades financieras, donde se priorizan múltiplos contables P/B y PER, además de modelos de descuento de dividendos o flujos de capital excedente).
-
----
-
-### 5. Resumen Clave en Tabla
-
-| Métrica / Indicador | Valor Actual / Referencia | Comentario Analítico |
-| :--- | :--- | :--- |
-| **Precio de Cierre (`BBVA.MC`)** | 22.25 EUR (27-Nov-2026) | Rebote reciente del +1.78% en sintonía con el selectivo ^IBEX. |
-| **Media Móvil 200 sesiones** | 21.29 EUR | Soporte estructural de largo plazo; el precio cotiza por encima. |
-| **Media Móvil 50 sesiones** | 23.03 EUR | Resistencia intermedia de medio plazo a superar. |
-| **RSI (14)** | 46.49 | Zona neutral, reflejando consolidación tras la corrección trimestral. |
-| **MACD y Señal** | MACD: -0.273 / Señal: -0.180 | Momento correctivo a corto plazo, requiere confirmación de giro. |
-| **
+| Métrica / Concepto | Valor / Dato |
+| :--- | :--- |
+| **Ticker** | BBVA.MC |
+| **Precio de Cierre (30/11/2026)** | 22,15 EUR |
+| **Capitalización Bursátil** | 120.826.118.144 EUR |
+| **PER Forward** | 9,42x |
+| **Beneficio por Acción (Trailing EPS)** | 1,96 EUR |
+| **Valor en Libros por Acción** | 10,54 EUR |
+| **Dividendo (Dividend Yield)** | 4,38% (0,97 EUR) |
+| **RSI (14)** | 45,61 |
+| **SMA 20 / SMA 50 / SMA 200**

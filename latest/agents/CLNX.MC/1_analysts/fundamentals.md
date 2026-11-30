@@ -1,59 +1,50 @@
 **Rating**: REVIEW
 
-**FINAL TRANSACTION PROPOSAL**: HOLD
+**FINAL TRANSACTION PROPOSAL:** HOLD
 
 ---
 
 ### Informe Fundamental Integral: Cellnex Telecom, S.A. (`CLNX.MC`)
 
-#### 1. Perfil de la Compañía y Contexto de Negocio
-* **Ticker y Mercado:** `CLNX.MC` (Bolsa de Madrid, MCE), cotizado en Euros (EUR).
-* **Clasificación de Negocio / Sector:** Inmobiliaria / Servicios Inmobiliarios (infraestructura de telecomunicaciones / torres de telefonía móvil).
-* **Identidad Resuelta:** Cellnex Telecom, S.A., operador independiente de infraestructuras de telecomunicaciones inalámbricas en Europa.
-* **Fecha de Referencia:** 29 de noviembre de 2026.
+#### 1. Perfil de la Compañía y Resumen de Negocio
+* **Identidad Resuelta:** Cellnex Telecom, S.A. (`CLNX.MC`), cotizada en la Bolsa de Madrid (MCE) y clasificada bajo el sector de *Real Estate* / *Real Estate Services* (Servicios Inmobiliarios de infraestructuras de telecomunicaciones).
+* **Contexto de Mercado Actual:** A fecha de 30 de noviembre de 2026, la acción cotiza a **25.57 EUR**, experimentando una ligera variación diaria del -0.12%. Se sitúa un -20.08% por debajo de su máximo reciente (drawdown) y presenta una capitalización de mercado aproximada de **16.761 millones de EUR**.
 
-#### 2. Análisis Financiero e Historial de Estados Financieros (2023 - 2025)
-Basado en los datos suministrados de los estados financieros anuales:
+#### 2. Análisis de Estados Financieros Históricos
+Los datos financieros extraídos de los estados contables oficiales reflejan la siguiente evolución para los últimos ejercicios cerrados:
 
-* **Cuenta de Resultados (Income Statement):**
-  * **Ingresos Totales (Total Revenue):** 3.804,08 millones de euros en 2023; 4.070,21 millones de euros en 2024; y 4.120,26 millones de euros en 2025 (crecimiento interanual de los ingresos del 30,1% según datos consolidados de fundamentales).
-  * **EBITDA:** 2.940,86 millones de euros (2023), 2.723,87 millones de euros (2024) y 2.988,08 millones de euros (2025).
-  * **Beneficio Neto (Net Income):** Pérdidas netas continuadas de -297,22 millones de euros (2023), -28,04 millones de euros (2024) y -360,78 millones de euros (2025). El BPA histórico (Trailing EPS) se sitúa en -0,48 EUR.
+* **Cuenta de Resultados (*Income Statement*):**
+  * **Ingresos Totales (*Total Revenue*):** 3.804,08 M€ en 2023; 4.070,21 M€ en 2024; y **4.120,26 M€** en el ejercicio 2025, mostrando una tendencia de crecimiento constante de los ingresos (con una tasa de crecimiento interanual del 30,1% registrada en los métricos avanzados).
+  * **EBITDA:** 2.940,86 M€ (2023), 2.723,87 M€ (2024) y **2.988,08 M€** (2025).
+  * **Beneficio Neto (*Net Income*):** Se mantiene en terreno negativo con -297,22 M€ en 2023, -28,04 M€ en 2024 y **-360,78 M€** al cierre de 2025. Esto refleja una presión continuada por costes financieros, amortizaciones y depreciaciones derivados de su agresiva estrategia histórica de expansión en infraestructuras de torres.
 
-* **Balance de Situación (Balance Sheet):**
-  * **Activos Totales:** 44.365,24 millones de euros (2023), 43.668,42 millones de euros (2024) y 42.063,56 millones de euros (2025).
-  * **Deuda Total (Total Debt):** 21.509,93 millones de euros (2023), 21.439,80 millones de euros (2024) y 21.889,47 millones de euros (2025). En el snapshot actual de fundamentales, la deuda total asciende a 22.127,0 millones de euros, con un efectivo total de 1.503,0 millones de euros.
-  * **Patrimonio Neto (Stockholders Equity):** 13.936,76 millones de euros (2023), 14.157,98 millones de euros (2024) y 12.116,35 millones de euros (2025). El valor contable por acción (*Book Value*) es de 19,72 EUR, situando el ratio Precio/Valor Contables (*Price-to-Book*) en 1,30x.
+* **Balance de Situación (*Balance Sheet*):**
+  * **Activos Totales:** 44.365,24 M€ (2023) reduciéndose a **42.063,56 M€** en 2025.
+  * **Deuda Total (*Total Debt*):** Se mantiene elevada, registrando 21.509,93 M€ en 2023, 21.439,80 M€ en 2024 y **21.889,47 M€** al cierre de 2025 (la cifra agregada en datos puntuales asciende a 22.127 M€).
+  * **Patrimonio Neto (*Stockholders Equity*):** 13.936,76 M€ (2023), 14.157,98 M€ (2024) y **12.116,35 M€** (2025).
 
-* **Flujo de Caja (Cash Flow):**
-  * **Flujo de Caja Operativo (Operating Cash Flow):** 2.067,78 millones de euros (2023), 2.306,57 millones de euros (2024) y 2.286,05 millones de euros (2025).
-  * **Gastos de Capital (CapEx):** -2.193,78 millones de euros (2023), -2.030,34 millones de euros (2024) y -1.760,22 millones de euros (2025).
-  * **Flujo de Caja Libre (Free Cash Flow):** -126,00 millones de euros en 2023, 276,24 millones de euros en 2024 y 525,82 millones de euros en 2025, evidenciando una progresiva y positiva generación de caja libre tras años de fuerte intensidad inversora en expansión de torres.
+* **Flujo de Caja (*Cash Flow*):**
+  * **Flujo de Caja Operativo (*Operating Cash Flow*):** Sólida generación con 2.067,78 M€ (2023), 2.306,57 M€ (2024) y **2.286,05 M€** (2025).
+  * **Inversiones de Capital (*Capex*):** -2.193,78 M€ (2023), -2.030,34 M€ (2024) y **-1.760,22 M€** (2025).
+  * **Flujo de Caja Libre (*Free Cash Flow*):** -126,00 M€ en 2023, mejorando a 276,24 M€ en 2024 y alcanzando los **525,82 M€** en el ejercicio 2025.
 
-#### 3. Valoración y Datos Bursátiles Actuales
-* **Precio de Cierre (27/11/2026):** 25,60 EUR.
-* **Capitalización de Mercado:** 16.780,75 millones de EUR.
-* **Múltiplos de Valoración:** 
-  * EV/EBITDA: 14,51x.
-  * Forward PE: -636,97x (debido a estimaciones de beneficios netos negativos o cercanos a cero a futuro; Forward EPS en -0,04 EUR).
-  * Ratio Deuda Neta / EBITDA: 7,96x (nivel de apalancamiento elevado, típico de modelos de negocio intensivos en capital, aunque requiere estricto seguimiento).
-* **Dividendos:** Ofrece una rentabilidad por dividendo (*Dividend Yield*) del 2,93% (dividendo anual de 0,75 EUR por acción, con un *payout ratio* estimado del 16,04%).
-* **Consenso de Analistas:** El precio objetivo medio (*Target Mean Price*) se sitúa en 34,18 EUR (con un rango entre 21,00 EUR de mínimo y 45,80 EUR de máximo, basado en 23 opiniones de analistas). Esto implica un potencial alcista de consenso (*Consensus Upside*) del 33,51%.
+#### 3. Métricas Financieras Clave y Valoración
+* **Valoración y Múltiplos:**
+  * Ratio Precio/Valor en Libros (*Price-to-Book*): **1.30x** (sobre un valor contable por acción de 19.72 EUR).
+  * Valor de Empresa / EBITDA (*EV/EBITDA*): **14.51x**.
+  * Perfil de Beneficios: P/E Trailing no aplicable por pérdidas netas; P/E Forward estimado en -636.23x con un BPA estimado de -0.040 EUR.
+* **Apalancamiento:**
+  * Ratio Deuda Neta / EBITDA: **7.96x**, un nivel elevado que requiere monitorización constante, especialmente en un entorno macroeconómico de tipos de interés altos o volátiles (evidenciado por las recientes tensiones del euríbor a finales de noviembre de 2026).
+* **Política de Retribución al Accionista:**
+  * Rentabilidad por dividendo (*Dividend Yield*): **2.93%** (dividendo anual de 0.75 EUR por acción, con un *payout ratio* del 16.04% sobre flujos de beneficios normalizados o distribuciones específicas).
+* **Consenso de Analistas:**
+  * Precio objetivo medio (*Target Mean Price*): **34.18 EUR** (con un rango entre un mínimo de 21.00 EUR y un máximo de 45.80 EUR basado en 23 opiniones de analistas).
+  * Potencial de subida estimado (*Consensus Upside*): **+33.67%** respecto al precio de cotización actual de 25.57 EUR.
 
-#### 4. Análisis Técnico Breve y Contexto de Mercado
-* **Indicadores Técnicos:** RSI de 14 períodos en 49,54 (neutral); MACD ligeramente negativo (-0,04) por debajo de su línea de señal (0,07); cotizando cerca de sus medias móviles de 20 sesiones (26,03 EUR) y 50 sesiones (25,08 EUR), pero por debajo de la media de 200 sesiones (26,83 EUR).
-* **Entorno Macroeconómico y Noticias:** Las bolsas europeas y el IBEX 35 han mostrado un tono de rebote reciente (con cierres destacados a finales de noviembre de 2026 en un contexto de moderación del IPC en España al 4,1% y discusiones sobre empleo y vivienda). Las menciones en prensa especializada (Bolsamania, Investing.com) sitúan a `CLNX.MC` en revisiones periódicas de carteras en el mercado español.
+#### 4. Indicadores Técnicos y Contexto Reciente
+* **Técnico:** Medias móviles mixtas. SMA20 en 25.99 EUR, SMA50 en 25.08 EUR y SMA200 en 26.80 EUR. RSI de 14 periodos en 49.17 (neutral). Volatilidad anualizada del 27.53%.
+* **Noticias y Eventos Recientes:** Bankinter publicó un análisis de los últimos resultados de Cellnex el 27 de noviembre de 2026 (`https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeFNNdWV3U2JkdVUxSFhNMGU1c2wzbExrTEZDNEpxb0J1QjR6UGJ0M1FsVGhPRkZHdWZiQTNYbW1hVVpxWWp1MmNNRHlIa3U4RE84WldVb2tNb3laY25QZ19BQzZPZmVEZUE?oc=5`). Asimismo, el panorama macroeconómico español de finales de noviembre de 2026 muestra un repunte del euríbor (niveles máximos desde julio de 2024, según datos del 30 de noviembre de 2026) y una inflación en el 4.1% (IPC noviembre de 2026 publicado el 27 de noviembre por Rankia), factores que inciden directamente en el coste de la deuda flotante o refinanciaciones de grandes pagadores de pasivo como Cellnex.
 
 #### 5. Datos Faltantes / Limitaciones
-* No se dispone de transacciones recientes de iniciados (*insider transactions*) detalladas en este snapshot.
-* Las métricas de rentabilidad sobre recursos propios (ROE de -2,24%) y márgenes netos (-7,50%) continúan reflejando el impacto contable de amortizaciones y costes financieros asociados a su estructura de deuda histórica.
-
----
-
-### Tabla Resumen de Puntos Clave
-
-| Métrica / Concepto | Valor / Dato | Implicación para el Inversor |
-| :--- | :--- | :--- |
-| **Precio de Acción (`CLNX.MC`)** | 25,60 EUR (al 27/11/2026) | Cotización actual en mercado continuo español (MCE). |
-| **Capitalización Bursátil** | ~16.780,75 millones de EUR | Gran capitalización dentro del sector de infraestructuras europeo. |
-| **Ingresos Totales (2025)** | 4.120,26 millones de EUR |
+* No se dispone de datos detallados de transacciones de iniciadores (*insider transactions*) en el snapshot actual. 
+* Las cifras operativas directas trimestrales más allá de los cier

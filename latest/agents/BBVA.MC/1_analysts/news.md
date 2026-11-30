@@ -1,61 +1,50 @@
-**Rating**: HOLD
+**Rating**: REVIEW
 
-**FINAL TRANSACTION PROPOSAL:** No trade executed. Read-only research report.
+### Informe de Análisis y Macroeconomía para BBVA.MC
 
-### Informe de Investigación y Análisis de Mercado: BBVA.MC
+#### 1. Resumen de la Situación Actual y Datos de Mercado
+* **Empresa**: Banco Bilbao Vizcaya Argentaria, S.A. (`BBVA.MC`)
+* **Bolsa / Sector**: MCE (Madrid) / Financial Services - Banks - Diversified
+* **Precio de Cierre (30-Nov-2026)**: 22.15 EUR
+* **Capitalización de Mercado**: ~120.830 millones de EUR
+* **Valor en Libros (Book Value)**: 10.537 EUR | **Price-to-Book (P/B)**: 2.10x
+* **PER Trailing**: 11.30x | **PER Forward**: 9.42x
+* **Dividendo (Yield)**: 4.38% (con un dividendo de 0.97 EUR y payout ratio de ~46.6%)
+* **Indicadores Técnicos**: RSI(14) en 45.61 (neutral), MACD por debajo de su línea de señal (-0.27 frente a -0.20), cotizando por debajo de sus medias móviles de 20 y 50 sesiones (22.65 y 22.98 EUR respectivamente), pero por encima de la media de 200 sesiones (21.31 EUR).
 
-**Fecha de análisis:** 29 de noviembre de 2026  
-**Instrumento analizado:** `BBVA.MC` (Banco Bilbao Vizcaya Argentaria, S.A.)  
-**Bolsa / Divisa:** MCE (Madrid) / EUR  
-**Índice de referencia:** `^IBEX`  
+#### 2. Entorno Macroeconómico y Contexto de Noticias Recientes (Noviembre 2026)
+El contexto macroeconómico europeo y español de finales de noviembre de 2026 se caracteriza por:
+* **Tipos de Interés / Euríbor**: Se observa presión al alza en los costes hipotecarios y de financiación, destacando noticias sobre el euríbor alcanzando máximos desde julio de 2024 ("*La pesadilla antes de Navidad del euríbor: toca su nivel más alto desde julio de 2024 y encarece las hipotecas en 1.080 euros al año*", La Razón, 30-Nov-2026). Esto impacta directamente en el margen de intereses y en la capacidad de pago minorista.
+* **Inflación**: La inflación en España de noviembre de 2026 se sitúa en el 4,1% (Rankia, 27-Nov-2026), lo que mantiene un entorno de tipos restrictivos por parte del Banco Central Europeo (BCE).
+* **Noticias Corporativas Relevantes**:
+  * BBVA ha solicitado su exclusión de cotización de la Bolsa de Londres debido a un bajo volumen de negociación (EFE, 25-Nov-2026).
+  * Expansión de servicios: BBVA ha incorporado productos cotizados a su bróker para materias primas y oro (20 Minutos, 26-Nov-2026).
+  * Consenso de analistas: Los brókeres mantienen valoraciones optimistas sobre el potencial del sector en España, apuntando un precio objetivo medio de 24.63 EUR (con máximos de 30.0 EUR y mínimos de 11.7 EUR, respaldado por 22 analistas), estimando un potencial alcista de consenso de aproximadamente el 11.18%.
 
----
+#### 3. Fundamentos Financieros y Balance
+* **Resultados Anuales (2025)**: Total Revenue de 39.415 millones de EUR y un beneficio neto de 10.511 millones de EUR (superior a los 10.054 millones de 2024).
+* **Solvencia y Liquidez**: El balance refleja activos totales de 859.576 millones de EUR y un patrimonio neto (*Stockholders Equity*) de 57.355 millones de EUR. La deuda total consolidada se sitúa en 89.302 millones de EUR para 2025.
+* **Crecimiento**: Muestra un crecimiento de ingresos del 18.4% y de beneficios del 23.8%, con una rentabilidad sobre recursos propios (ROE) destacada del 19.84%.
 
-### 1. Resumen Ejecutivo y Estado Actual de `BBVA.MC`
-El valor cotiza a un precio de cierre de **22,25 EUR** al 27 de noviembre de 2026, registrando una ganancia semanal del **1,78%** en consonancia con el rebote generalizado de las bolsas europeas y del sector bancario. Con una capitalización bursátil de **121.371 millones de EUR**, el banco mantiene sólidos fundamentales, destacando un **Return on Equity (ROE)** del **19,84%** y unos márgenes de beneficio netos elevados del **32,62%**. 
+#### 4. Evidencia Contraria y Factores de Riesgo
+* **Técnico a Corto Plazo**: El precio se encuentra en corrección respecto a sus medias móviles de corto plazo (SMA20 y SMA50), experimentando un drawdown del -11.4% desde sus máximos recientes y un retorno a 63 días negativo (-10.31%).
+* **Presión Macroeconómica**: El repunte del euríbor y la persistencia de la inflación (4.1%) pueden incrementar la morosidad o ralentizar la concesión de nuevo crédito hipotecario, limitando la expansión del margen de intereses.
+* **Datos Faltantes**: No se dispone de flujos de caja libres normalizados detallados para todos los periodos futuros ni de una estimación de valor intrínseco independiente más allá del consenso de analistas.
 
-A nivel técnico, el valor se sitúa ligeramente por debajo de sus medias móviles de corto y medio plazo (SMA20 en 22,62 EUR y SMA50 en 23,03 EUR), pero se mantiene por encima de la media de largo plazo (SMA200 en 21,29 EUR). Su RSI de 14 períodos se encuentra en **46,49** (neutral), con una volatilidad anualizada del **28,56%** y un *drawdown* actual del **-11,04%** respecto a máximos recientes.
+#### 5. Conclusión y Recomendación
+Dada la sólida rentabilidad (ROE ~20%), el atractivo retorno por dividendo del 4.38% y un PER forward moderado de 9.42x frente a un precio objetivo medio de consenso de 24.63 EUR, el valor muestra fundamentos estables, aunque técnicamente neutrales y presionados por el entorno de tipos. Dado que la evidencia cuantitativa y el contexto técnico no ofrecen una señal direccional unívoca incontestable, se emite una calificación de prudencia.
 
----
-
-### 2. Análisis Fundamental y Valoración
-* **Métricas de Valoración:** 
-  * *Trailing P/E:* 11,65x
-  * *Forward P/E:* 9,46x (frente a la mediana sectorial de pares en España de 10,11x, situándose en un ratio de valoración relativa de 0,94).
-  * *Price-to-Book (P/B):* 2,11x con un valor en libros por acción de 10,54 EUR.
-  * *Beneficio por acción (EPS):* 1,91 EUR (histórico) y 2,35 EUR (estimado *forward*).
-* **Dividendos:** Ofrece una rentabilidad por dividendo (*dividend yield*) del **4,36%** con un *dividend rate* de 0,97 EUR y un *payout ratio* moderado del **46,59%**.
-* **Crecimiento:** Expansión sólida de los ingresos del **18,4%** y del beneficio neto del **23,8%** (último ejercicio cerrado a diciembre de 2025 con ingresos de 39.415 millones de EUR y beneficio neto de 10.511 millones de EUR).
-* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) se sitúa en **24,63 EUR**, lo que representa un potencial alcista (*consensus upside*) del **10,68%** sobre el precio actual, respaldado por 22 opiniones de analistas (con rango entre un mínimo de 11,70 EUR y un máximo de 30,00 EUR).
-
----
-
-### 3. Noticias Corporativas y Catalizadores Recientes
-* **Exclusión de la Bolsa de Londres:** Durante la semana del 25 de noviembre de 2026, BBVA anunció formalmente que solicitará la exclusión de sus acciones de la Bolsa de Londres debido a los reducidos volúmenes de negociación registrados en dicha plaza, reflejando el éxodo general de empresas de la City [Expansión, 25-11-2026; *El Periódico Extremadura*, 25-11-2026].
-* **Resultados de BBVA Argentina (3T 2026):** A finales de noviembre se conocieron los resultados de su filial en Argentina, los cuales mostraron contracciones en los márgenes de intermediación y cierta decepción en el mercado, aunque el grupo destacó una positiva reducción de los índices de morosidad en el trimestre [Bloomberg Línea, 25-11-2026; *Forbes Argentina*, 26-11-2026].
-
----
-
-### 4. Contexto Macroeconómico y Entorno de Mercado
-* **Inflación y Bancos Centrales:** El IPC de noviembre de 2026 en España experimentó una moderación hasta el **4,1%** [Rankia, 27-11-2026]. 
-* **Sentimiento Bursátil:** Las bolsas europeas y el IBEX 35 registraron un fuerte rebote técnico a finales de noviembre (el IBEX subió un 1,72% hasta los 19.386 puntos), impulsadas primordialmente por el sector financiero y tecnológico, a pesar del frenazo económico observado en Francia y los riesgos geopolíticos y de empleo globales (*Revista Consejeros*, 27-11-2026; *Negocios.com*, 27-11-2026). Gestoras como Ostrum AM proyectan potenciales alcistas adicionales del 10% para la renta variable europea de cara a 2027 [Bolsamania, 27-11-2026].
+FINAL TRANSACTION PROPOSAL: REVIEW
 
 ---
 
-### 5. Datos Faltantes y Limitaciones
-* No se dispone de estimaciones directas de EBITDA o Deuda Neta / EBITDA ajustadas a modelos industriales (no aplicables a entidades bancarias según normativa prudencial).
-* Las cifras de flujo de caja libre operativo (*Free Cash Flow*) reportadas en los estados contables estándar para bancos pueden presentar distorsiones operativas propias de la contabilidad financiera y captación de depósitos.
-
----
-
-### Tabla Resumen de Puntos Clave
-
-| Categoría | Métrica / Dato Clave | Evidencia / Valor Actual |
+| Concepto Clave | Valor / Métrica | Observaciones / Referencia |
 | :--- | :--- | :--- |
-| **Precio y Técnica** | Precio de Cierre (`BBVA.MC`) | 22,25 EUR (al 27/11/2026) |
-| **Valoración** | Forward P/E vs Pares | 9,46x (Mediana sectorial peers: 10,11x) |
-| **Rentabilidad** | Return on Equity (ROE) | 19,84% |
-| **Retorno al Accionista** | Dividend Yield | 4,36% (Payout: 46,59%) |
-| **Consenso** | Precio Objetivo Medio (Target) | 24,63 EUR (+10,68% de potencial) |
-| **Corporativo** | Exclusión Bursátil | Salida voluntaria de la Bolsa de Londres por bajo volumen |
-| **Macro** | Entorno de Tipos / Inflación | IPC España nov-2026 en 4,1%; rebote sectorial bancario en curso |
+| **Ticker / Instrumento** | BBVA.MC (MCE) | Banco Bilbao Vizcaya Argentaria, S.A. |
+| **Precio Actual** | 22.15 EUR | Cierre a 30 de noviembre de 2026 |
+| **PER Forward / Trailing** | 9.42x / 11.30x | Valoraciones atractivas frente al sector |
+| **Rentabilidad por Dividendo** | 4.38% | 0.97 EUR por acción (payout ~46.6%) |
+| **ROE** | 19.84% | Alta eficiencia de capital |
+| **Precio Objetivo Consenso** | 24.63 EUR | Upside potencial de ~11.18% (22 analistas) |
+| **Entorno Macroeconómico** | Euríbor al alza / IPC 4.1% | Presión de costes hipotecarios y tipos BCE |
+| **Calificación Final** | REVIEW | Requiere seguimiento técnico de soportes y evolución de tipos |

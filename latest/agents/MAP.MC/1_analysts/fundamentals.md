@@ -1,61 +1,76 @@
-**Rating:** HOLD
+**Rating**: REVIEW
 
-**Análisis Fundamental e Informe de Situación – MAP.MC (Mapfre, S.A.)**
+**ANÁLISIS FUNDAMENTAL Y TÉCNICO DE MAPFRE (MAP.MC)**
 
-### 1. Perfil de la Empresa y Contexto de Negocio
-Mapfre, S.A. (`MAP.MC`) es una de las aseguradoras multinacionales de referencia con sede en Madrid (España), cotizada en la bolsa española (MCE) y componente de referencia en el índice ^IBEX dentro del sector de Servicios Financieros (Seguros Diversificados). 
+### 1. Perfil de la Compañía y Contexto de Negocio
+* **Compañía:** Mapfre, S.A. (`MAP.MC`)
+* **Bolsa / Divisa:** MCE (Bolsa de Madrid) / EUR
+* **Sector / Industria:** Servicios Financieros / Seguros Diversificados
+* **Identidad Resuelta:** Empresa multinacional española con fuerte presencia en el sector asegurador, reasegurador y de servicios globales, operando bajo un modelo diversificado geográficamente (España, Latinoamérica y Europa).
 
-Durante la semana finalizada a finales de noviembre de 2026, la actualidad corporativa de `MAP.MC` ha estado marcada por:
-* Su participación en eventos de gestión patrimonial (como las jornadas de la UPV el 28 de noviembre de 2026).
-* Su posición destacada en las agendas de retribución al accionista de Navidad (con un atractivo rendimiento por dividendo que capta el interés de los inversores a corto plazo, según análisis publicados por *El Economista* y *Rankia* el 23 y 26 de noviembre de 2026).
-* Cobertura de análisis técnico en medios especializados (*MarketScreener España* el 25 de noviembre de 2026).
+### 2. Datos Financieros Clave y Valoración Actual
+Basado en los datos de la instantánea más reciente (2026-11-30):
+* **Precio de Acción (Cierre):** 4,072 EUR
+* **Capitalización de Mercado:** 12.498.274.304 EUR (~12.500 millones de EUR)
+* **PER (Trailing PE):** 10,72x
+* **PER Adelantado (Forward PE):** 9,64x
+* **Precio sobre Valor en Libros (Price-to-Book):** 1,32x (Valor contable por acción: 3,077 EUR)
+* **Beneficio por Acción (EPS Trailing):** 0,38 EUR | (EPS Forward): 0,42 EUR
+* **Rentabilidad por Dividendo (Dividend Yield):** 4,67% (con un dividendo por acción de 0,19 EUR y un *payout ratio* de aprox. 47,4%)
+* **Rentabilidad sobre el Patrimonio (ROE):** 18,38%
+* **Margen de Beneficio:** 3,94%
+* **Deuda Total:** ~2.906,7 millones de EUR (Nota metodológica: No se aplican reglas industriales de Deuda/EBITDA a aseguradoras según directrices).
+* **Efectivo Total:** ~2.065,1 millones de EUR
+* **Precio Objetivo de Consenso (Analistas):** Media de 4,35 EUR (Mínimo: 3,80 EUR, Máximo: 5,00 EUR, Número de analistas: 10). Esto representa un potencial alcista (*upside*) de aproximadamente un **6,77%** frente al precio de cierre actual.
 
-### 2. Análisis Financiero y Datos Fundamentales
-Tomando como base los datos financieros recuperados y las declaraciones corporativas cerradas:
+### 3. Estados Financieros Históricos (2023 - 2025)
+* **Ingresos Totales (Total Revenue):**
+  * 2023: 25.639.600.000 EUR
+  * 2024: 25.833.400.000 EUR
+  * 2025: 26.355.100.000 EUR (Muestra una tendencia alcista constante y sólida en la cifra de negocio).
+* **Beneficio Neto (Net Income):**
+  * 2023: 677.200.000 EUR
+  * 2024: 967.500.000 EUR
+  * 2025: 1.132.600.000 EUR (Crecimiento notable y sostenido de la rentabilidad neta en el trienio).
+* **Balance General (Total Assets y Stockholders Equity):**
+  * **Total de Activos:** 54.947,1M EUR (2023) -> 56.706,8M EUR (2024) -> 58.512,7M EUR (2025).
+  * **Patrimonio Neto (Stockholders Equity):** 8.466,6M EUR (2023) -> 8.888,7M EUR (2024) -> 9.409,9M EUR (2025).
+* **Flujo de Caja Libre (Free Cash Flow):**
+  * 2023: 1.398.800.000 EUR
+  * 2024: 1.211.600.000 EUR
+  * 2025: 1.423.800.000 EUR
 
-* **Capitalización de Mercado:** 12.443 millones de EUR (`12,443,025,408.0`).
-* **Valor en Bolsa (Precio de cierre más reciente - 2026-11-27):** 4,054 EUR (`4.053999900817871`).
-* **Ratio Precio/Beneficio (Trailing P/E):** 10.67x, con un Forward P/E de 9.59x.
-* **Beneficio por Acción (EPS):** 0,38 EUR (trailing) y 0,42 EUR (forward).
-* **Ratio Precio/Valor en Libros (P/B):** 1,32x (con un valor en libros por acción de 3,077 EUR).
-* **Rentabilidad por Dividendo (Dividend Yield):** Atractiva tasa del **4,69%** (`4.686729156388751`), con un dividendo anual de 0,19 EUR y un *payout ratio* sostenible de aproximadamente el 47,4%.
-* **Rentabilidad sobre el Patrimonio (ROE):** Sólida, situada en el **18,38%**.
+### 4. Aspectos Técnicos e Indicadores de Mercado
+* **Precio de Cierre:** 4,072 EUR
+* **RSI (14):** 47,57 (Neutral, sin sobrecompra ni sobreventa).
+* **MACD:** -0,037 (Línea de señal en -0,035, indicando un leve sesgo bajista a corto plazo en el indicador de impulso).
+* **Medias Móviles:** 
+  * SMA 20: 4,090 EUR
+  * SMA 50: 4,152 EUR
+  * SMA 200: 4,078 EUR
+* **Volatilidad (23,9%) y Drawdown (-9,05%):** El valor se encuentra cotizando cerca de su media móvil de 200 sesiones, experimentando una consolidación técnica tras retroceder desde los máximos locales.
+* **Rentabilidades pasadas:** Retorno a 21 sesiones del +4,13%, pero con un rendimiento a 63 sesiones del -7,34%.
 
-### 3. Estados Financieros (Evolución Histórica)
-* **Cuenta de Resultados (Ingresos Totales y Net Income):**
-  * *Ejercicio 2023:* Total Revenue de 25.639,6 millones de EUR; Net Income de 677,2 millones de EUR.
-  * *Ejercicio 2024:* Total Revenue de 25.833,4 millones de EUR; Net Income de 967,5 millones de EUR.
-  * *Ejercicio 2025:* Total Revenue de 26.355,1 millones de EUR; Net Income de 1.132,6 millones de EUR. 
-  *(Se observa una trayectoria de crecimiento constante tanto en la cifra de negocio como en la generación de beneficios netos).*
-* **Balance de Situación:**
-  * *Activos Totales:* Crecimiento progresivo desde 54.947 millones de EUR (2023) hasta 58.512,7 millones de EUR (2025).
-  * *Patrimonio Neto (Stockholders Equity):* 8.466,6 millones de EUR (2023), 8.888,7 millones de EUR (2024) y 9.409,9 millones de EUR (2025).
-  * *Deuda Total:* 3.052,4 millones de EUR (2023), 2.672,8 millones de EUR (2024) y 2.980,0 millones de EUR (2025). *(Nota metodológica: No se aplican reglas de deuda industrial/EBITDA a aseguradoras).*
-* **Flujos de Caja:**
-  * *Free Cash Flow:* 1.398,8 millones de EUR (2023), 1.211,6 millones de EUR (2024) y 1.423,8 millones de EUR (2025).
+### 5. Noticias y Eventos Recientes (Noviembre 2026)
+* **Retribución al Accionista (Dividendos):** Durante la última semana de noviembre de 2026, `MAP.MC` ha acaparado atención en medios especializados de inversión (como Rankia, PressDigital y Demócrata) al situarse entre las grandes cotizadas españolas protagonistas en los repartos de dividendos de la temporada navideña, destacando su atractivo por rentabilidad por dividendo (~4,7%).
+* **Entorno Macro y de Mercado:** Las noticias macroeconómicas de finales de noviembre señalan presiones inflacionarias moderadas en España (IPC de noviembre de 2026 bajando al 4,1%) y repuntes en los tipos de referencia (euríbor al alza), lo cual impacta en la valoración de carteras de renta fija y el sector financiero en general.
 
-### 4. Situación Técnica y Consenso de Mercado
-* **Indicadores Técnicos:** El precio actual (4,054 EUR) se encuentra muy alineado con sus medias móviles clave (SMA 20 en 4,09 EUR, SMA 50 en 4,16 EUR y SMA 200 en 4,08 EUR). El RSI de 14 sesiones se sitúa en terreno neutral (46,07). El valor presenta una volatilidad del 23,9% y un *drawdown* del -9,45% respecto a sus referencias recientes.
-* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) se establece en **4,35 EUR** (`4.3475`), con un rango que oscila entre un precio objetivo bajo de 3,80 EUR y uno alto de 5,00 EUR, basado en las opiniones de 10 analistas. Esto arroja un potencial de revalorización (*consensus upside*) del **7,24%**.
+### 6. Datos Faltantes y Limitaciones
+* No se dispone de flujos detallados operativos trimestrales más allá de las cifras anuales consolidadas cerradas a diciembre de 2025.
+* La información sobre transacciones recientes de iniciados (*insider transactions*) no se encuentra detallada en la instantánea provista.
 
-### 5. Evidencia Reciente y Noticias (Fechas y Fuentes)
-* 2026-11-28: Encuentro de Mapfre Gestión Patrimonial en la UPV (Fuente: *UPV*).
-* 2026-11-26: Análisis sobre el calendario de pagos de dividendos de Mapfre para la campaña de Navidad y cierre de año (Fuentes: *Rankia*, *Demócrata*).
-* 2026-11-25: Consultorios de análisis técnico destacando el comportamiento del valor en el mercado continuo (Fuente: *MarketScreener España*).
-* 2026-11-23: Artículos de recomendación y análisis sobre la idoneidad de capturar el dividendo de otoño/navidad (Fuente: *El Economista*).
+### 7. Conclusión y Recomendación para Traders
+Mapfre (`MAP.MC`) muestra unos fundamentales muy sólidos respaldados por el incremento consecutivo de sus ingresos y beneficios netos hasta 2025, un ROE superior al 18% y una atractiva retribución al accionista por dividendo superior al 4,5%. No obstante, técnicamente el valor se encuentra neutral (RSI en 47,57 y cotizando ligeramente por debajo de sus medias de corto y medio plazo), con un potencial alcista de consenso moderado (~6,77% hacia los 4,35 EUR). 
 
-### 6. Datos Faltantes y Advertencias
-* No se dispone de flujos detallados de caja operativo completos (*operating cashflow* y desglose estricto de *operating cash flow* en la instantánea de flujos más allá del FCF directo y CapEx), ni un desglose granular de transacciones de inversores internos (*insider transactions*) para la última semana. 
-* *Aviso:* Este análisis es estrictamente de carácter informativo y de investigación en lectura. No constituye recomendación operativa ni ejecución de transacciones de ningún tipo.
+Ante la falta de catalyst inmediatos disruptivos y la prudencia técnica, se emite una postura de revisión detallada (**REVIEW**) en lugar de una recomendación direccional agresiva.
+
+FINAL TRANSACTION PROPOSAL: HOLD / REVIEW
 
 ---
 
-### Resumen de Puntos Clave
+### Resumen de Puntos Clave (Tabla)
 
-| Concepto | Valor / Métrica | Implicación para el inversor |
+| Categoría | Métrica / Dato Principal | Evidencia / Comentario |
 | :--- | :--- | :--- |
-| **Ticker / Instrumento** | `MAP.MC` (MCE, EUR) | Cotización oficial en Madrid, sector seguros. |
-| **Precio de Cierre** | 4,054 EUR (2026-11-27) | Estable frente a medias móviles (SMA 200 en 4,08 EUR). |
-| **Capitalización Bursátil** | ~12.443 millones EUR | Gran capitalización dentro del índice ^IBEX. |
-| **Valoración (P/E / P/B)** | P/E 10.67x / P/B 1.32x | Valoración razonable y atractiva frente al sector financiero. |
-| **Rentabilidad por Dividendo** | 4,69%
+| **Identidad y Ticker** | Mapfre, S.A. (`MAP.MC`) | MCE, Sector Seguros Diversificados. |
+|

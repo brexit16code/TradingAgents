@@ -1,73 +1,49 @@
 **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Mantener posición actual con stop-loss dinámico basado en volatilidad, esperando consolidación o confirmación de ruptura de resistencia.
+FINAL TRANSACTION PROPOSAL: Mantener la posición actual (Hold) evaluando la tendencia alcista de corto y medio plazo frente al descuento limitado y la valoración por encima del objetivo de consenso de analistas.
 
 ---
 
 ### Informe de Análisis Financiero y Técnico para `LOG.MC` (Logista Integral, S.A.)
 
-#### 1. Contexto de Mercado y Negocio
-- **Identidad Resuelta**: Logista Integral, S.A. (`LOG.MC`), cotizada en Bolsas y Mercados Españoles (MCE), clasificada en el sector *Industrials / Integrated Freight & Logistics*, con cotización principal en EUR y benchmark `^IBEX`.
-- **Fecha de Referencia**: 29 de noviembre de 2026 (datos de precios de cierre al 27 de noviembre de 2026).
-- **Titulares Macroeconómicos y Sectoriales Recientes**:
-  - A finales de noviembre de 2026, las bolsas europeas y tecnológicas prolongaron su rebote, registrando el Dow Jones su mejor semana desde 2022 (*Merca2.es*, 27/11/2026). El IBEX 35 repuntó un 1,72% hasta los 19.386 puntos (*Revista Consejeros*, 27/11/2026).
-  - La inflación de noviembre de 2026 en España se moderó al 4,1% (*Rankia*, 27/11/2026).
-  - Destaca en el plano corporativo la noticia de que **Altria estudia lanzar una oferta para comprar Imperial Brands** (propietaria de Altadis y accionista de referencia/vínculo histórico con Logista), lo cual ha generado interés y análisis en foros especializados y medios financieros como *Cinco Días* y *Rankia* (26/11/2026).
+#### 1. Contexto de Mercado y Datos Fundamentales
+A fecha de 30 de noviembre de 2026, la acción **`LOG.MC`** (cotizada en el mercado continuo de Madrid / MCE dentro del sector industrial, categoría de *Integrated Freight & Logistics*) presenta un precio de cierre de **39.78 EUR**. Su capitalización bursátil asciende a aproximadamente **5.260 millones de EUR**, respaldada por fundamentales sólidos:
+- **PER Trailing:** 18.68x
+- **PER Forward:** 15.74x
+- **BPA Trailing (EPS):** 2.13 EUR (estimado forward: 2.53 EUR)
+- **Rentabilidad por Dividendo (Dividend Yield):** 5.10% - 5.20% (con un dividendo por acción de 2.03 EUR, reflejando un pay-out elevado del 95.3%).
+- **EBITDA:** 407.74 millones de EUR (con unos ingresos totales reportados a septiembre de 2026 de 13.840 millones de EUR).
+- **Deuda Neta / EBITDA:** Relación muy saludable de **0.60x** (deuda total de 328.57 millones de EUR frente a una caja de 82.94 millones y un flujo de caja operativo de 510.14 millones).
 
----
+**Noticias y Catalizadores del Mercado:**
+Recientemente (noviembre de 2026), el sector ha estado en el punto de mira debido a informaciones corporativas sobre el interés de *Altria* en adquirir *Imperial Brands* (propietaria histórica de Altadis y vinculada a Logista), lo cual genera atención mediática y especulación en el valor (referenciado en artículos de *Cinco Días* y *Rankia* fechados el 26 de noviembre de 2026). Asimismo, el entorno macroeconómico europeo muestra presiones inflacionistas moderadas en España (IPC de noviembre de 2026 en el 4.1%) y tensiones en el euríbor, aunque los mercados bursátiles europeos han mostrado un tono de rebote generalizado.
 
 #### 2. Análisis Técnico
-Basado en los datos técnicos oficiales recuperados para `LOG.MC`:
-- **Precio de Cierre**: 39,06 EUR (al 27 de noviembre de 2026).
-- **Variación y Momentum**: Registra una ganancia del 3,61% en la última sesión y una rentabilidad a 21 sesiones (*return21_pct*) del 7,96%, extendiendo la rentabilidad a 252 sesiones al 40,22%. El rendimiento relativo a 63 sesiones frente al índice muestra un *relative63_pp* de +10,88 pp, demostrando fortaleza relativa.
-- **RSI (14)**: Se sitúa en **69.95**, rozando la zona de sobrecompra (70), lo que sugiere un impulso alcista fuerte pero con riesgos crecientes de agotamiento a corto plazo si no entra nuevo volumen comprador.
-- **MACD**: Línea MACD en 0.313 y línea de señal (*macd_signal*) en 0.226. El histograma es positivo, confirmando la continuidad del sesgo alcista de corto plazo.
-- **Medias Móviles**: 
-  - `sma20`: 37,01 EUR.
-  - `sma50`: 36,31 EUR.
-  - `sma200`: 33,94 EUR.
-  - La cotización (39,06 EUR) se encuentra netamente por encima de todas las medias móviles clave (SMA20, SMA50 y SMA200), lo que confirma una estructura alcista sólida en el medio y largo plazo. No hay *drawdown* actual (`drawdown_pct` = 0.0), lo que indica proximidad o máximos recientes.
-- **Volatilidad**: Volatilidad porcentual anualizada del 18,43%.
+El comportamiento técnico de `LOG.MC` refleja un momento marcadamente alcista y de fortaleza relativa frente al índice de referencia (`^IBEX`):
+- **Precio vs. Medias Móviles:** Cotiza por encima de sus medias clave. El precio actual (39.78 EUR) supera holgadamente la SMA de 20 sesiones (37.17 EUR), la SMA de 50 sesiones (36.40 EUR) y la SMA de 200 sesiones (33.98 EUR). Esto confirma una estructura alcista sólida en el medio y largo plazo.
+- **RSI (14):** Se sitúa en **73.47**, lo que denota una condición de **sobrecompra técnica** a corto plazo. Si bien muestra un fuerte impulso comprador (con una rentabilidad a 21 días del +9.41% y a 252 días del +42.91%), advierte sobre la posibilidad de una consolidación o corrección técnica inminente.
+- **MACD:** Registra un valor de **0.493** frente a su línea de señal de **0.280**, con un histograma positivo, validando la continuidad de la presión compradora reciente.
+- **Volatilidad y Drawdown:** La volatilidad anualizada se sitúa en el **18.41%**, encontrándose el valor actualmente en sus máximos recientes (drawdown del 0.0%).
+
+#### 3. Valoración y Consenso de Analistas
+A pesar del excelente rendimiento técnico y operativo de la compañía, existe una divergencia con el consenso de analistas:
+- **Precio Objetivo Medio:** 35.96 EUR (con un rango entre 32.64 EUR mínimo y 40.00 EUR máximo).
+- **Upside / Downside Consenso:** Con un precio de cotización de 39.78 EUR, la acción se encuentra **por encima** de la media del consenso de los 10 analistas que la cubren, arrojando un potencial implícito negativo de aproximadamente **-9.59%**. 
+
+#### 4. Evidencia, Supuestos y Datos Faltantes
+- **Evidencia utilizada:** Datos extraídos directamente de la instantánea oficial de `LOG.MC` del 30/11/2026, estados financieros anuales cerrados a septiembre de 2026 y noticias financieras de prensa especializada (Cinco Días, Bankinter, Rankia).
+- **Datos faltantes:** No se dispone del detalle pormenorizado desglosado trimestre a trimestre de 2025 (los campos correspondientes en los estados financieros se muestran nulos en la instantánea), ni proyecciones internas de flujo de caja libre descontado más allá del FCF reportado de 453.97 millones de EUR para el ejercicio cerrado a septiembre de 2026.
 
 ---
 
-#### 3. Fundamentos y Valoración
-- **Capitalización de Mercado**: 5.162,47 millones de EUR.
-- **Valoraciones y Múltiplos**:
-  - `trailingPE`: 18.34x | `forwardPE`: 15.46x.
-  - `priceToBook`: 7.94x (sobre un *book value* de 4,92 EUR por acción).
-  - `enterpriseToEbitda`: 13.26x.
-  - `dividendYield`: 5,20% (dividendo anualizado de 2,03 EUR por acción, con un *payout ratio* elevado del 95,31%).
-- **Solidez Financiera y Flujo de Caja**:
-  - Deuda total de 328,57 millones de EUR frente a un efectivo de 82,94 millones de EUR. Ratio de deuda neta sobre EBITDA de aproximadamente 0.60x, lo que refleja un balance muy conservador y saneado.
-  - Flujo de caja libre (*Free Cash Flow*) reportado para el cierre fiscal a septiembre de 2026 de 453,97 millones de EUR (con flujo operativo de 510,14 millones de EUR y capex de 56,17 millones de EUR).
-  - Ingresos totales (*Total Revenue*) del ejercicio cerrado a septiembre de 2026 de 13.837 millones de EUR, con un beneficio neto (*Net Income*) de 282,04 millones de EUR.
-- **Consenso de Analistas**:
-  - Precio objetivo medio (*targetMeanPrice*): 35,24 EUR (Rango: Bajo 32,10 EUR / Alto 40,00 EUR, basado en 10 opiniones de analistas). 
-  - Cabe destacar que el precio de mercado actual (39,06 EUR) cotiza por encima del objetivo medio de consenso (-9,77% de *consensus_upside_pct*), lo que indica que el fuerte rally reciente ha superado las previsiones estáticas de los analistas, situándose cerca del objetivo alto (40,00 EUR).
+### Tabla Resumen de Indicadores y Métricas Clave
 
----
-
-#### 4. Indicadores Técnicos Seleccionados y Categorías
-De acuerdo con la metodología solicitada, se seleccionan los siguientes indicadores complementarios y no redundantes:
-
-1. **`close_50_sma` (Moving Average)**: Confirma la tendencia alcista a medio plazo y actúa como soporte dinámico clave en correcciones.
-2. **`close_200_sma` (Moving Average)**: Proporciona la perspectiva macro y de largo plazo sobre el sesgo estructural de la compañía.
-3. **`macd` (MACD Related)**: Mide la aceleración del impulso y ayuda a detectar divergencias tempranas en máximos.
-4. **`macds` (MACD Related)**: La línea de señal para filtrar cruces de momento y entradas/salidas tácticas.
-5. **`rsi` (Momentum Indicators)**: Crucial en este nivel (69.95) para vigilar la cercanía de la zona de sobrecompra (>70).
-6. **`boll_ub` (Volatility Indicators)**: Banda superior de Bollinger para identificar zonas de sobreextensión de precios ante el reciente impulso.
-7. **`boll_lb` (Volatility Indicators)**: Banda inferior de Bollinger para delimitar el rango de volatilidad y posibles suelos de corrección.
-8. **`vwma` (Volume-Based Indicators)**: Integra el volumen con la acción de precio para validar si las rupturas alcistas están respaldadas por flujo institucional.
-
----
-
-#### 5. Evidencia Faltante y Limitaciones
-- No se dispone de desglose detallado de estimaciones de analistas individuales más allá del consenso agregado.
-- Los estados financieros detallados trimestrales intermedios más recientes corresponden al cierre de ejercicio fiscal a septiembre de 2026 (`2026-09-30`), sin requerir estimaciones adicionales para el cierre anual inmediato.
-
----
-
-#### 6. Tabla Resumen Clave
-
-| Métrica / Indicador | Valor / Estado | Comentario Táctico |
-| :
+| Categoría | Indicador / Métrica | Valor Actual / Lectura | Implicación para el Trading / Análisis |
+| :--- | :--- | :--- | :--- |
+| **Precio / Mercado** | Precio de Cierre (`close`) | 39.78 EUR | Máximos recientes, tendencia fuertemente alcista. |
+| **Tendencia** | SMA 20 / SMA 50 / SMA 200 | 37.17 / 36.40 / 33.98 EUR | Alineación alcista perfecta en corto, medio y largo plazo. |
+| **Momento** | RSI (14) | 73.47 | Zona de sobrecompra; precaución ante posibles recortes técnicos. |
+| **Momento** | MACD / Señal | 0.493 / 0.280 | Cruce e histograma positivos; impulso comprador activo. |
+| **Valoración** | PER Trailing / Forward | 18.68x / 15.74x | Valoración razonable para su sector, descontando crecimiento de beneficios. |
+| **Rentabilidad** | Dividend Yield | ~5.10% | Atractivo flujo de rentabilidad por dividendo para inversores por ingresos. |
+| **Solvencia** | Deuda Neta / EBITDA | 0.60x | Estructura financiera muy sólida y bajo apalancamiento. |
+| **Consenso** | Target Mean Price | 35.96 EUR | Upside negativo de -9.59% frente al precio actual (cotiza por encima del objetivo medio). |

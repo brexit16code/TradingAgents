@@ -1,51 +1,55 @@
-**Rating**: HOLD
+**Rating**: REVIEW
 
-**FINAL TRANSACTION PROPOSAL:** HOLD
+**Análisis Fundamental, Técnico y Macroeconómico de Endesa, S.A. (`ELE.MC`)**
 
-A continuación se presenta un informe completo y actualizado del estado de Endesa, S.A. (`ELE.MC`), estructurado para análisis macroeconómico y de negociación, basado exclusivamente en la evidencia recopilada al 29 de noviembre de 2026.
+### 1. Contexto Macroeconómico y de Mercado
+A fecha de 30 de noviembre de 2026, el entorno macroeconómico europeo y español muestra dinámicas mixtas relevantes para el sector de utilities reguladas:
+- **Inflación y Tipos:** La tasa de inflación interanual en España se situó en el 4,1% en noviembre de 2026 (según datos de Rankia publicados el 27 de noviembre de 2026). Por otro lado, el euríbor continúa en niveles elevados, registrando su cota más alta desde julio de 2024 a finales de noviembre de 2026, lo que encarece la financiación y las hipotecas (La Razón, 30/11/2026).
+- **Rendimiento Bursátil:** Las bolsas europeas y el IBEX 35 han mostrado un comportamiento de rebote reciente (el IBEX cerró en torno a los 19.386 puntos el 27 de noviembre de 2026), impulsadas por un tono optimista en los mercados globales y perspectivas sectoriales favorables para 2027 (Bolsamania, 27/11/2026).
+
+### 2. Análisis Fundamental y Situación Financiera de `ELE.MC`
+Endesa, S.A. (`ELE.MC`) opera dentro del sector de Utilities (Utilities - Regulated Electric) en la bolsa de Madrid (`MCE`). Su valoración y métricas financieras clave a partir de la instantánea proporcionada son:
+- **Capitalización de Mercado:** ~44.143 millones de EUR.
+- **Valor en Bolsa:** 43,52 EUR por acción (cierre al 30/11/2026), con una rentabilidad a 252 días del 47,79% y una rentabilidad relativa a 63 sesiones positiva de +7,73 pp frente al índice de referencia.
+- **Métricas de Valoración:** 
+  - PER histórico (*trailing PE*): 18,29x.
+  - PER adelantado (*forward PE*): 17,98x (en línea con la mediana de sus pares en el sector, que se sitúa en 17,56x, arrojando un ratio PER relativo intermedio de 1,02x).
+  - Precio/Valor en Libros (*Price-to-Book*): 5,67x.
+  - EV/EBITDA: 10,17x.
+- **Rentabilidad y Deuda:** 
+  - Beneficio por acción (EPS): 2,38 EUR (*trailing*) y 2,42 EUR (*forward*).
+  - Deuda total: ~11.905 millones de EUR, con un ratio de Deuda Neta sobre EBITDA de 2,10x, lo que refleja un apalancamiento moderado y manejable para una compañía regulada de servicios públicos.
+  - Rentabilidad sobre el capital (ROE): 27,21% y márgenes de beneficio neto en torno al 10,9%.
+- **Dividendos:** La compañía ofrece una rentabilidad por dividendo (*dividend yield*) del **3,63%** (dividendo anual de 1,58 EUR). Recientemente, a finales de noviembre de 2026, se ha confirmado la fecha de abono de un dividendo a cuenta de **0,50 euros brutos por acción** para el próximo **12 de enero de 2027** (Valencia Plaza, El Correo, Bolsamania, 24-25/11/2026).
+
+### 3. Análisis Técnico
+- **Precio Actual:** 43,52 EUR.
+- **Medias Móviles:** El precio se encuentra ligeramente por debajo de su media móvil de 20 sesiones (SMA20: 43,98 EUR), pero se mantiene sólidamente por encima de su media de 50 sesiones (SMA50: 43,14 EUR) y de la media de 200 sesiones (SMA200: 39,01 EUR), lo que confirma una tendencia alcista de fondo a medio y largo plazo.
+- **Indicadores de Momento:** 
+  - RSI (14): 49,78, indicando una zona de neutralidad (sin sobrecompra ni sobreventa).
+  - MACD: -0,03, ligeramente por debajo de su línea de señal (0,10), sugiriendo una fase de consolidación a corto plazo tras las subidas acumuladas.
+- **Volatilidad y Drawdown:** Volatilidad anualizada del 19,33% y un retroceso máximo (*drawdown*) reciente del -5,37%.
+
+### 4. Noticias Recientes y Catalizadores
+- **Noticia Regulatoria / Nuclear:** Según informes de analistas como Jefferies publicados el 30 de noviembre de 2026, Endesa se posiciona como una de las principales entidades beneficiadas ante una potencial prórroga de la energía nuclear en España derivada de posibles cambios en el escenario político (Demócrata, 30/11/2026).
+- **Remuneración al Accionista:** El anuncio oficial del pago del dividendo a cuenta de 0,50 € por acción para el 12 de enero de 2027 refuerza el atractivo para los inversores orientados a rentas y valor defensivo.
+
+### 5. Consenso de Analistas y Desconexión
+Es importante destacar una divergencia relevante: el precio de cotización actual (43,52 EUR) supera ampliamente el precio objetivo medio de consenso de los analistas recogido en la base de datos (target mean price de 36,89 EUR, con un rango de 26,20 a 44,30 EUR), lo que arroja un potencial teórico negativo de -15,24% según el consenso agregado. Esto refleja que la fuerte subida reciente del valor ha sobrepasado las estimaciones conservadoras previas de las casas de análisis.
+
+### 6. Datos Faltantes
+No se dispone de proyecciones detalladas de flujo de caja libre más allá de los estados históricos cerrados (2025 FCF de 2.207 millones de EUR), ni de las actas completas de las últimas juntas directivas más allá de los comunicados de prensa y noticias sectoriales accesibles en los RSS suministrados.
 
 ---
 
-### 1. Resumen de la Situación Actual y Evolución de Mercado (`ELE.MC`)
-* **Precio de Cierre y Tendencia:** Al 27 de noviembre de 2026, las acciones de Endesa (`ELE.MC`) cerraron a **43,74 EUR**, registrando una rentabilidad a 1 año (`return252_pct`) muy sólida de **+47,39%** y una volatilidad del **19,79%**. El valor cotiza por encima de sus medias móviles de 50 y 200 sesiones (SMA50 en 43,13 EUR y SMA200 en 38,95 EUR), lo que refleja una tendencia alcista a medio y largo plazo, a pesar de consolidar ligeramente en el corto plazo (RSI de 14 días en 51,71).
-* **Valoración Fundamental:** 
-  * Capitalización de mercado: ~44.367 millones de EUR.
-  * PER Histórico (`trailingPE`): 18,38x; PER Adelantado (`forwardPE`): 18,07x.
-  * Ratio Precio/Valor en Libros (`priceToBook`): 5,70x.
-  * Deuda Neta sobre EBITDA (`net_debt_ebitda`): **2,10x** (deuda total de 11.905 millones de EUR frente a un EBITDA de 5.636 millones de EUR), lo que indica una estructura de apalancamiento moderada y prudente dentro del sector de utilities reguladas.
-  * Rentabilidad por Dividendo (`dividend_yield_pct`): **3,61%** (dividendo anual de 1,58 EUR).
-
----
-
-### 2. Noticias y Eventos Recientes de la Compañía (`ELE.MC`)
-Durante la última semana de noviembre de 2026, las noticias corporativas se han centrado en la retribución al accionista:
-* **Próximo Dividendo:** Endesa ha anunciado el pago de un dividendo a cuenta de **0,50 euros brutos por acción**, el cual será abonado el próximo **12 de enero de 2027** (según publicaciones en Rankia, Finect, Valencia Plaza y Estrategias de Inversión entre el 24 y el 25 de noviembre de 2026).
-* **Análisis de Resultados:** Bankinter publicó un informe de análisis sobre los últimos resultados trimestrales y el posicionamiento de la compañía en el mercado eléctrico regulado español.
-
----
-
-### 3. Contexto Macroeconómico (España y Zona Euro)
-* **Inflación y Precios:** Según datos de finales de noviembre de 2026 (Rankia), el IPC de noviembre en España se moderó hasta el **4,1%**, marcando la agenda de los mercados financieros junto con la evolución del paro y la vivienda, así como la publicación de datos de empleo en EE.UU.
-* **Sentimiento Bursátil Europeo:** Las bolsas europeas y el IBEX 35 han experimentado un fuerte rebote técnico a finales de noviembre (el IBEX cerró el 27 de noviembre en 19.386 puntos, con una subida diaria del 1,72%), impulsadas por sectores financieros y tecnológicos. Las perspectivas de gestoras como Ostrum AM apuntan a subidas adicionales del 10% en las bolsas europeas para 2027, bajo un régimen de riesgos renovado.
-
----
-
-### 4. Evidencia Adicional, Supuestos y Datos Faltantes
-* **Consenso de Analistas:** El precio objetivo medio de consenso (`targetMeanPrice`) se sitúa en **36,89 EUR** (con un rango bajo de 26,20 EUR y alto de 44,30 EUR), lo que arroja una baja teórica implícita (*consensus downside*) del **-15,67%** respecto al precio actual de cotización de 43,74 EUR. Esto sugiere que el fuerte rally acumulado en el último año ha superado las previsiones medias del consenso analítico recopilado.
-* **Datos Faltantes:** No se dispone de un desglose pormenorizado del flujo de caja del Q3-Q4 2026 en curso, ni de estimaciones oficiales detalladas de analistas para más allá del ejercicio fiscal normalizado. Se omiten suposiciones subjetivas de valoración intrínseca por DCF al no haber sido provistos flujos proyectados explícitos adicionales en el snapshot.
-
----
-
-### Resumen Estructurado (Tabla Clave)
-
-| Concepto Clave | Valor / Dato | Fuente / Referencia |
+| Concepto Clave | Valor / Estado Actual | Observaciones |
 | :--- | :--- | :--- |
-| **Ticker e Instrumento** | `ELE.MC` (Endesa, S.A.) | MCE / Snapshot oficial (2026-11-29) |
-| **Precio de Cierre (Actual)** | 43,74 EUR (al 2026-11-27) | Yahoo Finance / Snapshot técnico |
-| **Rentabilidad a 1 Año** | +47,39% (`return252_pct`) | Snapshot técnico |
-| **PER Adelantado (`forwardPE`)** | 18,07x | Snapshot fundamental |
-| **Deuda Neta / EBITDA** | 2,10x | Snapshot fundamental |
-| **Rentabilidad por Dividendo** | 3,61% (1,58 EUR tasa anual) | Snapshot fundamental |
-| **Próximo Dividendo** | 0,50 EUR por acción (Pago: 12-ene-2027) | Finect / Rankia / Valencia Plaza (2026-11-25) |
-| **Consenso Objetivo Medio** | 36,89 EUR (Downside: -15,67%) | Snapshot fundamental |
-| **Contexto Macroeconómico** | IPC España nov-2026 baja al 4,1%; rebote IBEX 35 | Rankia / Prensa económica (2026-11-27) |
+| **Ticker y Mercado** | `ELE.MC` (MCE, España) | Sector Utilities - Regulated Electric |
+| **Precio de Cierre** | 43,52 EUR (al 30/11/2026) | Por encima de la SMA200 (39,01 EUR) |
+| **PER Adelantado** | 17,98x | En línea con la mediana sectorial (17,56x) |
+| **Deuda Neta / EBITDA** | 2,10x | Apalancamiento prudente para el sector |
+| **Rentabilidad por Dividendo** | 3,63% | Dividendo a cuenta de 0,50 EUR pagadero el 12/01/2027 |
+| **Catalizador Clave** | Prórroga nuclear / Cambio político | Informes de Jefferies (Nov 2026) |
+| **Consenso de Mercado** | 36,89 EUR (Upside: -15,24%) | El precio actual supera el objetivo medio de analistas |
+
+FINAL TRANSACTION PROPOSAL: REVIEW

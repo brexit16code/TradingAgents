@@ -1,11 +1,11 @@
-**Action**: Hold
+**Action**: Sell
 
-**Reasoning**: Puig Brands, S.A. cotiza cerca de los 21,02 EUR con un RSI de 70,92 que indica condiciones de sobrecompra a corto plazo y un potencial de subida según el consenso analítico muy limitado (precio objetivo medio de 21,68 EUR frente al precio actual). Aunque la sólida posición fundamental, la expansión estratégica en el negocio de lujo (adquisición de Artessence) y las medias móviles alcistas respaldan el valor, la valoración actual y el escaso margen de revalorización desaconsejan abrir nuevas posiciones de compra en este momento, justificando mantener la exposición actual.
+**Reasoning**: A pesar de la sólida posición estratégica de Puig y su reciente adquisición de Artessence, el valor cotiza actualmente en máximos anuales a 22.20 EUR, superando el precio objetivo medio de consenso de 21.68 EUR. Con un RSI en 79.70 que denota una clara sobrecompra técnica tras el reciente rally y un entorno macroeconómico europeo con tipos elevados, se recomienda reducir exposición para asegurar beneficios.
 
 **Entry Price**: not provided
 
-**Stop Loss**: not provided
+**Stop Loss**: 23.5
 
-**Position Sizing**: Mantener asignación base estándar existente en cartera
+**Position Sizing**: Reducir la posición actual entre un 25% y un 50%
 
-FINAL TRANSACTION PROPOSAL: **HOLD**
+FINAL TRANSACTION PROPOSAL: **SELL**

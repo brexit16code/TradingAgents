@@ -1,68 +1,65 @@
-**Análisis Fundamental e Informe de Inversión para BBVA.MC**
+**Reporte Fundamental Integral: Banco Bilbao Vizcaya Argentaria, S.A. (`BBVA.MC`)**
+
+Fecha de análisis: 30 de noviembre de 2026  
+Moneda: EUR  
+Bolsa de cotización: Mercado Continuo Español (MCE), Índice de referencia: `^IBEX`  
 
 ---
 
-### **1. Perfil de la Compañía y Contexto de Negocio**
-* **Nombre de la entidad:** Banco Bilbao Vizcaya Argentaria, S.A. (`BBVA.MC`)
-* **Clasificación de Negocio:** Servicios Financieros / Banca Diversificada (`Financial Services / Banks - Diversified`)
-* **Mercado de cotización:** Bolsas y Mercados Españoles (MCE), cotizado en Euros (`EUR`).
-* **Hechos Recientes (Noviembre 2026):** 
-  * El banco ha anunciado recientemente su decisión de solicitar la exclusión de negociación de sus acciones de la **Bolsa de Londres** debido a los reducidos volúmenes de negociación registrados, sumándose al éxodo de emisores internacionales de dicha plaza (según noticias de *Expansión* y *Demócrata* del 25 de noviembre de 2026).
-  * En cuanto a su filial en Latinoamérica, BBVA Argentina ha presentado resultados del tercer trimestre de 2026 que han mostrado descensos en márgenes, aunque se ha destacado positivamente una reducción de la morosidad en dicho periodo (*Bloomberg Línea* e *Investing.com*, 25 de noviembre de 2026).
-  * A nivel macroeconómico, el sector bancario europeo y español ha mostrado un buen comportamiento reciente, beneficiándose de rebotes bursátiles generales a finales de noviembre de 2026, a pesar de entornos de IPC y datos de empleo moderados en la Eurozona.
+### 1. Perfil de la Compañía y Resumen de Negocio
+
+Banco Bilbao Vizcaya Argentaria, S.A. (`BBVA.MC`) es una de las entidades financieras más grandes de Europa, clasificada dentro del sector de Servicios Financieros (Bancos Diversificados). Su modelo de negocio se basa en la banca minorista, banca de inversión, gestión de activos y seguros, con una fuerte presencia geográfica en Europa (España) y mercados emergentes clave como América Latina y México. 
+
+En los últimos días de noviembre de 2026, la actualidad corporativa de `BBVA.MC` ha estado marcada por varios acontecimientos operativos y regulatorios destacados:
+* **Exclusión de la Bolsa de Londres:** A finales de noviembre de 2026 (anunciado el 25 de noviembre de 2026 vía EFE), la entidad solicitó su exclusión de cotización en la Bolsa de Londres debido al bajo volumen de negociación registrado en dicha plaza, concentrando su liquidez en los mercados principales.
+* **Ampliación de cartera de productos:** El 26 de noviembre de 2026, `BBVA.MC` incorporó productos cotizados (ETPs/ETFs) a su bróker digital para facilitar la operativa en oro y materias primas a sus clientes minoristas.
+* **Contexto macroeconómico del Euríbor:** El 30 de noviembre de 2026, informes de prensa económica señalaron que el euríbor alcanzó su nivel más alto desde julio de 2024, lo que encarece las hipotecas pero impacta de forma mixta en los márgenes de intermediación de la banca española.
 
 ---
 
-### **2. Análisis de Estados Financieros e Historial Financiero**
-Tomando como base los datos financieros e históricos provistos (cifras anuales consolidadas):
+### 2. Análisis Financiero Fundamental y Datos Clave
 
-* **Cuenta de Resultados (Ingresos y Beneficio Neto):**
-  * **2023:** Total de Ingresos de 33.427 millones de EUR; Beneficio Neto de 8.019 millones de EUR.
-  * **2024:** Total de Ingresos de 39.235 millones de EUR; Beneficio Neto de 10.054 millones de EUR.
-  * **2025:** Total de Ingresos de 39.415 millones de EUR; Beneficio Neto de 10.511 millones de EUR.
-  * *Interpretación:* Se observa una clara tendencia de crecimiento sostenido tanto en la cifra de negocio (crecimiento de ingresos cercano al 18,4% interanual reportado) como en el beneficio neto, lo que demuestra una sólida capacidad de generación ordinaria de recursos.
+Tomando como base los estados financieros cerrados al 31 de diciembre de 2025 y las métricas de valoración vigentes a fecha de corte (30 de noviembre de 2026):
 
-* **Balance de Situación:**
-  * **Total Activos:** 775.558 millones de EUR (2023) -> 772.402 millones de EUR (2024) -> 859.576 millones de EUR (2025). El balance ha experimentado una expansión importante en el ejercicio 2025.
-  * **Patrimonio Neto (Stockholders Equity):** 51.701 millones de EUR (2023) -> 55.654 millones de EUR (2024) -> 57.355 millones de EUR (2025).
-  * **Deuda Total:** 74.192 millones de EUR (2023) -> 75.930 millones de EUR (2024) -> 89.302 millones de EUR (2025) / *Nota:* Los datos de deuda en balance bancario reflejan pasivos financieros y emisión de deuda senior/subordinada típica de la estructura de capital de entidades de crédito (evitando aplicar métricas industriales de deuda/EBITDA).
-
-* **Flujos de Caja (Cash Flow):**
-  * **Flujo de Caja Operativo:** -721 millones de EUR en 2023; -18.190 millones de EUR en 2024; 14.968 millones de EUR en 2025.
-  * **Flujo de Caja Libre (FCF):** -2.540 millones de EUR (2023); -20.201 millones de EUR (2024); 13.162 millones de EUR (2025). *(Nota analítica: Los flujos de caja operativos y libres en balances de grandes bancos comerciales suelen ser sumamente volátiles por variaciones en activos de inversión/financiación y depósitos interbancarios, por lo que el análisis de solvencia debe centrarse prioritariamente en ratios de capital, ROE y márgenes de intermediación).*
-
----
-
-### **3. Fundamentales Clave y Valoración Actual**
-* **Precio de Cotización Actual (cierre al 27/11/2026):** 22,25 EUR.
-* **Capitalización Bursátil:** ~121.371 millones de EUR.
-* **Múltiplos de Valoración:**
-  * **Trailing P/E:** 11,65x (con un beneficio por acción histórico `trailingEps` de 1,91 EUR).
-  * **Forward P/E:** 9,46x (con un beneficio estimado `forwardEps` de 2,35 EUR).
-  * **Precio sobre Valor en Libros (Price to Book):** 2,11x (sobre un valor en libros por acción de 10,54 EUR).
-  * **Valoración Relativa Sectorial:** Se sitúa con un ratio frente a la mediana de peers de bancos comparables en la región (SAB, SAN, BKT, CABK, UNI) de aproximadamente 0,94 (PER relativo intermedio).
-* **Rentabilidad y Eficiencia:**
-  * **Rentabilidad sobre el Patrimonio (ROE):** 19,84% (niveles de rentabilidad excelentes para la banca diversificada europea).
-  * **Márgenes de Beneficio Neto (Profit Margins):** 32,62%.
-  * **Crecimiento de Beneficios (`earningsGrowth`):** 23,8%.
-* **Remuneración al Accionista (Dividendos):**
-  * **Rentabilidad por Dividendo (`dividendYield`):** 4,36%.
-  * **Dividendo por acción anual (`dividendRate`):** 0,97 EUR.
-  * **Ratio de Payout (`payoutRatio`):** 46,59% (sostenible y equilibrado entre retribución y retención de capital para crecimiento orgánico).
-* **Consenso de Analistas:**
-  * **Precio Objetivo Medio (`targetMeanPrice`):** 24,63 EUR (con un rango entre un mínimo de 11,70 EUR y un máximo de 30,00 EUR basado en 22 opiniones de analistas).
-  * **Potencial de Revalorización Consenso (`consensus_upside_pct`):** 10,68% desde los niveles actuales de 22,25 EUR.
+* **Capitalización de Mercado:** 120.826.118.144,00 EUR (~120.830 millones de EUR), reflejando su condición de peso pesado dentro del `^IBEX`.
+* **Cotización actual y Valor en Libros:** La acción cotiza a **22,15 EUR** (con un rango de volatilidad anual del 28,49% y un *drawdown* actual del -11,44% desde máximos recientes). El valor contable por acción (*book value*) se sitúa en **10,537 EUR**, lo que arroja un ratio **Precio/Valor en Libros (P/B)** de **2,10**.
+* **Beneficios y Múltiplos de Valoración:**
+  * Beneficio por acción (*Trailing EPS*): **1,96 EUR**
+  * PER Histórico (*Trailing P/E*): **11,30x**
+  * PER Estimado (*Forward P/E*): **9,42x**, calculado sobre un beneficio por acción estimado (*Forward EPS*) de **2,35 EUR**.
+  * En comparación con sus homólogos del sector financiero ibérico (`SAB.MC`, `SAN.MC`, `BKT.MC`, `CABK.MC`, `UNI.MC`), `BBVA.MC` presenta una ratio de PER relativo intermedio de **0,94** frente a la mediana de sus pares (mediana sectorial de PER adelantado en torno a 10,02x).
+* **Rentabilidad por Dividendo:** Ofrece una atractiva rentabilidad por dividendo (*dividend yield*) del **4,38%** (dividendo anual de 0,97 EUR por acción), respaldado por un *payout ratio* comedido del **46,59%**.
+* **Rentabilidad sobre Recursos Propios (ROE):** Registra un sólido **19,84%**, lo que denota una alta eficiencia en la generación de beneficios a partir del capital de los accionistas.
+* **Márgenes y Crecimiento:**
+  * Margen de beneficios (*Profit Margins*): **32,62%**, demostrando una fuerte capacidad de conversión de ingresos en beneficio neto.
+  * Crecimiento interanual de ingresos (*Revenue Growth*): **+18,4%**.
+  * Crecimiento de beneficios (*Earnings Growth*): **+23,8%**.
 
 ---
 
-### **4. Indicadores Técnicos Relevantes**
-* **Medias Móviles:** SMA20 en 22,62 EUR, SMA50 en 23,04 EUR y SMA200 en 21,29 EUR. El valor cotiza ligeramente por debajo de sus medias de corto y medio plazo, pero se mantiene firme sobre la media de 200 sesiones.
-* **RSI (14):** 46,49 (zona neutral, sin sobrecompra ni sobreventa).
-* **MACD:** -0,27 (señal en -0,18), indicando una fase de consolidación técnica reciente.
-* **Volatilidad (1 año):** 28,56%.
-* **Drawdown actual:** -10,38% respecto a máximos recientes.
+### 3. Estados Financieros Históricos
+
+#### Cuenta de Resultados (Ingresos y Beneficio Neto)
+* **Ejercicio 2025:** Total Revenue = 39.415.000.000 EUR | Net Income = 10.511.000.000 EUR
+* **Ejercicio 2024:** Total Revenue = 39.235.000.000 EUR | Net Income = 10.054.000.000 EUR
+* **Ejercicio 2023:** Total Revenue = 33.427.000.000 EUR | Net Income = 8.019.000.000 EUR
+* *Análisis de tendencia:* Se observa una trayectoria ascendente constante tanto en la cifra de negocios como en el beneficio neto anual, superando los 10.500 millones de euros en el último ejercicio completo.
+
+#### Balance de Situación
+* **Ejercicio 2025:** Total Assets = 859.576.000.000 EUR | Total Debt = 89.302.000.000 EUR | Stockholders Equity = 57.355.000.000 EUR
+* **Ejercicio 2024:** Total Assets = 772.402.000.000 EUR | Total Debt = 75.930.000.000 EUR | Stockholders Equity = 55.654.000.000 EUR
+* **Ejercicio 2023:** Total Assets = 775.558.000.000 EUR | Total Debt = 74.192.000.000 EUR | Stockholders Equity = 51.701.000.000 EUR
+* *Nota metodológica:* De acuerdo con los estándares de análisis financiero, las reglas tradicionales de deuda industrial frente a EBITDA no aplican a entidades bancarias, dada la naturaleza de pasivos y depósitos de clientes propios de su operativa de intermediación financiera.
+
+#### Flujos de Caja
+* **Ejercicio 2025:** Operating Cash Flow = 14.968.000.000 EUR | Capital Expenditure = -1.806.000.000 EUR | Free Cash Flow = 13.162.000.000 EUR
+* **Ejercicio 2024:** Operating Cash Flow = -18.190.000.000 EUR | Capital Expenditure = -2.011.000.000 EUR | Free Cash Flow = -20.201.000.000 EUR
+* **Ejercicio 2023:** Operating Cash Flow = -721.000.000 EUR | Capital Expenditure = -1.819.000.000 EUR | Free Cash Flow = -2.540.000.000 EUR
 
 ---
 
-### **5. Conclusiones e Insights Accionables para Traders**
-* **Aspectos Positivos
+### 4. Análisis Técnico y Consenso de Analistas
+
+* **Indicadores Técnicos:**
+  * Precio de cierre: **22,15 EUR**
+  * Medias móviles: SMA20 en

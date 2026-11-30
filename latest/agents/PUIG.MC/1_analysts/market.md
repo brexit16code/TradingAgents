@@ -1,49 +1,74 @@
 **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Mantener posición actual en espera de confirmación de consolidación tras el reciente rally y transacciones corporativas de lujo.
+FINAL TRANSACTION PROPOSAL: Mantener la posición actual en cartera sin realizar nuevas compras ni ventas, dado que el valor cotiza cerca de máximos anuales con un RSI en zona de sobrecompra técnica, a la espera de asimilar los efectos de la reciente adquisición de Artessence y observar la evolución del entorno macroeconómico europeo.
 
 ---
 
-### Análisis Técnico y Fundamental de Puig Brands, S.A. (`PUIG.MC`)
+### Informe de Análisis Financiero y Técnico para `PUIG.MC`
 
-Basado en la instantánea de mercado verificada a fecha **2026-11-29**, el valor analizado cotiza en la Bolsa de Madrid (`PUIG.MC`) dentro del sector defensivo de consumo (*Household & Personal Products*). A continuación se detalla un análisis exhaustivo y matizado de la situación técnica, fundamental y de noticias corporativas recientes.
-
-#### 1. Contexto de Mercado y Evolución de Precios
-- **Precio de cierre actual**: 21,02 EUR (con fecha de precio 2026-11-27).
-- **Rendimiento a corto y medio plazo**: Muestra un comportamiento alcista notable, registrando un retorno a 21 sesiones (`return21_pct`) del **+11,22%** y a 63 sesiones (`return63_pct`) del **+14,36%**. A 252 sesiones, la ganancia acumulada asciende al **+48,86%**.
-- **Medias Móviles**: El precio actual se sitúa holgadamente por encima de sus medias móviles clave:
-  - SMA 20: 20,12 EUR
-  - SMA 50: 19,13 EUR
-  - SMA 200: 17,22 EUR
-  Esto confirma una tendencia alcista primaria y secundaria sólidamente establecida.
-
-#### 2. Indicadores de Momento y Volatilidad
-- **RSI (14)**: Se sitúa en **70,92**, marcando el límite de la zona de sobrecompra tradicional (>70). Si bien refleja una fuerte presión compradora a corto plazo (impulsada recientemente por revisiones al alza de analistas como JP Morgan), sugiere también precaución ante posibles correcciones técnicas o fases de consolidación lateral.
-- **MACD**: Muestra valores positivos (`macd` = 0,412, `macd_signal` = 0,374), lo que corrobora la fortaleza del impulso alcista actual.
-- **Volatilidad**: La volatilidad porcentual a 14 periodos se registra en **22,14%**, con un *drawdown* actual de 0,0% respecto a sus máximos recientes, evidenciando que el valor cotiza en máximos o rangos muy próximos a ellos.
-
-#### 3. Fundamentales y Valoración
-- **Capitalización de mercado**: ~11.840 millones de EUR.
-- **Valoración (PER)**: Presenta un *trailing PE* de **20,41x** y un *forward PE* de **17,35x**, lo que refleja expectativas de crecimiento de beneficios futuros apoyadas por las previsiones de EPS (*forward EPS* de 1,21 EUR frente a un *trailing EPS* de 1,03 EUR).
-- **EBITDA y Endeudamiento**: Cuenta con un EBITDA de 975,3 millones de EUR (datos de la instantánea) y un ratio de deuda neta sobre EBITDA de **1,63x**, nivel moderado y manejable para su sector.
-- **Rentabilidad por dividendo**: Ofrece un rendimiento por dividendo de aproximadamente **2,00%** (con un *dividend rate* de 0,42 EUR y un *payout ratio* del 41,07%).
-- **Consenso de Analistas**: El precio objetivo medio (*targetMeanPrice*) se sitúa en **21,68 EUR**, con un rango que va desde los 17,0 EUR (*targetLowPrice*) hasta los 25,9 EUR (*targetHighPrice*) basados en 15 opiniones de analistas. Con el precio actual en 21,02 EUR, el potencial alcista según el consenso (*consensus_upside_pct*) es reducido (**+3,14%**), lo que respalda una postura de cautela o mantenimiento (*HOLD*).
-
-#### 4. Eventos Corporativos y Noticias Recientes
-- **Expansión en Perfumería de Lujo**: Recientes titulares de prensa económica (fechados el 27 y 28 de noviembre de 2026, fuente: Merca2.es y Demócrata) informan de la adquisición por parte de Puig del 75% de los perfumes Marly / Artessence por 1.200 millones de euros, reservándose el 25% restante para los próximos cuatro años. Esta operación refuerza de manera significativa su posicionamiento en el segmento de perfumería de alta gama.
-- **Revisiones de Analistas**: Destaca asimismo la reciente mejora de valoración por parte de entidades como JP Morgan (informada el 25 de noviembre de 2026 en Bolsamania), la cual ha actuado como catalizador alcista de corto plazo en el valor.
+#### 1. Identificación y Contexto de Mercado
+- **Instrumento**: `PUIG.MC` (Puig Brands, S.A.)
+- **Bolsa / Divisa**: Mercado Continuo Español (MCE) / EUR
+- **Sector y Negocio**: *Consumer Defensive / Household & Personal Products* (Perfumería y cosmética de lujo).
+- **Fecha de Análisis**: 30 de noviembre de 2026.
+- **Precio de Cierre Actual**: `22.20` EUR (con una variación diaria del `+5.61%` respaldada por catalizadores corporativos recientes).
 
 ---
 
-### Tabla Resumen de Indicadores Clave
+#### 2. Fundamentos Financieros y Valoración
+Los datos fundamentales extraídos de los estados financieros y estimaciones de consenso reflejan una sólida trayectoria de crecimiento en ingresos y rentabilidad:
+- **Capitalización Bursátil**: Aprox. 12.505 millones de EUR (`12.505.084.928.0` EUR).
+- **Ingresos Totales (2025)**: `5.042.026.000` EUR (frente a `4.789.779.000` EUR en 2024 y `4.304.067.000` EUR en 2023).
+- **Beneficio Neto (2025)**: `593.696.000` EUR (frente a `530.649.000` EUR en 2024).
+- **EBITDA (2025)**: `1.117.197.000` EUR.
+- **Flujo de Caja Libre (2025)**: `660.560.000` EUR (crecimiento sostenido desde los `378.555.000` EUR de 2023).
+- **Ratio P/E (Trailing)**: `21.55`x | **P/E (Forward)**: `18.21`x.
+- **Deuda Neta / EBITDA**: `1.63`x (`totalDebt`: 1.798M EUR, `totalCash`: 207M EUR).
+- **Dividendos**: Rentabilidad por dividendo (*Dividend Yield*) estimada en torno al `1.89%` - `2.01%`, con un *payout ratio* moderado del `41.07%`.
+- **Precio Objetivo de Consenso**: Media de `21.68` EUR (con un rango entre `17.0` y `25.9` EUR, y un total de 15 opiniones de analistas). El precio actual (`22.20` EUR) se encuentra ligeramente por encima de la media de consenso (`consensus_upside_pct`: `-2.34%`), reflejando el impulso alcista reciente.
 
-| Categoría | Indicador / Métrica | Valor / Nivel Actual | Implicación para el Trading / Análisis |
+---
+
+#### 3. Análisis Técnico y Momentum
+La evolución técnica reciente muestra un fuerte impulso alcista que ha llevado a `PUIG.MC` a cotizar en máximos anuales:
+- **Precio de Cierre**: `22.20` EUR.
+- **Medias Móviles**: 
+  - SMA 20: `20.25` EUR
+  - SMA 50: `19.23` EUR
+  - SMA 200: `17.24` EUR  
+  *(La alineación de las medias móviles en orden ascendente (SMA20 > SMA50 > SMA200) confirma una tendencia alcista primaria muy sólida).*
+- **Indicadores de Momentum y Tendencia**:
+  - **RSI (14)**: `79.70`, lo cual sitúa al valor en una clara condición de **sobrecompra técnica** (>70). Aunque denota fortaleza compradora, advierte de un elevado riesgo de consolidación a corto plazo.
+  - **MACD**: `0.53` y Línea de Señal MACD: `0.41`, con un histograma positivo, corroborando el fuerte impulso comprador impulsado por las últimas noticias corporativas.
+- **Volatilidad y Drawdown**: Volatilidad anualizada del `24.61%` y un *drawdown* del `0.0%` desde sus referencias recientes al haber alcanzado máximos anuales. Rendimiento a 21 sesiones del `+15.26%` y a 252 sesiones del `+54.55%`.
+
+---
+
+#### 4. Eventos Corporativos y Noticias Recientes (Catalizadores)
+El fuerte repunte superior al 5% en la sesión del 30 de noviembre de 2026 viene motivado por operaciones corporativas estratégicas de expansión:
+- **Compra de Artessence**: Puig ha anunciado la adquisición del 75% de Artessence (perfumes de lujo Marly e Initio) por un importe de **1.200 millones de euros**, reservándose el 25% restante para los próximos cuatro años.
+- **Objetivo Estratégico**: Con esta operación, la compañía busca consolidar su liderazgo global en el segmento de perfumería de alta gama (*niche fragrance*), reforzando su posicionamiento estratégico en mercados clave como Estados Unidos y Oriente Medio (*La Razón*, *OkDiario*, *Estrategias de Inversión*, 28-30 de noviembre de 2026).
+
+---
+
+#### 5. Contexto Macroeconómico
+- El entorno macroeconómico europeo muestra señales mixtas a finales de noviembre de 2026: el euríbor alcanza niveles elevados desde julio de 2024 (*La Razón*, 30-11-2026), encareciendo costes financieros, mientras que la inflación en España muestra moderación hacia el 4,1% en noviembre de 2026 (*Rankia*, 27-11-2026). No obstante, el sector de bienes de consumo defensivo y lujo de alta gama de Puig ha demostrado resiliencia frente a estas presiones macroeconómicas.
+
+---
+
+#### 6. Selección de Indicadores de Apoyo (Metodología de Trading)
+Siguiendo los criterios requeridos, se seleccionan 6 indicadores clave y complementarios para el seguimiento de `PUIG.MC`:
+1. `close_50_sma`: Para identificar la dirección de la tendencia a medio plazo y actuar como soporte dinámico.
+2. `close_200_sma`: Para confirmar la tendencia estructural a largo plazo.
+3. `close_10_ema`: Para capturar cambios rápidos de impulso ante la elevada volatilidad actual.
+4. `macd`: Para evaluar la divergencia/convergencia del impulso alcista tras la última gran operación corporativa.
+5. `rsi`: Crucial para vigilar la actual zona de sobrecompra (>70) y anticipar posibles recortes técnicos.
+6. `atr`: Para dimensionar el riesgo y fijar niveles de *stop-loss* adaptados a la volatilidad del valor (`24.61%`).
+
+---
+
+#### 7. Resumen de Datos Clave (Tabla Markdown)
+
+| Categoría | Métrica / Indicador | Valor / Estado | Implicación Operativa |
 | :--- | :--- | :--- | :--- |
-| **Precio / Tendencia** | Cierre (`close`) | 21,02 EUR (2026-11-27) | Cotización en máximos recientes, con clara tendencia alcista. |
-| **Medias Móviles** | SMA 20 / SMA 50 / SMA 200 | 20,12 / 19,13 / 17,22 EUR | Alineación alcista perfecta; soportes dinámicos robustos a la baja. |
-| **Momento** | RSI (14) | 70,92 | Zona de sobrecompra técnica; vigilar posibles divergencias bajistas. |
-| **Momento** | MACD y Señal | MACD: 0,412 / Señal: 0,374 | Impulso comprador vigente y cruzado al alza. |
-| **Volatilidad** | Volatilidad Pct. / Drawdown | 22,14% / 0,0% | Volatilidad moderada, sin retrocesos profundos recientes. |
-| **Valoración** | Trailing PE / Forward PE | 20,41x / 17,35x | Valoración exigente pero justificada por crecimiento esperado de beneficios. |
-| **Consenso** | Objetivo Medio (*Target Mean*) | 21,68 EUR (Upside: ~3,14%) | Margen de revalorización a corto plazo limitado frente al precio actual. |
-
-*Nota de datos faltantes*: No se dispone en este reporte de series históricas de analistas desglosadas más allá de las estadísticas agregadas de consenso de 15 analistas. Las decisiones de asignación de cartera son estrictamente hipotéticas. Fuentes de referencia: Yahoo Finance (`PUIG.MC`), Google News RSS (prensa financiera española nov. 2026).
+| **Precio y Tendencia** | Precio de Cierre (`PUIG.MC`) | 22.20 EUR | Cotización en máximos anuales impulsada por compras corporativas. |
+| **Medias Móviles** | SMA 20 / SMA

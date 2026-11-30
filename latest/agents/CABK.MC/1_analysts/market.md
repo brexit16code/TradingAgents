@@ -1,73 +1,42 @@
 **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Mantener posición a la espera de mayor claridad técnica en zonas de soporte clave, vigilando de cerca la evolución del impuesto a la banca en España y el cumplimiento de las guías estratégicas a medio plazo.
+FINAL TRANSACTION PROPOSAL: Mantener posición en cartera actual, vigilando de cerca los soportes clave de medio plazo y la evolución del entorno de tipos (euríbor y BCE) frente al objetivo estratégico del banco para 2028.
 
 ---
 
-### Informe Técnico y Fundamental de CaixaBank (`CABK.MC`)
+### Informe de Análisis Financiero y Técnico: CaixaBank, S.A. (`CABK.MC`)
 
-#### 1. Identificación y Contexto de Mercado
-- **Empresa**: CaixaBank, S.A. (`CABK.MC`)
-- **Sector / Industria**: Servicios Financieros / Bancos Regionales
-- **Bolsa**: Bolsas y Mercados Españoles (MCE), índice de referencia `^IBEX`.
-- **Moneda**: EUR
-- **Precio de cierre analizado**: 11,52 EUR (a fecha de 27 de noviembre de 2026, según el snapshot verificado).
-- **Contexto macroeconómico**: La cotización de `CABK.MC` se sitúa en un entorno marcado por la reciente prórroga del impuesto extraordinario a la banca en España (que provocó una corrección puntual cercana al 4,2% a finales de noviembre de 2026) y la evolución general del IBEX 35, que intenta consolidar zonas de rebote en torno a los 19.386 puntos (noticia de *Revista Consejeros*, 27 de noviembre de 2026). Asimismo, la inflación de noviembre de 2026 en España se sitúa en el 4,1% (*Rankia*).
+#### 1. Identidad, Contexto de Mercado y Datos Fundamentales
+* **Compañía y Sector**: CaixaBank, S.A. (`CABK.MC`) opera dentro del sector de servicios financieros como un banco regional de referencia en el mercado español (cotizada en el MCE e integrada en el índice de referencia `^IBEX`).
+* **Precio de Cierre Actual**: 11,53 € (fecha de cotización: `2026-11-30`).
+* **Capitalización Bursátil**: ~79.986 millones de euros.
+* **Valoraciones Clave**: Presenta un *Trailing P/E* de 12,53 y un *Forward P/E* estimado en 10,63. Su ratio de Precio a Valor en Libros (*Price-to-Book*) se sitúa en 2,01 con un valor contable por acción de 5,723 €. 
+* **Rentabilidad y Dividendos**: Ofrece una sólida rentabilidad sobre recursos propios (*ROE*) del 16,52% y márgenes de beneficio elevados del 40,56%. Su rentabilidad por dividendo (*dividend yield*) se sitúa en el 4,51% (con un dividendo de 0,52 € y un *payout ratio* aproximado del 56,81%).
+* **Consenso de Analistas**: El precio objetivo medio fijado por el consenso de analistas (*targetMeanPrice*) es de 13,34 €, con un rango que oscila entre un mínimo de 6,80 € y un máximo de 15,30 € (respaldado por 21 opiniones de analistas), lo que representa un potencial de revalorización (*consensus_upside_pct*) del 15,74%.
 
----
+#### 2. Análisis Técnico
+* **Medias Móviles**: El precio actual (11,53 €) cotiza ligeramente por debajo de su SMA de 20 sesiones (11,80 €) y de su SMA de 50 sesiones (11,80 €), mientras que se mantiene prácticamente alineado con su SMA de 200 sesiones (11,54 €), reflejando una fase de consolidación a medio plazo tras las correcciones recientes.
+* **Indicadores de Momento y Tendencia**: El RSI de 14 períodos se encuentra en 46,96, situándose en una zona neutral (ligeramente sesgada hacia la debilidad a corto plazo pero sin alcanzar condiciones de sobreventa). El MACD (-0,1101) permanece por debajo de su línea de señal (-0,0618), lo que denota persistencia de un sesgo bajista temporal en el indicador.
+* **Volatilidad y Retornos**: La volatilidad anualizada a 509 sesiones se sitúa en el 31,46%. El valor experimenta un retroceso (*drawdown*) del -13,35% desde sus máximos recientes. En cuanto a sus retornos, muestra una recuperación a 21 días del +4,64%, contrarrestada por una corrección a 63 días del -11,31% y un sólido rendimiento a 252 días del +23,17%.
 
-#### 2. Análisis Fundamental y Valuation
-- **Capitalización Bursátil**: ~79.916 millones de EUR.
-- **PER (Trailing)**: 12,52x | **PER (Forward)**: 10,62x.
-- **Ratio Precio/Valor en Libros (P/B)**: 2,01x (con un valor en libros por acción de 5,72 EUR).
-- **Rentabilidad por Dividendo (Dividend Yield)**: ~4,51% (con un dividendo por acción de 0,52 EUR y un *payout ratio* de aproximadamente 56,8%).
-- **Resultados Financieros recientes**: 
-  - Ingresos totales (2025): 16.762 millones de EUR (frente a 16.951 millones en 2024 y 15.874 millones en 2023).
-  - Beneficio Neto (2025): 5.891 millones de EUR (crecimiento sostenido desde los 5.787 millones de 2024 y 4.816 millones de 2023).
-- **Perspectivas y Consenso**: 
-  - La compañía apunta a objetivos ambiciosos de beneficio hacia 2028, con intenciones de elevar sustancialmente la remuneración al accionista (*Finanzas.com*, 26 de noviembre de 2026).
-  - El precio objetivo medio del consenso de analistas (*targetMeanPrice*) se sitúa en **13,30 EUR**, con un rango que va desde un mínimo de 6,80 EUR hasta un máximo de 15,30 EUR, basado en la opinión de 21 analistas. Esto otorga un potencial alcista (*consensus upside*) del **15,49%** sobre el precio actual de 11,52 EUR.
+#### 3. Noticias Recientes y Contexto Macroeconómico
+* **Planes Estratégicos y Rumores Políticos**: Recientes publicaciones apuntan a los objetivos a largo plazo de la entidad, que proyecta alcanzar un beneficio neto de 8.000 millones de euros en 2028 y elevar su dividendo un 38% (*Finanzas.com*, 2026-11-26). Paralelamente, se debate en el plano político la posible salida del Estado del capital de grandes corporaciones como CaixaBank y Telefónica (*Finect*, 2026-11-27).
+* **Entorno Macroeconómico y Tipos de Interés**: El euríbor ha escalado a su nivel más alto desde julio de 2024, encareciendo las hipotecas medias en torno a 1.080 euros al año (*La Razón*, 2026-11-30), un factor que influye directamente en el margen de intereses y la actividad crediticia del sector bancario europeo. Adicionalmente, la tasa de inflación en España (IPC de noviembre de 2026) se moderó hasta el 4,1% (*Rankia*, 2026-11-27).
 
----
-
-#### 3. Análisis Técnico y de Indicadores
-Con base en los datos técnicos verificados a 27 de noviembre de 2026:
-- **Precio y Medias Móviles**: 
-  - Cierre: 11,52 EUR.
-  - SMA 20: 11,78 EUR.
-  - SMA 50: 11,82 EUR.
-  - SMA 200: 11,53 EUR.
-  *Interpretación*: La cotización se encuentra ligeramente por debajo de sus medias de corto y medio plazo (SMA 20 y SMA 50), testeando de manera muy ajustada la media móvil de 200 sesiones (11,53 EUR), lo que constituye una zona de soporte estructural crítica.
-- **RSI (14)**: Se sitúa en **46,77**, reflejando una postura neutral (ligeramente sesgada a la baja, pero alejada de condiciones de sobreventa extrema o sobrecompra).
-- **MACD**: Muestra un valor de -0,1148 y una línea de señal (*macd_signal*) de -0,0496, con un histograma negativo, lo que denota un momentum correctivo a corto plazo tras los recientes retrocesos regulatorios.
-- **Volatilidad y Drawdown**: 
-  - Volatilidad histórica anualizada (31,55%).
-  - Máxima caída reciente (*drawdown_pct*): **-13,42%** desde máximos previos.
-- **Rentabilidades temporales**: Retorno a 21 sesiones del +4,88%, pero con una corrección a 63 sesiones del -10,47% (subendimiento relativo frente al mercado de -8,27 puntos porcentuales), y un retorno a 252 sesiones del +21,99%.
+#### 4. Evidencia y Datos Faltantes
+* **Datos no disponibles**: No se han suministrado flujos de caja operativos ni de libre disposición actualizados para los últimos períodos de cierre completo de manera normalizada en los extractos de flujos de caja (*operatingCashflow* y *freeCashflow* figuran vacíos en la instantánea de fundamentales), ni se dispone de valor de EBITDA (marcado como nulo debido a la naturaleza financiera de la entidad). 
+* **Advertencia metodológica**: Se han evitado métricas industriales de deuda/EBITDA o PER industrial, aplicando los múltiplos estrictos de valoración bancaria.
 
 ---
 
-#### 4. Selección de Indicadores Clave (Estrategia y Complementariedad)
-Siguiendo los criterios metodológicos, se seleccionan los siguientes 8 indicadores complementarios para el seguimiento operativo de `CABK.MC` sin redundancias:
-1. `close_200_sma`: Para confirmar la tendencia macro y comprobar si el precio consolida por encima o por debajo del benchmark a largo plazo.
-2. `close_50_sma`: Para evaluar la tendencia a medio plazo y actuar como resistencia dinámica en los rebotes.
-3. `close_10_ema`: Para capturar giros rápidos de precio y entradas tácticas de muy corto plazo.
-4. `macd`: Para identificar cambios de tendencia mediante divergencias y cruces de líneas en el corto plazo.
-5. `rsi`: Para vigilar zonas de sobrecompra (>70) o sobreventa (<30) complementando el análisis de momentum.
-6. `boll`: (Banda Media / SMA 20) como referencia central de oscilación de precios a corto plazo.
-7. `boll_ub` / `boll_lb`: (Bandas Superior e Inferior de Bollinger) para medir la volatilidad estacional y detectar posibles rupturas de rangos de precio.
-8. `atr`: Para dimensionar el riesgo de la posición y calcular stops de protección ajustados a la volatilidad del valor (31,5%).
+### Tabla Resumen de Puntos Clave
 
----
-
-#### 5. Evidencia, Fuentes y Datos Faltantes
-- **Fuentes consultadas**: Yahoo Finance (`CABK.MC` quote y financials), informes de Rankia, Finanzas.com y Revista Consejeros fechados entre el 25 y el 29 de noviembre de 2026.
-- **Datos faltantes / No aplicables**: Al tratarse de una entidad bancaria, no se emplean métricas industriales como *Enterprise Value to EBITDA* o deuda neta sobre EBITDA, ya que la estructura de balance de los bancos difiere sustancialmente de la de las empresas industriales. No se dispone de flujos de caja operativos o de libre disposición estandarizados idénticos a los corporativos en los extractos resumidos de Yahoo Finance, por lo que la valoración se apoya estrictamente en PER, P/B, Dividend Yield y consenso de analistas.
-
----
-
-#### 6. Resumen en Tabla Organizada
-
-| Categoría / Métrica | Valor / Dato | Implicación para el Inversor |
-| :--- | :--- | :--- |
-| **Precio Actual** | 11,52 EUR (27/11/2026) | Cotizando cerca de la SMA de 200 sesiones (11,53 EUR). |
-| **Consenso Objetivo** | 13,30 EUR
+| Categoría | Indicador / Métrica | Valor / Estado Actual | Interpretación Operativa |
+| :--- | :--- | :--- | :--- |
+| **Precio y Valoración** | Precio de Cierre (`CABK.MC`) | 11,53 € | Consolidación en el entorno de la media de 200 sesiones. |
+| **Valoración Fundamental** | Forward P/E | 10,63 | Valuación moderada en comparación con la media del sector bancario regional europeo. |
+| **Retorno al Accionista** | Dividend Yield | 4,51% | Atractivo flujo de rentabilidad por dividendo con un *payout* sostenible (~56,8%). |
+| **Rentabilidad Financiera** | ROE (Return on Equity) | 16,52% | Alta eficiencia en la generación de beneficios sobre el capital de los accionistas. |
+| **Tendencia Técnica** | SMA 20 / SMA 50 / SMA 200 | 11,80 € / 11,80 € / 11,54 € | El precio perfora ligeramente las medias de corto plazo, probando soporte en la media de 200 sesiones. |
+| **Momento** | RSI (14) | 46,96 | Zona completamente neutral, sin señales claras de sobrecompra o sobreventa. |
+| **Consenso de Mercado** | Target Mean Price | 13,34 € | Potencial de revalorización estimado por el consenso del 15,74% frente al precio actual. |
+| **Contexto Macroeconómico** | Euríbor / Tipos | Máximos desde julio de 2024 | Entorno de tipos elevados que impacta el margen de intereses y la capacidad hipotecaria de los clientes. |

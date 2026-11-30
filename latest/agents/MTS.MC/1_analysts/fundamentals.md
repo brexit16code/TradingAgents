@@ -4,73 +4,70 @@
 
 ---
 
-### Informe Fundamental Integral: ArcelorMittal S.A. (`MTS.MC`)
+### Informe Fundamental Integral: ArcelorMittal (`MTS.MC`)
 
-Fecha del informe: 29 de noviembre de 2026  
-Identidad resuelta: ArcelorMittal S.A. (Materiales Básicos / Acero, cotizada en la Bolsa de Madrid - MCE, denominada en EUR, moneda financiera USD).
-
----
-
-### 1. Perfil de la Compañía y Resumen de Mercado
-ArcelorMittal S.A. (`MTS.MC`) es uno de los líderes mundiales en la producción y minería de acero, con operaciones globales abarcando sectores industriales y de infraestructuras clave. A fecha de cierre de mercado del **27 de noviembre de 2026**, la acción cotiza a **54.42 EUR**, registrando una capitalización bursátil de aproximadamente **40.920 millones de EUR**.
-
-El comportamiento reciente de la acción refleja volatilidad y sensibilidad al ciclo industrial europeo y macroeconómico:
-* **Rentabilidad a 21 sesiones**: -0,37%
-* **Rentabilidad a 63 sesiones**: -14,43% (con un rendimiento relativo inferior de -12,23 puntos porcentuales frente al índice de referencia `^IBEX`).
-* **Rentabilidad a 252 sesiones**: +47,31%
-* **Máximo y mínimo histórico / rango de análisis**: El valor muestra un *drawdown* actual del -19,25% desde sus máximos recientes, situándose con un RSI de 14 sesiones en **48,96** (zona neutral). Las medias móviles simples reflejan una fase de consolidación técnica: SMA20 en 54,88 EUR, SMA50 en 56,27 EUR y SMA200 en 55,77 EUR.
+Fecha de análisis: 30 de noviembre de 2026  
+Cotización de referencia: 54,76 EUR  
+Mercado: Madrid (Bolsa de Madrid, EUR), benchmark ^IBEX  
+Sector: Materiales Básicos / Industria Siderúrgica (`Basic Materials / Steel`)
 
 ---
 
-### 2. Análisis Financiero e Historial de Resultados
-Los estados financieros consolidados de la compañía (en moneda financiera USD) muestran la evolución de sus magnitudes clave en los últimos ejercicios fiscales:
+### 1. Perfil de la Compañía y Contexto Reciente (Última Semana - Noviembre 2026)
+
+ArcelorMittal (`MTS.MC`) es uno de los mayores productores siderúrgicos y mineros a nivel mundial, operando de manera integrada con una presencia global en más de 60 países y capacidad de producción en múltiples mercados clave en América, Europa y África. 
+
+Durante la última semana de noviembre de 2026, la compañía ha protagonizado noticias corporativas relevantes que impactan su estructura geográfica y operativa:
+* **Desinversión en Sudáfrica:** A fecha de 30 de noviembre de 2026, se ha anunciado que ArcelorMittal ha vendido su participación mayoritaria en su filial en Sudáfrica (ArcelorMittal South Africa - AMSA) al *Industrial Development Corporation* (IDC) en el marco de una operación de recapitalización. Como consecuencia de este proceso, AMSA saldrá de Bolsa (según reportes de prensa del 30/11/2026, *Demócrata*, *Investing.com España* y *MarketScreener*). Esta medida permite a la matriz europea mitigar la exposición a los desafíos operativos y regulatorios del mercado sudafricano.
+* **Comportamiento en Mercado:** Las acciones de la compañía han mostrado un desempeño destacado a finales de noviembre, contribuyendo junto a otros valores del IBEX 35 al cierre de la semana cerca de los 19.400 puntos en el selectivo español (conforme a los resúmenes de mercado de Yahoo y prensa económica del 27/11/2026). El rendimiento a 21 sesiones registra un avance del +2,46%, mientras que a 252 días muestra una sólida recuperación anual del +51,06%, a pesar de la corrección a 63 sesiones (-14,59%).
+
+---
+
+### 2. Análisis de Estados Financieros y Fundamentales
+
+Tomando como base los datos financieros provistos (cifras reportadas en USD para la contabilidad de la empresa, cotización en EUR):
 
 #### A. Cuenta de Resultados (Income Statement)
-* **Ingresos Totales (Total Revenue)**:
-  * Ejercicio 2023: 68.275.000.000 USD
-  * Ejercicio 2024: 62.441.000.000 USD
-  * Ejercicio 2025: 61.352.000.000 USD *(Se observa una tendencia de contracción moderada en la cifra de negocios)*.
-* **EBITDA**:
-  * Ejercicio 2023: 4.650.000.000 USD
-  * Ejercicio 2024: 6.057.000.000 USD
-  * Ejercicio 2025: 7.124.000.000 USD *(Mejora progresiva en la eficiencia operativa)*.
-* **Beneficio Neto (Net Income)**:
-  * Ejercicio 2023: 919.000.000 USD
-  * Ejercicio 2024: 1.339.000.000 USD
-  * Ejercicio 2025: 3.152.000.000 USD
+* **Ingresos Totales (Total Revenue):**
+  * Ejercicio 2023: 68.275 millones USD
+  * Ejercicio 2024: 62.441 millones USD
+  * Ejercicio 2025: 61.352 millones USD  
+  * *Observación:* Se aprecia una tendencia moderada a la baja en la cifra de negocios consolidada entre 2023 y 2025, reflejando la desaceleración industrial en Europa y los vaivenes en los precios internacionales del acero. No obstante, el crecimiento interanual de los ingresos reportado en las métricas actuales se sitúa en un +5,2%.
+* **EBITDA:**
+  * Ejercicio 2023: 4.650 millones USD
+  * Ejercicio 2024: 6.057 millones USD
+  * Ejercicio 2025: 7.124 millones USD  
+  * *Observación:* El EBITDA consolidado muestra una recuperación progresiva de los márgenes operativos en los últimos cierres anuales, situándose el EBITDA de los últimos doce meses (TTM) en 4.988 millones USD.
+* **Beneficio Neto (Net Income):**
+  * Ejercicio 2023: 919 millones USD
+  * Ejercicio 2024: 1.339 millones USD
+  * Ejercicio 2025: 3.152 millones USD  
+  * *Observación:* El beneficio neto muestra un repunte significativo al cierre del ejercicio 2025, respaldado por una mayor eficiencia operativa y la contención de costes.
 
 #### B. Balance de Situación (Balance Sheet)
-* **Activos Totales**: 97.703.000.000 USD (Cierre 2025) frente a 89.385.000.000 USD (Cierre 2024).
-* **Deuda Total**: 13.410.000.000 USD (Cierre 2025) / La métrica actual consolidada registra una deuda total de 13.564.999.680 USD frente a una caja total de 3.191.000.064 USD.
-* **Patrimonio Neto (Stockholders Equity)**: 54.466.000.000 USD (Cierre 2025). El valor en libros por acción (*Book Value*) se sitúa en **63,98 EUR**.
-* **Apalancamiento**: Ratio Deuda Neta / EBITDA de **2,08x**, nivel manejable para el sector de materias primas pesadas, respaldado por un EBITDA anual de 4.988.000.256 USD (según métricas consolidadas recientes).
+* **Activos Totales:** 97.703 millones USD (cierre de 2025), comparado con 89.385 millones USD en 2024 y 93.917 millones USD en 2023.
+* **Deuda Total (Total Debt):** 13.410 millones USD al cierre de 2025 (y 13.564 millones USD en la métrica actual actualizada).
+* **Patrimonio Neto (Stockholders' Equity):** 54.466 millones USD (2025), reflejando una sólida base patrimonial.
+* **Apalancamiento y Liquidez:** 
+  * Efectivo total: 3.191 millones USD.
+  * Ratio Deuda Neta / EBITDA: 2,08x, un nivel de apalancamiento manejable y prudente para una empresa intensiva en capital dentro del sector de materiales básicos.
 
-#### C. Flujo de Caja (Cash Flow)
-* **Flujo de Caja Operativo**:
-  * Ejercicio 2023: 7.645.000.000 USD
-  * Ejercicio 2024: 4.852.000.000 USD
-  * Ejercicio 2025: 4.808.000.000 USD (Los datos consolidados más recientes indican un flujo operativo anual de 4.611.999.744 USD).
-* **Inversión de Capital (CapEx)**:
-  * Ejercicio 2023: -4.613.000.000 USD
-  * Ejercicio 2024: -4.405.000.000 USD
-  * Ejercicio 2025: -4.337.000.000 USD
-* **Flujo de Caja Libre (Free Cash Flow)**:
-  * Ejercicio 2023: 3.032.000.000 USD
-  * Ejercicio 2024: 447.000.000 USD
-  * Ejercicio 2025: 471.000.000 USD (La métrica reciente refleja un FCF de -802.875.008 USD debido a la intensidad de capital y capital de trabajo).
+#### C. Flujo de Caja (Cash Flow Statement)
+* **Flujo de Caja Operativo (Operating Cash Flow):** 
+  * 2023: 7.645 millones USD
+  * 2024: 4.852 millones USD
+  * 2025: 4.808 millones USD (y 4.612 millones USD en los últimos doce meses).
+* **Gastos de Capital (CapEx):** Históricamente elevados debido a las inversiones de transición verde y modernización tecnológica (4.613 millones USD en 2023, 4.405 millones USD en 2024 y 4.337 millones USD en 2025).
+* **Flujo de Caja Libre (Free Cash Flow):** Cifra negativa en el agregado TTM (-802,87 millones USD) o reducida a 471 millones USD al cierre de 2025, lo cual constata que los fuertes desembolsos de CapEx presionan la caja libre a corto plazo.
 
 ---
 
-### 3. Valoración, Múltiplos y Dividendos
-* **PER (Trailing PE)**: 46,12x (refleja la volatilidad histórica de los beneficios netos bajo ciclos de precios del acero).
-* **PER Previsional (Forward PE)**: **9,84x**, lo que anticipa una fuerte recuperación de los beneficios por acción estimados (*Forward EPS* de 5,53 EUR frente a los *Trailing EPS* de 1,18 EUR).
-* **Precio/Valor en Libros (Price to Book)**: **0,85x**, indicando que la acción cotiza con un descuento razonable respecto a su valor contable tangible.
-* **EV/EBITDA**: **10,68x**.
-* **Política de Retribución al Accionista**: Dividendo anual de **0,55 EUR** por acción, lo que representa una rentabilidad por dividendo (*Dividend Yield*) del **1,01%** con un *payout ratio* moderado del 52,89%.
-* **Consenso de Analistas**: Precio objetivo medio de **59,10 EUR** (con un rango entre un mínimo de 52,70 EUR y un máximo de 65,50 EUR basados en 2 opiniones de analistas), lo que ofrece un potencial de revalorización (*consensus upside*) del **8,60%** desde los niveles actuales de 54,42 EUR.
+### 3. Valoración y Métricas Clave de Mercado
 
----
-
-### 4. Noticias Recientes y Contexto Macroeconómico (Semana del 24 al 29 de noviembre de 2026)
-* Durante las últimas sesiones de noviembre de 2026, el valor ha ejercido como motor destacado en las recuperaciones del índice selectivo español (`^IBEX`). 
-* El comportamiento
+* **Capitalización Bursátil:** ~41.176 millones EUR.
+* **PER (Trailing P/E):** 46,41x (reflejando la volatilidad histórica de beneficios por acción pasados).
+* **PER Adelantado (Forward P/E):** 9,90x, lo que indica que el consenso espera un fuerte crecimiento en el beneficio por acción (Forward EPS estimado en 5,53 EUR frente al EPS histórico de 1,18 EUR).
+* **Precio / Valor en Libros (Price to Book):** 0,86x, lo que indica que la acción cotiza con un descuento respecto a su valor contable por acción (Book Value de 63,98 EUR).
+* **Enterprise Value / EBITDA (EV/EBITDA):** 10,68x.
+* **Dividendo:** Tasa de dividendo de 0,55 EUR por acción, ofreciendo una rentabilidad por dividendo (*Dividend Yield*) aproximada del 1,00% con un *payout ratio* moderado del 52,89%.
+* **Consenso de Analistas:** El precio objetivo medio (*Target Mean Price*) se sitúa en **59,10 EUR**, con un rango que oscila entre un mínimo de 52,70 EUR y un máximo de 65,50 EUR (con base en 2 opiniones de analistas recopiladas). Esto representa un potencial alcista (*consensus upside*) aproximado del **7,93%** frente al precio actual de 54,76 EUR

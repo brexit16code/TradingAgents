@@ -1,68 +1,42 @@
-**Rating**: HOLD
+**Rating**: HOLD  
 
-**Informe de Investigación de ACS.MC**
+### Informe de Análisis y Estado Macroeconómico para `ACS.MC` (Actividades de Construcción y Servicios, S.A.)
 
-### 1. Resumen Ejecutivo y Estado Actual de la Empresa
-* **Ticker:** ACS.MC (Actividades de Construcción y Servicios, S.A.)
-* **Cotización actual (cierre al 27/11/2026):** 82.85 EUR
-* **Capitalización bursátil:** ~21.530 millones de EUR
-* **Sector / Industria:** Industrials / Engineering & Construction (Bolsa de Madrid, MCE, EUR, índice de referencia ^IBEX).
-* **Fundamentos clave:** 
-  * Período fiscal cerrado a dic-2025: Ingresos totales de 49.847,68 millones de EUR (frente a 41.633,12 millones en 2024), Beneficio Neto de 950,34 millones de EUR (827,58 millones en 2024) y EBITDA de 3.387,89 millones de EUR.
-  * Ratio PER Trailing de 17.01x y Forward PER de 16.43x.
-  * Rentabilidad por dividendo (*Dividend Yield*): 2.80% (con un dividendo de 2.32 EUR y un *payout ratio* del 57,13%).
-  * Deuda y Liquidez: Deuda total de 14.428 millones de EUR, efectivo total de 11.918 millones de EUR, y un ratio Deuda Neta / EBITDA de aproximadamente 1.02x (basado en un EBITDA de 2.458 millones de EUR según métricas consolidadas).
-  * Consenso de analistas: Precio objetivo medio (*targetMeanPrice*) en 128.50 EUR, con un mínimo de 99.75 EUR y un máximo de 153.10 EUR basado en 18 opiniones, lo que sugiere un potencial alcista (*consensus upside*) del 55.10%.
+#### 1. Resumen Ejecutivo y Entorno Macroeconómico
+El análisis de `ACS.MC` (Actividades de Construcción y Servicios, S.A.), cotizada en el mercado continuo de Madrid dentro del sector industrial (Ingeniería y Construcción) y con exposición al índice de referencia español `^IBEX`, se enmarca en un contexto macroeconómico europeo y global condicionado por la volatilidad de los tipos de interés y la evolución de la inflación. 
 
----
+A fecha de 30 de noviembre de 2026, los titulares recientes reflejan un entorno de presión hipotecaria y financiera en España debido al repunte del euríbor hacia sus niveles más altos desde julio de 2024 (*La Razón*, 30/11/2026), mientras que la inflación de noviembre de 2026 en España se modera al 4,1% (*Rankia*, 27/11/2026). Pese a estos desafíos, las bolsas europeas han mostrado un tono de recuperación generalizado y rebotes a finales de noviembre (con previsiones de entidades como Ostrum AM apuntando a subidas adicionales de cara a 2027, *Bolsamania*, 27/11/2026).
 
-### 2. Análisis Técnico
-* **Precio de Cierre (27/11/2026):** 82.85 EUR.
-* **Tendencia y Medias Móviles:** 
-  * SMA 20: 87.43 EUR
-  * SMA 50: 90.03 EUR
-  * SMA 200: 108.08 EUR
-  * El valor se encuentra cotizando por debajo de sus principales medias móviles, reflejando una fase bajista a medio y largo plazo.
-* **Momentum y Volatilidad:**
-  * RSI (14 sesiones): 40.74 (zona neutral con sesgo bajista, sin sobreventa extrema).
-  * MACD: -2.47 y línea de señal en -1.77, confirmando el impulso bajista actual.
-  * Volatilidad anualizada: 37.06%.
-  * *Drawdown* actual desde máximos: -40.12%.
-  * Retornos recientes: -10.09% a 21 sesiones y -18.61% a 63 sesiones.
+#### 2. Fundamentales y Posición Financiera de `ACS.MC`
+Basándonos en la instantánea de datos financieros proporcionada:
+- **Capitalización de mercado**: 21.773.324.288,0 EUR.
+- **Valoración**: Presenta un *trailing P/E* de 17,21x y un *forward P/E* de 16,62x. El ratio frente al PER relativo intermedio del sector se sitúa en 0,96, lo que indica una valoración en línea o ligeramente descontada respecto a sus pares comparables (`ANA.MC`, `AENA.MC`, `FER.MC`, etc.).
+- **Rentabilidad y Crecimiento**: Muestra unos ingresos totales de 49.847.681.000 EUR para el ejercicio cerrado a 31 de diciembre de 2025 (frente a los 41.633.120.000 EUR de 2024), con un beneficio neto de 950.340.000 EUR. Su margen de beneficios se mantiene en niveles del ~1,99% y un rendimiento sobre el capital (ROE) destacado del 25,01%.
+- **Deuda y Solvencia**: La deuda total consolidada asciende a 14.428.000.256 EUR (con pasivos totales en balance según estados de 15.333.768.000 EUR al cierre de 2025), compensada por una sólida posición de caja de 11.918.000.128 EUR. El ratio de endeudamiento neto sobre EBITDA (*net_debt_ebitda*) se sitúa en un prudente 1,02x.
+- **Remuneración al Accionista**: Ofrece una rentabilidad por dividendo (*dividend yield*) del 2,77% (dividendo anual de 2,32 EUR con un *payout ratio* del 57,13%).
+
+#### 3. Análisis Técnico y Consenso de Analistas
+- **Precio y Tendencia**: La acción cotiza a **83,80 EUR** (al cierre del 30 de noviembre de 2026), experimentando una caída pronunciada a medio plazo (retorno a 21 días de -7,56% y a 63 días de -14,97%), con un *drawdown* acumulado desde máximos del -39,43%. Su volatilidad anualizada es del 36,70%.
+- **Medias Móviles e Indicadores**: La cotización se encuentra por debajo de su media móvil de 20 sesiones (87,06 EUR), de 50 sesiones (89,80 EUR) y de 200 sesiones (107,97 EUR). El RSI de 14 periodos se sitúa en 42,89 (zona neutral, ligeramente sesgada a la baja), y el MACD permanece en territorio negativo (-2,38).
+- **Consenso de Mercado**: El precio objetivo medio de los analistas (*targetMeanPrice*) se sitúa en **128,50 EUR** (con un rango que va desde un mínimo de 99,75 EUR hasta un máximo de 153,10 EUR basado en 18 opiniones analíticas), lo que representa un potencial alcista de consenso (*consensus upside*) del **53,34%**.
+
+#### 4. Evidencia y Fuentes de Datos
+- **Fechas y Enlaces de Referencia**: 
+  - Titulares macroeconómicos globales y de España extraídos de RSS de Google News entre el 27 y el 30 de noviembre de 2026 (ej. *La Razón*, *Investing.com*, *Rankia*, *Bolsamania*).
+  - Datos financieros y cotización correspondientes al snapshot validado con fecha de recuperación 2026-11-30 (`ACS.MC`).
+- **Datos Faltantes**: No se dispone de una muestra de titulares específicos de noticias corporativas de `ACS.MC` en los últimos siete días (la muestra de noticias corporativas específicas de la compañía está vacía en este periodo). Tampoco se han evaluado carteras hipotéticas ni se han considerado estimaciones de valor intrínseco distintas del consenso de analistas.
 
 ---
 
-### 3. Contexto Macroeconómico y Noticiario Reciente
-* **Entorno Bursátil y Geopolítico:** Las bolsas europeas han experimentado episodios de volatilidad, intercalando sesiones de rebote y corrección. Concretamente, el Ibex 35 se vio presionado negativamente a finales de noviembre de 2026 por el comportamiento de grandes valores como CaixaBank, Santander y la propia ACS.MC, a pesar de los intentos de recuperación general del mercado europeo impulsados por tecnología y banca (referencias de fechas 25-27 de noviembre de 2026).
-* **Datos Macroeconómicos en España:** La tasa de inflación interanual (IPC) de noviembre de 2026 se situó en el 4,1%, marcando la agenda de los inversores junto con los datos de desempleo y vivienda en España, y el empleo en EE.UU. Las previsiones de entidades como Ostrum AM apuntan a subidas de hasta el 10% en las bolsas europeas de cara a 2027, aunque bajo un nuevo régimen de riesgos.
-
----
-
-### 4. Valoración y Asunciones
-* **Método de Valoración:** Múltiplos de mercado relativos (PER Forward comparado con sector/pares). 
-* **Peer Median Forward PE:** 16.64x. El Forward PE de ACS.MC es de 16.43x, situando el ratio en 0.988 (PER relativo intermedio, cotizando en línea justa con su mediana de pares MCE/sectoriales analizados como ANA, AENA, FER, IAG, LOG, SCYR).
-* **Evidencia Contaria:** Fuerte caída técnica de corto y medio plazo (retorno a 63 sesiones del -18.61% y cotización un 40% por debajo de máximos recientes). Las presiones bajistas en el Ibex 35 y un entorno de IPC en España en el 4,1% añaden presión a los márgenes y a los costes de financiación de proyectos de ingeniería y construcción.
-* **Evidencia de Apoyo:** Sólido crecimiento de ingresos (cerca de 50.000 millones de EUR en 2025) y expansión del beneficio neto. Balance saneado con un ratio Deuda Neta / EBITDA bajo (~1.02x) y un dividendo atractivo del 2.80%. El consenso de mercado sitúa el precio objetivo medio sensiblemente por encima de la cotización actual (128.50 EUR vs 82.85 EUR), reflejando un potencial alcista teórico elevado si la compañía logra estabilizar su cotización técnica.
-* **Datos Faltantes:** Desglose pormenorizado del libro de pedidos (*backlog*) en tiempo real para el cierre exacto de 2026 y proyecciones detalladas de flujo de caja libre operativo para el próximo trimestre.
-
----
-
-### 5. Conclusión y Recomendación
-A pesar de que los fundamentales operativos, el crecimiento de ingresos y la valoración por múltiplos (PER Forward de 16.43x) son razonables y el consenso de analistas otorga un potencial alcista superior al 55%, el aspecto técnico de ACS.MC es claramente débil (-40.12% de *drawdown* y cotizando por debajo de su SMA 200 en 108.08 EUR). Por consiguiente, se adopta una postura prudente de mantenimiento.
-
-FINAL TRANSACTION PROPOSAL: HOLD ACS.MC
-
----
-
-### Tabla Resumen de Datos Clave
-
-| Métrica / Concepto | Valor / Estado | Referencia / Fuente |
+| Concepto Clave | Valor / Métrica | Observaciones / Contexto |
 | :--- | :--- | :--- |
-| **Ticker y Mercado** | ACS.MC (MCE, España) | Yahoo Finance / Contexto de la Instrumento |
-| **Precio de Cierre (27/11/2026)** | 82.85 EUR | Datos Técnicos de la sesión |
-| **Capitalización Bursátil** | 21.526 millones de EUR | Datos Fundamentales (Snapshot) |
-| **Ingresos (FY 2025)** | 49.847,68 millones de EUR | Estados Financieros (Income Statement) |
-| **Beneficio Neto (FY 2025)** | 950,34 millones de EUR | Estados Financieros (Income Statement) |
-| **PER Forward / Trailing** | 16.43x / 17.01x | Datos Fundamentales (Snapshot) |
-| **Rentabilidad por Dividendo** | 2.80% (2.32 EUR por acción) | Datos Fundamentales (Snapshot) |
-| **Deuda Neta / EBITDA** | ~1.02x | Datos Fundamentales (Snapshot) |
+| **Ticker y Mercado** | `ACS.MC` (MCE, EUR) | Industrials / Engineering & Construction |
+| **Precio Actual (Cierre)** | 83,80 EUR | Fecha de cotización: 30-11-2026 |
+| **Capitalización Bursátil** | 21.773.324.288 EUR | Sólida escala en el sector industrial |
+| **PER (Trailing / Forward)** | 17,21x / 16,62x | Ratio frente a peers: 0,96 (valoración equilibrada) |
+| **Endeudamiento Neto / EBITDA** | 1,02x | Estructura financiera bajo control |
+| **Rentabilidad por Dividendo** | 2,77% (2,32 EUR/acción) | Payout ratio moderado en 57,13% |
+| **Precio Objetivo Medio (Consenso)** | 128,50 EUR | Basado en 18 analistas (Upside potencial: +53,34%) |
+| **Contexto Técnico (SMA200 / RSI)** | 107,97 EUR / RSI 42,89 | Tendencia de corto/medio plazo bajista con soportes probados |
+
+FINAL TRANSACTION PROPOSAL: HOLD

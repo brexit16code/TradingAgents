@@ -1,87 +1,63 @@
-**Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: REVIEW  
+**Rating**: REVIEW
 
-# Informe Fundamental y Financiero: Colonial SFL, Socimi S. A. (`COL.MC`)
+**FINAL TRANSACTION PROPOSAL:** HOLD
 
-Este informe recopila y analiza la información fundamental, financiera y de mercado disponible para **Colonial SFL, Socimi S. A. (`COL.MC`)**, sociedad cotizada en el mercado español (MCE) y clasificada dentro del sector inmobiliario como un REIT de oficinas (*REIT - Office*), referenciada frente al índice bursátil de referencia `^IBEX`.
+***
 
----
+### Informe Fundamental Integral: Inmobiliaria Colonial, Socimi S. A. (`COL.MC`)
 
-## 1. Perfil de la Empresa y Contexto de Mercado
-
-* **Identidad Resuelta:** Colonial SFL, Socimi S. A. (`COL.MC`)
-* **Sector / Industria:** Inmobiliaria (*Real Estate*) / REIT de Oficinas (*REIT - Office*)
-* **Divisa Financiera y de Cotización:** EUR
-* **Capitalización de Mercado:** ~3.183,67 millones de EUR
-* **Precio de Cierre Actual (al 27/11/2026):** 5,085 EUR
-* **Rango de Opinión de Analistas:** 16 analistas cubren el valor, con un precio objetivo medio (*targetMeanPrice*) de 6,199 EUR (mínimo de 4,20 EUR y máximo de 8,50 EUR), lo que arroja un potencial de revalorización (*consensus upside*) del 21,91%.
-
-### Situación Técnica y Bursátil Reciente
-* **Medias Móviles:** El precio de cotización (5,085 EUR) se encuentra muy alineado con su media móvil de 20 sesiones (SMA20: 5,101 EUR) y de 50 sesiones (SMA50: 5,036 EUR), situándose ligeramente por debajo de su media móvil de 200 sesiones (SMA200: 5,181 EUR).
-* **Volatilidad y Momento:** Muestra una volatilidad del 16,25% anualizada y un RSI de 14 sesiones en 52,30 (zona neutral). El drawdown acumulado desde sus referencias recientes se sitúa en el -10,08%.
-* **Entorno Macroeconómico Reciente (Noviembre de 2026):** Las bolsas europeas han mostrado un tono de rebote generalizado a finales de noviembre de 2026 (impulsadas por sectores como banca y tecnología, según fuentes como *el boletin* y *Merca2.es*), con la inflación en España moderándose al 4,1% en noviembre de 2026 (*Rankia*).
+A fecha de 30 de noviembre de 2026, se presenta un análisis detallado de la situación fundamental, financiera y de mercado de **Inmobiliaria Colonial, Socimi S. A. (`COL.MC`)**, cotizada en el Mercado Continuo Español (MCE) y vinculada al índice de referencia de la bolsa española (^IBEX). La compañía opera bajo el régimen de SOCIMI (equivalente español a los REITs), centrándose primordialmente en el sector inmobiliario de oficinas de alta calidad ("prime").
 
 ---
 
-## 2. Análisis de los Estados Financieros
-
-Los datos extraídos de los informes financieros de la compañía reflejan la evolución económica de los últimos ejercicios cerrados (cifras en EUR):
-
-### A. Cuenta de Resultados (*Income Statement*)
-* **Ingresos Totales (*Total Revenue*):**
-  * **2025:** 408.400.000 EUR
-  * **2024:** 502.412.000 EUR
-  * **2023:** 387.282.000 EUR
-  * *Observación:* Se registra un descenso en los ingresos totales en 2025 de aproximadamente un -5,5% en tasa interanual.
-* **EBITDA:**
-  * **2025:** 462.188.000 EUR
-  * **2024:** 464.662.000 EUR
-  * **2023:** -1.107.938.000 EUR (afectado por variaciones de valor razonable de activos en dicho ejercicio).
-* **Beneficio Neto (*Net Income*):**
-  * **2025:** 344.449.000 EUR
-  * **2024:** 307.395.000 EUR
-  * **2023:** -1.018.973.000 EUR
-  * *Observación:* Notable recuperación de la rentabilidad neta en 2024 y 2025 en comparación con las pérdidas registradas en 2023.
-
-### B. Balance de Situación (*Balance Sheet*)
-* **Activos Totales (*Total Assets*):**
-  * **2025:** 12.428.728.000 EUR
-  * **2024:** 12.236.502.000 EUR
-  * **2023:** 11.834.597.000 EUR
-* **Deuda Total (*Total Debt*):**
-  * **2025:** 5.126.902.000 EUR (con datos de flujos actuales que sitúan la deuda total en torno a 5.102.026.240 EUR).
-* **Patrimonio Neto (*Stockholders Equity*):**
-  * **2025:** 5.873.045.000 EUR
-  * **2024:** 5.677.320.000 EUR
-  * **2023:** 4.935.556.000 EUR
-  * *Valor en libros por acción (*Book Value*):* 9,579 EUR.
-
-### C. Flujo de Caja (*Cash Flow*)
-* **Flujo de Caja Operativo (*Operating Cash Flow*):**
-  * **2025:** 287.763.000 EUR
-  * **2024:** 362.408.000 EUR
-  * **2023:** 265.008.000 EUR
-* **Flujo de Caja Libre (*Free Cash Flow*):**
-  * **2025:** 282.429.000 EUR (tras capex de -5.334.000 EUR)
-  * **2024:** 358.173.000 EUR (tras capex de -4.235.000 EUR)
+### 1. Perfil de la Compañía y Actividad de Negocio
+* **Identidad:** Colonial SFL, Socimi S. A. (`COL.MC`)
+* **Sector / Industria:** Real Estate / REIT - Office
+* **Moneda de cotización y financiera:** EUR
+* **Capitalización de mercado:** 3.161.761.536 EUR (~3.160 millones de EUR)
+* **Modelo de Negocio:** Propietaria y gestora de activos patrimoniales de oficinas con enfoque estratégico en los mercados de París, Madrid y Barcelona. Como REIT, su estructura de capital depende en gran medida de la financiación mediante deuda corporativa y de la revalorización u obtención de rentas estables a través de alquileres de oficinas *prime*.
 
 ---
 
-## 3. Métricas de Valoración y Fundamentales Clave
+### 2. Análisis de Estados Financieros y Historial Reciente
+Los datos financieros extraídos de los estados contables oficiales muestran la evolución de la empresa en los últimos ejercicios fiscales:
 
-* **Ratio P/E Trailing (PER Histórico):** 9,25x
-* **Ratio P/E Forward (PER Estimado):** 13,48x
-* **Precio sobre Valor en Libros (*Price to Book*):** 0,53x (cotiza con un descuento significativo del ~47% respecto a su valor contable por acción de 9,58 EUR).
-* **Valor de Empresa sobre EBITDA (*EV/EBITDA*):** 26,01x
-* **Beneficio por Acción (EPS):** Trailing EPS de 0,55 EUR; Forward EPS estimado de 0,377 EUR.
-* **Márgenes de Beneficio (*Profit Margins*):** 75,18% (típicamente impulsado por la revalorización de activos y resultados operativos netos característicos del régimen SOCIMI).
-* **Política de Dividendos:**
-  * **Dividendo por acción (*Dividend Rate*):** 0,32 EUR
-  * **Rentabilidad por Dividendo (*Dividend Yield*):** ~6,29%
-  * **Ratio de Payout (*Payout Ratio*):** 58,56%
+* **Cuenta de Resultados (Income Statement):**
+  * **Ingresos Totales (Total Revenue):** Se observa una contracción en la cifra de negocios. En el ejercicio 2024 registró 502.412.000 EUR, mientras que en el ejercicio 2025 los ingresos descendieron hasta los 408.400.000 EUR (lo que representa una tasa de crecimiento interanual de ingresos de -5.5% según los datos fundamentales).
+  * **EBITDA:** Se situó en 462.188.000 EUR para el cierre de 2025, comparado con los 464.662.000 EUR de 2024. Cabe destacar el impacto anómalo del ejercicio 2023, donde el EBITDA y el Resultado Neto sufrieron deterioros extraordinarios de valoración de activos (registrando un EBITDA de -1.107.938.000 EUR y una pérdida neta de -1.018.973.000 EUR).
+  * **Beneficio Neto (Net Income):** Para el cierre de 2025, la compañía recuperó la senda positiva con un beneficio neto de 344.449.000 EUR, mejorando frente a los 307.395.000 EUR de 2024.
+  * **Márgenes y Eficiencia:** Destaca un margen de beneficios (*profit margins*) elevado del 75,17% (impulsado por efectos contables y revalorizaciones patrimoniales o resultados financieros netos específicos de la estructura SOCIMI).
+
+* **Balance de Situación (Balance Sheet):**
+  * **Activos Totales:** 12.428.728.000 EUR al cierre de 2025 (creciendo de forma moderada desde los 12.236.502.000 EUR en 2024 y 11.834.597.000 EUR en 2023).
+  * **Deuda Total:** 5.126.902.000 EUR al cierre de 2025 (ligeramente superior a los 4.999.588.000 EUR de 2024 y comparado con 5.294.056.000 EUR en 2023). La cifra reportada más reciente de deuda total asciende a 5.102.026.240 EUR con una posición de caja de 389.206.016 EUR.
+  * **Patrimonio Neto (Stockholders Equity):** 5.873.045.000 EUR (2025), frente a los 5.677.320.000 EUR de 2024. 
+  * **Valor en Libros por Acción (Book Value):** 9,579 EUR. Con una cotización actual de 5,05 EUR, la acción cotiza con un fuerte descuento respecto a su valor contable, reflejado en un ratio *Price-to-Book* (P/B) de 0,527x.
+
+* **Flujos de Caja (Cash Flow):**
+  * **Flujo de Caja Operativo:** 287.763.000 EUR en 2025 (por debajo de los 362.408.000 EUR de 2024 y 265.008.000 EUR en 2023).
+  * **Inversiones de Capital (CapEx):** Gasto de capital sumamente reducido, con -5.334.000 EUR en 2025 y -4.235.000 EUR en 2024.
+  * **Flujo de Caja Libre (Free Cash Flow):** 282.429.000 EUR al cierre de 2025, manteniendo un perfil históricamente positivo de generación de caja libre operativa.
 
 ---
 
-## 4. Evidencia e Información Faltante
+### 3. Métricas de Valoración y Dividendos
+* **Precio de Cotización Actual (`COL.MC`):** 5,05 EUR (a 30 de noviembre de 2026).
+* **PER (Trailing P/E):** 9,18x (basado en el beneficio por acción retrospectivo de 0,55 EUR).
+* **PER Estimado (Forward P/E):** 13,39x (estimando un BPA adelantado de 0,377 EUR).
+* **EV/EBITDA:** 26,01x.
+* **Política de Dividendos:** Ofrece una atractiva rentabilidad por dividendo (*dividend yield*) del **6,34%** (con un dividendo anual repartido de 0,32 EUR por acción y un *payout ratio* del 58,56%).
+* **Consenso de Analistas:** 
+  * Precio objetivo medio (*targetMeanPrice*): 6,199 EUR.
+  * Precio objetivo mínimo: 4,20 EUR.
+  * Precio objetivo máximo: 8,50 EUR.
+  * Número de opiniones de analistas: 16.
+  * *Upside* potencial estimado por el consenso: **22,75%**.
 
-* **Datos no disponibles:** No se dispone en el conjunto de datos de los ratios de endeudamiento neto sobre EBITDA específicos normalizados (`net_debt_ebitda` aparece nulo en el snapshot automatizado, aunque la deuda bruta y el
+---
+
+### 4. Indicadores Técnicos y Contexto de Mercado
+* **Medias Móviles:** SMA20 en 5,095 EUR, SMA50 en 5,035 EUR y SMA200 en 5,181 EUR. El valor se mueve en una horquilla lateral muy estrecha alrededor de la media de 50 sesiones, reflejando una fase de consolidación.
+* **RSI (14):** 49,44 (neutral, sin sobrecompra ni sobreventa).
+* **MACD:** -0,028 (ligeramente por debajo de su línea de señal -0,022), indicando momentum plano a corto plazo.
+* **Volatilidad (16,30%) y Drawdown (-10,70%):** Muestran una corrección moderada desde máximos recientes, pero

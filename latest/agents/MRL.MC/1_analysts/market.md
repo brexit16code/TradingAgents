@@ -1,71 +1,74 @@
 **Rating**: BUY  
-**FINAL TRANSACTION PROPOSAL**: HELD-FOR-GROWTH / ACCUMULATE ON WEAKNESS
-
-### Informe de Análisis Técnico y Fundamental: MERLIN Properties SOCIMI, S.A. (`MRL.MC`)
-
-Fecha de análisis: **29 de noviembre de 2026**  
-Instrumento analizado: `MRL.MC` (Bolsa de Madrid, EUR, benchmark `^IBEX`)  
-Sector / Industria: Real Estate / REIT - Office  
+FINAL TRANSACTION PROPOSAL: Hypothetically accumulate MRL.MC on technical breakout above short-term moving averages with tight risk management, supported by data from 2026-11-30.
 
 ---
 
-### 1. Contexto de Mercado y Datos Verificados
+### Informe Técnico y Fundamental: MERLIN Properties SOCIMI, S.A. (`MRL.MC`)
 
-El presente análisis evalúa la situación de **MERLIN Properties SOCIMI, S.A.** (`MRL.MC`) en base a la instantánea de mercado verificada a fecha de **27 de noviembre de 2026** (última sesión cotizada). 
+#### 1. Contexto de Mercado y Datos Verificados
+El valor analizado es **MERLIN Properties SOCIMI, S.A.** (`MRL.MC`), cotizando en la Bolsa de Madrid (MCE) en euros (EUR). Conforme a la instantánea de mercado verificada con fecha **2026-11-30**, el precio de cierre oficial se sitúa en **11,91 €**, experimentando una variación diaria del **+1,02%**.
 
-* **Precio de Cierre**: 11,79 €
-* **Variación Reciente (511 sesiones / rentabilidades)**: La acción muestra un rendimiento a 21 sesiones de +3,46%, un -10,10% a 63 sesiones y un -4,88% a 252 sesiones. El *drawdown* actual desde máximos se sitúa en el **-23,80%**, reflejando un periodo de corrección prolongado pero con indicios de consolidación y rebote técnico reciente (+3,88% en el último tramo).
-* **Indicadores Técnicos Seleccionados**:
-  * **RSI (14)**: 58,28 (zona neutral-alcista, sin señales de sobrecompra extrema, permitiendo margen de recorrido al alza).
-  * **MACD**: -0,079 y línea de señal MACD en -0,125. El MACD se sitúa ligeramente por encima de su línea de señal, sugiriendo una presión compradora incipiente tras el suelo técnico.
-  * **Medias Móviles**: SMA 20 en 11,35 €, SMA 50 en 11,56 € y SMA 200 en 13,57 €. El precio actual (11,79 €) se encuentra por encima de la SMA 20 y SMA 50, lo que confirma un cambio de tendencia a corto plazo, aunque todavía cotiza por debajo de la media de largo plazo (SMA 200), evidenciando que la tendencia principal de fondo sigue en fase de recuperación.
-  * **Volatilidad**: 28,46% anualizada.
+- **Indicadores Técnicos Principales:**
+  - **Cierre actual:** 11,91 €
+  - **RSI (14):** 60,30 (zona neutral-alcista, sin sobrecompra extrema).
+  - **MACD:** -0,0257 / **Señal MACD:** -0,1056 (el indicador MACD cruza ligeramente por encima de su línea de señal, mostrando una tímida recuperación de impulso).
+  - **Medias Móviles:** SMA 20 en **11,37 €**, SMA 50 en **11,55 €**, y SMA 200 en **13,56 €**. El precio cotiza por encima de las medias de corto y medio plazo (SMA 20 y SMA 50), validando un patrón de rebote técnico reciente, aunque permanece por debajo de la media de largo plazo (SMA 200).
+  - **Volatilidad (28,50%)** y **Drawdown** de **-23,02%**.
+  - **Rentabilidades:** +5,70% a 21 sesiones, -8,22% a 63 sesiones, y -3,53% a 252 sesiones.
 
----
-
-### 2. Fundamentos Financieros y Valoración
-
-* **Capitalización de Mercado**: ~7.300 millones de EUR.
-* **Valor Contable (*Book Value*)**: 13,94 € por acción, lo que arroja un **Price-to-Book (P/B)** de **0,85x**. Esto indica que `MRL.MC` cotiza con un descuento cercano al 15% respecto a su valor liquidativo contable (NAV estimado), un aspecto atractivo para inversores orientados a valor en el sector REIT.
-* **Beneficios y Múltiplos**:
-  * Trailing P/E: 8,13x (impulsado por un beneficio neto elevado en el ejercicio 2025 de 786,12 millones de EUR).
-  * Forward P/E: 20,88x.
-  * EBITDA (último ejercicio cerrado 2025): 954,23 millones de EUR (frente a 430,52 millones en 2024).
-* **Estructura de Capital y Deuda**:
-  * Total de Activos (2025): 14.268,7 millones de EUR.
-  * Deuda Total (2025): 5.062,3 millones de EUR (la instantánea de Yahoo Finance reporta una deuda total de 5.386 millones de EUR y caja de 1.476 millones de EUR). Dado que se trata de un REIT, no se deben aplicar reglas industriales estrictas de Deuda/EBITDA de empresas manufactureras, pero la cobertura de activos inmobiliarios de alta calidad respalda la solvencia.
-* **Dividendos**: Rentabilidad por dividendo (*Dividend Yield*) estimada en el **3,39%** con un pago anual de 0,40 € por acción y un *payout ratio* conservador del 14,83%.
-* **Consenso de Analistas**:
-  * Precio objetivo medio (*Target Mean Price*): **16,86 €** (con un rango entre 13,60 € y 20,85 €).
-  * Número de analistas: 21.
-  * **Upside de consenso**: **+42,97%** respecto al precio actual de 11,79 €.
+- **Datos Fundamentales y Valoración:**
+  - **Capitalización de Mercado:** ~7.374 millones de EUR.
+  - **PER Trailing:** 8,21x / **PER Forward:** 21,02x.
+  - **Precio/Libro (P/B):** 0,85x (cotiza con descuento respecto a su valor contable por acción de **13,94 €**).
+  - **Dividendo:** Rentabilidad por dividendo (*dividend yield*) del **3,39%** (con un dividendo de 0,40 €).
+  - **Consenso de Analistas:** Precio objetivo medio de **16,86 €** (con un rango entre 13,60 € y 20,85 € a partir de 21 opiniones de analistas), lo que arroja un potencial alcista de consenso (*consensus upside*) del **41,53%**.
 
 ---
 
-### 3. Noticias Recientes y Catalizadores de Mercado (Noviembre 2026)
+### Indicadores Seleccionados para el Análisis Estratégico
 
-1. **Centros de Datos y Marco Regulatorio**: Durante la semana del 23 de noviembre de 2026, firmas como *Jefferies* señalaron que la incertidumbre regulatoria para Merlin tras el real decreto de centros de datos se ve despejada, aunque *Bankinter* advierte que persiste cierta cautela en el mercado en torno al despliegue de esta línea de negocio estratégica (*Demócrata*, 23 nov 2026; *Bankinter*, 27 nov 2026).
-2. **Insider Buying (Apoyo Directo del CEO)**: El consejero delegado de MERLIN Properties realizó una compra de 10.000 acciones, transmitiendo una señal clara de confianza en los fundamentales y la cotización actual del valor (*Yahoo Finanzas*, 24 nov 2026).
-3. **Macroeconomía y Contexto Bursátil**: Las bolsas europeas y el selectivo español han mostrado un tono de rebote generalizado a finales de noviembre de 2026, con descensos de la inflación en la Eurozona (IPC de noviembre al 4,1%) que apoyan un entorno de tipos más estabilizado para el sector inmobiliario patrimonialista (*Rankia*, 27 nov 2026; *Merca2.es*, 27 nov 2026).
+Para estructurar la lectura técnica sin redundancias y capturar con precisión la dinámica de `MRL.MC`, se seleccionan los siguientes 7 indicadores clave de la plataforma:
 
----
-
-### 4. Selección de Indicadores Técnicos Complementarios (Justificación)
-
-Para monitorizar el comportamiento de `MRL.MC` sin redundancias, se seleccionan los siguientes 8 indicadores clave:
-1. **`close_50_sma`**: Identifica la tendencia a medio plazo y sirve de soporte dinámico.
-2. **`close_200_sma`**: Referencia indispensable de largo plazo para confirmar cambios estructurales de mercado.
-3. **`close_10_ema`**: Captura giros rápidos de precio y entradas tácticas a corto plazo.
-4. **`macd`**: Mide el impulso mediante diferencias de medias exponenciales para detectar divergencias de tendencia.
-5. **`macds`**: Línea de señal del MACD que modula los cruces de confirmación de operaciones.
-6. **`rsi`**: Oscilador de fuerza relativa para identificar zonas de sobrecompra y sobreventa (actualmente en 58,28).
-7. **`boll_ub` / `boll_lb` (Bandas de Bollinger Superior e Inferior)**: Definen los canales de volatilidad y posibles rupturas de rango.
-8. **`atr`**: Mide el rango verdadero promedio para la correcta gestión del riesgo y colocación de *stop-loss*.
+1. **`close_50_sma`**: Identifica la tendencia a medio plazo y actúa como soporte/resistencia dinámico (situado actualmente en 11,55 €, superado por el precio actual de 11,91 €).
+2. **`close_200_sma`**: Referencia macro y de largo plazo para confirmar ciclos estructurales (en 13,56 €, marcando la gran resistencia a superar en el medio-largo plazo).
+3. **`close_10_ema`**: Captura con agilidad los giros rápidos de momentum tras la ruptura de la barrera de los 11,75 € reseñada en prensa reciente.
+4. **`macd`**: Evalúa la convergencia/divergencia de medias móviles exponenciales para detectar cambios de tendencia.
+5. **`macds`**: Línea de señal del MACD que confirma los puntos de entrada tácticos en cruces alcistas.
+6. **`rsi`**: Mide la velocidad del cambio de precios (en 60,30), confirmando el impulso comprador sin rebasar todavía el umbral crítico de sobrecompra (70).
+7. **`atr`**: Permite medir la volatilidad histórica reciente (28,50%) para proyectar niveles adecuados de *stop-loss* y dimensionamiento del riesgo.
 
 ---
 
-### 5. Resumen de Puntos Clave
+### Análisis Fundamental y Estados Financieros
 
-| Categoría | Métrica / Indicador | Valor / Estado | Implicación Táctica |
-| :--- | :--- | :--- | :--- |
-| **Precio y Tendencia** | Cierre actual (`close`) | 11,79 € | Por encima de SMA 20 (11,35 €) y SMA 50 (11
+De acuerdo con los estados financieros aportados (`income_stmt`, `balance_sheet`, `cashflow`):
+- **Ingresos Totales (2025):** 538,96 millones de EUR (frente a 494,57 millones en 2024).
+- **EBITDA (2025):** 954,23 millones de EUR (crecimiento sustancial frente a los 430,52 millones de 2024).
+- **Beneficio Neto (2025):** 786,13 millones de EUR, recuperándose fuertemente de los 283,76 millones de 2024.
+- **Deuda Total (2025):** 5.062 millones de EUR (frente a un activo total de 14.268 millones de EUR y un patrimonio neto de 8.074 millones de EUR), reflejando una estructura patrimonial solvente típica del sector inmobiliario patrimonialista (REIT - Office).
+- **Flujo de Caja Libre (2025):** 405,03 millones de EUR, lo que demuestra una sólida capacidad de generación de caja operativa a pesar del entorno macroeconómico.
+
+---
+
+### Contexto Macro y Noticias Relevantes (Fecha de referencia: Noviembre 2026)
+- **Noticias destacadas:**
+  - El 30 de noviembre de 2026, *El Español* señala que **Merlin Properties activa un patrón de recuperación tras romper la barrera técnica de los 11,75 euros**, situándose el cierre actual en 11,91 €.
+  - El consejo de administración de MERLIN Properties aprobó avales de Santander para conectar a la red eléctrica su centro de datos en Portugal (*MarketScreener*, 30-11-2026), impulsando las expectativas de crecimiento en el segmento tecnológico, aunque *Bankinter* advierte de cierta incertidumbre sobre los centros de datos en el corto plazo (27-11-2026).
+- **Entorno Macroeconómico:**
+  - El euríbor alcanza niveles elevados (máximos desde julio de 2024), encareciendo las condiciones financieras generales (*La Razón*, 30-11-2026).
+  - La inflación en España se moderó al 4,1% en noviembre de 2026 (*Rankia*).
+  - Las bolsas europeas muestran un tono de rebote generalizado durante la última semana de noviembre de 2026.
+
+---
+
+### Datos Faltantes y Limitaciones
+- No se dispone de ratios detallados de deuda neta sobre EBITDA actualizados de forma directa en los campos de resumen automatizados de balance (devuelven nulos puntuales en `net_debt_ebitda`), requiriendo cálculo manual a partir de deuda total menos caja y EBITDA de cierre.
+- Los flujos de caja operativos y libres desglosados detalladamente por trimestre no están presentes en el subconjunto de instantáneas de caja mensual más allá de los cierres anuales auditados provistos (hasta 2025).
+
+---
+
+### Resumen Estructurado (Tabla Clave)
+
+| Concepto Clave | Valor / Estado | Implicación para el Inor/Trader |
+| :--- | :--- | :--- |
+| **Ticker / Instrumento**

@@ -1,38 +1,54 @@
 **Rating**: REVIEW
 
-Informe de análisis para **IBE.MC** (Iberdrola, S.A.), elaborado sobre la base de los datos suministrados en la plataforma al 29 de noviembre de 2026.
+**FINAL TRANSACTION PROPOSAL:** HOLD
 
-### 1. Resumen Ejecutivo y Entorno Macroeconómico
-Durante la semana analizada (fines de noviembre de 2026), las bolsas europeas han experimentado un importante rebote impulsado por sectores tecnológicos y bancarios, mientras que la macroeconomía europea sigue digiriendo datos de inflación (el IPC de noviembre de 2026 en el ámbito de referencia desciende al 4,1%) y las dudas sobre el ritmo de crecimiento en países clave como Francia. En España, la agenda financiera se centra en los datos de paro, vivienda y el empleo en EE.UU. 
+### Informe de Investigación y Análisis Macroeconómico y de Mercado (`IBE.MC`)
 
-Para **IBE.MC**, el contexto fundamental y técnico muestra a una compañía sólida, líder global en utilities diversificadas (redes y renovables), que continúa ejecutando su estrategia de apuesta por las redes eléctricas con el respaldo de agencias de calificación (S&P confirmó recientemente su rating con perspectiva estable) y hitos corporativos relevantes (como la aprobación final para adquirir la participación mayoritaria en la finlandesa Caruna y la simplificación de proyectos, descartando iniciativas como la de amoníaco verde en Portugal).
+#### 1. Resumen Ejecutivo y Estado Actual de la Empresa
+El presente análisis se centra en **Iberdrola, S.A. (`IBE.MC`)**, compañía cotizada en el mercado continuo español (Bolsa de Madrid, índice de referencia `^IBEX`) y clasificada dentro del sector de *Utilities - Diversified*. A fecha de 30 de noviembre de 2026, la cotización de cierre se sitúa en **23,51 EUR**, reflejando un comportamiento técnico fuerte a corto y medio plazo (RSI de 14 días en 67,76, proximidad a máximos y una rentabilidad a 252 sesiones del 34,99%). 
 
-### 2. Análisis Fundamental y Valoración
-* **Capitalización de Mercado:** ~154.071 millones de EUR.
-* **Métricas de Valoración:** Cotizando a un PER *trailing* de 31,36x y un PER *forward* de 20,84x. Su ratio de valoración relativa frente a pares muestra un PER relativo intermedio (ratio de 1,17 frente a la mediana del sector de 17,69x).
-* **Crecimiento y Rentabilidad:** Con ingresos de 44.076 millones de EUR y un beneficio neto de 6.285 millones de EUR registrados en el ejercicio cerrado a diciembre de 2025, la compañía muestra un margen de beneficio neto del 14,74% y un ROE del 9,49%.
-* **Dividendos y Deuda:** Ofrece una rentabilidad por dividendo (*dividend yield*) aproximada del 2,93% (dividendo por acción de 0,68 EUR) con una ratio de pago (*payout*) del 87,06%. Su deuda total asciende a ~63.837 millones de EUR, situando la relación deuda neta/EBITDA en torno a 3,95x.
-* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en 21,69 EUR (con un rango entre 18,00 EUR y 26,00 EUR a partir de 24 opiniones de analistas), lo que implica una ligera prima negativa frente al precio de cierre actual de **23,21 EUR** (consiguiendo una rentabilidad reciente que ha llevado a la acción a igualar la capitalización de gigantes bancarios como Santander en el mercado español). Entidades como Deutsche Bank mantienen recomendaciones favorables de compra.
-
-### 3. Análisis Técnico
-* **Precio de Cierre (27/11/2026):** 23,21 EUR.
-* **Medias Móviles:** El valor se sitúa holgadamente por encima de sus medias móviles clave (SMA20: 22,86 EUR, SMA50: 21,86 EUR, y SMA200: 20,40 EUR), lo que confirma una tendencia alcista estructural a medio y largo plazo.
-* **Momentum y Volatilidad:** El RSI de 14 sesiones se encuentra en 63,68 (cercano a zona de sobrecompra pero con espacio), mientras que el MACD (0,30) se sitúa por debajo de su línea de señal (0,36), sugiriendo un periodo de consolidación a corto plazo tras el fuerte rally del 16,69% en los últimos 63 días y un retorno anualizado superior al 32%.
-* **Volatilidad y Drawdown:** La volatilidad de 14,87% y un *drawdown* moderado de -2,07% reflejan el perfil defensivo habitual de la compañía combinada con su actual fortaleza bursátil.
-
-### 4. Datos Faltantes y Advertencias
-* **Datos Faltantes:** No se dispone en el conjunto de datos de flujos de caja operativos y libres actualizados detallados para los periodos más recientes (valores reportados como nulos en la instantánea de Yahoo Finance para flujos de caja operativos/libres, aunque se conservan los estados de cierre anuales hasta 2025). Tampoco se dispone de una cartera de inversión o asignación de activos específica.
-* **Advertencias:** Los precios objetivos de los analistas son estimaciones de consenso y no deben interpretarse como un valor intrínseco definitivo. Las noticias recientes son muestras informativas y no instrucciones operativas.
+A pesar de la solidez operativa y los recientes movimientos estratégicos corporativos de expansión y refuerzo en redes eléctricas internacionales, la valoración fundamental actual exige cautela para nuevos inversores puramente guiados por fundamentales absolutos o consenso de analistas.
 
 ---
 
-| Concepto Clave | Detalle / Valor Actual | Implicación para el Inversor | Fuente / Fecha |
-| :--- | :--- | :--- | :--- |
-| **Ticker y Cotización** | `IBE.MC` / 23,21 EUR | Tendencia alcista sólida, cotizando por encima de SMA200. | Yahoo Finance / 2026-11-27 |
-| **Valoración (PER)** | PER Forward: 20,84x | Valorable frente a pares (mediana sectorial en ~17,69x). | Datos Fundamentales / 2026-11-29 |
-| **Consenso de Mercado** | Precio objetivo medio: 21,69 EUR | Ligero desfase negativo a corto plazo (-6,55%) debido al reciente rally bursátil. | Datos Fundamentales / 2026-11-29 |
-| **Calificación Crediticia** | S&P confirma rating (Estable) | Avala la estrategia de enfoque en redes reguladas. | Yahoo / 2026-11-26 |
-| **Dividend Yield** | ~2,93% (0,68 EUR por acción) | Atractivo para perfiles conservadores, con payout de ~87%. | Datos Fundamentales / 2026-11-29 |
-| **Hitos Corporativos** | Adquisición de Caruna (Finlandia) | Expansión en mercados regulados estables del norte de Europa. | Yahoo / 2026-11-26 |
+#### 2. Análisis Fundamental y Valoración
+* **Capitalización de Mercado:** ~156.060 millones de EUR.
+* **Múltiplos de Valoración:** 
+  * PER Histórico (*Trailing P/E*): 31,77x
+  * PER Adelantado (*Forward P/E*): 21,12x
+  * Precio sobre Valor en Libros (*Price-to-Book*): 3,04x
+  * EV / EBITDA: 15,18x
+* **Endeudamiento y Solvencia:** Deuda total de 63.837 millones de EUR (frente a un EBITDA de aproximadamente 14.494 millones de EUR), situando la ratio de Deuda Neta a EBITDA en **3,95x**.
+* **Rentabilidad por Dividendo:** El *dividend yield* se sitúa en el **2,89%** - **2,93%**, con un dividendo por acción de 0,68 EUR y un *payout ratio* elevado del 87,06%.
+* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) de consenso se sitúa en **21,69 EUR** (con un rango entre 18,00 EUR y 26,00 EUR basado en 24 opiniones de analistas), lo que implica un potencial de retorno frente al precio actual de **-7,74%** (*consensus upside pct*). La métrica sectorial de PER relativo muestra una ratio de 1,20 frente a la mediana del sector (17,56x), indicando que cotiza con prima frente a sus homólogos comparables (*peer median*).
 
-FINAL TRANSACTION PROPOSAL: REVIEW
+--- 
+
+#### 3. Contexto Macroeconómico y Noticias Recientes (Semana al 30 de Noviembre de 2026)
+El entorno macroeconómico europeo y español de finales de noviembre de 2026 se caracteriza por:
+* **Tipos de Interés y Deuda:** El euríbor ha escalado a su nivel más alto desde julio de 2024, encareciendo el coste de financiación general y los créditos hipotecarios (según titulares publicados el 30 de noviembre de 2026 en *La Razón*). Esto ejerce presión sobre el sector de *utilities* intensivas en capital.
+* **Inflación:** La tasa de IPC de noviembre de 2026 en España se modera al 4,1% (Rankia, 27 de noviembre de 2026), condicionando las políticas de los bancos centrales y la renta disponible de los hogares.
+* **Hitos Corporativos Recientes de Iberdrola:**
+  * Anuncio (30 de noviembre de 2026, *Demócrata*) de destinar 14.500 millones de euros a reforzar sus redes eléctricas en el Reino Unido entre 2028 y 2033.
+  * Obtención de todas las aprobaciones regulatorias para adquirir la mayor distribuidora de Finlandia a finales de noviembre de 2026 (*La Razón*).
+  * Empate técnico en capitalización bursátil con el sector bancario de referencia (Banco Santander) a finales de noviembre de 2026 (*El Economista*), reflejando rotación de flujos hacia el valor defensivo de la eléctrica.
+
+---
+
+#### 4. Evidencia Científica, Fuentes y Datos Faltantes
+* **Fuentes consultadas:** Datos extraídos del *snapshot* operativo del 30 de noviembre de 2026, incluyendo balances y cuentas de resultados cerradas a diciembre de 2025, junto con titulares de prensa financiera del 26 al 30 de noviembre de 2026.
+* **Datos faltantes:** No se dispone en el conjunto de datos de los flujos operativos de caja desagregados de última hora ni de un desglose detallado de la sensibilidad al tipo de interés variable de su deuda corporativa a largo plazo (más allá del volumen total de endeudamiento y ratio Deuda Neta/EBITDA). Asimismo, no se suministró cartera de asignación previa (la recomendación se emite de forma teórica).
+
+---
+
+#### 5. Tabla Resumen de Datos Clave (`IBE.MC`)
+
+| Métrica / Concepto | Valor Actual | Comentario Analítico |
+| :--- | :--- | :--- |
+| **Precio de Cierre** | 23,51 EUR | Tendencia alcista a corto plazo (RSI en 67,76) |
+| **Capitalización Bursátil** | 156.062 M EUR | Gran capitalización defensiva líder en el mercado español |
+| **PER Adelantado (Forward P/E)** | 21,11x | Superior a la mediana de peers del sector (17,56x) |
+| **Deuda Neta / EBITDA** | 3,95x | Apalancamiento típico de utilities intensivas en capex |
+| **Rentabilidad por Dividendo** | 2,89% | Atractivo moderado, con un *payout* elevado del 87% |
+| **Precio Objetivo Consenso** | 21,69 EUR | Implica un potencial de bajada de -7,74% frente a cotización actual |
+| **Noticia Destacada (Reino Unido)** | 14.500 M EUR | Inversión prevista en redes (2028-2033) anunciada nov 2026 |

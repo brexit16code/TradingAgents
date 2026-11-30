@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: Endesa (`ELE.MC`) cotiza a 43,74 EUR, manteniendo una sólida tendencia alcista por encima de su media móvil de 200 sesiones (38,95 EUR) y respaldada por un dividendo atractivo de 0,50 EUR con fecha de pago el 12 de enero de 2027. Sin embargo, el PER forward de 18,07x y un precio de cotización situado muy por encima del objetivo de consenso de los analistas (36,89 EUR) limitan el margen de subida fundamental a corto plazo. Por consiguiente, se recomienda mantener la posición actual (HOLD) sin ampliar exposición ni forzar ventas precipitadas.
+**Reasoning**: Endesa (ELE.MC) cotiza a 43,52 EUR, superando el precio objetivo de consenso de 36,89 EUR con un potencial implícito del -15,24%, lo que sugiere una valoración estricta con un PER forward de 17,98x y un ratio precio sobre valor en libros de 5,67x. A pesar de los sólidos fundamentales, un apalancamiento moderado de 2,10x de deuda neta sobre EBITDA y el atractivo dividendo de 0,50 EUR con fecha de pago el 12 de enero de 2027, el agotamiento del impulso técnico por debajo de la SMA20 desaconseja añadir nuevas posiciones. Por lo tanto, se recomienda mantener la posición actual sin incrementar exposición hasta que una corrección técnica ofrezca un mejor punto de entrada.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 38.95
+**Stop Loss**: not provided
 
-**Position Sizing**: Mantener posición actual
+**Position Sizing**: Neutral exposure, retain current holding
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

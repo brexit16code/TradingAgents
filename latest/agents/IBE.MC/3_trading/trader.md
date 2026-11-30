@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: La cotizacion actual de 23.21 EUR se encuentra por encima del precio objetivo medio de consenso de 21.69 EUR y opera con un PER estimado exigente de 20.84x, lo que limita el margen de seguridad a pesar de la solidez fundamental de sus redes y el respaldo tecnico de las medias moviles de corto y medio plazo. Por consiguiente, la estrategia adecuada es mantener la posicion sin realizar nuevas compras, vigilando el soporte en la SMA20 situada en 22.86 EUR y esperando una correccion hacia la zona de confluencia tecnica antes de reevaluar el posicionamiento.
+**Reasoning**: La cotizacion actual de IBE.MC en 23,51 EUR se encuentra en zona de máximos recientes, superando el precio objetivo de consenso de analistas (21,68 EUR) y mostrando un RSI elevado de 67,75. Aunque los fundamentales operativos son sólidos con un EBITDA superior a 16.760 millones de euros y fuertes inversiones en redes, la valoración por PER forward de 21,11x y una ratio de deuda neta sobre EBITDA de 3,94x exigen prudencia frente a un entorno de tipos elevados. Por consiguiente, se aconseja mantener la posición existente sin ampliar exposición ni ejecutar ventas precipitadas.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 21.86
+**Stop Loss**: 21.92
 
-**Position Sizing**: 5% de la cartera hipotetica
+**Position Sizing**: Mantener ponderación neutral actual
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

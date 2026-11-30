@@ -1,38 +1,46 @@
 **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Mantener posición sin realizar nuevas compras ni ventas hasta superar resistencias clave o evidenciar una ruptura clara de soportes.
+FINAL TRANSACTION PROPOSAL: Mantener posición actual en SAB.MC sin realizar nuevas compras ni ventas en firme, a la espera de una resolución clara sobre la OPA y la evolución de los tipos de interés del euríbor.
 
 ---
 
-### Análisis detallado y Nuance Report para `SAB.MC` (Banco de Sabadell, S.A.)
+### Informe de Análisis Financiero y Técnico: Banco Sabadell (`SAB.MC`)
 
-#### 1. Contexto de Mercado y Datos Fundamentales
-A fecha de 29 de noviembre de 2026, las acciones de **Banco Sabadell (`SAB.MC`)** cotizan a un precio de cierre de **3,56 EUR** (según sesión del 27 de noviembre de 2026), mostrando un rendimiento reciente positivo del 2,24% en las últimas sesiones y una revalorización anual acumulada en 252 sesiones del **33,15%**. La capitalización de mercado de la entidad asciende a aproximadamente **16.650 millones de EUR**, respaldada por fundamentales sólidos caracterizados por un *trailing PE* de 14,24 y un *forward PE* estimado en 10,67. Su ratio precio-valor en libros (*price-to-book*) se sitúa en 1,39, con un valor contable por acción de 2,56 EUR. 
+#### 1. Contexto de Mercado y Situación Corporativa
+A fecha de 30 de noviembre de 2026, las acciones de **Banco Sabadell (`SAB.MC`)** cotizan a un precio de **3,56 EUR** (cierre del 30 de noviembre de 2026), experimentando una variación marginal del -0,11% en la sesión. El valor se encuentra inmerso en un contexto marcado por la OPA de BBVA (con estimaciones de aceptación por parte del consejero delegado César González-Bueno rondando el 30%, según declaraciones recientes de noviembre de 2026 en *Estrategias de Inversión*) y por un entorno macroeconómico europeo donde el euríbor alcanza su nivel más alto desde julio de 2024 (noticia de *La Razón* del 30 de noviembre de 2026), lo que encarece las hipotecas pero impacta la dinámica de márgenes e intermediación financiera.
 
-En el plano de la retribución al accionista, el valor ofrece una rentabilidad por dividendo (*dividend yield*) cercana al **1,97%** (con un dividendo por acción de 0,07 EUR y un *payout ratio* moderado del 28,51%). El consenso de analistas (basado en 20 opiniones) sitúa el precio objetivo medio en **3,71 EUR**, con un rango que oscila entre un mínimo de 2,30 EUR y un máximo de 4,50 EUR, lo que representa un potencial alcista (*consensus upside*) del **4,28%** desde los niveles actuales.
+#### 2. Análisis Técnico
+Basado en los datos técnicos suministrados para `SAB.MC`:
+* **Precio de Cierre y Medias Móviles**: El precio actual (3,56 EUR) se sitúa ligeramente por debajo de su media móvil de 20 sesiones (**SMA20** de 3,62 EUR) y de 50 sesiones (**SMA50** de 3,59 EUR), lo que denota un leve retroceso a corto plazo. No obstante, se mantiene holgadamente por encima de su media de 200 sesiones (**SMA200** de 3,20 EUR), confirmando que la tendencia estructural a largo plazo sigue siendo alcista.
+* **RSI (14)**: Se sitúa en **47,94**, reflejando una zona de completa neutralidad. El mercado no muestra condiciones de sobrecompra ni de sobreventa en el corto plazo.
+* **MACD**: Registra un valor de **-0,018** y una línea de señal (*macds*) de **-0,0006**, apuntando a una debilidad estacional de impulso negativo moderado.
+* **Volatilidad y Drawdown**: La volatilidad anualizada a 509 sesiones se sitúa en el **26,64%**, con un *drawdown* actual del **-5,57%** respecto a sus máximos recientes, lo que indica un comportamiento relativamente estable dentro del sector bancario diversificado español.
+* **Rentabilidades Históricas**: La rentabilidad a 21 sesiones es de +3,55%, mientras que a 252 sesiones (anual) alcanza un notable **+31,80%**, superando ligeramente al índice de referencia (`^IBEX`) con un diferencial positivo (*relative63_pp*) de +0,07pp.
 
-#### 2. Análisis Técnico e Indicadores Seleccionados
-El comportamiento técnico de `SAB.MC` refleja un momento de consolidación y equilibrio tras el fuerte impulso alcista anual:
-- **Tendencia a Medio y Largo Plazo:** El precio se sitúa ligeramente por encima de su media móvil de 50 sesiones (`sma50` en 3,59 EUR) y de manera clara por encima de la media de 200 sesiones (`sma200` en 3,19 EUR), lo que confirma una estructura alcista de fondo sólida a largo plazo. Sin embargo, cotiza por debajo de la media de 20 sesiones (`sma20` en 3,62 EUR), evidenciando un leve proceso correctivo o de rango estrecho a corto plazo.
-- **Momentum y Osciladores:** El **RSI (14)** se encuentra en un nivel neutral de **48,20**, indicando ausencia de sobrecompra o sobreventa y sugiriendo indecisión compradora/vendedora en el corto plazo. El **MACD** registra un valor de -0,0186, situándose ligeramente por debajo de su línea de señal (`macds` en 0,0038), lo que apunta a un sesgo bajista moderado en el muy corto plazo que requiere confirmación mediante cruces al alza.
-- **Volatilidad y Riesgo:** La volatilidad histórica anualizada se sitúa en el **26,66%**, con un *drawdown* actual del -5,47% respecto a máximos recientes. 
+#### 3. Análisis Fundamental y Valoración
+* **Capitalización Bursátil y Valoración**: Con una capitalización de **16.632,8 millones de EUR**, cotiza a un **PER histórico (Trailing P/E)** de **14,23x** y un **PER Adelantado (Forward P/E)** estimado en **10,66x**, situándose ligeramente por encima de la mediana de sus comparables sectoriales (*peers* como `SAN.MC`, `BBVA.MC`, `CABK.MC`, etc., cuya mediana de Forward P/E es de **10,02x**), lo que arroja un ratio relativo de **1,06x** (*PER relativo intermedio*).
+* **Ratio Precio/Valor en Libros (P/B)**: Se sitúa en **1,39x**, sobre un valor contable por acción de **2,56 EUR** (con un *Book Value* total de capitales propios de 14.047 millones de EUR a cierre del ejercicio 2025).
+* **Rentabilidad y Dividendos**: 
+  * Beneficio por acción histórico (*trailing EPS*): **0,25 EUR**; estimación adelantada (*forward EPS*): **0,33 EUR**.
+  * Rentabilidad por dividendo (*Dividend Yield*): **1,97%** (con un dividendo anual de **0,07 EUR** y un *payout ratio* del **28,51%**). Cabe destacar las noticias de finales de noviembre de 2026 sobre la campaña de dividendos de Navidad en el mercado español, donde Sabadell figura entre las cotizadas que retribuyen al inversor.
+* **Consenso de Analistas**: El precio objetivo medio fijado por el consenso de analistas (sobre un total de 20 opiniones) es de **3,73 EUR** (con un rango que va desde un mínimo de 2,30 EUR hasta un máximo de 4,50 EUR). Tomando el precio actual de 3,56 EUR, el **potencial de revalorización alcista estimado (*consensus upside*) es del 4,78%**.
 
-#### 3. Evidencia de Noticias y Contexto Macroeconómico
-Las noticias recientes destacadas para finales de noviembre de 2026 sitúan a `SAB.MC` en el centro de atención del sector financiero español de cara a los tradicionales repartos de dividendos navideños (junto con entidades como Mapfre e IAG). A nivel macroeconómico, las bolsas europeas han prolongado un tono de rebote impulsado por la banca y la tecnología, a pesar de los datos de IPC en España (bajando al 4,1% en noviembre de 2026) y las tensiones en torno al empleo y la vivienda.
-
-#### 4. Datos Faltantes y Limitaciones
-No se dispone de flujos de caja operativos actuales normalizados (*operating cash flow* y *free cash flow* presentan datos negativos distorsionados por la naturaleza contable del sector bancario o partidas extraordinarias en los extractos analizados). Asimismo, no se aplican reglas de deuda industrial/EBITDA por tratarse de una entidad financiera.
+#### 4. Evidencia Documental y Fechas Clave (Fuentes y Fechas)
+* Fecha de referencia analítica: **30 de noviembre de 2026**.
+* Información corporativa y de OPA: Declaraciones de César González-Bueno, consejero delegado de Banco Sabadell, publicadas por *Estrategias de Inversión* el **27 de noviembre de 2026**.
+* Contexto macroeconómico del euríbor: Artículo de *La Razón* publicado el **30 de noviembre de 2026**.
+* Datos financieros: Estados contables cerrados a 31 de diciembre de 2025 (ingresos totales de 4.882,9 millones de EUR y beneficio neto de 1.775,4 millones de EUR). *Nota de datos faltantes*: Los datos operativos de flujo de caja libre (*free cash flow*) y EBITDA de los últimos periodos muestran limitaciones en los registros automatizados de Yahoo Finance para la entidad bancaria, por lo que la valoración se apoya estrictamente en múltiplos de balance (P/B) y de beneficios (P/E) acordes al sector financiero.
 
 ---
 
-### Resumen Estructurado (Tabla Clave)
+### Resumen Clave en Formato Tabla
 
-| Concepto / Métrica | Valor / Dato | Implicación para el Inversor |
+| Métrica / Indicador | Valor Actual (`SAB.MC`) | Comentario / Implicación Táctica |
 | :--- | :--- | :--- |
-| **Ticker y Mercado** | `SAB.MC` (MCE, España) | Banco de Sabadell, S.A. (Sector Financiero / Bancos Diversificados). |
-| **Precio de Cierre** | 3,56 EUR (al 27/11/2026) | Estabilidad de corto plazo tras ganancias anuales acumuladas del 33,15%. |
-| **PER (Trailing / Forward)** | 14,24 / 10,67 | Valoración razonable acorde al sector diversificado europeo. |
-| **Precio Objetivo Consenso** | 3,71 EUR | Margen de subida (*upside*) limitado al 4,28% frente al precio actual. |
-| **RSI (14)** | 48,20 | Zona neutral; mercado sin signos extremos de sobrecompra o sobreventa. |
-| **Medias Móviles (SMA 50/200)** | 3,59 EUR / 3,19 EUR | Soporte estructural alcista a largo plazo intacto; cotiza cerca de la SMA50. |
-| **Dividend Yield** | 1,97% (Dividendo: 0,07 EUR) | Atractivo moderado en el marco de las pagas de dividendo navideñas. |
-| **Volatilidad / Drawdown** | 26,66% / -5,47% | Volatilidad controlada con una corrección técnica menor desde máximos. |
+| **Precio de Cierre** | 3,56 EUR (30-Nov-2026) | Ligeramente por debajo de SMA20 (3,62) y SMA50 (3,59). |
+| **Tendencia a Largo Plazo** | Por encima de SMA200 (3,20) | Soporte estructural alcista sólido consolidado en el año. |
+| **RSI (14)** | 47,94 | Zona neutra; ausencia de señales de sobrecompra o sobreventa. |
+| **PER Adelantado (Forward P/E)** | 10,66x | Ligeramente superior a la mediana sectorial (~10,02x). |
+| **Precio Objetivo Medio** | 3,73 EUR (Consenso de 20 analistas) | Potencial de subida estimado (*consensus upside*) del **4,78%**. |
+| **Rentabilidad por Dividendo** | 1,97% (Dividendo: 0,07 EUR) | Atractivo moderado en la temporada de retribución navideña. |
+| **Volatilidad Anualizada** | 26,64% | Volatilidad moderada-alta propia del sector bancario en procesos de OPA. |
+| **Valor Contable (Book Value)** | 2,56 EUR por

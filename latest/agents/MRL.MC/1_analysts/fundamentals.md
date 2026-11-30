@@ -1,75 +1,55 @@
 **Rating**: REVIEW
 
-**FINAL TRANSACTION PROPOSAL**: HOLD
+**Análisis Fundamental e Informe de Situación – MRL.MC (MERLIN Properties SOCIMI, S.A.)**
+
+### 1. Perfil de la Compañía y Negocio
+**MERLIN Properties SOCIMI, S.A.** (`MRL.MC`) es una de las mayores socimis cotizadas en la bolsa española (MCE), especializada en la adquisición y gestión de activos inmobiliarios comerciales en la península ibérica (España y Portugal). Su negocio principal se centra en oficinas de alta calidad, centros comerciales, parques logísticos y, de manera estratégica y en plena expansión, **centros de datos** (*data centers*). 
+
+### 2. Análisis Financiero Reciente (Estados Financieros)
+De acuerdo con los datos financieros provistos (con cierre de ejercicio fiscal a diciembre de 2025 y registros históricos anteriores):
+* **Cuenta de Resultados (Income Statement):**
+  * *Ingresos Totales (Total Revenue):* 538.96 millones de euros en 2025, experimentando un crecimiento respecto a los 494.57 millones de 2024 y 464.78 millones de 2023.
+  * *EBITDA:* Se situó en 954.23 millones de euros en 2025 (frente a 430.52 millones en 2024 y 365.99 millones en 2023), reflejando una fuerte revalorización o extraordinarios operativos.
+  * *Beneficio Neto (Net Income):* 786.13 millones de euros en el ejercicio 2025, recuperándose significativamente de los 283.76 millones de 2024 y del resultado negativo de -83.50 millones en 2023.
+* **Balance de Situación (Balance Sheet):**
+  * *Activos Totales:* 14,268.72 millones de euros (cierre de 2025), creciendo desde los 13,459.20 millones de 2024.
+  * *Deuda Total (Total Debt):* 5,062.26 millones de euros al cierre de 2025 (con una cifra ligeramente superior de deuda total reportada de 5,386.00 millones en métricas globales recientes).
+  * *Patrimonio Neto (Stockholders Equity):* 8,074.43 millones de euros en 2025, respaldando un valor contable por acción (*book value*) de 13.94 EUR.
+* **Flujo de Caja (Cash Flow):**
+  * *Flujo de Caja Operativo:* 415.60 millones de euros en 2025 (superando los 316.78 millones de 2024).
+  * *Flujo de Caja Libre (Free Cash Flow):* 405.03 millones de euros en 2025, tras unas inversiones de capital (*CapEx*) contenidas de -10.57 millones de euros.
+
+### 3. Métricas de Valoración y Mercado
+* **Precio de Cotización Actual:** 11.91 EUR (al 30 de noviembre de 2026).
+* **Capitalización de Mercado:** ~7,374 millones de EUR.
+* **PER (Trailing PE):** 8.21x, impulsado por el beneficio neto de 2025. El PER estimado a futuro (*Forward PE*) asciende a 21.02x debido a estimaciones de normalización de beneficios por acción (*forward EPS* de 0.57 EUR frente al EPS histórico de 1.45 EUR).
+* **Precio sobre Valor en Libros (Price-to-Book):** 0.85x, lo que indica que la acción cotiza con un descuento aproximado del 15% respecto a su valor contable tangible (valor en libros de 13.94 EUR).
+* **Dividendo:** Ofrece una rentabilidad por dividendo (*dividend yield*) estimada en torno al **3.36% - 3.39%**, con un dividendo ordinario de 0.40 EUR por acción y un *payout ratio* conservador del 14.83%.
+* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) se sitúa en **16.86 EUR** (con un rango entre 13.60 EUR y 20.85 EUR aportado por 21 analistas), lo que representa un potencial alcista estimado (*consensus upside*) del **41.53%**.
+
+### 4. Información Reciente y Contexto de Mercado (Noviembre 2026)
+* **Catalizadores e Hitos Recientes:**
+  * El consejo de administración de `MRL.MC` aprobó los avales de Banco Santander para conectar a la red eléctrica su proyecto clave de **centro de datos en Portugal**, un vector de crecimiento crucial para la compañía (*MarketScreener España*, 30 de noviembre de 2026).
+  * Bankinter ha señalado un aumento temporal de la incertidumbre en torno a la ejecución e inversión en el negocio de centros de datos, lo que introduce matices en el corto plazo (*Bankinter*, 27 de noviembre de 2026).
+  * Técnicamente, la acción ha activado un patrón de recuperación tras superar la barrera de los 11.75 euros, cotizando en los 11.91 EUR al cierre de noviembre, con un RSI de 60.3 y apoyada por el tono alcista general de las bolsas europeas (*El Español*, 30 de noviembre de 2026).
+* **Entorno Macroeconómico:**
+  * El euríbor continúa tensionado (tocando máximos desde julio de 2024, según datos de *La Razón* de 30 de noviembre de 2026), lo que incide en el coste de financiación y el sector inmobiliario patrimonialista en Europa, a pesar de que la inflación en España se moderó al 4.1% en noviembre (*Rankia*).
+
+### 5. Datos Faltantes
+* No se dispone de desglose pormenorizado en tiempo real del flujo de caja operativo detallado del último trimestre ni de los detalles exactos del calendario de refinanciación de la deuda a tipo fijo frente a tipo variable para los próximos vencimientos. 
 
 ---
 
-### Informe Fundamental Integral: MERLIN Properties SOCIMI, S.A. (`MRL.MC`)
+### Tabla Resumen Clave
 
-#### 1. Perfil de la Compañía y Contexto de Negocio
-* **Identidad y Actividad**: MERLIN Properties SOCIMI, S.A. (`MRL.MC`) es una de las principales compañías inmobiliarias cotizadas en la bolsa española (mercado principal de Madrid - MCE), operando bajo el régimen fiscal de SOCIMI (similar a los REITs internacionales). Su actividad principal se centra en la adquisición, gestión y puesta en valor de activos inmobiliarios terciarios en la península ibérica (España y Portugal), con un enfoque destacado en el segmento de oficinas, además de centros comerciales, logística y desarrollos estratégicos como los centros de datos.
-* **Clasificación Sectorial**: Real Estate / REIT - Office.
-* **Fecha de Referencia y Divisa**: 29 de noviembre de 2026. Divisa de cotización y financiera: Euros (EUR).
-
----
-
-#### 2. Análisis Financiero y Estado de Resultados
-Tomando como base los estados financieros históricos consolidados hasta el cierre del ejercicio 2025 (proporcionados en el snapshot de datos):
-
-* **Ingresos Totales (Total Revenue)**:
-  * Ejercicio 2023: 464.779.000 €
-  * Ejercicio 2024: 494.572.000 €
-  * Ejercicio 2025: 538.963.000 € *(Se observa una tendencia de crecimiento constante en la cifra de negocios, con un ligero crecimiento reportado de ingresos globales, aunque la tasa de crecimiento interanual de ingresos a nivel general muestra una variación del -0,6% en los métricos puntuales)*.
-* **EBITDA**:
-  * Ejercicio 2023: 36.599.000 €
-  * Ejercicio 2024: 430.518.000 €
-  * Ejercicio 2025: 954.226.000 € *(Incremento significativo impulsado por la revalorización de activos y la eficiencia operativa en la cartera)*.
-* **Beneficio Neto (Net Income)**:
-  * Ejercicio 2023: -83.497.000 € (impactado por ajustes de valoración en dicho ejercicio)
-  * Ejercicio 2024: 283.759.000 €
-  * Ejercicio 2025: 786.129.000 € *(Crecimiento notable del beneficio neto, reflejando una recuperación y consolidación sólida del valor de sus activos y operaciones)*.
-
----
-
-#### 3. Balance de Situación y Estructura de Capital
-* **Activos Totales**: 14.268.718.000 € (cierre de 2025), frente a los 13.459.195.000 € de 2024 y 12.065.411.000 € de 2023.
-* **Deuda Total (Total Debt)**: 5.062.260.000 € (cierre de 2025), ligeramente superior a los 4.922.456.000 € de 2024 y los 4.523.912.000 € de 2023. A fecha de la instantánea de 2026, la deuda total registrada asciende a 5.386.004.992 €, con un efectivo total de 1.476.222.976 €.
-* **Patrimonio Neto (Stockholders Equity)**: 8.074.432.000 € al cierre de 2025 (creciendo desde los 7.500.980.000 € en 2024). El valor contable por acción (*bookValue*) se sitúa en 13,941 EUR.
-* **Nota Metodológica**: Al tratarse de un REIT (SOCIMI), no se deben aplicar las reglas tradicionales de deuda industrial/EBITDA de empresas manufactureras, sino evaluar el apalancamiento mediante el ratio LTV (Loan-to-Value), el cual mantiene una estructura equilibrada en función de su base patrimonial inmobiliaria superior a los 14.200 millones de euros.
-
----
-
-#### 4. Flujo de Caja (Cash Flow)
-* **Flujo de Caja Operativo (Operating Cash Flow)**:
-  * Ejercicio 2023: 227.965.000 €
-  * Ejercicio 2024: 316.784.000 €
-  * Ejercicio 2025: 415.600.000 € *(Demuestra una capacidad creciente de generación de caja derivada de sus rentas de alquiler)*.
-* **Inversión en Capital (CapEx)**: 
-  * Ejercicio 2023: -2.007.000 €
-  * Ejercicio 2024: -19.480.000 €
-  * Ejercicio 2025: -10.572.000 €
-* **Flujo de Caja Libre (Free Cash Flow)**: 
-  * Ejercicio 2025: 405.028.000 € (frente a los 297.304.000 € de 2024 y 225.958.000 € de 2023).
-
----
-
-#### 5. Valoración Bursátil, Múltiplos y Dividendos
-* **Precio de Cotización Actual**: 11,79 EUR por acción (cierre al 27 de noviembre de 2026).
-* **Capitalización Bursátil**: 7.300.165.632 EUR.
-* **Múltiplos Clave**:
-  * *Trailing P/E*: 8,13x (calculado sobre los beneficios netos recientes).
-  * *Forward P/E*: 20,88x.
-  * *Price-to-Book (Precio/Valor Contable)*: 0,85x (cotiza con un descuento aproximado del 15% respecto a su valor contable por acción de 13,94 EUR).
-  * *Enterprise to EBITDA*: 26,31x.
-* **Política de Retribución al Accionista**:
-  * Dividendo por acción (*dividendRate*): 0,40 EUR.
-  * Rentabilidad por dividendo (*dividendYield*): ~3,39% anual.
-  * *Payout Ratio*: 14,83% (indicando una política prudente y sostenible de retribución en relación a los beneficios netos contables).
-* **Consenso de Analistas**:
-  * Precio objetivo medio (*targetMeanPrice*): 16,86 EUR (con un rango que va desde un mínimo de 13,60 EUR hasta un máximo de 20,85 EUR, basado en la opinión de 21 analistas).
-  * Potencial de revalorización estimado (*consensus_upside_pct*): ~42,97%.
-
----
-
-#### 6. Análisis Técnico Resumido
-* **Cotización y Tendencia**: A 27 de noviembre de 2026, el valor cotiza a 11,79 EUR. Presenta una rentabilidad a 21 sesiones del +3,46%, pero acumula una caída a 63 sesiones del -10,10% y una
+| Métrica / Concepto | Valor / Dato | Observaciones / Contexto |
+| :--- | :--- | :--- |
+| **Ticker / Instrumento** | `MRL.MC` (MERLIN Properties) | Negociada en la Bolsa de Madrid (MCE) |
+| **Precio de Cierre** | 11.91 EUR | Fecha de referencia: 30 de noviembre de 2026 |
+| **Capitalización Bursátil** | ~7,374 Millones EUR | Sector Real Estate / REIT - Office |
+| **Valor en Libros por Acción** | 13.94 EUR | Precio sobre Valor en Libros de 0.85x (Descuento del 15%) |
+| **PER (Trailing / Forward)** | 8.21x / 21.02x | Basado en beneficios netos normalizados |
+| **Deuda Total** | ~5,062 - 5,386 Millones EUR | Apalancamiento típico de socimi patrimonialista |
+| **Rentabilidad por Dividendo** | ~3.36% | Dividendo ordinario de 0.40 EUR |
+| **Precio Objetivo Consenso** | 16.86 EUR | Potencial alcista estimado del 41.53% (21 analistas) |
+| **Catalizador Estratégico** | Centros de Datos (Portugal) | Impulso de infraestructura digital respaldada por avales bancarios |

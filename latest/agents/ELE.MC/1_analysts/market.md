@@ -1,57 +1,49 @@
 **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Mantener posición actual (HOLD) con enfoque de cobertura táctica o recogida parcial de beneficios ante la resistencia del consenso analítico y la valoración por encima de su precio objetivo medio.
+
+### Análisis Fundamental y de Situación Financiera de Endesa (`ELE.MC`)
+
+Endesa, S.A. (`ELE.MC`) cotiza en la bolsa de Madrid (MCE) dentro del sector de *Utilities - Regulated Electric* con una capitalización bursátil de aproximadamente 44.143 millones de euros. A fecha de la instantánea de mercado (30 de noviembre de 2026), el precio de cierre de la acción se sitúa en **43,52 EUR**. 
+
+A continuación se detallan los aspectos clave de su valoración y fundamentales:
+- **Valoración y Múltiplos**: Presenta un PER histórico (*trailing PE*) de 18,29x y un PER estimado a futuro (*forward PE*) de 17,98x, situándose en línea con la mediana sectorial de pares (*peer median forward PE* de 17,56x, ratio de 1,02x). Su precio sobre valor en libros (*price to book*) es de 5,67x, con un valor contable por acción de 7,67 EUR. El valor empresarial sobre EBITDA (*enterprise to EBITDA*) es de 10,17x.
+- **Rentabilidad y Dividendos**: La compañía muestra una sólida rentabilidad con un Retorno sobre el Patrimonio (ROE) del 27,21% y márgenes de beneficio neto del 10,9%. Ofrece una rentabilidad por dividendo (*dividend yield*) del **3,63%** (con un dividendo anual de 1,58 EUR). Recientemente se ha anunciado un dividendo a cuenta de 0,50 euros por acción pagadero el próximo 12 de enero de 2027 (*Valencia Plaza*, 25 de noviembre de 2026).
+- **Deuda y Solvencia**: La deuda total asciende a 11.905 millones de euros (frente a 10.895 millones a cierre de 2025), con una posición de caja de 67 millones y un ratio de deuda neta sobre EBITDA de **2,10x**, lo cual refleja una estructura financiera razonablemente controlada para una empresa regulada de servicios públicos. El flujo de caja libre (*free cash flow*) reportado para 2025 fue de 2.207 millones de euros.
+- **Consenso de Analistas**: El precio objetivo medio de consenso (*targetMeanPrice*) se sitúa en **36,89 EUR** (con un rango entre un mínimo de 26,20 EUR y un máximo de 44,30 EUR según 23 opiniones de analistas). Esto implica un potencial de retorno implícito en el consenso (*consensus upside pct*) de **-15,24%** respecto al precio actual de cotización (43,52 EUR), sugiriendo que la acción cotiza actualmente por encima de la valoración media estimada por los analistas.
+
+### Análisis Técnico (`ELE.MC`)
+
+El comportamiento técnico de `ELE.MC` muestra un tono neutral a corto plazo, con señales mixtas en las medias móviles y los osciladores de momento:
+- **Niveles de Precio y Medias Móviles**: El precio de cierre es de **43,52 EUR**. La media móvil simple de 20 sesiones (*sma20*) se ubica en 43,98 EUR, la de 50 sesiones (*sma50*) en 43,14 EUR y la de 200 sesiones (*sma200*) en 39,01 EUR. El precio se mantiene ligeramente por debajo de su SMA20 pero por encima de la SMA50 y de la sólida SMA200, lo que confirma una tendencia alcista a largo plazo pero una fase de consolidación a corto plazo.
+- **Indicadores de Momento y Volatilidad**: El RSI de 14 períodos (*rsi14*) se encuentra en **49,78**, reflejando un claro equilibrio entre fuerzas compradoras y vendedoras (zona neutral). El MACD se sitúa en -0,03 y la línea de señal (*macd_signal*) en 0,11, sugiriendo un leve sesgo bajista u horizontal en el momento a corto plazo. La volatilidad histórica anualizada se registra en el 19,33%, con un *drawdown* actual del -5,37% respecto a sus referencias recientes.
+- **Rendimientos Históricos**: La acción experimenta un rendimiento de -0,66% en los últimos 21 días, pero acumula una subida de 5,79% a 63 días (con una ganancia relativa frente al índice general *relative63_pp* de +7,73 puntos porcentuales) y un notable 47,79% a 252 días.
+
+### Contexto de Mercado y Noticias Relevantes
+- En el plano macroeconómico europeo y español, la inflación de noviembre de 2026 se moderó al 4,1% (*Rankia*, 27 de noviembre de 2026), mientras que el euríbor continúa tensionado en niveles elevados (máximos desde julio de 2024), encareciendo las hipotecas y afectando a la renta disponible de los hogares (*La Razón*, 30 de noviembre de 2026). Las bolsas europeas han mostrado un tono de rebote generalizado a finales de noviembre.
+- A nivel corporativo específico para Endesa, destaca el informe de análisis de Bankinter del 26 de noviembre de 2026 y el análisis de Jefferies (30 de noviembre de 2026) que apunta a Endesa como principal ganadora potencial de una posible prórroga de la energía nuclear en España tras los cambios en el panorama político.
 
 ---
 
-### Informe Técnico y Fundamental de Endesa, S.A. (`ELE.MC`)
+### Indicadores Seleccionados para el Análisis Estratégico
 
-A fecha de 29 de noviembre de 2026, realizamos un análisis exhaustivo de **Endesa, S.A. (`ELE.MC`)**, compañía cotizada en la bolsa española (MCE) perteneciente al sector de *Utilities* (Utilities - Regulated Electric). El análisis integra la evidencia disponible en el snapshot verificado, estados financieros recientes, noticias macroeconómicas y el contexto técnico actual.
+Siguiendo la metodología de selección de indicadores sin redundancias para estructurar la operativa y el seguimiento técnico de `ELE.MC`, se han escogido los siguientes 8 parámetros:
 
----
-
-### 1. Análisis Fundamental y Situación Financiera
-
-Endesa (`ELE.MC`) presenta una capitalización bursátil de aproximadamente **44.367 millones de euros**, consolidándose como uno de los pesos pesados del mercado eléctrico regulado en España. 
-
-* **Valoración y Múltiplos:** La acción cotiza a un precio de cierre reciente de **43,74 EUR** (con fecha de precio 27 de noviembre de 2026). Su ratio PER *trailing* se sitúa en **18,38x** y el PER *forward* en **18,07x**, con un beneficio por acción (EPS) estimado de 2,42 EUR. El ratio Precio/Valor en Libros (*Price-to-Book*) asciende a **5,70x**, reflejando la prima que el mercado concede a su estabilidad regulatoria y capacidad de generación de caja.
-* **Rentabilidad por Dividendo:** Uno de los principales atractivos para el inversor minorista e institucional es su política de retribución al accionista. La rentabilidad por dividendo (*dividend yield*) se sitúa en el **3,61%** (con un *dividend rate* de 1,58 EUR), destacando anuncios recientes como el pago de un dividendo de 0,50 euros por acción programado para el **12 de enero de 2027** (según comunicados de prensa recopilados por Rankia, Finect y Estrategias de Inversión en noviembre de 2026). Su *payout ratio* se mantiene sostenible en torno al **66,55%**.
-* **Evolución Financiera Reciente:** 
-  * Los ingresos totales cerrados para el ejercicio 2025 alcanzaron los **21.020 millones de euros**, recuperándose ligeramente frente a los 20.927 millones de 2024, aunque por debajo de los niveles extraordinarios de 2023 (25.064 millones).
-  * El EBITDA de 2025 se situó en **5.314 millones de euros**, superando los 4.949 millones de 2024.
-  * El beneficio neto (*Net Income*) escaló hasta los **2.198 millones de euros** en 2025, lo que representa una mejora sustancial frente a los 1.888 millones de 2024 y los 742 millones de 2023.
-  * La deuda total se sitúa en **11.905 millones de euros** (con una deuda neta sobre EBITDA de **2,10x**), lo que denota una estructura de capital prudente y manejable dentro del sector de servicios públicos. El flujo de caja libre (*Free Cash Flow*) para 2025 alcanzó los **2.207 millones de euros**.
-* **Consenso de Analistas:** A pesar del buen tono bursátil, el precio objetivo medio del consenso de analistas (basado en 23 opiniones) se sitúa en **36,89 EUR** (con un rango entre un mínimo de 26,20 EUR y un máximo de 44,30 EUR). Esto implica un **potencial de caída (*consensus upside*) del -15,67%** respecto al precio de cotización actual de 43,74 EUR, lo que sugiere que el valor podría estar cotizando cerca o por encima de la valoración justa estimada por el consenso fundamental.
+1. `close_50_sma`: Para identificar la dirección del tendencia a medio plazo y actuar como soporte dinámico.
+2. `close_200_sma`: Como referencia estructural de largo plazo para confirmar la salud de la tendencia principal.
+3. `close_10_ema`: Para capturar giros rápidos de corto plazo y posibles puntos de entrada tácticos.
+4. `macd`: Para medir el momento mediante la convergencia/divergencia de medias móviles y detectar cambios de ciclo.
+5. `rsi`: Para vigilar zonas de sobrecompra o sobreventa y divergencias de impulso (nivel actual ~49,78).
+6. `boll_ub`: Banda superior de Bollinger para delimitar zonas de potencial sobrecompra o resistencia dinámica.
+7. `boll_lb`: Banda inferior de Bollinger para identificar niveles de sobreventa o soporte de volatilidad.
+8. `atr`: Para medir el rango verdadero promedio y dimensionar adecuadamente la gestión del riesgo y los niveles de *stop-loss*.
 
 ---
 
-### 2. Análisis Técnico e Indicadores de Mercado
+### Tabla Resumen Clave
 
-El comportamiento bursátil de `ELE.MC` muestra una fortaleza notable a medio y largo plazo, apoyada por el tono general de recuperación de las bolsas europeas a finales de noviembre de 2026.
-
-* **Precio y Tendencia:** El cierre de la sesión del 27 de noviembre de 2026 se fijó en **43,74 EUR**, experimentando una variación diaria del **+0,97%**. Su rentabilidad a 252 días (*return252_pct*) registra un impresionante **+47,39%**, evidenciando una fuerte tendencia alcista anual.
-* **Medias Móviles:** 
-  * La cotización se encuentra ligeramente por debajo de su media móvil de 20 sesiones (`sma20` en **43,98 EUR**), pero por encima de la media de 50 sesiones (`sma50` en **43,13 EUR**) y significativamente por encima de la media de 200 sesiones (`sma200` en **38,95 EUR**). Esto confirma la vigencia de la tendencia alcista estructural a largo plazo.
-* **Osciladores de Momento y Volatilidad:**
-  * El **RSI (14)** se sitúa en **51,71**, una lectura neutral que indica ausencia de condiciones de sobrecompra o sobreventa inmediatas.
-  * El **MACD** registra un valor de **-0,03** con su línea de señal (`macd_signal`) en **0,14**, mostrando un ligero sesgo de consolidación lateral a corto plazo tras las subidas previas.
-  * La volatilidad anualizada (`volatility_pct`) se mantiene moderada en el **19,79%**, típica de valores defensivos regulados. El *drawdown* actual desde máximos se limita al **-4,89%**.
-
----
-
-### 3. Contexto Macroeléctrico y Noticias Relevantes
-
-* **Entorno Económico:** Las noticias financieras de finales de noviembre de 2026 destacan el repunte general de las bolsas europeas y de Wall Street, a pesar de la ralentización económica en Francia y la moderación del IPC en España (bajando al 4,1% en noviembre de 2026). La agenda financiera de principios de diciembre está marcada por los datos de empleo en EE.UU. y las cifras de desempleo y vivienda en España.
-* **Próximos Eventos Corporativos:** El foco de los inversores minoristas se centra en el calendario del próximo dividendo de 0,50 euros brutos por acción, pagadero el **12 de enero de 2027**, lo que suele sostener la cotización en los meses previos debido a la búsqueda de rentabilidad por dividendo por parte del mercado.
-
----
-
-### 4. Selección de Indicadores Técnicos Clave para el Seguimiento
-
-De acuerdo con la metodología requerida, seleccionamos los siguientes indicadores complementarios para el seguimiento operativo de `ELE.MC`:
-
-1. **close_200_sma**: Esencial para confirmar la tendencia macro y el soporte estructural a largo plazo situado en los 38,95 EUR.
-2. **close_50_sma**: Permite identificar la dirección a medio plazo y actúa como referencia dinámica de soporte operativo (en torno a 43,13 EUR).
-3. **close_10_ema**: Útil para capturar giros rápidos de corto plazo en un entorno de cotización lateral-alcista.
-4. **macd**: Evalúa la convergencia/divergencia de la tendencia principal para anticipar cambios de impulso.
-5. **macds**: Sirve de línea de activación complementaria para cruces junto al MACD.
-6. **rsi**: Mide el grado de inercia compradora/vendedora, advirtiendo de zonas de
+| Categoría / Métrica | Valor / Dato | Comentario Analítico |
+| :--- | :--- | :--- |
+| **Ticker y Empresa** | `ELE.MC` (Endesa, S.A.) | Utilities - Regulated Electric / Mercado MCE (España) |
+| **Precio de Cierre** | 43,52 EUR | Cotización a fecha de snapshot (30/11/2026) |
+| **PER (Trailing / Forward)** | 18,29x / 17,98x | Alineado con la mediana de sus comparables sectoriales (17,56x) |
+| **Deuda Neta / EBITDA** | 2,10x | Estructura de apalancamiento moderada y bajo control |
+| **Rentabilidad por Dividendo** | 3,63% | Dividendo de 1,58 EUR anual; próximo pago a cuenta de 0,50 € el 12/01/2027 |

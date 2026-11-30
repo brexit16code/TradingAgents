@@ -1,70 +1,43 @@
-**Informe Fundamental de Naturgy Energy Group, S.A. (`NTGY.MC`)**
+**Análisis Fundamental Integral y Perspectivas de Trading para Naturgy Energy Group, S.A. (`NTGY.MC`)**
 
-**1. Perfil de la Empresa y Datos Básicos**
-* **Ticker:** `NTGY.MC` (Naturgy Energy Group, S.A.)
-* **Bolsa y Divisa:** Mercado Continuo Español (MCE), EUR.
-* **Sector / Industria:** Utilities / Utilities - Regulated Gas.
-* **Capitalización de Mercado:** 28.143.837.184 EUR (aprox. 28.140 millones de EUR).
-* **Precio de Cierre (27/11/2026):** 30,38 EUR.
-* **Valor Contabilizado por Acción (Book Value):** 9,081 EUR.
-* **Ratio Precio/Valor en Libros (Price-to-Book):** 3,35x.
+**1. Perfil de la Compañía y Negocio**
+Naturgy Energy Group, S.A. (`NTGY.MC`) es una de las principales empresas energéticas del sector de servicios públicos (*Utilities*), operando de manera muy relevante en el segmento de gas natural regulado (*Utilities - Regulated Gas*). La compañía cotiza en la Bolsa de Madrid (MCE) bajo el índice de referencia IBEX 35 (`^IBEX`). Con una capitalización de mercado que asciende a **28.551 millones de euros**, Naturgy se consolida como un valor defensivo de gran peso en el mercado ibérico, destacando por su fuerte generación de flujos de caja y una política de retribución al accionista históricamente atractiva.
 
-**2. Situación Financiera y Resultados Históricos**
-Basado en los estados financieros proporcionados (cierre fiscal anual):
-* **Ingresos Totales (Total Revenue):**
-  * 2023: 22.617.000.000 EUR
-  * 2024: 19.267.000.000 EUR
-  * 2025: 19.455.000.000 EUR (Muestra una recuperación moderada del 1,41% interanual).
-* **EBITDA:**
-  * 2023: 5.192.000.000 EUR
-  * 2024: 5.471.000.000 EUR
-  * 2025: 5.543.000.000 EUR (EBITDA consolidado en el snapshot actual en torno a 5.160 millones de EUR).
-* **Beneficio Neto (Net Income):**
-  * 2023: 1.986.000.000 EUR
-  * 2024: 1.901.000.000 EUR
-  * 2025: 2.023.000.000 EUR (Superando la barrera de los 2.000 millones de euros).
-* **Deuda Total y neta:**
-  * Deuda Total (2025): 16.747.000.000 EUR (frente a 17.978.000.000 EUR en 2024, evidenciando un esfuerzo de desapalancamiento).
-  * Ratio Deuda Neta / EBITDA: 2,42x, un nivel prudente y manejable para el sector de *utilities*.
-* **Flujos de Caja (Cash Flow):**
-  * Flujo de Caja Operativo (2025): 4.525.000.000 EUR.
-  * Gasto de Capital / Capex (2025): -2.149.000.000 EUR.
-  * Flujo de Caja Libre (Free Cash Flow - 2025): 2.376.000.000 EUR (superior a los 1.795 millones de EUR de 2024).
+**2. Análisis de Estados Financieros e 히storial Financiero**
+Basándose en los datos financieros reportados para los últimos ejercicios anuales:
+* **Ingresos Totales (Total Revenue):** Se situaron en **19.455 millones de euros** al cierre de 2025, mostrando un crecimiento secuencial frente a los 19.267 millones de euros de 2024 (aunque por debajo de los 22.617 millones de euros registrados en 2023 en un contexto de precios energéticos más volátiles). El crecimiento interanual de los ingresos reportado es del **14,1%**.
+* **EBITDA:** En 2025, el EBITDA alcanzó los **5.543 millones de euros**, experimentando una ligera mejora en comparación con los 5.471 millones de euros de 2024 y los 5.192 millones de euros de 2023. La estimación actual sitúa el EBITDA de referencia en 5.160 millones de euros.
+* **Beneficio Neto (Net Income):** La compañía registró un beneficio neto de **2.023 millones de euros** en el ejercicio 2025, superando los 1.901 millones de euros de 2024 y los 1.986 millones de euros de 2023.
+* **Balance y Endeudamiento:** La deuda total de la empresa se sitúa en **16.747 millones de euros** (con cifras actualizadas de deuda total corporativa en torno a 17.313 millones y efectivo disponible de 4.841 millones), lo que arroja una ratio de **deuda neta sobre EBITDA de aproximadamente 2,42x**. El patrimonio neto (*Stockholders Equity*) es de **9.342 millones de euros** (con un valor en libros por acción de 9,08 EUR).
+* **Flujo de Caja (*Cash Flow*):** El flujo de caja operativo de 2025 ascendió a **4.525 millones de euros** (frente a los 3.992 millones de 2024), mientras que las inversiones de capital (*CapEx*) se mantuvieron controladas en **2.149 millones de euros**, resultando en un flujo de caja libre (*Free Cash Flow*) de **2.376 millones de euros** (una sólida recuperación desde los 1.795 millones de euros de 2024).
 
-**3. Valoración y Múltiplos**
-* **PER (Trailing P/E):** 14,06x.
-* **PER (Forward P/E):** 14,06x.
-* **EV/EBITDA:** 8,3x.
-* **Rentabilidad por Dividendo (Dividend Yield):** 7,80% (con un dividendo anual de 2,37 EUR por acción y un *payout ratio* del 75,92%).
-* **Valoración Relativa:** El PER forward de `NTGY.MC` se sitúa en una ratio de 0,79x frente al PER mediano de sus pares en el sector (`ANE.MC`, `ENG.MC`, `ELE.MC`, `IBE.MC`, `RED.MC`, `SLR.MC`), lo que indica que cotiza con descuento relativo frente a la mediana sectorial (cuyo forward PE se sitúa en 17,69x).
-* **Consenso de Analistas:** Precio objetivo medio de consenso de 31,33 EUR (con un rango entre un mínimo de 24,30 EUR y un máximo de 35,50 EUR, cubierto por 18 analistas), lo que ofrece un potencial alcista (*consensus upside*) del 3,13% desde los 30,38 EUR actuales.
+**3. Valoración y Datos Clave de Mercado**
+* **Precio de Cotización Actual:** 30,82 EUR (al cierre del 30 de noviembre de 2026).
+* **Múltiplos de Valoración:** 
+  * PER histórico (*Trailing P/E*): **14,27x**
+  * PER estimado (*Forward P/E*): **14,26x** (con un BPA estimado de 2,16 EUR).
+  * Precio/Valor Contable (*Price-to-Book*): **3,39x**
+  * EV/EBITDA: **8,3x**
+* **Dividendos:** Ofrece una atractiva rentabilidad por dividendo (*Dividend Yield*) estimada en el **7,69% al 7,8%**, respaldada por una tasa de pago (*Payout Ratio*) del **75,92%** y un dividendo por acción de 2,37 EUR.
+* **Consenso de Analistas:** El precio objetivo medio (*Target Mean Price*) fijado por el consenso de analistas (basado en 18 opiniones) es de **31,33 EUR**, con un rango que va desde un objetivo bajo de 24,30 EUR hasta un objetivo alto de 35,50 EUR. Esto arroja un potencial alcista de consenso (*Consensus Upside*) muy moderado, de aproximadamente el **1,66%**.
 
-**4. Aspectos Técnicos Recientes**
-* Cotiza por encima de sus medias móviles clave (SMA20: 29,97 EUR, SMA50: 29,56 EUR, SMA200: 27,46 EUR), reflejando una tendencia alcista estructural sólida a medio y largo plazo.
-* RSI de 14 periodos en 56,91 (neutral-fuerte, sin síntomas aparentes de sobrecompra).
-* Rentabilidad a 21 sesiones del 4,07% y a 252 sesiones del 19,69%.
+**4. Contexto Técnico y Noticias Recientes (Noviembre 2026)**
+* **Indicadores Técnicos:** La acción cotiza por encima de sus medias móviles clave (SMA 20 en 30,07 EUR, SMA 50 en 29,60 EUR y SMA 200 en 27,49 EUR), lo que denota una tendencia alcista de medio y largo plazo consolidada. El RSI de 14 sesiones se sitúa en **61,98** (zona de fortaleza moderada sin sobrecompra extrema) y el MACD se mantiene en terreno positivo (0,21).
+* **Entorno Macroeconómico y Noticias:** Durante la última semana de noviembre de 2026, los mercados europeos han experimentado un tono de rebote generalizado (con análisis de Bankinter destacando la solidez de las acciones de Naturgy). No obstante, el entorno macroeconómico europeo muestra tensiones inflacionistas (IPC de noviembre en España bajando al 4,1% pero con un euríbor en máximos desde julio de 2024). La operativa de la compañía no se ve alterada por noticias operativas adversas significativas, limitándose a reportes de análisis fundamental y incidentes aislados sin impacto financiero material (como robos de cable/transformadores en filiales locales).
 
-**5. Noticias y Entorno Macroeconómico Reciente**
-* Las notas de análisis publicadas por Bankinter el 26 y 27 de noviembre de 2026 destacan el atractivo fundamental de la compañía.
-* El contexto general de mercado muestra un rebote de las bolsas europeas y del propio ^IBEX (el cual cerró recientemente en 19.386 puntos el 27/11/2026), impulsado por expectativas macroeconómicas de estabilización y optimismo en la renta variable, a pesar de que el IPC en España se sitúa en el 4,1% para noviembre de 2026.
+**5. Datos Faltantes y Limitaciones**
+No se dispone de un desglose detallado en tiempo real de todas las líneas de flujo de caja trimestral más allá de los cierres anuales oficiales proporcionados por las fuentes corporativas. Las valoraciones de analistas son estimaciones de consenso y no deben interpretarse como un valor intrínseco garantizado.
 
-**6. Datos Faltantes**
-* No se dispone en el snapshot actual del desglose detallado en tiempo real de operaciones de iniciados (*insider transactions*) de la última semana, ni cifras oficiales definitivas de operating cash flow y free cash flow pormenorizadas para los trimestres posteriores al cierre fiscal de 2025.
-
-**7. Conclusiones y Perspectivas Operativas**
-Naturgy (`NTGY.MC`) presenta una combinación defensiva atractiva: generación robusta de flujo de caja libre superior a los 2.300 millones de euros, una ratio de endeudamiento contenida (Deuda Neta/EBITDA de 2,42x), y una atractiva retribución al accionista con una rentabilidad por dividendo cercana al 7,8%. Su valoración mediante múltiplos (PER de ~14x y EV/EBITDA de 8,3x) muestra un descuento interesante frente a la mediana de sus comparables europeos y españoles. 
-
-**Rating**: HOLD
-FINAL TRANSACTION PROPOSAL: HOLD
+**6. Insights Accionables para Traders**
+* **Perfil Defensivo y por Dividendo:** Con un *dividend yield* cercano al 7,7% y un PER de ~14,2x, `NTGY.MC` actúa como un refugio defensivo excelente en carteras que busquen rentas periódicas en un entorno de tipos de interés altos y volatilidad macroeconómica.
+* **Estrategia Técnica:** Dado que la acción cotiza cerca de los 30,82 EUR y muy cerca del precio objetivo medio del consenso (31,33 EUR), el margen de revalorización por precio (*capital gains*) a corto plazo es limitado (~1,66%). Los traders de corto plazo deben vigilar la zona de soporte de la media de 20 sesiones (30,07 EUR). Una ruptura sostenida al alza de los 31,50 - 32,00 EUR requeriría revisiones al alza por parte del consenso analítico, mientras que la fortaleza del flujo de caja libre (2.376 millones de euros) sostiene de forma saludable el dividendo actual.
 
 ---
 
-### Resumen de Puntos Clave (`NTGY.MC`)
+**Tabla Resumen de Puntos Clave (`NTGY.MC`)**
 
-| Métrica / Concepto | Valor / Dato | Implicación / Contexto |
+| Métrica / Concepto | Valor / Dato | Observaciones / Referencia |
 | :--- | :--- | :--- |
-| **Precio Actual** | 30,38 EUR (27/11/2026) | Por encima de SMA20, SMA50 y SMA200 (tendencia alcista). |
-| **Capitalización Bursátil** | ~28.144 millones EUR | Gran capitalización dentro del sector de utilities en España. |
-| **PER (Trailing / Forward)** | 14,06x / 14,06x | Descuento frente a la mediana de peers (17,69x). |
-| **EV / EBITDA** | 8,3x | Valoración razonable en comparación con activos regulados. |
+| **Ticker y Mercado** | `NTGY.MC` | Bolsa de Madrid (MCE) / Sector Utilities |
+| **Precio de Cierre** | 30,82 EUR | Cotización a 30 de noviembre de 2026 |
 |

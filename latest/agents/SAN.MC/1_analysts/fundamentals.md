@@ -1,74 +1,64 @@
-**Informe Fundamental y de Mercado: Banco Santander, S.A. (`SAN.MC`)**
+**Informe Fundamental e Integral de Banco Santander, S.A. (`SAN.MC`)**
 
-**Rating**: HOLD  
-**FINAL TRANSACTION PROPOSAL:** No portfolio supplied; any discussion of allocation must be explicitly hypothetical. The recommendation is to maintain/hold existing exposure while awaiting clearer catalysts or more attractive entry levels.
+**Fecha de análisis:** 30 de noviembre de 2026  
+**Ticker:** `SAN.MC`  
+**Empresa:** Banco Santander, S.A.  
+**Sector / Industria:** Servicios Financieros / Bancos Diversificados  
+**Bolsa:** Madrid (MCE)  
+**Moneda:** EUR  
 
 ---
 
 ### 1. Perfil de la Empresa y Contexto de Negocio
-* **Compañía:** Banco Santander, S.A. (`SAN.MC`)
-* **Identidad Resuelta:** Servicios Financieros / Bancos Diversificados, cotizada en la Bolsa de Madrid (MCE) y ponderada en el índice de referencia `^IBEX`.
-* **Resumen de Negocio:** Banco Santander es uno de los mayores grupos bancarios internacionales, con una diversificación geográfica significativa en Europa (España, Reino Unido) y América (Brasil, EE.UU., México). Su modelo se centra en banca comercial y de empresas, manteniendo una estrategia activa en la optimización de su estructura de capital y gestión de pasivos (evidenciado por movimientos recientes como la amortización de bonos de Santander UK con vencimiento en 2028, reportada el 27 de noviembre de 2026).
+
+Banco Santander, S.A. (`SAN.MC`) es uno de los mayores grupos bancarios diversificados a nivel global, con una fuerte presencia en Europa (España, Reino Unido, Portugal, Polonia) y en América (principalmente Brasil, México, EE.UU. y Chile). Su modelo de negocio se basa en la diversificación geográfica y de líneas de negocio (banca comercial, banca de empresas, banca privada y CIB - Corporate & Investment Banking). 
+
+Recientemente, la entidad ha estado activa en el ámbito corporativo y de gestión de pasivos. Según noticias recientes de la última semana de noviembre de 2026:
+* **Santander UK** anunció la amortización de sus bonos con vencimiento en 2028 (*MarketScreener España*, 27 de noviembre de 2026), lo que refleja una sólida gestión de liquidez y pasivos.
+* El banco ha renovado siete direcciones territoriales para impulsar de forma específica su negocio de Empresas en España (*MarketScreener España*, 27 de noviembre de 2026).
+* En el plano de financiación corporativa, se han aprobado avales de Santander para conectar a la red eléctrica el centro de datos de Merlin Properties en Portugal (*MarketScreener España*, 30 de noviembre de 2026), evidenciando su participación en grandes proyectos de infraestructura y transición tecnológica.
+* En cuanto a recomendaciones de analistas, UBS reiteró recientemente su recomendación de **compra** sobre `SAN.MC` (*MarketScreener España*, 30 de noviembre de 2026).
 
 ---
 
-### 2. Análisis Financiero y Estados Contables
-Tomando como base los datos financieros e históricos provistos:
+### 2. Análisis Financiero (Estados Financieros y Historial)
 
-* **Capitalización Bursátil y Valoración:**
-  * Market Cap: ~157.050 millones de EUR.
-  * PER Histórico (*Trailing P/E*): 11,98x (con un beneficio por acción histórico *Trailing EPS* de 0,91 EUR).
-  * PER Previsto (*Forward P/E*): 8,74x (con un EPS proyectado de 1,25 EUR), lo que indica una expectativa de crecimiento de beneficios a corto plazo.
-  * Precio sobre Valor en Libros (*Price-to-Book*): 1,38x (con un valor en libros por acción de 7,87 EUR y un patrimonio neto de 103.170 millones de EUR a cierre de 2025).
-  * Rentabilidad por Dividendos (*Dividend Yield*): ~2,29% - 2,33%, respaldado por un dividendo anual de 0,25 EUR y un *payout ratio* conservador del 25,42%.
+Los datos financieros consolidados de `SAN.MC` muestran una evolución robusta en los últimos ejercicios fiscales:
 
-* **Evolución de Resultados (Cuenta de Resultados):**
-  * **Ingresos Totales:** Crecieron desde los 56.687 millones de EUR en 2023 hasta los 60.305 millones de EUR en 2024, situándose en 60.023 millones de EUR al cierre del ejercicio 2025.
-  * **Beneficio Neto:** Ha mostrado una trayectoria ascendente en el trienio, pasando de 11.076 millones de EUR (2023) a 12.574 millones de EUR (2024) y alcanzando los 14.101 millones de EUR en 2025 (lo que refleja sólidas márgenes de intermediación y control de costes, con un margen de beneficio neto del 32,58% y un ROE del 13,06%).
+* **Cuenta de Resultados (Ingresos y Beneficio Neto):**
+  * **2023:** Ingresos Totales de 56.687 millones de euros; Beneficio Neto de 11.076 millones de euros.
+  * **2024:** Ingresos Totales de 60.305 millones de euros; Beneficio Neto de 12.574 millones de euros.
+  * **2025:** Ingresos Totales de 60.023 millones de euros; Beneficio Neto de 14.101 millones de euros.  
+  * *Observación:* Se aprecia un crecimiento sostenido de la rentabilidad neta a lo largo del trienio, superando los 14.000 millones de euros en el cierre de 2025, a pesar de una ligera estabilización en los ingresos totales brutos durante el último año.
 
-* **Balance y Solvencia:**
-  * **Activos Totales:** 1.867.515 millones de EUR en 2025 (crecimiento sostenido desde los 1.797.062 millones de EUR de 2023).
-  * **Deuda Total y Pasivos Financieros:** La deuda total reportada se sitúa en 423.242 millones de EUR (según métricas de mercado actualizadas) y 326.212 millones de EUR en el balance de 2025. *(Nota metodológica: No se aplican reglas industriales de deuda/EBITDA a entidades bancarias dada su estructura de pasivos derivada de depósitos y financiación mayorista).*
+* **Balance de Situación:**
+  * **Activos Totales:** Han evolucionado desde los 1,79 billones de euros (2023) hasta 1,83 billones (2024) y 1,86 billones de euros al cierre de 2025.
+  * **Patrimonio Neto (Stockholders Equity):** Ha crecido progresivamente desde 95.423 millones de euros (2023) hasta 98.601 millones (2024) y 103.170 millones de euros (2025), lo que refuerza la solvencia patrimonial del grupo.
+  * **Deuda Total:** Registrada en 310.979 millones de euros (2023), 327.723 millones de euros (2024) y 326.212 millones de euros (2025). *(Nota metodológica: No se deben aplicar reglas industriales de deuda/EBITDA a bancos, ya que la estructura de pasivos refleja principalmente la captación de depósitos y financiación interbancaria propia del sector financiero).*
 
-* **Flujos de Caja:**
-  * El flujo de caja operativo registrado en los estados contables anuales presenta valores negativos (-14.835 millones de EUR en 2025 y -24.155 millones de EUR en 2024), una distorsión contable típica de la agregación de flujos en grandes conglomerados bancarios por los cambios en activos/pasivos de operación y depósitos, por lo que los inversores deben valorar prioritariamente la generación de capital orgánico (CET1) y el beneficio neto recurrente.
+* **Flujos de Caja (Cash Flow):**
+  * Los flujos operativos y de capital (con Capex reportado en los estados financieros estándar) muestran cifras negativas en las métricas estandarizadas de flujo de caja libre debido a la naturaleza contable de los activos y pasivos operativos en entidades financieras masivas, por lo que los inversores deben valorar el banco fundamentalmente mediante múltiplos de capitalización, PER, valor contable y retornos sobre el capital (ROE).
 
 ---
 
-### 3. Aspectos Técnicos y Comportamiento Bursátil Reciente
-* **Precio de Cierre (27 de noviembre de 2026):** 10,90 EUR.
-* **Indicadores Técnicos:**
-  * RSI (14 sesiones): 50,48 (neutral, sin condiciones de sobrecompra ni sobreventa).
-  * MACD: -0,229 (señal en -0,251), mostrando una ligera mejora tras el rebote reciente.
-  * Medias Móviles: SMA20 en 10,72 EUR, SMA50 en 11,37 EUR y SMA200 en 11,15 EUR. La acción cotiza ligeramente por debajo de sus medias de medio y largo plazo, aunque ha perforado resistencias técnicas al alza a finales de noviembre de 2026, impulsada por el optimismo general del sector bancario europeo y del índice `^IBEX`.
-  * Volatilidad anualizada: 34,84%.
-  * *Drawdown* actual desde máximos: -14,81%.
+### 3. Métricas de Valoración y Fundamentales Clave
+
+* **Capitalización de Mercado:** 156.275 millones de euros.
+* **PER (Trailing PE):** 11.92x.
+* **PER Estimado (Forward PE):** 8.71x, lo que indica una expectativa de mejora de beneficios por acción (BPA) de cara al futuro próximo.
+* **Precio sobre Valor en Libros (Price to Book - P/B):** 1.38x (con un valor en libros por acción de 7,867 EUR, frente a un precio de cotización actual de 10,85 EUR).
+* **Beneficio por Acción (EPS):** 0,91 EUR (trailing) y 1,25 EUR (forward estimado).
+* **Rentabilidad por Dividendos (Dividend Yield):** 2.30% - 2.33%, con un dividendo por acción de 0,25 EUR y un ratio de pago (*payout ratio*) conservador del 25,42%.
+* **Rentabilidad sobre el Capital (ROE):** 13,06%, mostrando una eficiencia sólida en la generación de retornos para los accionistas.
+* **Márgenes de Beneficio:** Margen de beneficio neto del 32,58%.
+* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) se sitúa en 13,70 EUR (con un rango entre 11,30 EUR y 15,05 EUR aportado por 21 analistas), lo que arroja un potencial de revalorización (*consensus upside*) del **26,32%** desde el precio actual de 10,848 EUR.
+* **Valoración Relativa:** Con un ratio frente a pares de 0,87, el PER adelantado de `SAN.MC` se sitúa por debajo de la mediana del sector de referencia (peer median forward PE de 10,02x), indicando un atractivo relativo en términos de valoración sectorial en el mercado español (MCE).
 
 ---
 
-### 4. Consenso de Analistas y Perspectivas
-* **Precio Objetivo Medio:** 13,70 EUR (con un rango que va desde un objetivo mínimo de 11,30 EUR hasta un máximo de 15,05 EUR, basado en la opinión de 21 analistas).
-* **Potencial de Revalorización Consenso (*Consensus Upside*):** +25,70% respecto al precio de cotización actual.
-* **Noticias Recientes y Catalizadores (Noviembre 2026):**
-  * El 27 de noviembre de 2026, el valor destacó por perforar resistencias técnicas al alza, acompañando al repunte general del selectivo español hacia la zona de los 19.400 puntos.
-  * Anuncio operativo de Santander UK regarding the amortization of bonds maturing in 2028.
-  * Renovación de siete direcciones territoriales en España para dinamizar el segmento de empresas.
-  * Contexto macroeconómico: Tasas de inflación en moderación (IPC de noviembre en España bajando al 4,1%) y un tono de cautela pero con expectativas de recuperación en las bolsas europeas para el próximo ciclo.
+### 4. Análisis Técnico y Contexto Macroeconómico
 
----
-
-### 5. Datos Faltantes y Limitaciones
-* No se dispone de un portfolio de inversión asignado (por lo que toda referencia a asignación de activos es estrictamente hipotética).
-* No se facilitó información detallada sobre transacciones recientes de iniciados (*insider transactions*) en el bloque de extracción inmediata.
-
----
-
-### 6. Resumen en Tabla Estructurada
-
-| Concepto Clave | Dato / Métrica | Observaciones y Contexto |
-| :--- | :--- | :--- |
-| **Ticker / Instrumento** | `SAN.MC` (Banco Santander, S.A.) | Cotiza en MCE, sector financiero / bancos diversificados. |
-| **Precio Actual** | 10,90 EUR (27/11/2026) | Rebote reciente tras perforar resistencias técnicas. |
-| **Capitalización Bursátil** | ~157.050 millones de EUR | Gran capitalización dentro del índice `^IBEX`. |
-| **PER Previsto (Forward P/E)** | 8,74x | Descuento frente al PER histórico de 11,98x. |
-| **Valor
+* **Precio actual:** 10,85 EUR (con fecha de precio 30/11/2026).
+* **Medias Móviles:** Cotiza ligeramente por encima de su media móvil de 20 sesiones (SMA20: 10,74 EUR), aunque por debajo de la SMA50 (11,33 EUR) y SMA200 (11,15 EUR), reflejando una fase de consolidación a medio plazo tras un retroceso de 63 días del -13,63%, pero con un rebote mensual positivo (+7,21% a 21 sesiones).
+* **Indicadores Técnicos:** RSI de 14 sesiones en 49,60 (neutral, sin sobrecompra ni sobreventa) y un MACD ligeramente negativo (-0,195) pero con señal convergente (-0,240). Volatilidad anualizada del 34,76%.
+* **Contexto Macroeconómico:** El entorno macro europeo destaca por un euríbor que alcanza niveles elevados hacia finales de noviembre de 2026 (máximos desde julio

@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: Aena S.M.E., S.A. muestra excelentes fundamentales y una tendencia técnica sólida por encima de sus medias móviles (SMA20 en 28,29 EUR, SMA50 en 26,84 EUR y SMA200 en 25,79 EUR) con un precio de cierre de 28,50 EUR. Sin embargo, cotiza ligeramente por encima del precio objetivo medio del consenso de analistas situado en 27,48 EUR (upside del -3,56%) y presenta un PER *forward* exigente de 17,45x. Siguiendo el plan de investigación y ante la valoración estirada y los riesgos de Capex en las terminales, se recomienda mantener la posición actual sin realizar nuevas compras.
+**Reasoning**: La cotizacion actual de AENA.MC en 28.48 EUR se encuentra ligeramente por encima del precio objetivo medio de consenso de 27.49 EUR, lo que limita el potencial alcista a corto plazo segun los analistas. Sin embargo, la solidez fundamental de la compania, respaldada por un EBITDA de casi 3.900 millones de euros, una deuda neta sobre EBITDA contenida en 1.38x y una atractiva rentabilidad por dividendo del 3.83%, justifica mantener la exposicion actual frente a los riesgos de presion de CapEx y regulacion operativa.
 
 **Entry Price**: not provided
 
-**Stop Loss**: 26.84
+**Stop Loss**: 25.8
 
-**Position Sizing**: Mantener asignación actual sin incrementar exposición
+**Position Sizing**: 5% de la cartera
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

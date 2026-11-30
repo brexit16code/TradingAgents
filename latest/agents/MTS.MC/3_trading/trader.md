@@ -1,11 +1,11 @@
 **Action**: Hold
 
-**Reasoning**: ArcelorMittal (MTS.MC) cotiza a 54.42 EUR, manteniéndose neutral en el indicador RSI (48.96) y con el MACD ligeramente por debajo de su línea de señal. Aunque cuenta con un atractivo PER forward de 9.84x y un precio objetivo de consenso de 59.10 EUR, el flujo de caja libre negativo y el momento técnico por debajo de las medias móviles de 20 y 50 sesiones justifican mantener una postura prudente sin ejecutar nuevas operaciones.
+**Reasoning**: ArcelorMittal (MTS.MC) cotiza actualmente a 54,76 EUR en un rango neutral, con el RSI en 49,89 y un PER futuro atractivo de 9,90x frente a un PER histórico elevado de 46,41x. Aunque existen factores de apoyo como el descuento sobre el valor en libros (0,86x) y la reestructuración en Sudáfrica, la elevada volatilidad anualizada del 40,36%, un flujo de caja libre negativo y la cercanía de las medias móviles sugieren prudencia. Por lo tanto, la estrategia adecuada es mantener la posición actual a la espera de una señal direccional más clara.
 
 **Entry Price**: not provided
 
-**Stop Loss**: not provided
+**Stop Loss**: 48.5
 
-**Position Sizing**: Posición neutra recomendada, sin asignación de capital adicional hasta observar una ruptura técnica confirmada sobre la media móvil de 50 sesiones en 56.27 EUR.
+**Position Sizing**: 3% of portfolio
 
 FINAL TRANSACTION PROPOSAL: **HOLD**

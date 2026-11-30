@@ -1,38 +1,55 @@
-**Rating**: HOLD
+**Rating**: REVIEW
 
-### Informe de Análisis y Estado Macro-Financiero para Redeia Corporación, S.A. (`RED.MC`)
+**Análisis Fundamental, Técnico y Macroeconómico de Redeia Corporación, S.A. (`RED.MC`)**
 
-#### 1. Resumen Ejecutivo y Estado Actual de la Empresa
-Redeia Corporación, S.A. (`RED.MC`), empresa cotizada en el Mercado Continuo Español (MCE) dentro del sector de *Utilities - Regulated Electric*, muestra un momento técnico alcista relevante a fecha de noviembre de 2026. Su cotización al cierre del 27 de noviembre de 2026 se sitúa en **17,05 EUR**, respaldada por un RSI de 14 sesiones en **79,82** (zona de fuerte fortaleza a corto plazo, cercana a condiciones de sobrecompra) y una media móvil de 20 sesiones (`sma20`) en 16,06 EUR. 
-
-A nivel fundamental, la compañía cuenta con una capitalización bursátil de aproximadamente **9.200 millones de EUR**, un PER histórico (*trailing PE*) de **18,14x** y un PER adelantado (*forward PE*) de **17,69x**. Ofrece una rentabilidad por dividendo atractiva del **4,69%** (con un dividendo ordinario de 0,80 EUR por acción y un *payout ratio* del 85,3%). No obstante, destaca un apalancamiento elevado con una ratio de deuda neta sobre EBITDA de **4,96x** (deuda total de 5.982 millones de EUR frente a un EBITDA de 1.128 millones de EUR).
-
-#### 2. Entorno Macroeconómico y Contexto de Noticias
-El análisis del contexto semanal (período del 23 al 29 de noviembre de 2026) muestra varios puntos críticos para el inversor:
-* **Entorno Bursátil y Sectorial:** Las bolsas europeas han registrado un fuerte rebote técnico impulsado por sectores tecnológicos y bancarios. En este escenario, `RED.MC` junto con Puig han liderado la resistencia y el comportamiento defensivo dentro del selectivo español Ibex 35 tras la corrección general de noviembre.
-* **Revisiones de Analistas:** Destaca recientemente la actualización de **Deutsche Bank**, que mejoró el precio objetivo y la valoración de Redeia, identificando un potencial alcista significativo dentro del sector eléctrico regulado, en paralelo a movimientos similares en Iberdrola.
-* **Datos de Inflación y Tipo de Interés:** En el ámbito macro, el IPC de noviembre de 2026 en España se ha moderado al **4,1%**, lo cual sigue impactando los costes de financiación y la evolución del ahorro, manteniendo a los inversores atentos a los movimientos de los bancos centrales y a las agendas financieras marcadas por el paro y la vivienda.
-
-#### 3. Valoración y Consenso de Analistas
-* **Precio Objetivo Medio:** El consenso de analistas (con 22 opiniones registradas) sitúa el precio objetivo medio en **16,44 EUR** (con un rango entre un mínimo de 13,50 EUR y un máximo de 19,40 EUR).
-* **Potencial de Retorno Consenso:** Tomando el precio de cierre actual de 17,05 EUR y el precio objetivo medio, el potencial implícito de los analistas es de **-3,60%**, lo que sugiere que la acción cotiza actualmente ligeramente por encima de su valor estimado medio de consenso a corto plazo, a pesar del optimismo puntual de firmas como Deutsche Bank.
-
-#### 4. Datos Faltantes y Limitaciones
-* No se dispone de flujos de caja libres plenamente normalizados o positivos proyectados a perpetuidad en el snapshot inmediato (el flujo de caja libre reportado es negativo debido a fuertes inversiones de capital o *CapEx* de 1.400 millones de EUR en el último ejercicio fiscal).
-* Se carece de datos actualizados en tiempo real sobre la evolución de la tasa de retribución de la actividad regulada en España para el próximo ejercicio.
+### 1. Resumen de Identidad y Contexto Operativo
+* **Empresa:** Redeia Corporación, S.A. (`RED.MC`)
+* **Sector / Industria:** Utilities / Utilities - Regulated Electric
+* **Bolsa / Divisa:** MCE (Madrid) / EUR
+* **Precio de Cierre (30/11/2026):** 16.90 EUR
+* **Capitalización de Mercado:** ~9.120 millones de EUR
 
 ---
 
-### Resumen de Datos Clave (`RED.MC`)
+### 2. Situación Financiera y Fundamental
+Con base en los estados financieros y métricas fundamentales proporcionados para `RED.MC`:
+* **Crecimiento e Ingresos:** En el ejercicio 2025, la compañía registró unos ingresos totales de 1.659,5 millones de EUR (frente a los 1.594,2 millones de EUR de 2024), con un EBITDA de 1.305,5 millones de EUR y un beneficio neto de 505,6 millones de EUR (superando los 368,4 millones de EUR de 2024).
+* **Valoración:** Presenta un *trailing P/E* de 17.98 y un *forward P/E* de 17.56. Su ratio EV/EBITDA se sitúa en 13.14. El *Price-to-Book* es de 1.54.
+* **Deuda y Apalancamiento:** La deuda total asciende a aproximadamente 5.982 millones de EUR (con una deuda neta/EBITDA de unas 4.96x). 
+* **Retorno y Dividendos:** Ofrece una rentabilidad por dividendo (*dividend yield*) atractiva del 4.73% (dividendo por acción de 0.80 EUR con un *payout ratio* del 85.3%). El *Return on Equity* (ROE) es del 9.78%.
+* **Consenso de Analistas:** El precio objetivo medio de los analistas (*target mean price*) se sitúa en 16.44 EUR (con un rango entre 13.50 EUR y 19.40 EUR y 22 opiniones analíticas analizadas), lo que implica un potencial de retorno (*consensus upside*) ligeramente negativo de -2.75% respecto al precio de cotización actual de 16.90 EUR.
 
-| Métrica / Indicador | Valor Actual (Nov 2026) | Observaciones / Contexto |
+---
+
+### 3. Análisis Técnico
+* **Precio Actual:** 16.90 EUR (con una variación muy ligera del -0.88% en la sesión del 30/11/2026).
+* **Medias Móviles:** El precio se encuentra por encima de sus medias móviles clave: SMA20 (16.14 EUR), SMA50 (15.40 EUR) y SMA200 (14.91 EUR), lo que denota una tendencia alcista de fondo consolidada.
+* **RSI (14):** Se sitúa en 73.72, adentrándose en territorio de **sobrecompra**, lo que sugiere cautela a corto plazo ante posibles correcciones técnicas.
+* **MACD:** 0.45 por encima de su línea de señal (0.37), confirmando impulso positivo pero vigilando señales de agotamiento por el nivel elevado del RSI.
+* **Rentabilidad Reciente:** Retornos del 9.60% a 21 sesiones y del 13.35% a 63 sesiones.
+
+---
+
+### 4. Entorno Macroeconómico y Noticias Recientes (Noviembre 2026)
+* **Regulación y Sector:** Destaca la noticia del 25/11/2026 en la que la CNMC somete a consulta la retribución de Redeia como operador del sistema eléctrico para 2027 (fuente: *Merca2.es*), un factor regulatorio crucial para sus flujos de caja futuros. Asimismo, entidades como *Bankinter* han publicado recientemente análisis fundamentales y de resultados sobre la compañía (26-27/11/2026).
+* **Contexto Macroeconómico Europeo y Español:** 
+  * El IPC de noviembre de 2026 en España se sitúa en el 4,1% (fuente: *Rankia*, 27/11/2026).
+  * El euríbor alcanza su nivel más alto desde julio de 2024, encareciendo costes hipotecarios (fuente: *La Razón*, 30/11/2026), en un entorno donde las bolsas europeas han mostrado un comportamiento de rebote a finales de noviembre (Ibex 35 en torno a los 19.386 puntos, según *consejeros.es*).
+
+---
+
+### 5. Evidencia Faltante y Limitaciones
+* No se dispone de datos de flujo de caja libre positivos actualizados a largo plazo sin fricciones (el FCF reportado es negativo debido a fuertes inversiones de capital o *CapEx* de más de 1.400 millones de EUR en 2025). 
+* No se han incorporado carteras de inversión hipotéticas ni se ejecutan órdenes de compra/venta.
+
+| Componente | Detalle / Métrica clave | Fuente / Fecha |
 | :--- | :--- | :--- |
-| **Precio de Cierre (`RED.MC`)** | 17,05 EUR | Cierre a 27/11/2026; tendencia alcista a corto plazo |
-| **RSI (14)** | 79,82 | Zona técnica elevada (fuerte impulso, precaución por sobrecompra) |
-| **PER Adelantado (*Forward PE*)** | 17,69x | En línea con la mediana de sus pares del sector |
-| **Rentabilidad por Dividendo** | 4,69% | Atractivo rendimiento para inversores de carácter defensivo |
-| **Deuda Neta / EBITDA** | 4,96x | Apalancamiento elevado característico de la red de transporte eléctrica |
-| **Precio Objetivo Consenso** | 16,44 EUR | Implica un potencial de -3,60% respecto a la cotización actual |
-| **Inflación (España - Nov 2026)** | 4,1% | Dato de IPC publicado en la semana analizada |
+| **Precio y Ticker** | `RED.MC` a 16.90 EUR (-0.88%) | Yahoo Finance / 2026-11-30 |
+| **Valoración P/E** | Trailing P/E: 17.98 / Forward P/E: 17.56 | Datos fundamentales internos / 2026-11-30 |
+| **Dividend Yield** | 4.73% (Dividendo: 0.80 EUR) | Datos fundamentales internos / 2026-11-30 |
+| **Consenso Analistas** | Target Mean: 16.44 EUR (Upside: -2.75%) | Datos fundamentales internos / 2026-11-30 |
+| **Indicadores Técnicos** | RSI14: 73.72 (Sobrecompra), SMA200: 14.91 EUR | Datos técnicos internos / 2026-11-30 |
+| **Regulación CNMC** | Consulta pública sobre la retribución de Redeia para 2027 | Merca2.es / 2026-11-25 |
+| **Macro España** | IPC de noviembre en 4,1%; Euríbor al alza | Rankia / La Razón / 2026-11-27 a 30 |
 
-FINAL TRANSACTION PROPOSAL: HOLD
+FINAL TRANSACTION PROPOSAL: REVIEW

@@ -1,31 +1,47 @@
 
-Bear Analyst: **Rating**: SELL
+Bear Analyst: **Rating**: REVIEW
 
-FINAL TRANSACTION PROPOSAL: Reducir exposición o mantenerse al margen en FER.MC ante una valoración desproporcionada y un perfil de apalancamiento elevado que no justifican los riesgos macroeconómicos actuales.
+**FINAL TRANSACTION PROPOSAL:**
+- **Action**: HOLD / REVIEW
+- **Instrument**: `FER.MC` (Ferrovial N.V.)
+- **Exchange**: MCE (Madrid)
+- **Currency**: EUR
+- **Closing Price**: 55.04 EUR (as of 2026-11-30)
 
 ---
 
-¡Hola a todos! Escuchando al colega taurino, parece que vivimos en un cuento de hadas donde los múltiplos astronómicos y la deuda multimillonaria se desvanecen con solo nombrar activos icónicos como la 407 ETR. Lo siento, pero los inversores no compran "poesía corporativa", compran flujos de caja reales frente al precio que pagan. Y en el caso de **`FER.MC`**, los números simplemente no cuadran para justificar la euforia compradora. 
+Estimado colega alcista, respeto profundamente tu entusiasmo por la calidad de los activos concesionales de **`FER.MC`** y tu defensa de su "moat" en Norteamérica. Sin embargo, acusarme de mirar la acción con prismas de constructora tradicional o de ignorar su naturaleza de infraestructura pura es un intento de desviar la atención de los datos duros que el balance y el mercado están reflejando. 
 
-Vamos a desmontar ese optimismo excesivo punto por punto, poniendo los pies en la tierra con los datos fríos de la compañía a fecha de noviembre de 2026.
+No estamos ante una "joya inexpugnable" libre de gravedad; estamos ante una compañía que cotiza a unos niveles de valoración tan extremos que deja a los inversores sin margen de seguridad, justo cuando el entorno macroeconómico se pone en contra. Permíteme desmontar punto por punto tu optimismo excesivo y recordarte por qué los osos tenemos razones de peso para mantener la cautela.
 
-### 1. ¿Crecimiento estructural o espejismo de valoración?
-El colega toro saca pecho con un crecimiento de ingresos del **5,2%** para cerrar el ejercicio 2025 con **9.627 millones de EUR**, e intenta vendernos esto como una máquina imparable. ¡Despertad! Estamos hablando de un gigante industrial que cotiza a un **Forward PE de 47.22x** y un **Trailing PE de 35.18x**. 
+---
 
-¿Te das cuenta de lo absurdo de esa cifra, colega? La mediana del sector (*peer median forward PE*) se sitúa en apenas **16.64x**. Esto significa que `FER.MC` cotiza con una prima de valoración relativa de **2.84x** frente a sus comparables en la bolsa. Pagar un PER de más de 47 veces beneficios futuros por una empresa con un crecimiento de ingresos de un dígito bajo no es apostar por la innovación tecnológica; es sobrepagar masivamente por un activo maduro de infraestructuras asumiendo que nada puede salir mal. 
+### 1. ¿Crecimiento y valoración justificados? Un Forward P/E de 47x es pura especulación
 
-### 2. El peligro del apalancamiento: La deuda no desaparece por arte de magia
-El bando alcista intenta quitar hierro al asunto de la deuda tachando de "error de bulto" analizar a una concesionaria como si fuera una empresa cíclica. Argumentan que los **10.657 millones de EUR de deuda total** están justificados por la predictibilidad a décadas vista. 
+Me hablas de los 9.627 millones de euros de ingresos de 2025 y de un crecimiento del 5.2% como si se tratara de una empresa de alto crecimiento tecnológico (*high-growth tech*). Despierta: estamos en el sector industrial. Un **Forward P/E de 47.33x** frente a una mediana sectorial de apenas **17.25x** (lo que arroja un ratio de PER relativo superior de 2.74x) no es una "prima de calidad", es una valoración completamente desbocada que asume un escenario de perfección absoluta que el negocio real no justifica. 
 
-Sin embargo, los datos no mienten: la ratio de **deuda neta sobre EBITDA se sitúa en 4.39x**. En un entorno donde la volatilidad anualizada de `FER.MC` ronda el **30.04%** y el mercado inmobiliario y macroeconómico europeo lidia con presiones inflacionarias (con un IPC en España en el 4,1%), un apalancamiento superior a 4 veces el EBITDA deja a la compañía altamente expuesta a cualquier contracción del tráfico o cambio en las condiciones de financiación. Tener **3.864 millones de EUR en caja** es un colchón, sí, pero no compensa una estructura de pasivos tan pesada cuando el beneficio neto cae un **-52%** en términos de crecimiento de ganancias interanuales recientes.
+Además, ¿dónde está ese supuesto potencial masivo de revalorización? El propio consenso de analistas (basado en 20 opiniones) sitúa el precio objetivo medio (*targetMeanPrice*) en **59.39 EUR**. Tomando el precio actual de **55.04 EUR**, el **potencial alcista (*consensus upside*) es de apenas un 7.92%**. Comprar un valor cotizando a un múltiplo de beneficios cercano a 50 veces para ganar un mísero 8% antes de impuestos y comisiones es, francamente, un riesgo asimétrico terrible.
 
-### 3. Falacias técnicas: Cuidado con la euforia y el agotamiento del rebote
-El toro celebra que `FER.MC` cotice a **54.88 EUR**, por encima de su media de 50 sesiones (`sma50` en **48.94 EUR**), presumiendo de un RSI de **62.71**. Pero analicemos la realidad técnica completa: el indicador MACD se encuentra en **1.48**, por debajo de su línea de señal situada en **1.78**. Esto es la definición técnica clásica de una **pérdida de impulso alcista** tras el reciente rebote del mercado. 
+### 2. El elefante en la habitación: Apalancamiento en plena tormenta de tipos
 
-Además, la acción arrastra un *drawdown* de **-10.85%** desde sus máximos y un rendimiento a 252 sesiones prácticamente plano (**0.22%**). El mercado ya ha descontado con creces las buenas noticias, y el potencial alcista según el consenso de analistas (*targetMeanPrice* de **59.90 EUR**) apenas ofrece un magro **9.14%** de recorrido. ¿De verdad vale la pena asumir el riesgo de comprar en máximos locales por un mísero 9% de upside, teniendo un *stop loss* tan ajustado y un soporte que, si cede, podría arrastrar al valor hacia la zona de su media de largo plazo en **54.04 EUR** o más abajo?
+Ignoras olímpicamente la estructura de capital de la compañía cuando agitas la bandera de la caja. Sí, Ferrovial cuenta con 3.864 millones de euros en efectivo, pero enfrente tiene una **deuda total de 10.657 millones de euros**, lo que eleva la ratio de **Deuda Neta / EBITDA a unas peligrosas 4.39x**. 
 
-### 4. ¿Un dividendo que compensa el riesgo? Ni por asomo
-Nos hablan maravillas de una rentabilidad por dividendo (*dividend yield*) del **3.55%** (1.95 EUR por acción). Pero recordemos que el *payout ratio* se come el **71.24%** de los beneficios. Entregar más de un 70% de las ganancias en dividendos en plena fase de expansión y con una deuda neta sobre EBITDA de casi 4.4x limita severamente la flexibilidad financiera de `FER.MC` para aprovechar oportunidades inorgánicas o capear imprevistos macroeconómicos globales.
+¿Por qué esto es crítico ahora mismo? Porque no estamos en un entorno neutral. A finales de noviembre de 2026, los datos macroeconómicos son claros y alarmantes: **el euríbor ha escalado a su nivel más alto desde julio de 2024**, encareciendo las hipotecas y tensionando de manera directa el coste de financiación y refinanciación corporativa. Con un IPC en España rondando el 4.1% y un BCE obligado a mantener una postura vigilante, un apalancamiento de casi 4.4 veces el EBITDA en una empresa expuesta a infraestructuras intensivas en capital no es un detalle menor; es una espada de Damocles si los tipos de interés reales se mantienen altos por más tiempo del previsto.
 
-### Conclusión Bearish
-Colega toro, llamar "obra maestra" a una empresa que cotiza a 47 veces sus beneficios esperados mientras su beneficio neto interanual se desploma un 52% es ignorar la gravedad. `FER.MC` es una excelente empresa atrapada en una valoración completamente irracional. Con un perfil de riesgo elevado, un apalancamiento asfixiante y un momento técnico que empieza a mostrar fatiga, la recomendación lógica es clara: **vender en las subidas actuales o mantenerse totalmente al margen**. ¡No caigamos en la trampa de la sobrevaloración!
+### 3. Cuidado con confundir "Momentum" técnico con inmunidad fundamental
+
+Te agarras con fuerza al comportamiento técnico reciente de `FER.MC`—como su RSI en 63.27 y sus rentabilidades positivas a corto plazo (un retorno a 63 sesiones del 12.38% que supera al `^IBEX`)— para proclamar que el dinero institucional avala tu tesis. Pero los indicadores de impulso son efímeros, colega. Un *drawdown* del **-10.59%** y una volatilidad anualizada del **30.00%** demuestran que el valor sufre correcciones violentas cuando el mercado sacude el tablero. 
+
+Apoyarse en que el precio está ligeramente por encima de su SMA 200 (54.01 EUR) para ignorar que el beneficio por acción forward (*forward EPS*) estimado es de apenas 1.16 EUR (frente a un EPS histórico de 1.56 EUR que evidencia una contracción en las ganancias netas) es ignorar la degradación de los fundamentales en aras de seguir el calor del momento. De hecho, los datos de ganancias muestran un crecimiento de los beneficios (*earnings growth*) negativo del **-52%**, un indicador fundamental que ningún análisis alcista serio debería barrer debajo de la alfombra.
+
+### 4. Una retribución al accionista que palidece ante el riesgo
+
+Mencionas con orgullo la rentabilidad por dividendo del **3.54%** (1.95 EUR por acción). Pero analicemos el *payout ratio*: se encuentra en el **71.24%**. Estás destinando más de dos terceras partes del beneficio neto a remunerar al accionista en un momento donde el ciclo macroeconómico exige preservar liquidez y desapalancar el balance. Si el coste de la deuda sigue devorando caja debido al repunte del euríbor, ese dividendo dejará de ser una bendición para convertirse en una presión innecesaria sobre los recursos de la empresa.
+
+---
+
+### Conclusión
+
+Colega alcista, admiro tu fe inquebrantable en las autopistas norteamericanas de Ferrovial. Sin embargo, en el mundo de la inversión, pagar 47 veces beneficios futuros por una compañía con un apalancamiento neto de 4.39x, un crecimiento de beneficios del -52% y un potencial de revalorización en el consenso de apenas el 7.9% no es construir sobre "hormigón armado"; es caminar sobre una cuerda floja a 50 metros de altura sin red de seguridad. 
+
+Con el euríbor marcando máximos desde mediados de 2024 y un PER relativo que grita sobrevaloración frente a sus comparables, los riesgos macro y financieros superan con creces cualquier narrativa de crecimiento a largo plazo. Mi postura bajista se mantiene firme: **`FER.MC` está demasiado cara para los riesgos que asume.**

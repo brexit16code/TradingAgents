@@ -1,62 +1,62 @@
-**Rating**: REVIEW
-
-**FINAL TRANSACTION PROPOSAL**: HOLD
+**Rating**: HOLD  
+FINAL TRANSACTION PROPOSAL: NO ACTION / MONITOR
 
 ---
 
 ### Informe Fundamental Integral: ACS, Actividades de Construcción y Servicios, S.A. (`ACS.MC`)
 
-#### 1. Perfil de la Compañía y Contexto de Negocio
-* **Identidad y Clasificación**: ACS, Actividades de Construcción y Servicios, S.A. (`ACS.MC`) cotiza en la Bolsa de Madrid (MCE) dentro del sector *Industrials* y la industria de *Engineering & Construction*.
-* **Moneda de Denominación**: EUR.
-* **Resumen de Actividad**: Es uno de los grupos de construcción y concesiones de infraestructuras líderes a nivel global, con una fuerte presencia internacional (destacando América del Norte a través de filiales como Turner y Dragados, y participaciones estratégicas en concesiones como Abertis).
+#### 1. Perfil de la Empresa y Contexto de Negocio
+* **Identidad y Sector:** `ACS.MC` es una de las principales corporaciones globales de ingeniería y construcción, integrada en el sector industrial de grandes infraestructuras y concesiones. Su domicilio y cotización principal se sitúan en la Bolsa de Madrid (MCE), formando parte de los selectivos de referencia como el índice español `^IBEX`.
+* **Capitalización de Mercado:** 21.773.324.288 EUR (aprox. 21.77.000 millones de EUR).
+* **Contexto Macroeconómico Reciente (Noviembre 2026):** El mercado opera bajo un entorno de tipos e inflación volátiles en la eurozona (el euríbor toca niveles elevados cerca de julio de 2024 y el IPC en España se sitúa en el 4,1% en noviembre de 2026, según titulares de referencia como *La Razón* y *Rankia*). Las bolsas europeas muestran un comportamiento mixto y de rebote selectivo (con Ostrum AM proyectando subidas del 10% en Europa para 2027 a pesar de nuevos regímenes de riesgos).
 
-#### 2. Análisis de Estados Financieros e Historia Financiera
-El análisis de los estados financieros consolidados muestra una evolución sólida en la escala de negocio y generación de caja en los últimos ejercicios anuales disponibles:
+---
 
-* **Cuenta de Resultados (Ingresos y Beneficios)**:
-  * **2023**: Ingresos totales de 35.737,76 M€ | EBITDA de 2.258,25 M€ | Beneficio Neto de 780,12 M€.
-  * **2024**: Ingresos totales de 41.633,12 M€ | EBITDA de 2.578,84 M€ | Beneficio Neto de 827,58 M€.
-  * **2025**: Ingresos totales de 49.847,68 M€ | EBITDA de 3.387,89 M€ | Beneficio Neto de 950,34 M€.
-  * *Observación*: Se aprecia un crecimiento constante y sostenido tanto en la cifra de negocios (superando los 49.800 millones de euros en 2025) como en la rentabilidad neta.
+#### 2. Análisis de Estados Financieros y Evolución Histórica
+Los datos contables consolidados reflejan el desempeño de la compañía en los últimos ejercicios fiscales:
 
-* **Balance de Situación**:
-  * **2023**: Activos Totales de 36.498,27 M€ | Deuda Total de 10.392,01 M€ | Patrimonio Neto (*Stockholders Equity*) de 5.329,42 M€.
-  * **2024**: Activos Totales de 42.025,28 M€ | Deuda Total de 14.204,70 M€ | Patrimonio Neto de 4.714,21 M€.
-  * **2025**: Activos Totales de 45.189,21 M€ | Deuda Total de 15.333,77 M€ | Patrimonio Neto de 4.815,32 M€.
-  * *Observación*: La expansión del negocio ha venido acompañada de un incremento en la base de activos y en la deuda total, situándose la deuda financiera total en 14.428 M€ según las métricas agregadas actuales y un efectivo total de 11.918 M€, lo que arroja una ratio de deuda neta sobre EBITDA contenida en torno a 1,02x.
+* **Cuenta de Resultados (Ingresos y Beneficios):**
+  * *Ingresos Totales:* Experimentan un crecimiento dinámico, pasando de 35.737,76 millones de EUR en 2023 a 41.633,12 millones en 2024, hasta alcanzar los **49.847,68 millones de EUR** al cierre del ejercicio 2025.
+  * *EBITDA:* Evoluciona positivamente desde los 2.258,25 millones de EUR (2023) y 2.578,84 millones de EUR (2024), hasta registrar **3.387,89 millones de EUR** en 2025 (el EBITDA general actual se sitúa en 2.458,64 millones de EUR con un margen operativo estable).
+  * *Beneficio Neto (Net Income):* Crece sostenidamente de 780,12 millones de EUR (2023) a 827,58 millones de EUR (2024) y a **950,34 millones de EUR** en el cierre de 2025.
+* **Balance de Situación:**
+  * *Activos Totales:* Suman 45.189,21 millones de EUR en 2025 (frente a 42.025,28 millones en 2024 y 36.498,27 millones en 2023).
+  * *Deuda Total:* Se sitúa en 15.333,77 millones de EUR en 2025 (datos instantáneos de deuda total reportan 14.428,00 millones de EUR y caja de 11.918,00 millones de EUR). La ratio de Deuda Neta / EBITDA se mantiene controlada en torno a **1,02x**.
+  * *Patrimonio Neto (Stockholders Equity):* Cierra en 4.815,32 millones de EUR para 2025 (4.714,21 millones en 2024 y 5.329,42 millones en 2023), con un Valor en Libros por acción de 21,70 EUR.
+* **Flujo de Caja (Cash Flow):**
+  * *Flujo de Caja Operativo:* Muestra una fuerte generación de liquidez, consolidándose en **3.046,76 millones de EUR** para 2025 (superando los 2.792,87 millones de 2024 y los 1.502,34 millones de 2023).
+  * *Inmovilizado / CapEx:* Las inversiones de capital (CapEx) ascienden a -743,76 millones de EUR en 2025, permitiendo un **Free Cash Flow (Flujo de Caja Libre)** de **2.303,00 millones de EUR** (2.132,02 millones en 2024).
 
-* **Flujos de Caja**:
-  * **2023**: Flujo de Caja Operativo de 1.502,34 M€ | CAPEX de -495,53 M€ | Flujo de Caja Libre (FCF) de 1.006,81 M€.
-  * **2024**: Flujo de Caja Operativo de 2.792,87 M€ | CAPEX de -660,85 M€ | Flujo de Caja Libre de 2.132,02 M€.
-  * **2025**: Flujo de Caja Operativo de 3.046,76 M€ | CAPEX de -743,76 M€ | Flujo de Caja Libre de 2.303,00 M€.
-  * *Observación*: Notable mejora en la conversión de beneficios a caja, con un flujo de caja libre que supera los 2.300 millones de euros en el cierre de 2025.
+---
 
-#### 3. Métricas Financieras y Valoración Actual (`ACS.MC`)
-* **Precio de Cierre (27/11/2026)**: 82,85 EUR.
-* **Capitalización de Mercado**: ~21.526 millones de EUR.
-* **Valoración por Multiplicadores**:
-  * **Trailing P/E**: 17,01x (con un BPA diluido histórico de 4,87 EUR).
-  * **Forward P/E**: 16,43x (con un BPA estimado de 5,04 EUR).
-  * **Precio / Valor en Libros (P/B)**: 3,82x (sobre un valor contable por acción de 21,70 EUR).
-  * **EV/EBITDA**: 9,92x.
-* **Rentabilidad y Dividendos**:
-  * **Rentabilidad sobre el Patrimonio (ROE)**: 25,01%.
-  * **Margen de Beneficio**: 1,99% (típico de contratistas generales con elevado volumen de ingresos).
-  * **Dividend Yield**: 2,80% (con un dividendo de 2,32 EUR y un *payout ratio* del 57,13%).
-* **Consenso de Analistas**:
-  * Precio objetivo medio (*Target Mean Price*): 128,50 EUR (con un rango entre 99,75 EUR y 153,10 EUR, basado en 18 opiniones).
-  * Potencial alcista de consenso (*Consensus Upside*): +55,10%.
+#### 3. Métricas de Valoración y Fundamentales Clave
+* **Múltiplos de Valoración:**
+  * *Trailing P/E:* 17,08x (con un beneficio por acción histórico de 4,87 EUR).
+  * *Forward P/E:* 16,62x (con un BPA estimado de 5,04 EUR).
+  * *Precio / Valor en Libros (P/B):* 3,86x.
+  * *Enterprise Value / EBITDA (EV/EBITDA):* 9,92x.
+  * *Ratio sectorial de PER relativo:* Se sitúa en 0,96 (PER relativo intermedio frente al conjunto de comparadores del mercado español como `ANA.MC`, `AENA.MC`, `FER.MC`, `IAG.MC`, `LOG.MC`, `SCYR.MC`).
+* **Retorno y Dividendos:**
+  * *Rentabilidad sobre el Patrimonio (ROE):* 25,01%, reflejando una excelente eficiencia en la utilización de los recursos propios.
+  * *Yield por Dividendo:* **2,8%** (dividendo anual de 2,32 EUR por acción con un ratio de payout del 57,13%).
+* **Consenso de Analistas:**
+  * Número de opiniones analistas: 18.
+  * Precio Objetivo Medio (Target Mean Price): **128,50 EUR** (con un rango que va desde un objetivo mínimo de 99,75 EUR hasta un máximo de 153,10 EUR).
+  * Upside de consenso: **+53,34%** frente a la cotización actual de 83,80 EUR.
 
-#### 4. Análisis Técnico y de Mercado Reciente
-* **Indicadores Técnicos**:
-  * Cierre reciente en 82,85 EUR, acumulando un descenso del 10,09% en los últimos 21 días y un retroceso del 18,61% en el trimestre. La acción se encuentra un 40,12% por debajo de sus máximos recientes (*drawdown*).
-  * RSI (14) en 40,74 (zona neutral con sesgo bajista a corto plazo).
-  * Medias móviles: SMA de 20 sesiones en 87,43 EUR, SMA de 50 en 90,03 EUR y SMA de 200 en 108,08 EUR, lo que confirma una tendencia correctiva a medio y largo plazo.
-* **Noticias y Contexto Macroeconómico Reciente (Semana del 23 al 29 de noviembre de 2026)**:
-  * El valor se ha visto afectado recientemente por correcciones generales en el selectivo español. El 25 de noviembre de 2026, medios como Yahoo informaban que el Ibex 35 perdía los 19.000 puntos presionado negativamente por valores como CaixaBank, Santander y `ACS.MC`.
-  * No obstante, a finales de semana (27 de noviembre), las bolsas europeas experimentaron un rebote generalizado con ganancias en el índice de referencia tras datos macroeconómicos y la moderación del IPC en noviembre de 2026 al 4,1%.
+---
 
-#### 5. Datos Faltantes y Advertencias
-* **Datos Faltantes**: No se dispone de un desglose detallado de operaciones de *insiders* para la última semana en los extractos analizados, ni detalles granulares de cada filial más allá de los estados consolidados globales.
-* **Advertencias**: Las opiniones de analistas y precios objetivos representan estimaciones de consenso y no deben interpretarse como valores intrínsecos definitivos. Las condiciones macroeconómicas y la volatilidad del sector de construcción civil
+#### 4. Análisis Técnico Breve y Situación Bursátil
+* **Precio de Cierre Actual:** 83,80 EUR (con fecha de precio 30/11/2026).
+* **Indicadores Técnicos:**
+  * RSI (14 sesiones): 42,89 (zona neutra, ligeramente inclinada a la debilidad a corto plazo).
+  * MACD: -2,38 (por debajo de su línea de señal -1,89), reflejande presión bajista reciente.
+  * Medias Móviles: El precio cotiza por debajo de su SMA20 (87,06 EUR), SMA50 (89,80 EUR) y SMA200 (107,97 EUR).
+  * Retornos recientes: Caída del -7,56% a 21 sesiones y del -14,97% a 63 sesiones. El *drawdown* acumulado se sitúa en el -39,43%, reflejando una corrección importante desde máximos previos, a pesar de mantener una rentabilidad interanual positiva del +4,92%.
+
+---
+
+#### 5. Evidencia Externa y Fuentes Consultadas
+* *Citas y Fechas de Datos:* 
+  * Cotización, estados financieros y datos de fundamentales capturados y sincronizados al 30 de noviembre de 2026 (proveedor principal: Yahoo Finance / base de datos integrada).
+  * Titulares de contexto macroeconómico obtenidos de fuentes de noticias financieras de referencia (*La R

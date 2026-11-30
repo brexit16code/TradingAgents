@@ -1,29 +1,31 @@
-El análisis de **Acciona, S.A. (`ANA.MC`)** al cierre del 27 de noviembre de 2026 revela una situación técnica compleja marcada por una tendencia bajista persistente y una presión fundamental derivada de su estructura de deuda y márgenes operativos.
+El análisis de **Acciona, S.A. (`ANA.MC`)** al cierre del 30 de noviembre de 2026 revela una situación técnica y fundamental compleja, marcada por una presión bajista persistente y una estructura financiera que requiere cautela.
 
 ### Análisis Técnico
-El precio de cierre de **187.30 EUR** sitúa al valor significativamente por debajo de sus medias móviles clave:
-*   **SMA20 (202.90 EUR)**, **SMA50 (207.81 EUR)** y **SMA200 (224.98 EUR)**.
-La alineación descendente de estas medias confirma un mercado bajista a largo plazo. El **RSI (14)** se sitúa en **37.51**, lo que indica que, si bien el valor no está técnicamente en "sobreventa" extrema (<30), se encuentra en zona de debilidad. El **MACD (-6.92)** por debajo de su línea de señal (-4.78) confirma que el momentum bajista sigue vigente. Con un *drawdown* del **-32.69%**, el activo ha mostrado una debilidad relativa notable respecto al mercado general (`^IBEX`).
+Con un cierre de **186,50 EUR**, el valor cotiza significativamente por debajo de sus medias móviles clave:
+*   **SMA 20 (201,81 EUR), SMA 50 (207,24 EUR) y SMA 200 (224,92 EUR).** Esta disposición (orden descendente) confirma una tendencia bajista de largo plazo.
+*   El **RSI (14)** se sitúa en **36,96**, lo que indica que, aunque el activo ha perdido impulso bajista, todavía no ha alcanzado terreno de sobreventa técnica (<30), sugiriendo que la caída podría no haber finalizado.
+*   El **MACD (-6,96)** y su señal (-5,22) se encuentran en territorio negativo, lo que confirma la debilidad del momento. La divergencia negativa persistente indica que la presión de venta continúa siendo dominante.
+*   El valor registra un **drawdown del -32,98%**, reflejando un ajuste significativo desde sus máximos, con una volatilidad del 36,43%, lo que implica un riesgo elevado para posiciones de trading.
 
 ### Análisis Fundamental
-*   **Valoración y Crecimiento:** El *forward PE* de **16.64x** parece más razonable que el *trailing PE* de **28.29x**, lo que sugiere expectativas de recuperación en beneficios. Sin embargo, los márgenes de beneficio son muy estrechos (**1.64%**), lo que hace que la empresa sea altamente vulnerable a fluctuaciones de costes.
-*   **Solvencia:** La relación **Net Debt/EBITDA de 6.14x** es un punto crítico. En un entorno donde la deuda total asciende a **14,574 millones de EUR**, esta cifra refleja un alto apalancamiento que limita la flexibilidad financiera, especialmente considerando que el *Free Cash Flow* fue negativo en años anteriores (aunque positivo en 2025: 379M EUR).
-*   **Sentimiento:** Las noticias recientes (publicadas el 27/11/2026 en *Yahoo* y *Rankia*) reflejan incertidumbre respecto al futuro de Acciona Energía y la posibilidad de exclusión de bolsa, lo cual añade volatilidad al valor.
+*   **Valoración:** Con un **Forward PE de 17,25** y un **Trailing PE de 28,17**, el mercado está descontando una mejora en los beneficios futuros (Forward EPS 10,81 vs Trailing EPS 6,62). Sin embargo, el **EV/EBITDA de 14,34** es elevado para un sector industrial, lo que sugiere que el mercado exige una prima o descuenta riesgos operativos considerables.
+*   **Situación Financiera:** El apalancamiento es una preocupación central. Con una **deuda neta sobre EBITDA de 6,14x** y una deuda total de 14.574 millones de EUR frente a un efectivo de 5.824 millones, el balance se encuentra bajo presión, especialmente en un entorno donde los tipos de interés (referenciados por el Euríbor, según *La Razón* del 30/11/2026) se mantienen elevados.
+*   **Catalizadores:** La noticia de *Expansión* (26/11/2026) sobre la posible integración de su filial energética ante la falta de compradores añade incertidumbre estratégica. El mercado parece estar penalizando esta falta de claridad en el desapalancamiento.
 
-### Riesgos y Consideraciones
-Existe una discrepancia entre el precio actual (187.30 EUR) y el **precio objetivo medio de los analistas (224.86 EUR)**, que sugiere un potencial de revalorización del **20.05%**. No obstante, el consenso es amplio y los inversores deben considerar que los riesgos de ejecución en sus proyectos de ingeniería y la carga de deuda son los principales factores que podrían invalidar dicho objetivo.
+### Síntesis y Perspectiva
+La combinación de una tendencia técnica bajista y una estructura de deuda que supera las 6 veces el EBITDA es una señal de cautela. El consenso de analistas sitúa el precio objetivo medio en **224,86 EUR** (upside del 20,57%), pero este valor parece más una proyección de recuperación a largo plazo que una realidad técnica inmediata. La ausencia de un comprador para la filial energética es un lastre directo para la confianza del inversor.
 
-**Rating**: NEUTRAL
+**Rating**: Neutral
 
-| Indicador / Métrica | Valor / Estado | Interpretación |
+| Indicador / Métrica | Valor | Interpretación |
 | :--- | :--- | :--- |
-| Precio Actual | 187.30 EUR | Tendencia bajista, bajo SMA200 |
-| RSI (14) | 37.51 | Debilidad, acercándose a zona de sobreventa |
-| Net Debt / EBITDA | 6.14 | Elevado, riesgo de apalancamiento |
-| Forward PE | 16.64x | Valoración ajustada a expectativas |
-| Dividend Yield | 3.07% | Atractivo como soporte de precio |
-| Consenso Upside | +20.05% | Potencial según analistas |
+| Precio Actual | 186,50 EUR | Bajista respecto a todas las SMAs |
+| RSI (14) | 36,96 | Tendencia bajista, aproximándose a soporte |
+| Forward PE | 17,25 | Valoración exigente pero en ajuste |
+| Deuda Neta / EBITDA | 6,14x | Apalancamiento elevado |
+| Dividend Yield | 3,08% | Soporte moderado para el inversor |
+| Tendencia (63 días) | -6,52% | Desempeño inferior al mercado |
 
-*Nota: La información se basa en datos cerrados a 27 de noviembre de 2026. La falta de datos actualizados sobre el flujo de caja intertrimestral de finales de 2026 impide una valoración exacta del impacto inmediato de los tipos de interés. Se recomienda monitorizar la evolución de la deuda neta en los próximos reportes trimestrales.*
+**Nota sobre datos faltantes:** No se dispone de un desglose detallado de los plazos de vencimiento de la deuda a largo plazo ni de proyecciones específicas sobre el impacto de una posible integración de la filial energética en los márgenes de beneficio del próximo ejercicio (2027).
 
-FINAL TRANSACTION PROPOSAL: **HOLD**
+FINAL TRANSACTION PROPOSAL: No action recommended. The technical indicators suggest the bearish trend remains intact, and fundamental pressure regarding debt and corporate structure creates high uncertainty. Wait for a stabilization above the 200 EUR level or a formal announcement regarding the energy division strategy.

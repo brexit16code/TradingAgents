@@ -1,67 +1,60 @@
 **Rating**: HOLD
 
-FINAL TRANSACTION PROPOSAL: Mantener posiciones existentes en ACS.MC evaluando la evolución del precio en torno al soporte actual de 82.85 EUR, sin realizar nuevas compras al contado hasta confirmar un giro sostenido en los indicadores de tendencia e impulso.
+**FINAL TRANSACTION PROPOSAL:**
+- **Action**: HOLD
+- **Instrument**: `ACS.MC`
+- **Target Horizon**: Medium to long-term (strategic positioning aligned with consensus upside and robust cash flow generation)
+- **Hypothetical Allocation Guidance**: Conservative weighting given current macro headwinds, interest rate uncertainty (euribor context), and medium-term technical retracements.
 
 ---
 
-### Informe Técnico y Fundamental de ACS.MC
+### Informe Técnico y Fundamental Detallado para `ACS.MC`
 
-A continuación se presenta un análisis detallado de **ACS, Actividades de Construcción y Servicios, S.A.** (`ACS.MC`), cotizada en el mercado principal de Madrid (MCE) y denominada en EUR, con base en los datos de la instantánea de mercado verificada a fecha **29 de noviembre de 2026**.
+#### 1. Contexto de Mercado y Datos Fundamentales
+Actividades de Construcción y Servicios, S.A. (`ACS.MC`), cotizada en el mercado continuo de Madrid (Bolsa de Madrid), muestra una sólida progresión en su cifra de negocios e ingresos. Con base en los estados financieros cerrados al ejercicio 2025, la compañía registró unos ingresos totales de **49.847,68 millones de euros** (frente a los 41.633,12 millones de 2024), reflejando un crecimiento de ingresos interanual de doble dígito (**19,4%**). El beneficio neto se situó en **950,34 millones de euros**, por encima de los 827,58 millones del año anterior, consolidando un beneficio por acción (EPS) de 4,87 EUR para el trailing y una previsión forward EPS de 5,04 EUR.
 
-#### 1. Contexto de Mercado y Evolución de Precios
-* **Precio de Cierre (27/11/2026):** 82.85 EUR (`82.8499984741211` EUR).
-* **Variación Reciente:** En la última sesión reportada experimentó un repunte del `+2.22%`, enmarcado en un rebote general de las bolsas europeas tras semanas de corrección.
-* **Rentabilidades Históricas:** 
-  * Retorno a 21 sesiones: `-10.09%`.
-  * Retorno a 63 sesiones: `-18.61%`.
-  * Retorno a 252 sesiones (anual): `+5.28%`.
-* **Drawdown:** La acción experimenta una corrección significativa desde máximos, situándose en un **`*40.12%`** de drawdown (`-40.116352553630676%`).
+En el plano de valoración y flujos de caja, `ACS.MC` presenta:
+- **Capitalización Bursátil**: 21.773,32 millones de euros.
+- **PER (Trailing)**: 17.07x; **PER (Forward)**: 16.62x.
+- **EV/EBITDA**: 9.92x.
+- **Ratio Deuda Neta / EBITDA**: 1.02x (14.428 millones de deuda total frente a 11.918 millones de efectivo total y un EBITDA de 2.458,64 millones), lo que demuestra un apalancamiento moderado y manejable para el sector industrial/infraestructuras.
+- **Flujo de Caja Libre (FCF)**: 1.300,35 millones de euros (con flujos operativos de caja de 3.220,76 millones).
+- **Rentabilidad por Dividendo (Dividend Yield)**: 2,77% (con un dividendo por acción de 2,32 EUR y un *payout ratio* del 57,13%).
+- **Consenso de Analistas**: El precio objetivo medio de consenso se sitúa en **128,50 EUR** (con un rango entre un objetivo bajo de 99,75 EUR y un objetivo alto de 153,10 EUR a partir de 18 opiniones de analistas), lo que implica un potencial alcista (*consensus upside*) del **53,34%** respecto al precio actual de cierre.
 
-#### 2. Análisis Técnico y de Indicadores
-El comportamiento técnico refleja un activo presionado a la baja en el medio y largo plazo, aunque con indicios de estabilización a corto plazo tras el reciente rebote:
-* **Medias Móviles:** 
-  * SMA 20: 87.43 EUR.
-  * SMA 50: 90.03 EUR.
-  * SMA 200: 108.08 EUR.
-  * *Observación:* El precio actual (82.85 EUR) se encuentra claramente por debajo de sus medias móviles de 20, 50 y 200 sesiones, lo que confirma una tendencia bajista de medio-largo plazo consolidada.
-* **RSI (14):** Se sitúa en **40.74**, nivel neutral-bajista que no llega a configurar una zona de sobreventa estricta (<30), reflejando que la presión vendedora ha cedido pero sin afluencia masiva de compradores.
-* **MACD:** 
-  * MACD line: `-2.47`.
-  * Señal MACD (`macd_signal`): `-1.77`.
-  * *Observación:* El indicador se mantiene en terreno negativo y por debajo de su línea de señal, evidenciando que el impulso alcista a corto plazo aún no ha revertido la estructura bajista previa.
-* **Volatilidad:** La volatilidad anualizada medida es elevada, del **`37.06%`** (`37.06000732985065%`), lo que exige una gestión estricta del riesgo y dimensionamiento de posición en carteras hipotéticas.
+#### 2. Análisis Técnico y Dinámica de Precios
+A fecha del último snapshot verificado (**30 de noviembre de 2026**), `ACS.MC` cotiza a un precio de cierre de **83,80 EUR**, experimentando una variación diaria positiva de **+1,15%**. No obstante, la acción se encuentra inmersa en una fase correctiva a medio plazo:
+- **Drawdown**: -39,439% desde sus máximos recientes.
+- **RSI (14)**: Se sitúa en **42,89**, reflejando una zona de indefinición con sesgo bajista moderado, sin alcanzar aún niveles de sobreventa extrema (<30).
+- **MACD y Señal**: MACD en **-2.376** y línea de señal en **-1.890**, confirmando la presión bajista vigente en el corto/medio plazo.
+- **Medias Móviles**: 
+  - SMA 20: 87,06 EUR
+  - SMA 50: 89,80 EUR
+  - SMA 200: 107,97 EUR
+  El precio actual (83,80 EUR) perfora a la baja tanto la media de 20 como la de 50 y la de 200 sesiones, lo que denota una tendencia bajista pronunciada en el horizonte temporal de los últimos meses (-7,56% a 21 sesiones y -14,97% a 63 sesiones), a pesar del comportamiento positivo a 252 sesiones (+4,92%).
+- **Volatilidad**: 36,70% anualizada.
 
-#### 3. Fundamentales y Valoración
-* **Capitalización de Mercado:** ~21.530 millones de EUR (`21526489088.0` EUR).
-* **Valoraciones P/E:** 
-  * PER Histórico / Trailing PE: `17.01`.
-  * Forward PE: `16.43`.
-* **Ratio Relativo:** Se sitúa en un PER relativo intermedio frente a pares del sector (`ANA.MC`, `AENA.MC`, `FER.MC`, `IAG.MC`, `LOG.MC`, `SCYR.MC`), con un ratio de `0.9876` respecto a la mediana del sector (mediana forward PE de `16.64`).
-* **Rentabilidad por Dividendo:** Atractiva tasa de dividendo del **`2.80%`** (`2.8002414001207%`), respaldada por un *payout ratio* moderado del `57.13%`.
-* **Balance y Endeudamiento:** 
-  * Deuda Total: ~14.428 millones de EUR.
-  * Efectivo Total: ~11.918 millones de EUR.
-  * Ratio Deuda Neta / EBITDA: `1.02` (`1.0208912971791995`), lo que demuestra una sólida cobertura y un endeudamiento bajo control para una compañía del sector de ingeniería y construcción.
-* **Consenso de Analistas:** El precio objetivo medio de consenso se sitúa en **128.50 EUR** (`128.50278` EUR), con un rango que oscila entre un objetivo mínimo de 99.75 EUR y un máximo de 153.10 EUR (basado en 18 opiniones de analistas), arrojando un potencial teórico alcista (*consensus upside*) del **`55.10%`**. *Nota: recuérdese que los precios objetivo de los analistas son estimaciones de consenso y no valores intrínsecos garantizados.*
+#### 3. Entorno Macro y Titulares Relevantes
+El contexto macroeconómico reciente influye directamente en el sector de infraestructuras y construcción en Europa y España:
+- El euríbor alcanza su nivel más alto desde julio de 2024, encareciendo los costes de financiación hipotecaria y corporativa (Fuente: *La Razón*, 2026-11-30).
+- El IPC de noviembre de 2026 en España experimenta una bajada hasta el 4,1% (Fuente: *Rankia*, 2026-11-27).
+- A pesar de los riesgos de desaceleración y los desafíos en economías clave de la eurozona (como Francia), gestoras como Ostrum AM estiman rebotes y expectativas favorables en las bolsas europeas para 2027 bajo un nuevo régimen de riesgos (Fuente: *Bolsamania*, 2027-11-27).
 
-#### 4. Evidencia y Noticias Recientes
-* En las sesiones recientes de finales de noviembre de 2026, el valor se ha visto presionado a la baja junto a otros grandes valores del selectivo español (como CaixaBank y Santander), contribuyendo a correcciones puntuales en el Ibex 35. No obstante, el mercado europeo general ha mostrado tonos de rebote técnico impulsados por sectores de tecnología y banca.
-* **Fechas de referencia y fuentes:** Datos extraídos de la instantánea de Yahoo Finance con fecha de recuperación 2026-11-29.
+#### 4. Evidencia Faltante y Limitaciones
+- No se dispone de los detalles pormenorizados de los contratos específicos de adjudicación de concesiones viales o aeroportuarias de los últimos 7 días debido a la ausencia de titulares recientes específicos en la muestra de noticias adjunta.
+- Se carece de desglose geográfico en tiempo real de la cartera de pedidos (*backlog*) para el cierre exacto de noviembre de 2026 más allá de los estados financieros anuales auditados de 2025.
 
 ---
 
-### Resumen en Tabla Clave
+### Resumen Estructurado (Tabla Clave)
 
-| Métrica / Indicador | Valor Actual (`ACS.MC`) | Interpretación / Contexto |
+| Concepto Clave | Valor / Métrica | Observaciones y Lectura de Mercado |
 | :--- | :--- | :--- |
-| **Precio de Cierre** | 82.85 EUR | Rebote técnico reciente, pero por debajo de referencias clave. |
-| **Drawdown Máximo** | -40.12% | Corrección profunda desde máximos previos. |
-| **SMA 20 / 50 / 200** | 87.43 / 90.03 / 108.08 EUR | Alineación bajista de medio y largo plazo. |
-| **RSI (14)** | 40.74 | Zona neutral, sin sobreventa extrema ni fortaleza compradora clara. |
-| **MACD vs Señal** | -2.47 vs -1.77 | Impulso bajista predominante, pendiente de cruce de reversión. |
-| **Forward PE** | 16.43x | Valoración razonable, en línea con la mediana de sus pares (16.64x). |
-| **Deuda Neta / EBITDA** | 1.02x | Estructura financiera sana y controlada. |
-| **Dividend Yield** | 2.80% | Retorno por dividendo interesante con payout sostenible (57%). |
-| **Consenso de Analistas** | 128.50 EUR (+55.10%) | Potencial alcista teórico según estimaciones de mercado de 18 analistas. |
-
-*Nota de exención: Este análisis es meramente informativo y de investigación independiente en lectura de datos públicos. No constituye ninguna recomendación operativa ni ejecución de transacciones comerciales.*
+| **Ticker y Mercado** | `ACS.MC` (MCE, EUR) | Actividades de Construcción y Servicios, S.A. |
+| **Precio de Cierre** | 83,80 EUR (30/11/2026) | Sesión con repunte del +1,15%, bajo soporte de medias móviles. |
+| **RSI (14) & MACD** | RSI: 42,89 \| MACD: -2.38 | Momento débil a corto plazo; sin señales claras de suelo técnico definitivo. |
+| **Medias Móviles (SMA)**| 20: 87,06 \| 50: 89,80 \| 200: 107,97 | Tendencia bajista intermedia; cotiza por debajo de los principales benchmarks. |
+| **Ingresos y Beneficio**| Rev: 49.848M€ \| NI: 950M€ (2025) | Crecimiento sólido de ingresos (+19,4% interanual). |
+| **Valoración (PER/EV)**| Trailing PE: 17.21x \| EV/Ebitda: 9.92x | Valoración razonable frente a pares del sector de infraestructuras. |
+| **Deuda y FCF** | Net Debt/EBITDA: 1.02x \| FCF: 1.300M€ | Estructura financiera saneada y fuerte generación de caja operativa. |
+| **Consenso de Analistas**| Target Mean: 128,50 EUR | Upside potencial de +53,34% según el consenso

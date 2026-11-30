@@ -1,45 +1,63 @@
 **Rating**: HOLD  
-FINAL TRANSACTION PROPOSAL: Mantener posición actual con cobertura y seguimiento cercano a los niveles de resistencia de medio plazo.
+FINAL TRANSACTION PROPOSAL: Mantener la posición actual en `AENA.MC` evaluando la relación entre su sólida generación de caja, su dividendo atractivo y los riesgos regulatorios y de capacidad operativa vigentes.
 
 ---
 
-### Informe de Análisis Financiero y Técnico para AENA.MC (Aena S.M.E., S.A.)
+### Informe de Análisis Financiero y Técnico para `AENA.MC`
 
-#### 1. Contexto de Mercado y Estado Actual
-Aena S.M.E., S.A. (`AENA.MC`) cotiza en el mercado continuo español (MCE) dentro del sector industrial (*Airports & Air Services*). Con fecha de referencia del 29 de noviembre de 2026, el valor presenta un precio de cierre reciente de **28,50 EUR** (según el último dato oficial disponible del 27 de noviembre de 2026). La compañía cuenta con una capitalización bursátil aproximada de 42.750 millones de euros y un beneficio por acción (*trailing EPS*) de 2,02 EUR, con un ratio *trailing P/E* de 14,11x y un *forward P/E* de 17,45x.
-
-#### 2. Análisis Fundamental y Financiero
-Los estados financieros evidencian una trayectoria sólida de crecimiento en ingresos y rentabilidad:
-- **Ingresos Totales:** Crecieron desde 5.047,9 millones de euros en 2023 hasta 5.784,3 millones en 2024 y alcanzaron los **6.294,3 millones de euros** en el ejercicio 2025.
-- **EBITDA:** Registró 3.225,6 millones en 2023, 3.685,9 millones en 2024 y **3.909,6 millones de euros** en 2025 (muy en línea con el EBITDA consolidado *ttm* de 3.897 millones reportado en el snapshot).
-- **Beneficio Neto:** Se elevó desde 1.630,8 millones de euros en 2023 hasta 1.934,2 millones en 2024, cerrando 2025 en **2.136,7 millones de euros**.
-- **Solvencia y Deuda:** La deuda total se sitúa en 7.933,8 millones de euros (frente a 7.281,3 millones de pasivo financiero al cierre de 2025), compensada por una caja de 2.557,5 millones, lo que arroja una ratio de deuda neta sobre EBITDA de aproximadamente **1,38x**, reflejando una estructura de capital prudente para el sector de infraestructuras.
-- **Retornos y Dividendos:** Ofrece una rentabilidad por dividendo (*dividend yield*) del **3,82%** (con un dividendo de 1,09 EUR y un *payout ratio* del 70,32%), un *Return on Equity* (ROE) excepcional del **25,79%** y unos márgenes de beneficio neto elevados del **34,26%**.
-- **Consenso de Analistas:** El precio objetivo medio de los analistas (*target mean price*) se sitúa en **27,48 EUR** (con un rango entre un mínimo de 20,00 EUR y un máximo de 32,50 EUR a partir de 22 opiniones analíticas), lo que implica una ligera sobrevaloración a corto plazo frente al precio de cotización actual (potencial o *consensus upside* de **-3,56%**).
-
-#### 3. Análisis Técnico y de Indicadores Seleccionados
-El comportamiento técnico del valor en el periodo reciente refleja un sesgo alcista moderado respaldado por medias móviles y osciladores de momento:
-- **Precio y Medias Móviles:** El cierre de 28,50 EUR se encuentra por encima de su media móvil de 20 sesiones (SMA20: 28,29 EUR), de 50 sesiones (SMA50: 26,84 EUR) y de 200 sesiones (SMA200: 25,79 EUR), confirmando una estructura de tendencia alcista tanto a corto como a largo plazo.
-- **RSI (14):** Se sitúa en **60,01**, lo que indica un sesgo positivo en el impulso comprador sin entrar todavía en zona de sobrecompra estricta (situada por encima de 70), permitiendo espacio para la continuidad del movimiento o consolidación.
-- **MACD y Línea de Señal:** El MACD registra un valor de 0,37 frente a una línea de señal (*macds*) de 0,47, con un histograma ligeramente comprimido, lo que sugiere una fase de pausa o consolidación tras las recientes ganancias acumuladas (la rentabilidad a 21 sesiones es del +4,63%, a 63 sesiones del +9,62% y a 252 sesiones del +27,14%).
-- **Volatilidad y Riesgo:** La volatilidad anualizada a 511 sesiones se sitúa en el **20,27%**, con un *drawdown* contenido del **-2,33%**, indicando un comportamiento relativamente estable en comparación con el mercado general.
-
-#### 4. Evidencia Macroeconómica y Noticias Recientes
-El contexto de mercado reciente se caracteriza por un tono de rebote en las bolsas europeas durante la semana del 27 de noviembre de 2026, con una inflación en España situándose en el 4,1% en noviembre de 2026. A nivel sectorial, destacan llamadas de atención operativas (por ejemplo, alertas sobre la capacidad de terminales para aeronaves de gran envergadura como los A350 de Air Europa gestionadas por Aena, publicadas por *La Razón* el 24 de noviembre de 2026) y revisiones periódicas de resultados por parte de entidades como Bankinter el 24 de noviembre de 2026.
-
-#### 5. Datos Faltantes y Limitaciones
-No se dispone de desglose pormenorizado de las inversiones plurianuales DORA posteriores a 2026 ni de hipótesis detalladas para el cálculo independiente del flujo de caja descontado (FCF), por lo que las valoraciones intrínsecas se apoyan en los múltiplos de mercado y el consenso de analistas.
+**Fecha de análisis:** 30 de noviembre de 2026  
+**Instrumento:** `Aena S.M.E., S.A.` (`AENA.MC`)  
+**Bolsa:** Mercado Continuo Español (MCE)  
+**Sector:** Industrials / Airports & Air Services  
+**Moneda:** EUR  
 
 ---
 
-### Tabla Resumen de Indicadores Clave (`AENA.MC`)
+#### 1. Contexto de Mercado y Datos Fundamentales
 
-| Categoría | Indicador / Métrica | Valor / Dato | Interpretación y Señal Operativa |
+Aena (`AENA.MC`) opera en el sector de infraestructura aeroportuaria, mostrando una capitalización bursátil de aproximadamente **42.720 millones de euros**. La compañía presenta métricas financieras sólidas respaldadas por un crecimiento constante en sus ingresos y beneficios:
+* **Ingresos totales (2025):** 6.294,31 millones de euros (frente a 5.784,33 millones en 2024 y 5.047,92 millones en 2023).
+* **Beneficio Neto (2025):** 2.136,68 millones de euros (crecimiento orgánico sostenido desde los 1.934,22 millones de 2024).
+* **EBITDA (2025):** 3.909,58 millones de euros, con un margen de beneficios muy elevado situado en **34,26%**.
+* **Valoraciones Clave:** El PER histórico (*trailing PE*) se sitúa en **14,31x**, mientras que el PER estimado a futuro (*forward PE*) es de **17,44x**. La ratio Precio/Valor en Libros (*Price-to-Book*) es de **4,59x** y la ratio EV/EBITDA alcanza las **12,56x**.
+* **Endeudamiento:** La deuda neta sobre EBITDA se sitúa en un saludable **1,38x** (Deuda total de 7.933,87 millones de euros frente a una caja de 2.557,46 millones y un EBITDA de 3.897,05 millones según datos consolidados).
+* **Política de Dividendos:** Ofrece una rentabilidad por dividendo (*dividend yield*) estimada en el **3,83%** (dividendo por acción de 1,09 €), con una ratio de pago (*payout ratio*) del **70,32%**.
+
+#### 2. Análisis Técnico
+
+Con base en la sesión de cierre del **30 de noviembre de 2026**, `AENA.MC` cotiza a **28,48 EUR**, experimentando una variación marginal de **-0,07%**. 
+
+* **Medias Móviles:** El precio se mantiene por encima de las principales referencias de medio y largo plazo, lo que denota una tendencia de fondo alcista:
+  * **SMA 20:** 28,33 EUR
+  * **SMA 50:** 26,89 EUR
+  * **SMA 200:** 25,80 EUR
+* **Momentum y Osciladores:** 
+  * El **RSI (14)** se sitúa en **59,68**, reflejando un sesgo positivo moderado sin entrar en zonas extremas de sobrecompra.
+  * El **MACD** registra un valor de **0,36** frente a su línea de señal en **0,45**, sugiriendo una fase de consolidación o leve pausa en el corto plazo tras las subidas acumuladas.
+* **Rentabilidad y Volatilidad:** La rentabilidad a 21 sesiones es del **5,17%**, a 63 sesiones del **10,90%** (superando al índice de referencia con un diferencial positivo de 12,85 puntos porcentuales) y a 252 sesiones del **27,76%**. La volatilidad anualizada se encuentra controlada en el **20,08%**, con un *drawdown* máximo reciente de **-2,40%**.
+* **Consenso de Analistas:** El precio objetivo medio (*target mean price*) de los analistas se sitúa en **27,49 EUR** (con un rango entre un mínimo de 20,00 EUR y un máximo de 32,50 EUR a partir de 22 opiniones analíticas), lo que implica una ligera sobrevaloración teórica frente al precio actual de mercado de aproximadamente un **-3,49%**.
+
+#### 3. Evidencia Reciente y Noticias del Entorno
+
+* **Presión Operativa y Infraestructuras:** Informes recientes de prensa sectorial (como *La Razón* en noviembre de 2026) apuntan a alertas por parte de aerolíneas operadoras (ej. Air Europa) respecto a la necesidad de ampliar capacidad en terminales clave para absorber flotas de nueva generación (como los A350), un factor crítico de capex a monitorizar en los próximos trimestres.
+* **Contexto Macroeconómico:** El euríbor ha escalado a máximos desde julio de 2024, situando la presión sobre los costes de financiación hipotecaria y el consumo europeo, aunque el sector aeroportuario de Aena ha demostrado resiliencia en tráfico de pasajeros. La inflación en España se moderó al 4,1% en noviembre de 2026.
+
+---
+
+#### 4. Resumen en Tabla Organizada
+
+| Categoría | Métrica / Indicador | Valor / Estado | Implicación para el Inversor |
 | :--- | :--- | :--- | :--- |
-| **Precio y Tendencia** | Cierre Actual (`close`) | 28,50 EUR | Cotización superior a SMA20 (28,29), SMA50 (26,84) y SMA200 (25,79). Tendencia alcista intacta. |
-| **Valoración** | PER Histórico / Futuro | 14,11x / 17,45x | Valuación moderada en línea con el sector industrial aeroportuario europeo. |
-| **Solvencia** | Deuda Neta / EBITDA | 1,38x | Estructura financiera sana y controlada (Deuda total 7.933M€ vs Caja 2.557M€). |
-| **Rentabilidad** | ROE y Margen Neto | 25,79% / 34,26% | Alta eficiencia operativa y capacidad de generación de caja (*Operating Cashflow*: 3.073M€). |
-| **Momento** | RSI (14) | 60,01 | Impulso alcista moderado sin señales inmediatas de agotamiento o sobrecompra extrema (>70). |
-| **Momento** | MACD / Señal | 0,37 / 0,47 | Ligera compresión del histograma; sugiere consolidación temporal de precios. |
-| **Volatilidad
+| **Precio y Cotización** | Cierre Actual (`30/11/2026`) | 28,48 EUR | Estabilidad en el corto plazo con sesgo alcista sostenido. |
+| **Tendencia Técnico** | SMA 20 / SMA 50 / SMA 200 | 28,33 / 26,89 / 25,80 EUR | Alineación alcista a medio y largo plazo. |
+| **Momentum** | RSI (14) / MACD | 59,68 / 0,36 | Fuerza moderada, sin señales inmediatas de giro bajista. |
+| **Valoración Fundamental**| Forward PE / Trailing PE | 17,44x / 14,31x | Valoración razonable acorde al perfil de activo regulado/industrial. |
+| **Solvencia** | Deuda Neta / EBITDA | 1,38x | Estructura de capital saneada y bajo riesgo de apalancamiento. |
+| **Retorno al Accionista** | Dividend Yield / Payout | ~3,83% / 70,32% | Atractivo flujo de rentabilidad por dividendo. |
+| **Consenso de Mercado** | Target Mean Price | 27,49 EUR | Ligero descuento frente al precio actual (potencial -3,49%). |
+
+---
+
+#### 5. Datos Faltantes y Advertencias
+* *Datos Faltantes:* No se dispone de un desglose detallado de los flujos de caja operativos futuros desglosados por cada filial internacional ni el detalle completo de las inversiones plurianuales del DLA (Documento de Regulación Aeroportuaria) vigentes para los ejercicios posteriores a 2026. 
+* *Nota:* Este informe se basa estrictamente en la evidencia suministrada y en las fuentes enlazadas (Yahoo Finance, comunicados y noticias del sector fechadas en noviembre de 2026). Las valoraciones de analistas son estimaciones de consenso y no constituyen una garantía de valor intrínseco.

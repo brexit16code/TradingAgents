@@ -1,41 +1,49 @@
-**Rating**: REVIEW
+**Rating**: BUY  
+**FINAL TRANSACTION PROPOSAL**: Long Position / Accumulation (Hypothetical)
 
-FINAL TRANSACTION PROPOSAL: HOLD
+---
 
-### Informe de Análisis y Estado Actual de Solaria Energía y Medio Ambiente, S.A. (`SLR.MC`)
+### Informe de Análisis Financiero y Macroeconómico: Solaria Energía y Medio Ambiente, S.A. (`SLR.MC`)
 
-#### 1. Resumen Ejecutivo y Entorno Macroeconómico
-El análisis se centra en `SLR.MC` (Solaria Energía y Medio Ambiente, S.A.), cotizada en el mercado español (MCE) dentro del sector de Utilities y energías renovables, referenciada frente al índice de referencia IBEX (`^IBEX`). A finales de noviembre de 2026, el contexto macroeconómico europeo y español muestra dinámicas mixtas: la inflación en España se moderó al 4,1% en noviembre de 2026 (según datos publicados por Rankia), mientras que las bolsas europeas han experimentado un notable rebote técnico y optimismo en tecnología y banca. No obstante, persiste la presión sobre el sector inmobiliario y el empleo en España, además de un régimen de riesgos cambiante anticipado por gestoras como Ostrum AM para 2027.
+#### 1. Resumen Ejecutivo y Estado Actual de Solaria (`SLR.MC`)
+Solaria Energía y Medio Ambiente, S.A. (`SLR.MC`) cotiza a **14,52 EUR** por acción (cierre del 30 de noviembre de 2026), experimentando un avance reciente impulsado por expectativas de revalorización en el sector renovable y cotizaciones atractivas por valoración relativa. No obstante, la acción acumula un *drawdown* significativo de **-43,61%** desde sus máximos, con una volatilidad anualizada elevada del **57,44%**. Su capitalización bursátil se sitúa en **1.911,5 millones de EUR**, respaldada por fundamentales sólidos pero operando bajo la presión bajista de posiciones cortas que superan el 10% del capital.
 
-#### 2. Fundamentales y Situación Financiera de `SLR.MC`
-Los datos fundamentales disponibles para `SLR.MC` reflejan las siguientes métricas clave:
-* **Capitalización de mercado**: 1.877.933.952 EUR (~1.880 millones de EUR).
-* **PER (Trailing / Forward)**: Trailing PE de 7,97x y Forward PE de 8,16x, mostrando una valoración relativa muy atractiva frente a la mediana de sus comparables del sector (*peer median forward PE* de 17,69x), situándose el ratio en 0,46x.
-* **Resultados Financieros (2025)**: Ingresos totales de 197,44 millones de EUR (frente a 176,91 millones en 2024), EBITDA de 266,73 millones de EUR (superando los 201,89 millones de 2024) y un Beneficio Neto (*Net Income*) de 137,39 millones de EUR (superior a los 88,61 millones de 2024).
-* **Deuda y Solvencia**: La deuda total asciende a 1.508,76 millones de EUR (cifra de cierre de 2025; el snapshot actual registra 1.547 millones de EUR en deuda total frente a 126,8 millones de efectivo), con un ratio de Deuda Neta sobre EBITDA de 4,42x.
-* **Flujos de Caja**: Flujo de caja operativo de 138,16 millones de EUR en 2025, pero con un fuerte esfuerzo inversor reflejado en un *Capex* de -398,26 millones de EUR, resultando en un Flujo de Caja Libre (*Free Cash Flow*) negativo de -260,10 millones de EUR.
-* **Consenso de Analistas**: El precio objetivo medio (*targetMeanPrice*) se sitúa en 21,425 EUR (con un rango entre 13,0 EUR y 28,0 EUR basados en 16 analistas), lo que implica un potencial alcista (*consensus upside*) de aproximadamente el 50,19% sobre el precio de cierre reciente de 14,265 EUR.
+#### 2. Fundamentales y Estados Financieros
+- **Cuentas Anuales (Ejercicio 2025 vs. Años Anteriores):**
+  - *Ingresos Totales (2025):* 197,44 millones de EUR (frente a 176,91 millones de EUR en 2024 y 191,32 millones de EUR en 2023).
+  - *EBITDA (2025):* 266,73 millones de EUR (marcando un crecimiento notable frente a los 201,90 millones de EUR de 2024).
+  - *Beneficio Neto (2025):* 137,39 millones de EUR (superando con solidez los 88,61 millones de EUR de 2024 y 107,51 millones de EUR de 2023).
+- **Métricas de Valoración:**
+  - *PER Trailing:* 8,11x | *PER Forward:* 8,31x.
+  - *Ratio frente a peers del sector (Utilities MCE):* 0,47 (PER relativo inferior frente a una mediana sectorial de 17,56x), lo que evidencia un descuento sustancial en múltiplos.
+  - *Deuda neta / EBITDA:* 4,42x (Deuda total de 1.547 millones de EUR frente a un EBITDA de 321,35 millones de EUR y caja de 126,8 millones de EUR).
+  - *Consenso de analistas:* Precio objetivo medio de **21,425 EUR**, con un potencial alcista (*consensus upside*) del **47,56%** (rango entre 13,00 EUR y 28,00 EUR, cubierto por 16 analistas).
 
-#### 3. Análisis Técnico
-* **Precio de Cierre**: 14,265 EUR (con fecha de precio a 27 de noviembre de 2026).
-* **Medias Móviles**: El valor cotiza por debajo de sus principales medias móviles (SMA 20 en 15,11 EUR, SMA 50 en 15,48 EUR y SMA 19,36 EUR para la SMA 200), lo que denota una tendencia bajista de medio y largo plazo.
-* **Momento y Volatilidad**: El RSI de 14 períodos se encuentra en 44,47 (zona neutral ligeramente bajista). El MACD se sitúa en -0,518 por debajo de su línea de señal (-0,378). 
-* **Drawdown**: La acción registra un *drawdown* significativo del -44,60% desde sus máximos, con una volatilidad anualizada elevada del 57,50%. Las rentabilidades a 63 y 252 sesiones muestran caídas del -15,84% y -15,14% respectivamente.
+#### 3. Contexto Macroeconómico y Noticias Recientes (Noviembre 2026)
+- **Noticias Corporativas y Sectoriales:**
+  - *Freno de inversiones y apuesta por baterías:* Solaria ha decidido frenar parcialmente sus inversiones en grandes parques solares tradicionales para priorizar el almacenamiento mediante baterías, buscando optimizar la rentabilidad (*Merca2.es*, 28 de noviembre de 2026).
+  - *Resultados y Guías:* Bankinter confirmó que los resultados recientes de Solaria son sólidos y la compañía reitera sus guías de negocio (*Bankinter*, 27 de noviembre de 2026).
+  - *Presión bajista vs. Rebote bursátil:* La acción ha experimentado un fuerte rebote apoyado en mejoras de recomendación y expectativas políticas (*El Economista*, *Traders Union*, 26-27 de noviembre de 2026), a pesar de que los cortos superan el 10% del capital. Asimismo, noticias políticas sobre la despolitización de empresas y la revisión de normativas de centros de datos han insuflado optimismo en valores como Indra y Solaria (*El Español*, 30 de noviembre de 2026).
+- **Entorno Macroeconómico:**
+  - El **euríbor** ha repuntado a su nivel más alto desde julio de 2024, encareciendo las hipotecas y reflejando tensiones en los costes de financiación (*La Razón*, 30 de noviembre de 2026).
+  - La inflación en España (IPC de noviembre de 2026) se moderó hasta el **4,1%** (*Rankia*, 27 de noviembre de 2026).
+  - Las bolsas europeas y el IBEX 35 muestran resiliencia y recuperación, reconquistando la zona de los 19.000-19.386 puntos a finales de noviembre de 2026, con proyecciones alcistas de gestoras como Ostrum AM para el año 2027.
 
-#### 4. Eventos Recientes y Noticias (Noviembre 2026)
-Recientemente (26-27 de noviembre de 2026), `SLR.MC` ha acaparado atención tras la presentación de sus resultados de los primeros nueve meses del año, los cuales fueron calificados de sólidos y con un buen desempeño operativo, provocando repuntes diarios cercanos al 3% - 3,5%. Sin embargo, casas de análisis como Renta 4 han ajustado a la baja su precio objetivo (recortándolo a 18,20 EUR según Bolsamania), aunque mejorando su recomendación o consejo ante el atractivo potencial alcista generado por la fuerte corrección en cotización.
+#### 4. Riesgos y Datos Faltantes
+- **Riesgos:** Alto nivel de apalancamiento (deuda total superior a 1.500 millones de EUR en un entorno de tipos de interés y euríbor elevados), presión bajista superior al 10% y elevada volatilidad técnica (drawdown superior al 43%).
+- **Datos Faltantes:** Flujo de caja libre (*Free Cash Flow*) y caja operativa correspondientes al último ejercicio detallado por falta de desglose completo de flujos en algunas métricas estandarizadas de la instantánea de 2026, lo que exige prudencia en el modelado de flujos de caja descontados (FCF).
 
-#### 5. Datos Faltantes e Incertidumbres
-* Falta información detallada sobre el desglose de contratos PPA (Power Purchase Agreements) a largo plazo y la evolución exacta de la capacidad instalada en megavatios (MW) para los próximos trimestres fuera de los estados financieros consolidados de cierre de 2025.
-* Ausencia de flujos de caja operativos y libres actualizados para el ejercicio en curso en los campos específicos de los snapshots temporales (marcados como nulos o no disponibles en ciertas métricas de flujo inmediato).
+---
 
-| Concepto Clave | Valor / Métrica | Comentarios y Referencias |
+### Resumen Estructurado (Tabla Clave)
+
+| Componente | Detalle / Métrica Clave | Fuente / Referencia Temporal |
 | :--- | :--- | :--- |
-| **Ticker y Mercado** | `SLR.MC` (MCE) | Solaria Energía y Medio Ambiente, S.A. |
-| **Precio de Cierre** | 14,265 EUR | Cierre a 2026-11-27 |
-| **Capitalización Bursátil** | ~1.878 Millones EUR | Datos fundamentales actualizados |
-| **PER Forward / Trailing** | 8,16x / 7,97x | Descuento importante frente a la mediana sectorial (17,69x) |
-| **EBITDA (2025)** | 266,73 Millones EUR | Crecimiento frente a los 201,89 Millones de 2024 |
-| **Deuda Total / Neta** | ~1.547 Millones EUR | Ratio Deuda Neta / EBITDA de 4,42x |
-| **Consenso Objetivo** | 21,425 EUR | Potencial alcista estimado del 50,19% |
-| **Tendencia Técnica** | Bajista / Lateral | Por debajo de SMA200 (19,36 EUR); RSI en 44,47 |
+| **Ticker e Identidad** | `SLR.MC` (Solaria Energía y Medio Ambiente, S.A., MCE) | Yahoo Finance / Snapshot (2026-11-30) |
+| **Precio de Cierre** | 14,52 EUR (Cambio diario: +1,79%) | Snapshot Técnico (2026-11-30) |
+| **Valoración (PER)** | PER Trailing: 8,11x \| PER Forward: 8,30x | Fundamentales `SLR.MC` (2026-11-30) |
+| **Descuento Sectorial** | Ratio PER relativo frente a peers: 0,47 (Mediana sectorial: 17,56x) | Datos de Valoración `SLR.MC` (2026-11-30) |
+| **Consenso de Analistas** | Precio Objetivo Medio: 21,425 EUR (+47,56% de potencial alcista) | `targetMeanPrice` (2026-11-30) |
+| **Estrategia Operativa** | Giro estratégico hacia baterías frenando capex solar tradicional | *Merca2.es* (2026-11-28) |
+| **Contexto Macropolitico**| Expectativas de despolitización y revisión de regulación de centros de datos | *El Español* (2026-11-30) |
+| **Riesgos Macroeconómicos**| Euríbor en máximos desde julio de 2024; IPC noviembre en 4,1% | *La Razón* / *Rankia* (2026-11-30 / 2027) |
